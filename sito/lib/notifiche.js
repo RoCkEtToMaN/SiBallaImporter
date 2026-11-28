@@ -74,16 +74,29 @@ export async function rimuoviDispositivo(db, autore) {
 export async function notificaAutore(env, autore, { titolo, corpo, sezione, annuncio }) {
   const account = configurazioneFcm(env);
   const db = env.VISITE;
-  if (!account || !db || !autore) return;
+  if (!autore) return;
+  if (!account || !db) {
+    console.warn("Push siBalla: configurazione mancante", sezione);
+    return;
+  }
 
   await preparaNotifiche(db);
   const destinatario = await db.prepare("SELECT dispositivo FROM dispositivi_notifiche WHERE autore = ?1 AND aggiornato >= ?2")
     .bind(autore, Date.now() - DURATA_REGISTRAZIONE).first();
-  if (!destinatario) return;
+  if (!destinatario) {
+    console.info("Push siBalla: dispositivo non registrato", sezione);
+    return;
+  }
 
   const data = { titolo, corpo, sezione };
   if (Number.isSafeInteger(annuncio) && annuncio > 0) data.annuncio = String(annuncio);
-  const token = await tokenGoogle(account);
+  let token;
+  try { token = await tokenGoogle(account); }
+  catch (errore) {
+    const stato = /^OAuth HTTP [0-9]{3}$/.test(errore?.message) ? errore.message : "errore di autenticazione";
+    console.warn("Push siBalla:", sezione, stato);
+    throw errore;
+  }
   const risposta = await fetch(`https://fcm.googleapis.com/v1/projects/${account.project_id}/messages:send`, {
     method: "POST",
     signal: AbortSignal.timeout(8000),
@@ -92,9 +105,15 @@ export async function notificaAutore(env, autore, { titolo, corpo, sezione, annu
       message: { token: destinatario.dispositivo, data, android: { priority: "high", ttl: "86400s" } }
     })
   });
-  if (risposta.ok) return;
+  if (risposta.ok) {
+    console.info("Push siBalla: accettata da Firebase", sezione);
+    return;
+  }
   if (risposta.status === 401 && oauth?.token === token) oauth = undefined;
   const errore = await risposta.json().catch(() => null);
+  const codice = errore?.error?.details?.find(d => d["@type"] === "type.googleapis.com/google.firebase.fcm.v1.FcmError")?.errorCode;
+  console.warn("Push siBalla: rifiutata da Firebase", sezione, risposta.status,
+    typeof codice === "string" && /^[A-Z_]{1,50}$/.test(codice) ? codice : "");
   if (risposta.status === 404 && errore?.error?.details?.some(d =>
     d["@type"] === "type.googleapis.com/google.firebase.fcm.v1.FcmError" && d.errorCode === "UNREGISTERED")) {
     await db.prepare("DELETE FROM dispositivi_notifiche WHERE autore = ?1 AND dispositivo = ?2")
