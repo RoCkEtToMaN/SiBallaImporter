@@ -1,5 +1,5 @@
 import { pulisci, esc } from "../../lib/clandestini.js";
-import { inviaEmail, prefissoProva } from "../../lib/bacheca.js";
+import { impronta, inviaEmail, prefissoProva } from "../../lib/bacheca.js";
 import { antibotOk } from "../../lib/antibot.js";
 
 // POST /api/community: sei campi obbligatori; email privata, nessuna pubblicazione automatica.
@@ -39,9 +39,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const { n } = await db.prepare(`SELECT COUNT(*) AS n FROM community_proposte WHERE creato >= ?1`)
       .bind(new Date(Date.now() - 86400000).toISOString()).first();
     if (n >= 200) return json({ errore: "Troppe richieste oggi, riprova domani." }, 429);
-    const result = await db.prepare(`INSERT INTO community_proposte (creato, titolo, descrizione, link, regione, citta, email)
-      VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)`)
-      .bind(new Date().toISOString(), titolo, descrizione, link, regione, citta, email).run();
+    const token = typeof d.tokenNotifiche === "string" ? d.tokenNotifiche : "";
+    const autore = /^[A-Za-z0-9-]{20,100}$/.test(token) ? await impronta("autore|" + token) : "";
+    const result = await db.prepare(`INSERT INTO community_proposte (creato, titolo, descrizione, link, regione, citta, email${autore ? ", autore" : ""})
+      VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7${autore ? ", ?8" : ""})`)
+      .bind(new Date().toISOString(), titolo, descrizione, link, regione, citta, email, ...(autore ? [autore] : [])).run();
     id = result.meta.last_row_id;
   } catch (e) {
     console.log("community non salvata: " + e);
@@ -63,17 +65,19 @@ export async function preparaCommunity(db) {
     await db.prepare(`CREATE TABLE IF NOT EXISTS community_proposte (
       id INTEGER PRIMARY KEY AUTOINCREMENT, creato TEXT NOT NULL, titolo TEXT NOT NULL,
       descrizione TEXT NOT NULL, link TEXT NOT NULL, regione TEXT NOT NULL, citta TEXT NOT NULL DEFAULT '', email TEXT NOT NULL,
-      stato TEXT NOT NULL DEFAULT 'da valutare', notifica TEXT NOT NULL DEFAULT 'in attesa'
+      stato TEXT NOT NULL DEFAULT 'da valutare', notifica TEXT NOT NULL DEFAULT 'in attesa',
+      autore TEXT NOT NULL DEFAULT ''
     )`).run();
-    // Mantiene anche le richieste ricevute prima dell'aggiunta della citta.
+    // Mantiene anche le richieste salvate con uno schema precedente.
     const colonne = await db.prepare('PRAGMA table_info(community_proposte)').all();
-    if (!colonne.results.some((colonna) => colonna.name === 'citta')) {
+    for (const nome of ['citta', 'autore']) {
+      if (colonne.results.some((colonna) => colonna.name === nome)) continue;
       try {
-        await db.prepare("ALTER TABLE community_proposte ADD COLUMN citta TEXT NOT NULL DEFAULT ''").run();
+        await db.prepare(`ALTER TABLE community_proposte ADD COLUMN ${nome} TEXT NOT NULL DEFAULT ''`).run();
       } catch (e) {
         // Un'altra richiesta potrebbe avere appena aggiunto la colonna.
         const aggiornate = await db.prepare('PRAGMA table_info(community_proposte)').all();
-        if (!aggiornate.results.some((colonna) => colonna.name === 'citta')) throw e;
+        if (!aggiornate.results.some((colonna) => colonna.name === nome)) throw e;
       }
     }
     await db.prepare(`CREATE TABLE IF NOT EXISTS community_escluse (

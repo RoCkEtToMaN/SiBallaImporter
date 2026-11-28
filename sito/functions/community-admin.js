@@ -1,6 +1,7 @@
 import { esc, uguali, pulisci } from '../lib/clandestini.js';
 import { preparaCommunity, REGIONI } from './api/community.js';
 import { inviaEmail, prefissoProva } from '../lib/bacheca.js';
+import { notificaAutore } from "../lib/notifiche.js";
 
 const headers = { 'Content-Type':'text/html; charset=utf-8', 'Cache-Control':'no-store', 'X-Robots-Tag':'noindex, nofollow', 'Referrer-Policy':'no-referrer' };
 const nonTrovata = () => new Response('Not found', {status:404, headers:{'Cache-Control':'no-store'}});
@@ -20,7 +21,7 @@ export async function avvisaApprovazione(env, origine, r) {
   return inviaEmail(env, prefissoProva(origine) + oggetto, html, testo, r.email);
 }
 
-export async function onRequestPost({request, env}) {
+export async function onRequestPost({ request, env, waitUntil }) {
   const f = await request.formData(), chiave = String(f.get('chiave') || '');
   if (!autorizzato(env, chiave) || !env.VISITE) return nonTrovata();
   await preparaCommunity(env.VISITE);
@@ -46,10 +47,22 @@ export async function onRequestPost({request, env}) {
       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, 'ok', 'Inserita dall amministratore')`)
       .bind(new Date().toISOString(), titolo, descrizione, dati.link, dati.regione, citta, dati.email).run();
   } else if (stati[azione] && Number.isSafeInteger(id) && id > 0) {
-    const prima = azione === 'approva' ? await env.VISITE.prepare('SELECT * FROM community_proposte WHERE id = ?1').bind(id).first() : null;
-    await env.VISITE.prepare('UPDATE community_proposte SET stato = ?1 WHERE id = ?2').bind(stati[azione], id).run();
+    const moderazione = azione === 'approva' || azione === 'rifiuta';
+    const prima = moderazione ? await env.VISITE.prepare('SELECT * FROM community_proposte WHERE id = ?1').bind(id).first() : null;
+    const inAttesa = prima?.stato === 'da valutare';
+    const modifica = await env.VISITE.prepare(
+      `UPDATE community_proposte SET stato = ?1 WHERE id = ?2${inAttesa ? " AND stato = 'da valutare'" : ""}`)
+      .bind(stati[azione], id).run();
+    const deciso = inAttesa && modifica?.meta?.changes !== 0;
+    if (deciso && prima.autore) {
+      waitUntil(notificaAutore(env, prima.autore, {
+        titolo: azione === 'approva' ? "Community approvata" : "Community non approvata",
+        corpo: azione === 'approva' ? "La community che hai proposto è visibile su siBalla." : "La community che hai proposto non è stata pubblicata.",
+        sezione: "community",
+      }).catch(() => console.log("Avviso push per la Community non inviato.")));
+    }
     // appena approvata una proposta arrivata dal sito: avviso a chi l'ha segnalata (una volta sola)
-    if (prima && prima.stato === 'da valutare' && !/approvazione: inviata/.test(prima.notifica || '')) {
+    if (deciso && azione === 'approva' && !/approvazione: inviata/.test(prima.notifica || '')) {
       try {
         const esito = await avvisaApprovazione(env, new URL(request.url).origin, prima);
         await env.VISITE.prepare('UPDATE community_proposte SET notifica = ?1 WHERE id = ?2')

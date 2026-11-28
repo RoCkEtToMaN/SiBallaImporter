@@ -1,6 +1,7 @@
 import { giornoRoma } from "../lib/visite.js";
 import { esc, uguali, dataSheet } from "../lib/clandestini.js";
 import { preparaBacheca, CATEGORIE, SOGLIA_SEGNALAZIONI, avvisaAutore } from "../lib/bacheca.js";
+import { notificaAutore } from "../lib/notifiche.js";
 
 // GET  /bacheca-admin?chiave=... : pagina nascosta con gli annunci della bacheca, da approvare o rifiutare.
 // POST /bacheca-admin            : pulsanti Approva / Rifiuta / Togli / Rimetti in attesa / Elimina.
@@ -9,19 +10,31 @@ import { preparaBacheca, CATEGORIE, SOGLIA_SEGNALAZIONI, avvisaAutore } from "..
 const nonTrovata = () => new Response("Not found", { status: 404 });
 const AZIONI = { approva: "ok", rifiuta: "no", togli: "no", riapri: "attesa" };
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   const f = await request.formData();
   const chiave = String(f.get("chiave") || "");
   if (!env.STATS_KEY || !uguali(chiave, env.STATS_KEY) || !env.VISITE) return nonTrovata();
-  const stato = AZIONI[f.get("azione")], id = Number(f.get("id"));
+  const azione = f.get("azione"), id = Number(f.get("id"));
+  const stato = AZIONI[azione];
   await preparaBacheca(env.VISITE);
   if (stato && id) {
-    const prima = await env.VISITE.prepare(`SELECT * FROM annunci WHERE id = ?1`).bind(id).first();
+    const moderazione = azione === "approva" || azione === "rifiuta";
+    const prima = moderazione ? await env.VISITE.prepare(`SELECT * FROM annunci WHERE id = ?1`).bind(id).first() : null;
     // tolto o rifiutato: l'email privata non serve più
-    await env.VISITE.prepare(`UPDATE annunci SET stato = ?1, avvisi = CASE WHEN ?2 = 1 THEN '' ELSE avvisi END WHERE id = ?3`)
+    const modifica = await env.VISITE.prepare(
+      `UPDATE annunci SET stato = ?1, avvisi = CASE WHEN ?2 = 1 THEN '' ELSE avvisi END WHERE id = ?3
+       ${moderazione ? "AND stato = 'attesa'" : ""}`)
       .bind(stato, stato === "no" ? 1 : 0, id).run();
+    const deciso = prima?.stato === "attesa" && modifica.meta?.changes > 0;
+    if (deciso && prima.autore) {
+      waitUntil(notificaAutore(env, prima.autore, {
+        titolo: stato === "ok" ? "Annuncio approvato" : "Annuncio non approvato",
+        corpo: stato === "ok" ? "Il tuo annuncio è visibile in Bacheca." : "Il tuo annuncio non è stato pubblicato.",
+        sezione: "bacheca", ...(stato === "ok" ? { annuncio: id } : {}),
+      }).catch(() => console.log("Avviso push per la Bacheca non inviato.")));
+    }
     // appena approvato: avviso a chi l'ha scritto, se ha lasciato l'email privata
-    if (prima && prima.stato === "attesa" && stato === "ok") {
+    if (deciso && stato === "ok") {
       try {
         await avvisaAutore(env, new URL(request.url).origin, prima, "📌 Il tuo annuncio è in bacheca",
           ["Il tuo annuncio è stato approvato ed è visibile su siBalla.",
