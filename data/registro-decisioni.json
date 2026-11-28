@@ -627,6 +627,18 @@
     "motivo": "Agente: pubblicata (ok, sicurezza alta) il 25/11/2026: Serata social dance con musica dal vivo (Boogie Woogie, Swing e Rhythm & Blues) al Bowling Seventies..",
     "quando": "2026-11-25"
   },
+  "2026-12-05|country special guest|country freedom dance school|parma": {
+    "data": "2026-12-05",
+    "scheda": "Serate",
+    "titolo": "Country Special guest",
+    "organizzatore": "Country Freedom dance school",
+    "citta": "Parma",
+    "link": "https://www.facebook.com/djpiercountryfreedom",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 28/11/2026: L'evento è di ballo country (Country Freedom dance school), escluso dal calendario swing..",
+    "quando": "2026-11-28"
+  },
   "2026-12-05|gran ballo swing lo swing natalizio|swing family|fermo": {
     "data": "2026-12-05",
     "scheda": "Serate",

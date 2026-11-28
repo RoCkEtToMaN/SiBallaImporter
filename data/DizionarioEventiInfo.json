@@ -1802,6 +1802,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -12228,6 +12229,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -12448,6 +12450,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -18581,6 +18584,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -18609,15 +18613,15 @@
         "city": "Verona",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Brothers Valpolicella",
+        "address": "Via Torino 30c",
+        "lat": 45.4412447,
+        "lng": 10.9958661,
+        "geocodedAddress": "Via Torino 30c",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-28 via confermata dalla mappa; il testo dice: «BACK TO SWING DJ Set - Facebook - Music event in Verona by The Brothers Valpolicella on Monday, October 26 2026. Via Torino 30c Arbizzano VR, Verona, Veneto, It…»; fonte: https://www.facebook.com/events/the-brothers-valpolicella/back-to-swing-dj-set/1590516305560716",
         "stili": [
           "Lindy"
         ]
@@ -19328,6 +19332,27 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "soiree lindy hop": {
+        "organizer": null,
+        "city": "Estrie",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Charleston",
+          "Lindy",
+          "Shag"
         ]
       }
     }
