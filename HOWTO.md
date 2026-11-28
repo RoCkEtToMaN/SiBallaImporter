@@ -8,10 +8,10 @@ vedono nella tab **Actions** del repo su GitHub.
 |---|---|---|---|
 | **Importatore eventi** | `importatore.yml` | ogni ora al minuto 00 | cerca online, aggiunge i nuovi eventi allo Sheet, aggiorna Appwrite e avvia il sito; email solo con eventi nuovi |
 | **Sito pubblico** | `sito.yml` | ogni ora al minuto 17, a fine importazione e su richiesta | legge lo Sheet e pubblica gli eventi sul sito, senza inviare email |
-| **Appwrite keep-alive** | `appwrite-keepalive.yml` | ogni giorno alle 06:17 UTC | legge un documento dal database Appwrite per non farlo andare in pausa |
+| **Controllo Appwrite** | `appwrite-keepalive.yml` | ogni giorno alle 06:17 UTC | verifica che serate e workshop siano leggibili e invia un’email in caso di errore |
 
 L'importatore avvia anche la pubblicazione del sito a fine giro. Il sito ha inoltre un proprio
-avvio orario indipendente; il keep-alive resta separato.
+avvio orario indipendente; il controllo Appwrite resta separato.
 
 ---
 
@@ -420,35 +420,31 @@ senza città, …), conservati per 30 giorni.
 
 ---
 
-## 2. Appwrite keep-alive — tiene attivo il database
+## 2. Controllo Appwrite
 
-Sul piano gratuito di Appwrite Cloud un progetto senza attività per qualche giorno viene **messo
-in pausa**: l'app smette di ricevere gli eventi e anche l'importatore non riesce più a scrivere.
+Il workflow verifica ogni giorno che l’app possa leggere un documento da serate e workshop.
+Il controllo usa richieste in sola lettura. Sul piano Free Appwrite può sospendere il progetto
+dopo sette giorni senza attività di sviluppo riconosciuta nella Console.
 
-Il workflow ogni giorno fa una lettura vera (un documento da `serate` e uno da `workshop`), che
-per Appwrite conta come attività. Non scrive niente e non richiede secrets.
+- **Run verde**. Appwrite ha risposto a entrambe le letture.
+- **Run rosso**. Il workflow invia un’email ai destinatari dell’importatore tramite Mailjet.
+  Apri il run per leggere l’errore. Se compare **project_paused**, usa **Restore** nella Console Appwrite.
 
-- **Run verde**: il database ha risposto, tutto ok.
-- **Run rosso** (arriva la mail di GitHub): il progetto è già in pausa. Nel log si vede
-  `"type":"project_paused"`. Va riattivato **a mano dalla console di Appwrite**: il workflow
-  non può farlo. Dal giorno dopo torna a tenerlo attivo.
-
-Si può lanciare a mano da **Actions → Appwrite keep-alive → Run workflow**, per esempio subito
-dopo aver riattivato il progetto, per controllare che risponda.
+Per verificare l’accesso dopo un ripristino, avvia **Actions → Controllo Appwrite → Run workflow**.
 
 ---
 
 ## Attenzione: GitHub spegne i workflow dopo 60 giorni
 
 Se nel repo non arriva **nessun commit per 60 giorni**, GitHub disattiva tutti i workflow
-pianificati, quindi sia l'importatore sia il keep-alive. I run automatici non contano come attività.
+pianificati, quindi sia l'importatore sia il controllo Appwrite. I run automatici non contano come attività.
 
 Il segnale è che **nella tab Actions non compaiono più run orari** (l'email da sola non basta:
 parte solo quando ci sono eventi nuovi). Per riattivarli: Actions → seleziona il
 workflow → **Enable workflow** (per tutti e due). Dopo, conviene controllare che il progetto
 Appwrite non sia andato in pausa nel frattempo.
 
-Il keep-alive sta in questo repo, e non in quello dell'app, proprio per questo: se si ferma, si
+Il controllo Appwrite sta in questo repo insieme all’importatore: se le pianificazioni si fermano, si
 ferma anche l'importatore e ce ne si accorge.
 
 ---
