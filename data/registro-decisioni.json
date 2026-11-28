@@ -347,6 +347,17 @@
     "chi": "gemini",
     "quando": "2026-11-28"
   },
+  "2026-11-28|country live music line dance al mum genova sturla|giovanna cerruti country dance|genova": {
+    "data": "2026-11-28",
+    "titolo": "Country live Music & Line Dance al MUM - Genova Sturla",
+    "organizzatore": "Giovanna Cerruti Country Dance",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/profile.php?id=100062949325374",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: L'evento è di country e line dance, escluso dalle regole del curatore.",
+    "quando": "2026-11-28"
+  },
   "2026-11-28|country night|black roses country dance group|brescia": {
     "data": "2026-11-28",
     "scheda": "Serate",
@@ -873,13 +884,14 @@
   },
   "2026-12-11|positiva rockabilly gang live in acustico molaf san dona di piave|big tuna entertainment booking agency e positiva rock n roll rockabilly gang|venezia": {
     "data": "2026-12-11",
+    "scheda": "Serate",
     "titolo": "POSITIVA ROCKABILLY GANG live in acustico@MOLAF, SAN DONA' DI PIAVE",
     "organizzatore": "BIG TUNA Entertainment & Booking Agency e Positiva - Rock'n'Roll & Rockabilly Gang",
     "citta": "Venezia",
     "link": "https://www.BIGTUNARECORDS.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto rockabilly acustico senza menzione di social dance swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 28/11/2026: Concerto rockabilly senza menzione di social dance swing o balli del calendario.. Fonti: https://www.BIGTUNARECORDS.com",
     "quando": "2026-11-28"
   },
   "2026-12-11|steel and velvet venerdi dicembre|retro dream verona|verona": {
@@ -934,6 +946,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-25"
+  },
+  "2026-12-12|country night|western academy|bologna": {
+    "data": "2026-12-12",
+    "titolo": "Country Night",
+    "organizzatore": "Western Academy",
+    "citta": "Bologna",
+    "link": "https://www.westernacademy.it",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
+    "quando": "2026-11-28"
   },
   "2026-12-12|elb coast swing|tanzgiesellschaft|kreis herzogtum lauenburg": {
     "data": "2026-12-12",
@@ -1011,14 +1034,15 @@
   },
   "2026-12-12|soiree lindy hop|swing sherbrooke|estrie": {
     "data": "2026-12-12",
+    "scheda": "Serate",
     "titolo": "Soirée 100 % Lindy Hop",
     "organizzatore": "Swing Sherbrooke",
     "citta": "Estrie",
     "link": "https://www.facebook.com/SwingSherbrooke",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-11-24"
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 28/11/2026: Serata di social dance swing organizzata regolarmente da Swing Sherbrooke presso il loro studio..",
+    "quando": "2026-11-28"
   },
   "2026-12-12|swing ballroom|arci tavola tonda e space jazz palermo|palermo": {
     "data": "2026-12-12",
