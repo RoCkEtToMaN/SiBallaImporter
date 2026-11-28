@@ -1,6 +1,6 @@
 import { giornoRoma } from "../../lib/visite.js";
 import { preparaClandestini, pulisci, dataSheet, leggiFoto, esc } from "../../lib/clandestini.js";
-import { inviaEmail, prefissoProva } from "../../lib/bacheca.js";
+import { impronta, inviaEmail, prefissoProva } from "../../lib/bacheca.js";
 
 // GET  /api/clandestini : i clandestini approvati da oggi in poi, nello stesso formato di un foglio di eventi.json
 // POST /api/clandestini : nuova proposta dal modulo del sito (JSON); finisce "in attesa" finché non la approvi.
@@ -98,11 +98,14 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const { n } = await db.prepare(`SELECT COUNT(*) AS n FROM clandestini WHERE stato = 'attesa'`).first();
     if (n >= MAX_IN_ATTESA) return json({ errore: "Troppe proposte in attesa, riprova tra qualche ora." }, 429);
     const { lat, lng } = await coordinate(luogo, citta);
+    const token = typeof d.tokenNotifiche === "string" ? d.tokenNotifiche : "";
+    const autore = /^[A-Za-z0-9-]{20,100}$/.test(token) ? await impronta("autore|" + token) : "";
+    if (autore) await preparaAutoreClandestini(db);
     const r = await db.prepare(
-      `INSERT INTO clandestini (creato, nome, giorno, ora, citta, luogo, lat, lng, stili, gratis, link, dettagli, contatto)
-       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13)`)
+      `INSERT INTO clandestini (creato, nome, giorno, ora, citta, luogo, lat, lng, stili, gratis, link, dettagli, contatto${autore ? ", autore" : ""})
+       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13${autore ? ", ?14" : ""})`)
       .bind(new Date().toISOString(), nome, giorno, ora, citta, luogo, lat, lng, stili, d.gratis === false ? 0 : 1,
-        link, dettagli, contatto).run();
+        link, dettagli, contatto, ...(autore ? [autore] : [])).run();
     if (foto) await db.prepare(`INSERT OR REPLACE INTO clandestini_foto (id, tipo, dati) VALUES (?1, ?2, ?3)`)
       .bind(r.meta.last_row_id, foto.tipo, foto.dati).run();
     // email di avviso: parte dopo la risposta, così chi propone non aspetta Mailjet
@@ -117,6 +120,16 @@ export async function onRequestPost({ request, env, waitUntil }) {
     return json({ errore: "Non sono riuscito a salvare la proposta, riprova più tardi." }, 500);
   }
   return json({ ok: true });
+}
+
+async function preparaAutoreClandestini(db) {
+  const colonne = () => db.prepare("PRAGMA table_info(clandestini)").all();
+  if ((await colonne()).results.some(({ name }) => name === "autore")) return;
+  try {
+    await db.prepare("ALTER TABLE clandestini ADD COLUMN autore TEXT NOT NULL DEFAULT ''").run();
+  } catch (e) {
+    if (!(await colonne()).results.some(({ name }) => name === "autore")) throw e;
+  }
 }
 
 // --- richiesta di eliminazione da un visitatore: salvata sul clandestino + email a chi amministra ---

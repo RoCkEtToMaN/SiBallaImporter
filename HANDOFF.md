@@ -13,6 +13,12 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 - Tutto il resto è già su `master`.
 
 ## Cronologia
+
+### Notifiche push Android
+- `POST /api/notifiche` gestisce il consenso con `{azione, token, dispositivo}`. `azione` vale `attiva` o `disattiva`. `token` è il codice segreto di Bacheca dal quale viene calcolata l'impronta dell'autore. `dispositivo` è il token FCM, richiesto per `attiva`. La risposta è `{ok:true}` oppure `{errore}` con HTTP 400, 409, 429 o 503.
+- `POST /api/clandestini` e `POST /api/community` accettano il campo facoltativo `tokenNotifiche` e conservano solo l'impronta. La moderazione avvisa l'autore in caso di approvazione o rifiuto. Le risposte in Bacheca avvisano l'autore dell'annuncio, con un limite di un avviso ogni 30 minuti per annuncio, condiviso con l'email.
+- Il backend usa il binding D1 `VISITE` e il segreto Pages `FCM_SERVICE_ACCOUNT` con il JSON del service account Firebase. L'app Android usa `google-services.json` dello stesso progetto. La configurazione e il collaudo con un dispositivo reale restano da fare. Le istruzioni sono anche nel relativo `HANDOFF.md` dell'app.
+- Verifica locale con `node --experimental-sqlite --test sito/tests/notifiche.test.mjs`.
 ### 21/11/2026
 - Novità 1.2.1.0: mercatini vintage in Bacheca (stato `mercatino` in "Luogo verificato" → `mercatini.json`).
 

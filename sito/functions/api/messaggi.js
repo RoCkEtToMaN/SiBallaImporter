@@ -2,6 +2,7 @@ import { giornoRoma } from "../../lib/visite.js";
 import { pulisci, esc } from "../../lib/clandestini.js";
 import { preparaBacheca, impronta, inviaEmail, avvisaAutore, SOGLIA_SEGNALAZIONI } from "../../lib/bacheca.js";
 import { antibotOk } from "../../lib/antibot.js";
+import { notificaAutore } from "../../lib/notifiche.js";
 
 // Discussione sotto gli annunci della bacheca. I messaggi NON passano dall'approvazione: compaiono subito.
 // GET  /api/messaggi?annuncio=ID   : messaggi visibili di un annuncio approvato e non scaduto
@@ -93,15 +94,24 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
   await db.prepare(`INSERT INTO messaggi (annuncio, creato, nick, testo, autore, rete) VALUES (?1, ?2, ?3, ?4, ?5, ?6)`)
     .bind(id, new Date().toISOString(), nick, testo, autore, rete).run();
-  // avviso a chi ha scritto l'annuncio (se ha lasciato l'email privata e il messaggio non è suo):
-  // al massimo uno ogni 30 minuti, così una conversazione vivace non riempie la casella
+  // Un avviso ogni 30 minuti per annuncio. Il controllo nell'UPDATE vale anche per messaggi simultanei.
   const trentaMinutiFa = new Date(Date.now() - 30 * 60000).toISOString();
-  if (an.avvisi && an.autore !== autore && (!an.avvisato || an.avvisato < trentaMinutiFa)) {
-    await db.prepare(`UPDATE annunci SET avvisato = ?1 WHERE id = ?2`).bind(new Date().toISOString(), id).run();
-    waitUntil(avvisaAutore(env, new URL(request.url).origin, an, "💬 Nuovo messaggio sul tuo annuncio",
-      [`${nick} ha scritto: «${testo.length > 200 ? testo.slice(0, 200) + "…" : testo}»`,
-        "Rispondi nella discussione sotto l'annuncio. Ti avvisiamo al massimo una volta ogni 30 minuti."])
-      .catch((e) => console.log("avviso messaggio non inviato: " + e)));
+  if ((an.avvisi || an.autore) && an.autore !== autore && (!an.avvisato || an.avvisato < trentaMinutiFa)) {
+    waitUntil((async () => {
+      const aggiornato = await db.prepare(
+        `UPDATE annunci SET avvisato = ?1 WHERE id = ?2 AND stato = 'ok' AND avvisato < ?3`)
+        .bind(new Date().toISOString(), id, trentaMinutiFa).run();
+      if (!aggiornato.meta?.changes) return;
+      await Promise.all([
+        an.avvisi && avvisaAutore(env, new URL(request.url).origin, an, "💬 Nuovo messaggio sul tuo annuncio",
+          [`${nick} ha scritto: «${testo.length > 200 ? testo.slice(0, 200) + "…" : testo}»`,
+            "Rispondi nella discussione sotto l'annuncio. Ti avvisiamo al massimo una volta ogni 30 minuti."]),
+        an.autore && notificaAutore(env, an.autore, {
+          titolo: "Nuova risposta in Bacheca", corpo: "Qualcuno ha risposto al tuo annuncio.",
+          sezione: "bacheca", annuncio: id,
+        }),
+      ]);
+    })().catch(() => console.log("Avviso messaggio non inviato.")));
   }
   // pulizia: discussioni di annunci scaduti da più di 7 giorni; email private degli annunci scaduti
   waitUntil(db.prepare(`DELETE FROM messaggi WHERE annuncio IN (SELECT id FROM annunci WHERE scade < ?1)`)

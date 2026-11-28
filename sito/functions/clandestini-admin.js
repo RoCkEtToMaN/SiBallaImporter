@@ -1,6 +1,7 @@
 import { giornoRoma } from "../lib/visite.js";
 import { preparaClandestini, esc, uguali } from "../lib/clandestini.js";
 import { avvisa } from "./api/clandestini.js";
+import { notificaAutore } from "../lib/notifiche.js";
 
 // GET  /clandestini-admin?chiave=... : pagina nascosta con i clandestini proposti dagli utenti, da approvare o rifiutare.
 // POST /clandestini-admin            : pulsanti Approva / Rifiuta / Togli / Elimina (modulo con chiave, id e azione).
@@ -9,14 +10,26 @@ import { avvisa } from "./api/clandestini.js";
 const nonTrovata = () => new Response("Not found", { status: 404 });
 const AZIONI = { approva: "ok", rifiuta: "no", togli: "no", riapri: "attesa" };
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   const f = await request.formData();
   const chiave = String(f.get("chiave") || "");
   if (!env.STATS_KEY || !uguali(chiave, env.STATS_KEY) || !env.VISITE) return nonTrovata();
-  const stato = AZIONI[f.get("azione")], id = Number(f.get("id"));
+  const azione = f.get("azione"), id = Number(f.get("id"));
+  const stato = AZIONI[azione];
   await preparaClandestini(env.VISITE);
   if (stato && id) {
-    await env.VISITE.prepare(`UPDATE clandestini SET stato = ?1 WHERE id = ?2`).bind(stato, id).run();
+    const moderazione = azione === "approva" || azione === "rifiuta";
+    const prima = moderazione ? await env.VISITE.prepare(`SELECT * FROM clandestini WHERE id = ?1`).bind(id).first() : null;
+    const modifica = await env.VISITE.prepare(
+      `UPDATE clandestini SET stato = ?1 WHERE id = ?2${moderazione ? " AND stato = 'attesa'" : ""}`)
+      .bind(stato, id).run();
+    if (prima?.stato === "attesa" && prima.autore && modifica.meta?.changes > 0) {
+      waitUntil(notificaAutore(env, prima.autore, {
+        titolo: stato === "ok" ? "Clandestino approvato" : "Clandestino non approvato",
+        corpo: stato === "ok" ? "Il clandestino che hai proposto è visibile su siBalla." : "Il clandestino che hai proposto non è stato pubblicato.",
+        sezione: "clandestini",
+      }).catch(() => console.log("Avviso push per il Clandestino non inviato.")));
+    }
   } else if (f.get("azione") === "ignora_rimozione" && id) {
     await env.VISITE.prepare(`UPDATE clandestini SET rimozione = '', rimozioni = 0, rimozione_quando = '' WHERE id = ?1`).bind(id).run();
   } else if (f.get("azione") === "elimina" && id) {
