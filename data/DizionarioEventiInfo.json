@@ -400,9 +400,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
+        "Lindy",
         "Balboa",
-        "Shag",
-        "Lindy"
+        "Shag"
       ]
     },
     "events": {
@@ -1368,6 +1368,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy",
           "Blues"
@@ -1465,7 +1466,11 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
       },
       "swing aperidance senigallia an college": {
         "organizer": null,
@@ -5269,7 +5274,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Balboa"
+        "Balboa",
+        "SlowBal"
       ]
     },
     "events": {
@@ -5378,6 +5384,44 @@
         "notes": null,
         "stili": [
           "Balboa"
+        ]
+      },
+      "brescia balboa series 4th february": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "SlowBal"
+        ]
+      },
+      "brescia balboa series 4th march": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "SlowBal"
         ]
       }
     }
@@ -11092,6 +11136,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
+        "Lindy",
         "Balboa"
       ]
     },
@@ -11129,6 +11174,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-11-29",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "pratica di lindy hop": {
+        "organizer": null,
+        "city": "Como",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -12747,15 +12810,15 @@
         "city": "Treviso",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 45.629451751708984,
-        "lng": 12.16466999053955,
-        "geocodedAddress": null,
+        "venueName": "Hera’s Cocktail Club",
+        "address": "Via Zagaria 2",
+        "lat": 45.627691,
+        "lng": 12.1729246,
+        "geocodedAddress": "Via Zagaria 2",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Hera’s Cocktail Club Via Zagaria 2, Quinto di Treviso (TV)»; fonte: https://www.facebook.com/doowopboogie"
       }
     }
   },
@@ -17316,6 +17379,24 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "swing in factory": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -17417,7 +17498,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -24743,6 +24827,21 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "boogie drop vol voodoo rockets dj lucio vallisneri": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Bounce to Bounce",
+        "address": "Via Carlo Carli, 56",
+        "lat": 44.4793976,
+        "lng": 11.3987972,
+        "geocodedAddress": "Via Carlo Carli, 56",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «New Boogie Drop vol.1 - Voodoo Rockets + dj Lucio Vallisneri dom 29 nov 2026 ore 16:00 Bounce to Bounce — Bologna Via Carlo Carli, 56, Bologna»; fonte: https://www.swingdance.app/events/bologna/boogie-woogie"
       }
     }
   },
@@ -25677,7 +25776,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Blues"
+      ]
     },
     "events": {
       "swing night social dance con strictly di priscio": {
@@ -25696,6 +25799,24 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "the blues corner social dance": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
         ]
       }
     }
@@ -25781,14 +25902,18 @@
       "country": "France",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Rue Amélie",
+      "lat": 48.85906982421875,
+      "lng": 2.307460069656372,
+      "geocodedAddress": "Rue Amélie",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "paris stops routine": {
@@ -25810,6 +25935,24 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "jazzy feet years a party weekend": {
+        "organizer": null,
+        "city": "Ile-de-France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 48.85906982421875,
+        "lng": 2.307460069656372,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -27849,6 +27992,191 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "all swing with yuval hod e juls slavikas|miami dade county": {
+    "default": {
+      "organizer": "All Swing with Yuval Hod e Juls Slavikas",
+      "city": "Miami-Dade County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Ocean Drive 1144",
+      "lat": 25.782339096069336,
+      "lng": -80.13034057617188,
+      "geocodedAddress": "Ocean Drive 1144",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "mblx miami beach lindy xchange": {
+        "organizer": null,
+        "city": "Miami-Dade County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 25.782339096069336,
+        "lng": -80.13034057617188,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cotton swing|napoli": {
+    "default": {
+      "organizer": "Cotton Swing",
+      "city": "Napoli",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "let s swing nel foyer del teatro bellini": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "oxford lindy hoppers|oxfordshire": {
+    "default": {
+      "organizer": "Oxford Lindy Hoppers",
+      "city": "Oxfordshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "hop the holly hop the hall december with a taster class included": {
+        "organizer": null,
+        "city": "Oxfordshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "scuola di ballo swing hopp florence|firenze": {
+    "default": {
+      "organizer": "Scuola Di Ballo Swing hopp Florence",
+      "city": "Firenze",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "te swing club swinghopp calenzano": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-11-29"
+      }
+    }
+  },
+  "vie en rose discoteque e boogie imola|bologna": {
+    "default": {
+      "organizer": "Vie•En•Rose discoteque e Boogie Imola",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the stars boogie sunday": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-11-29"
       }
     }
   }

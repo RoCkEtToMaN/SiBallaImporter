@@ -756,6 +756,18 @@
     "chi": "gemini",
     "quando": "2026-11-29"
   },
+  "2026-12-04|friday country night|silvero ferraro|milano": {
+    "data": "2026-12-04",
+    "scheda": "Serate",
+    "titolo": "FRIDAY COUNTRY NIGHT",
+    "organizzatore": "Silvero Ferraro",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/share/1CWK82rFxq/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Evento country, escluso esplicitamente dalle regole del curatore..",
+    "quando": "2026-11-29"
+  },
   "2026-12-04|hop the holly hop the hall december with a taster class included|oxford lindy hoppers|oxfordshire": {
     "data": "2026-12-04",
     "titolo": "Hop the Holly (Hop the Hall December edition) - with a taster class included!",
@@ -919,8 +931,8 @@
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Congress swing di più giorni con lezioni e serate.",
-    "quando": "2026-11-25"
+    "motivo": "Gemini: serata e anche workshop. Festival swing con workshop e social dance.",
+    "quando": "2026-11-29"
   },
   "2026-12-06|king swing in padua italien|annette achhammer e mobile tanzschule house of music annette wolf|padova": {
     "data": "2026-12-06",
@@ -930,8 +942,8 @@
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Evento congress di più giorni con workshop e serate di ballo.",
-    "quando": "2026-11-25"
+    "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con lezioni e serate.",
+    "quando": "2026-11-29"
   },
   "2026-12-06|king swing in padua|annette achhammer e lindy hop deutschland|padova": {
     "data": "2026-12-06",
@@ -1021,8 +1033,8 @@
     "link": "https://shanghailindyfestival.com/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di lindy hop di più giorni con workshop e social.",
-    "quando": "2026-11-25"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e social dance.",
+    "quando": "2026-11-29"
   },
   "2026-12-11|balboa bay share your swing side event|the great coconut club|udine": {
     "data": "2026-12-11",
@@ -1045,6 +1057,17 @@
     "chi": "agente",
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 25/11/2026: Festival di Boogie Woogie a Oslo con workshop e 3 serate danzanti (social dance); da inserire come serata+workshop. Indirizzo non specificato sul sito.. Fonti: https://boogiefeetfestival.com/biw",
     "quando": "2026-11-25"
+  },
+  "2026-12-11|boogie invitational weekend|boogie feet festival e boogie invitational weekend biw|oslo": {
+    "data": "2026-12-11",
+    "titolo": "Boogie Invitational Weekend 2026",
+    "organizzatore": "Boogie Feet Festival e Boogie Invitational Weekend - BIW",
+    "citta": "Oslo",
+    "link": "https://boogiefeetfestival.com/biw",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend festival di boogie woogie con social dance.",
+    "quando": "2026-11-29"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival|oslo": {
     "data": "2026-12-11",
@@ -1247,7 +1270,7 @@
     "link": "https://www.facebook.com/loswingdelprincipemilano",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-11-25"
+    "quando": "2026-11-29"
   },
   "2026-12-13|mighty rachel and the righteous boys live at mamagio|the good fellas italy mamagio cucina e musica e stelio lacchini|forli cesena": {
     "data": "2026-12-13",
@@ -1354,6 +1377,16 @@
     "valore": "no",
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'organizzatore Blue Energy Rock a Verona è escluso dal calendario (regola specifica: SWING MASTER SERIES e feste collegate sono 'no')..",
+    "quando": "2026-11-29"
+  },
+  "2026-12-18|pandoro in the jam con lucio vallisneri|jam jar of art meltingpot e lucio vallisneri|parma": {
+    "data": "2026-12-18",
+    "titolo": "PANDORO in the JAM!!! con Lucio Vallisneri",
+    "organizzatore": "JAM   jar_of_art_meltingpot e Lucio Vallisneri",
+    "citta": "Parma",
+    "link": "https://www.facebook.com/profile.php?id=61552098805208",
+    "valore": "nuovo",
+    "chi": "gemini",
     "quando": "2026-11-29"
   },
   "2026-12-19|boogie roll party night|big apple dance|monza e brianza": {
@@ -1504,6 +1537,18 @@
     "chi": "gemini",
     "quando": "2026-11-28"
   },
+  "2026-12-25|country christmas party|nasty boys|treviso": {
+    "data": "2026-12-25",
+    "scheda": "Serate",
+    "titolo": "Country Christmas party",
+    "organizzatore": "Nasty Boys",
+    "citta": "Treviso",
+    "link": "https://www.facebook.com/share/1CPd2bjAgb/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Festa country, esclusa dalle regole del curatore (country, line dance, ecc. sono no)..",
+    "quando": "2026-11-29"
+  },
   "2026-12-26|after xmas party|vintage club|munich": {
     "data": "2026-12-26",
     "titolo": "AFTER XMAS-PARTY",
@@ -1577,6 +1622,18 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Evento di Capodanno con lezioni e feste di ballo.",
     "quando": "2026-11-25"
+  },
+  "2027-01-02|serata danzante|country heels|bolzano": {
+    "data": "2027-01-02",
+    "scheda": "Serate",
+    "titolo": "Serata danzante",
+    "organizzatore": "Country Heels",
+    "citta": "Bolzano",
+    "link": "https://www.facebook.com/share/1FfNt3kjvn/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Serata country (Country Heels), esclusa dalle regole del curatore (country, line dance)..",
+    "quando": "2026-11-29"
   },
   "2027-01-07|initiation et soiree wcs a nantes|l a west e le bal pop nantes|metropolitan france": {
     "data": "2027-01-07",
