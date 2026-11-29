@@ -1,4 +1,64 @@
 {
+  "2026-11-07|apericena country monzambano|west friends|mantova": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "Apericena Country @Monzambano",
+    "organizzatore": "West & Friends",
+    "citta": "Mantova",
+    "link": "https://www.facebook.com/WestandFriends",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'evento è un apericena country organizzato da West & Friends. Per le regole del curatore, gli eventi country sono 'no'..",
+    "quando": "2026-11-29"
+  },
+  "2026-11-07|country night|gio|milano": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "COUNTRY NIGHT",
+    "organizzatore": "Gio",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/share/1DXgsK7eRG/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Il titolo 'COUNTRY NIGHT' indica una serata di ballo country, che non fa parte degli stili swing del calendario ed è espressamente esclusa dalle regole..",
+    "quando": "2026-11-29"
+  },
+  "2026-11-07|dijon immersion west coast swing|ecole de danse mansouri dijon cours et soirees pour tous|bourgogne franche comte": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "\"DIJON IMMERSION 3 WEST COAST SWING\" !",
+    "organizzatore": "Ecole de Danse Mansouri Dijon- Cours et Soirées pour tous",
+    "citta": "Bourgogne – Franche-Comté",
+    "link": "https://ecolemansouri.fr/wcs-west-coast-swing",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'evento è un festival di solo West Coast Swing, che le regole del curatore classificano come 'no'..",
+    "quando": "2026-11-29"
+  },
+  "2026-11-07|ewin west coast swing avec amandine et lionel giannone|gilles gillet|normandy": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "EWIN 9 100 % West coast swing avec Amandine et Lionel Giannone",
+    "organizzatore": "Gilles Gillet",
+    "citta": "Normandy",
+    "link": "https://www.facebook.com/gilles.gillet.31",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'evento è un weekend 100% West Coast Swing, che le regole del curatore classificano esplicitamente come 'no'..",
+    "quando": "2026-11-29"
+  },
+  "2026-11-07|faenza country|wil|ravenna": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "Faenza Country",
+    "organizzatore": "Wil",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/share/1CEdDh1S2J/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Il titolo \"Faenza Country\" e l'organizzatore suggeriscono un evento di ballo country, che rientra tra le esclusioni del curatore..",
+    "quando": "2026-11-29"
+  },
   "2026-11-07|go hop the jitterbugs|that swing nbg|bavaria": {
     "data": "2026-11-07",
     "scheda": "Serate",
@@ -23,6 +83,30 @@
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 25/11/2026: Evento con workshop (Northern Soul) e serata di social dance (Jive/Rockabilly con live band), organizzato da Crazy Swing School. Trattandosi di serata con didattica, lo stato corretto è serata+worksho…. Fonti: https://pci.jotform.co",
     "quando": "2026-11-25"
   },
+  "2026-11-07|la casetta country|countryfever alessandria|alessandria": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "La Casetta Country",
+    "organizzatore": "Countryfever Alessandria",
+    "citta": "Alessandria",
+    "link": "https://www.facebook.com/share/18mWdzjeur/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'organizzatore Countryfever Alessandria e il titolo 'La Casetta Country' indicano un evento country, che non rientra tra i balli swing del calendario.. Fonti: https://www.facebook.com/share/18mWdzjeur/",
+    "quando": "2026-11-29"
+  },
+  "2026-11-07|lindy hop training camp with frenschi walter||augsburg": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "Lindy Hop Training Camp with Frenschi & Walter",
+    "organizzatore": "",
+    "citta": "Augsburg",
+    "link": "https://hepcatclub.com/events/lindy-trainingslager/",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Lindy Hop trainingslager con workshop e festa serale di social dance confermata.. Fonti: https://hepcatclub.com/events/lindy-trainingslager/",
+    "quando": "2026-11-29"
+  },
   "2026-11-07|lindy hop trainingslager mit frenschi walter|hep cat club|augsburg": {
     "data": "2026-11-07",
     "scheda": "Serate",
@@ -35,6 +119,30 @@
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 25/11/2026: Lindy Hop Trainingslager con workshop e festa serale di social dance organizzato da Hep Cat Club ad Augsburg.. Fonti: http://hepcatclub.com/events/lindy-trainingslager",
     "quando": "2026-11-25"
   },
+  "2026-11-07|pratica di lindy hop|swingin folks|como": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "Pratica di Lindy Hop",
+    "organizzatore": "Swingin'Folks",
+    "citta": "Como",
+    "link": "https://www.facebook.com/swinginfolks",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Pratica di Lindy Hop organizzata da Swingin'Folks presso Team Boomerang a Lurate Caccivio. Essendo una pratica/social dance, lo stato corretto è serata+workshop..",
+    "quando": "2026-11-29"
+  },
+  "2026-11-07|roots|mr barini music designer|novara": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "ROOTS",
+    "organizzatore": "Mr Barini  - music designer",
+    "citta": "Novara",
+    "link": "https://www.facebook.com/mrbarini",
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 29/11/2026: Serata swing, R&B e blues con social dance organizzata da Mr Barini al Ryan's Club di Novara.. Fonti: https://www.instagram.com/p/DeekAFUDtN9",
+    "quando": "2026-11-29"
+  },
   "2026-11-07|swing roll party night|big apple dance|monza e brianza": {
     "data": "2026-11-07",
     "scheda": "Serate",
@@ -46,6 +154,30 @@
     "chi": "agente",
     "motivo": "Agente: pubblicata (ok, sicurezza alta) il 25/11/2026: Serata swing confermata dalla serie abituale di Big Apple dance (Swinguys), stili Balboa e Shag. Indirizzo mancante ma la serie è consolidata.. Fonti: https://www.hellogest.com/preregistration/q426fj8g/edit",
     "quando": "2026-11-25"
+  },
+  "2026-11-07|swing socialdance senigallia an college|college 66|ancona": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "SWING SocialDance - Senigallia (AN) - College 66",
+    "organizzatore": "College 66",
+    "citta": "Ancona",
+    "link": "https://www.college66.com/acquista/p/tickets",
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 29/11/2026: Serata social dance swing confermata dalla pagina ufficiale di College 66 a Senigallia.. Fonti: https://www.college66.com/acquista/p/tickets",
+    "quando": "2026-11-29"
+  },
+  "2026-11-07|vintage fest mantova|ganzo eventi culturali|mantova": {
+    "data": "2026-11-07",
+    "scheda": "Serate",
+    "titolo": "VINTAGE Fest Mantova - 1ª Edizione",
+    "organizzatore": "Ganzo Eventi Culturali",
+    "citta": "Mantova",
+    "link": "http://www.ganzoeventiculturali.it",
+    "valore": "mercatino",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (mercatino, sicurezza alta) il 29/11/2026: È una fiera e mercatino vintage di Ganzo Eventi Culturali, senza serate o balli swing (analogamente alle altre edizioni già scartate).. Fonti: http://www.ganzoeventiculturali.it",
+    "quando": "2026-11-29"
   },
   "2026-11-13|autumn swing challenge wsdc rising star tour event|marias zsigmond melinda szanyi e altri 4|budapest": {
     "data": "2026-11-13",
@@ -1214,14 +1346,15 @@
   },
   "2026-12-18|christmas party la nostra festa di natale|blue energy rock|verona": {
     "data": "2026-12-18",
+    "scheda": "Serate",
     "titolo": "CHRISTMAS PARTY …. La nostra FESTA DI NATALE",
     "organizzatore": "Blue Energy Rock",
     "citta": "Verona",
     "link": "https://www.facebook.com/BlueEnergyRock",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festa di Natale di Blue Energy Rock, escluso dalla storia organizzatore.",
-    "quando": "2026-11-28"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'organizzatore Blue Energy Rock a Verona è escluso dal calendario (regola specifica: SWING MASTER SERIES e feste collegate sono 'no')..",
+    "quando": "2026-11-29"
   },
   "2026-12-19|boogie roll party night|big apple dance|monza e brianza": {
     "data": "2026-12-19",
@@ -1266,25 +1399,27 @@
   },
   "2026-12-19|positiva rockabilly gang live bar oratorio da p8 montebello vicentino|big tuna entertainment booking agency e positiva rock n roll rockabilly gang|vicenza": {
     "data": "2026-12-19",
+    "scheda": "Serate",
     "titolo": "POSITIVA ROCKABILLY GANG live@BAR ORATORIO da P8, MONTEBELLO VICENTINO",
     "organizzatore": "BIG TUNA Entertainment & Booking Agency e Positiva - Rock'n'Roll & Rockabilly Gang",
     "citta": "Vicenza",
     "link": "https://www.facebook.com/profile.php?id=100063589570023",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto rockabilly senza menzione di social dance swing.",
-    "quando": "2026-11-28"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Concerto rockabilly senza menzione di social dance swing (regola curatore: rockabilly senza social dance è no)..",
+    "quando": "2026-11-29"
   },
   "2026-12-19|sardinia rockabilly christmas party|sardinia rockabilly family e maurizio rocca|cagliari": {
     "data": "2026-12-19",
+    "scheda": "Serate",
     "titolo": "★✯★  SARDINIA  ROCKABILLY CHRISTMAS PARTY 2026  ★✯★",
     "organizzatore": "Sardinia Rockabilly Family e Maurizio Rocca",
     "citta": "Cagliari",
     "link": "https://www.facebook.com/sardiniarockabillyfamily",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Party rockabilly senza social dance swing.",
-    "quando": "2026-11-28"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Evento rockabilly senza social dance di stili swing nel programma. Regola del curatore: concerti e raduni rockabilly senza Lindy Hop, Balboa, Boogie o Shag sono no..",
+    "quando": "2026-11-29"
   },
   "2026-12-19|solo jazz weekend with alex slops from the old soulz in krakow poland|agnieszka janarek e alex sloopi|krakow": {
     "data": "2026-12-19",
@@ -1381,14 +1516,15 @@
   },
   "2026-12-27|the black bling thing sunday 27th december|ceroc daventry gary lanham e altri 5|west northamptonshire": {
     "data": "2026-12-27",
+    "scheda": "Serate",
     "titolo": "THE BLACK & BLING THING \n \n SUNDAY 27th December 2026",
     "organizzatore": "Ceroc Daventry, Gary Lanham e altri 5",
     "citta": "West Northamptonshire",
     "link": "https://eventbookings.ceroc.com/quickbook/100",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento Ceroc senza stili swing del calendario.",
-    "quando": "2026-11-28"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'evento è un party Modern Jive (Ceroc), stile non ammesso dal calendario..",
+    "quando": "2026-11-29"
   },
   "2026-12-30|rockabilly boogie woogie gli anni scendono in piazza per natale|ciroealessia kickin swing|vibo valentia": {
     "data": "2026-12-30",
@@ -1466,14 +1602,15 @@
   },
   "2027-01-15|mblx miami beach lindy xchange|all swing with yuval hod e juls slavikas|miami dade county": {
     "data": "2027-01-15",
+    "scheda": "Serate",
     "titolo": "MBLX 2027 - Miami Beach Lindy Xchange",
     "organizzatore": "All Swing with Yuval Hod e Juls Slavikas",
     "citta": "Miami-Dade County",
     "link": "https://www.iswing.dance/mblx",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-11-24"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Festival di Lindy Hop di più giorni con classi e serate (MBLX 2027) all'interno dell'Art Deco Weekend a Miami Beach..",
+    "quando": "2026-11-29"
   },
   "2027-01-16|soiree rock et wcs danse avec moi|danse avec moi|normandy": {
     "data": "2027-01-16",
@@ -1521,14 +1658,15 @@
   },
   "2027-02-05|jazzy feet years a party weekend|jazzy feet|ile de france": {
     "data": "2027-02-05",
+    "scheda": "Serate",
     "titolo": "Jazzy Feet 10 years ! A Party Weekend",
     "organizzatore": "Jazzy Feet",
     "citta": "Ile-de-France",
     "link": "https://www.facebook.com/jazzyfeet.school",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-11-24"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Festival di ballo swing e lindy hop per i 10 anni della scuola Jazzy Feet di Parigi, con workshop e serate danzanti..",
+    "quando": "2026-11-29"
   },
   "2027-02-05|west in val|west in val|metropolitan france": {
     "data": "2027-02-05",
@@ -1541,6 +1679,18 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-11-25"
+  },
+  "2027-02-06|back on the floor||titchfield": {
+    "data": "2027-02-06",
+    "scheda": "Serate",
+    "titolo": "Back On The Floor",
+    "organizzatore": "",
+    "citta": "Titchfield",
+    "link": "https://www.thelindyclub.co.uk/back_on_the-floor",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Weekend intensivo di Lindy Hop con lezioni e serate (festival/camp). Corretto a serata+workshop.. Fonti: https://www.thelindyclub.co.uk/back_on_the-floor",
+    "quando": "2026-11-29"
   },
   "2027-02-07|sunday afternoon swing the reunion ft the savoy band lindy lesson blues after party|swing toronto e simon threlkeld|toronto": {
     "data": "2027-02-07",
