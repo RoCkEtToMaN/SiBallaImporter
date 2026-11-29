@@ -28,6 +28,7 @@ import os
 import re
 import sys
 import unicodedata
+from uuid import UUID
 from datetime import date, datetime, timedelta
 from urllib.parse import quote, urlparse, parse_qs
 from zoneinfo import ZoneInfo
@@ -43,7 +44,8 @@ COLONNE_DEFAULT = "A-N"
 COLONNE_PER_FOGLIO = {"workshop": "A-H,R"}
 COL_LUOGO = 5  # F: "Paese, Città, Indirizzo(lat;lng)"
 # colonne da non pubblicare anche se comprese sopra (per nome dell'intestazione, minuscolo)
-COLONNE_ESCLUSE = {"lindy", "blues", "boogie", "balboa"}
+ID_EVENTO_HEADER = "id evento"
+COLONNE_ESCLUSE = {"lindy", "blues", "boogie", "balboa", ID_EVENTO_HEADER}
 VERIFIED_HEADER = "luogo verificato"
 VERIFIED_PENDING = "da verificare"
 VERIFIED_NO = "no"  # evento scartato a mano: resta nello Sheet ma non si pubblica
@@ -206,6 +208,15 @@ def come_data(valore) -> date | None:
         except ValueError:
             pass
     return None
+
+
+def id_evento(valore: str) -> str | None:
+    """L'identità dell'occorrenza viene dalla cella ID evento, indipendente da data e luogo."""
+    try:
+        parsed = UUID(valore)
+    except ValueError:
+        return None
+    return str(parsed) if parsed.int and str(parsed) == valore.lower() else None
 
 
 def cella(riga: list, i: int) -> str:
@@ -430,6 +441,9 @@ def main() -> None:
         col_immagine = next(
             (i for i, h in enumerate(intestazione) if str(h).strip().lower() == IMAGE_HEADER), None
         )
+        col_id_evento = next(
+            (i for i, h in enumerate(intestazione) if str(h).strip().lower() == ID_EVENTO_HEADER), None
+        )
 
         eventi = []
         scartate_passate = scartate_verifica = 0
@@ -466,6 +480,8 @@ def main() -> None:
             if fine_scritta:
                 celle[1] = fine_scritta.strftime("%d/%m/%Y")
             evento = {"inizio": inizio.isoformat() if inizio else fine.isoformat(), "celle": celle}
+            if col_id_evento is not None and (identificativo := id_evento(cella(rf, col_id_evento))):
+                evento["idEvento"] = identificativo
             if immagine:
                 evento["img"] = immagine
             # colonna F: tolgo le coordinate dal testo e le uso per il link alla mappa

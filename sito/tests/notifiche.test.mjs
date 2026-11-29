@@ -3,6 +3,7 @@ import { generateKeyPairSync, verify } from "node:crypto";
 import { DatabaseSync } from "node:sqlite";
 import { test } from "node:test";
 import { onRequestPost } from "../functions/api/notifiche.js";
+import { onRequestPost as eventiSeguiti } from "../functions/api/eventi-seguiti.js";
 import { impronta, preparaBacheca } from "../lib/bacheca.js";
 import { onRequestPost as scriviMessaggio } from "../functions/api/messaggi.js";
 import { notificaAutore } from "../lib/notifiche.js";
@@ -40,13 +41,14 @@ function database(t) {
           return { meta: { changes: result.changes, last_row_id: result.lastInsertRowid } };
         },
         async first() { return query.get(args) ?? null; },
-        async all() { return { results: query.all(args) }; }
+        async all() { return { results: query.all(args) }; },
+        async batchResult() { return /^SELECT\b/i.test(sql.trim()) ? this.all() : this.run(); }
       };
     },
     async batch(queries) {
       sqlite.exec("BEGIN");
       try {
-        const result = await Promise.all(queries.map(query => query.run()));
+        const result = await Promise.all(queries.map(query => query.batchResult()));
         sqlite.exec("COMMIT");
         return result;
       } catch (errore) {
@@ -210,4 +212,50 @@ test("avvisa tutti gli altri partecipanti registrati e limita solo le email", as
   }
 
   assert.equal(email, 1);
+});
+
+test("salva eventi e selezioni per la singola installazione e li rimuove anche senza push attive", async t => {
+  const env = { VISITE: database(t), FCM_SERVICE_ACCOUNT: JSON.stringify(account) };
+  const url = "https://example.invalid/api/eventi-seguiti";
+  const richiesta = (dati, autore = token) => eventiSeguiti({
+    env, request: new Request(url, { method: "POST", body: JSON.stringify({ ...dati, token: autore }) })
+  });
+  const nuovo = {
+    azione: "segui_evento", eventId: "12345678-9abc-4def-8123-456789abcdef",
+    titolo: "Serata swing", citta: "Genova", data: "2026-12-31"
+  };
+  assert.equal((await richiesta({ ...nuovo, data: "2026-02-30" })).status, 400);
+  assert.equal((await richiesta(nuovo)).status, 409);
+
+  assert.equal((await post(env, { azione: "attiva", token, dispositivo })).status, 200);
+  let elenco = await (await richiesta(nuovo)).json();
+  assert.deepEqual(elenco.eventi, [{
+    id: nuovo.eventId, titolo: "Serata swing", citta: "Genova", data: "2026-12-31"
+  }]);
+
+  elenco = await (await richiesta({ ...nuovo, eventId: nuovo.eventId.toUpperCase(), data: "2027-01-01" })).json();
+  assert.equal(elenco.eventi.length, 1);
+  assert.equal(elenco.eventi[0].data, "2027-01-01");
+
+  const selezione = { azione: "segui_selezione", citta: "Genova", stili: [4, 2, 4] };
+  elenco = await (await richiesta(selezione)).json();
+  assert.deepEqual(elenco.selezioni[0].stili, [2, 4]);
+  const { id: selezioneId } = elenco.selezioni[0];
+  elenco = await (await richiesta({ ...selezione, citta: "  GENOVA  ", stili: [2, 4] })).json();
+  assert.equal(elenco.selezioni.length, 1);
+  assert.equal(elenco.selezioni[0].id, selezioneId);
+  assert.equal((await richiesta({ ...selezione, stili: [13] })).status, 400);
+
+  const altro = "secondo-token-privato-fittizio";
+  const estranei = await (await richiesta({ azione: "smetti_evento", eventId: nuovo.eventId }, altro)).json();
+  assert.deepEqual(estranei, { ok: true, eventi: [], selezioni: [] });
+
+  assert.equal((await post(env, { azione: "disattiva", token })).status, 200);
+  elenco = await (await richiesta({ azione: "leggi" })).json();
+  assert.equal(elenco.eventi.length, 1);
+  assert.equal(elenco.selezioni.length, 1);
+  elenco = await (await richiesta({ azione: "smetti_evento", eventId: nuovo.eventId })).json();
+  assert.deepEqual(elenco.eventi, []);
+  elenco = await (await richiesta({ azione: "smetti_selezione", selezioneId })).json();
+  assert.deepEqual(elenco.selezioni, []);
 });

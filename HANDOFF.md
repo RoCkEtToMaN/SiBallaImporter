@@ -14,6 +14,11 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 
 ## Cronologia
 
+### Eventi seguiti
+- `POST /api/eventi-seguiti` riceve `azione` e `token` nel corpo e restituisce `{ok, eventi, selezioni}`. Per aggiungere `segui_evento` usa `eventId, titolo, citta, data`. Per `segui_selezione` usa `citta, stili`, con gli stessi indici dello stile nell'app. Per rimuovere usa `smetti_evento` con `eventId` o `smetti_selezione` con `selezioneId`. `leggi` restituisce lo stato corrente.
+- Le preferenze in D1 usano l'impronta privata dell'installazione già registrata per le push. L'ID stabile dell'evento deriva dal GUID della colonna facoltativa `ID evento` dello Sheet. Lo stesso GUID va conservato quando si corregge una riga. L'indice della riga, il link o la data possono cambiare.
+- Questo primo passaggio salva e rimuove le preferenze. Restano da collegare il confronto delle pubblicazioni e l'invio degli avvisi per cambi di programma o nuovi eventi. Una riga assente non basta a dichiarare un annullamento.
+
 ### Notifiche push Android
 - `POST /api/notifiche` gestisce il consenso con `{azione, token, dispositivo}`. `azione` vale `attiva` o `disattiva`. `token` è il codice segreto di Bacheca dal quale viene calcolata l'impronta dell'autore. `dispositivo` è il token FCM, richiesto per `attiva`. La risposta è `{ok:true}` oppure `{errore}` con HTTP 400, 409, 429 o 503.
 - `POST /api/clandestini` e `POST /api/community` accettano il campo facoltativo `tokenNotifiche` e conservano solo l'impronta. La moderazione avvisa l'autore in caso di approvazione o rifiuto. Ogni nuovo messaggio in Bacheca avvisa l'autore dell'annuncio e chi ha già scritto nella discussione, se ha attivato le push. Il mittente è escluso e ciascuna installazione riceve un solo avviso. Le email restano limitate a una ogni 30 minuti per annuncio.
