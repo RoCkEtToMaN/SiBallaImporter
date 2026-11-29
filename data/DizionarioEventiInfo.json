@@ -3605,6 +3605,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -3912,15 +3913,15 @@
         "city": "Palermo",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 38.1195182800293,
-        "lng": 13.362680435180664,
-        "geocodedAddress": null,
+        "venueName": "Radici",
+        "address": "Via Antonio Gagini, 23",
+        "lat": 38.1202217,
+        "lng": 13.3621221,
+        "geocodedAddress": "Via Antonio Gagini, 23",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «Le domeniche da Radici SocialLezionePratica Via Antonio Gagini, 23, 90133 Palermo PA, Italia»; fonte: https://socialswing.it",
         "stili": [
           "Lindy"
         ]
@@ -11127,6 +11128,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -12659,6 +12661,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -12715,6 +12718,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]

@@ -592,6 +592,16 @@
     "motivo": "Agente: pubblicata (ok, sicurezza alta) il 24/11/2026: Serata social dance swing confermata dal sito ufficiale di College 66 a Senigallia.. Fonti: https://www.college66.com/acquista/p/tickets",
     "quando": "2026-11-24"
   },
+  "2026-11-29|swing in factory|swingin napoli|napoli": {
+    "data": "2026-11-29",
+    "titolo": "Swing in Factory",
+    "organizzatore": "Swingin' Napoli",
+    "citta": "Napoli",
+    "link": "https://www.facebook.com/profile.php?id=100064651818349",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-29"
+  },
   "2026-11-29|swingin the night away pratica di lindy hop|arci joshua blues club aps|como": {
     "data": "2026-11-29",
     "scheda": "Serate",
@@ -603,6 +613,27 @@
     "chi": "agente",
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 24/11/2026: Pratica di Lindy Hop al Joshua Blues Club, evento di social/pratica swing. Indirizzo verificato..",
     "quando": "2026-11-24"
+  },
+  "2026-11-29|the blues corner social dance|hops bari lindy hop community|bari": {
+    "data": "2026-11-29",
+    "titolo": "The Blues Corner - Social Dance",
+    "organizzatore": "HOPS Bari - Lindy hop community",
+    "citta": "Bari",
+    "link": "https://www.facebook.com/lindyhopbari",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-29"
+  },
+  "2026-12-04|hop the holly hop the hall december with a taster class included|oxford lindy hoppers|oxfordshire": {
+    "data": "2026-12-04",
+    "titolo": "Hop the Holly (Hop the Hall December edition) - with a taster class included!",
+    "organizzatore": "Oxford Lindy Hoppers",
+    "citta": "Oxfordshire",
+    "link": "https://www.facebook.com/OxfordLindyHoppers",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Serata sociale con lezione taster inclusa nel programma.",
+    "quando": "2026-11-29"
   },
   "2026-12-04|negozio millelire temporaneo|millelire|fermo": {
     "data": "2026-12-04",
