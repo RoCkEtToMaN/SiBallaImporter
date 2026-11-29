@@ -111,11 +111,13 @@ export async function notificaAutore(env, autore, { titolo, corpo, sezione, annu
   }
   if (risposta.status === 401 && oauth?.token === token) oauth = undefined;
   const errore = await risposta.json().catch(() => null);
-  const codice = errore?.error?.details?.find(d => d["@type"] === "type.googleapis.com/google.firebase.fcm.v1.FcmError")?.errorCode;
-  console.warn("Push siBalla: rifiutata da Firebase", sezione, risposta.status,
-    typeof codice === "string" && /^[A-Z_]{1,50}$/.test(codice) ? codice : "");
-  if (risposta.status === 404 && errore?.error?.details?.some(d =>
-    d["@type"] === "type.googleapis.com/google.firebase.fcm.v1.FcmError" && d.errorCode === "UNREGISTERED")) {
+  const dettagli = Array.isArray(errore?.error?.details) ? errore.error.details : [];
+  const codiceFcm = dettagli.find(d => d?.["@type"] === "type.googleapis.com/google.firebase.fcm.v1.FcmError")?.errorCode;
+  const motivoGoogle = dettagli.find(d => d?.["@type"] === "type.googleapis.com/google.rpc.ErrorInfo")?.reason;
+  const codici = [errore?.error?.status, codiceFcm, motivoGoogle]
+    .filter(codice => typeof codice === "string" && /^[A-Z_0-9]{1,80}$/.test(codice));
+  console.warn("Push siBalla: rifiutata da Firebase", sezione, risposta.status, account.project_id, ...codici);
+  if (risposta.status === 404 && codiceFcm === "UNREGISTERED") {
     await db.prepare("DELETE FROM dispositivi_notifiche WHERE autore = ?1 AND dispositivo = ?2")
       .bind(autore, destinatario.dispositivo).run();
     return;
