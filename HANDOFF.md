@@ -16,7 +16,7 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 
 ### Notifiche push Android
 - `POST /api/notifiche` gestisce il consenso con `{azione, token, dispositivo}`. `azione` vale `attiva` o `disattiva`. `token` è il codice segreto di Bacheca dal quale viene calcolata l'impronta dell'autore. `dispositivo` è il token FCM, richiesto per `attiva`. La risposta è `{ok:true}` oppure `{errore}` con HTTP 400, 409, 429 o 503.
-- `POST /api/clandestini` e `POST /api/community` accettano il campo facoltativo `tokenNotifiche` e conservano solo l'impronta. La moderazione avvisa l'autore in caso di approvazione o rifiuto. Ogni nuova risposta in Bacheca da un'altra persona genera una push per l'autore dell'annuncio. Le email restano limitate a una ogni 30 minuti per annuncio.
+- `POST /api/clandestini` e `POST /api/community` accettano il campo facoltativo `tokenNotifiche` e conservano solo l'impronta. La moderazione avvisa l'autore in caso di approvazione o rifiuto. Ogni nuovo messaggio in Bacheca avvisa l'autore dell'annuncio e chi ha già scritto nella discussione, se ha attivato le push. Il mittente è escluso e ciascuna installazione riceve un solo avviso. Le email restano limitate a una ogni 30 minuti per annuncio.
 - Il backend usa il binding D1 `VISITE` e il segreto Pages `FCM_SERVICE_ACCOUNT` con il JSON del service account Firebase. L'app Android usa `google-services.json` dello stesso progetto. La configurazione e il collaudo con un dispositivo reale restano da fare. Le istruzioni sono anche nel relativo `HANDOFF.md` dell'app.
 - Verifica locale con `node --experimental-sqlite --test sito/tests/notifiche.test.mjs`.
 ### 21/11/2026

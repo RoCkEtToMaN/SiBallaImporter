@@ -35,8 +35,12 @@ function database(t) {
           args = Object.fromEntries(values.map((value, i) => [i + 1, value]));
           return this;
         },
-        async run() { return { meta: { changes: query.run(args).changes } }; },
-        async first() { return query.get(args) ?? null; }
+        async run() {
+          const result = query.run(args);
+          return { meta: { changes: result.changes, last_row_id: result.lastInsertRowid } };
+        },
+        async first() { return query.get(args) ?? null; },
+        async all() { return { results: query.all(args) }; }
       };
     },
     async batch(queries) {
@@ -132,7 +136,7 @@ test("limita le registrazioni ripetute dalla stessa rete", async t => {
   assert.equal((await post(env, { azione: "disattiva", token })).status, 200);
 });
 
-test("invia una push per ogni risposta altrui e limita solo le email", async t => {
+test("avvisa tutti gli altri partecipanti registrati e limita solo le email", async t => {
   const db = database(t);
   const env = {
     VISITE: db, FCM_SERVICE_ACCOUNT: JSON.stringify(account),
@@ -146,7 +150,27 @@ test("invia una push per ogni risposta altrui e limita solo le email", async t =
     .bind(new Date().toISOString(), autore).run();
   assert.equal((await post(env, { azione: "attiva", token, dispositivo })).status, 200);
 
-  let push = 0;
+  const partecipante = "test-rispondente-estraneo";
+  const dispositivoPartecipante = "fcm:dispositivo-partecipante-1234";
+  assert.equal((await post(env, {
+    azione: "attiva", token: partecipante, dispositivo: dispositivoPartecipante
+  })).status, 200);
+
+  const secondoPartecipante = "test-secondo-rispondente";
+  const dispositivoSecondo = "fcm:dispositivo-secondo-1234";
+  assert.equal((await post(env, {
+    azione: "attiva", token: secondoPartecipante, dispositivo: dispositivoSecondo
+  })).status, 200);
+
+  const autoreNascosto = await impronta("autore|token-messaggio-nascosto");
+  assert.equal((await post(env, {
+    azione: "attiva", token: "token-messaggio-nascosto", dispositivo: "fcm:dispositivo-nascosto-1234"
+  })).status, 200);
+  await db.prepare(`INSERT INTO messaggi (annuncio, creato, nick, testo, autore, nascosto)
+    VALUES (42, ?1, 'Prova', 'Messaggio nascosto', ?2, 1)`)
+    .bind(new Date().toISOString(), autoreNascosto).run();
+
+  const destinatari = [];
   let email = 0;
   t.mock.method(globalThis, "fetch", async (url, options) => {
     if (url === "https://oauth2.googleapis.com/token")
@@ -156,12 +180,21 @@ test("invia una push per ogni risposta altrui e limita solo le email", async t =
       return Response.json({ Messages: [{ Status: "success" }] });
     }
     assert.equal(url, "https://fcm.googleapis.com/v1/projects/siballa-test/messages:send");
-    assert.equal(JSON.parse(options.body).message.data.annuncio, "42");
-    push++;
+    const messaggio = JSON.parse(options.body).message;
+    assert.equal(messaggio.data.annuncio, "42");
+    destinatari.push(messaggio.token);
     return Response.json({});
   });
 
-  for (const mittente of ["test-rispondente-estraneo", "test-secondo-rispondente", token]) {
+  // Solo i partecipanti con almeno un messaggio visibile precedente ricevono la push.
+  for (const [mittente, attesi] of [
+    [token, []],
+    [partecipante, [dispositivo]],
+    [token, [dispositivoPartecipante]],
+    [secondoPartecipante, [dispositivo, dispositivoPartecipante]],
+    [token, [dispositivoPartecipante, dispositivoSecondo]],
+  ]) {
+    destinatari.length = 0;
     const promesse = [];
     const response = await scriviMessaggio({
       env, waitUntil: promise => promesse.push(promise),
@@ -173,8 +206,8 @@ test("invia una push per ogni risposta altrui e limita solo le email", async t =
     });
     assert.equal(response.status, 200);
     await Promise.all(promesse);
+    assert.deepEqual(destinatari.sort(), attesi.sort());
   }
 
-  assert.equal(push, 2);
   assert.equal(email, 1);
 });
