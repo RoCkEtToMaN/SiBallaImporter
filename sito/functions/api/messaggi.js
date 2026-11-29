@@ -94,24 +94,25 @@ export async function onRequestPost({ request, env, waitUntil }) {
 
   await db.prepare(`INSERT INTO messaggi (annuncio, creato, nick, testo, autore, rete) VALUES (?1, ?2, ?3, ?4, ?5, ?6)`)
     .bind(id, new Date().toISOString(), nick, testo, autore, rete).run();
-  // Un avviso ogni 30 minuti per annuncio. Il controllo nell'UPDATE vale anche per messaggi simultanei.
+  if (an.autore && an.autore !== autore) {
+    waitUntil(notificaAutore(env, an.autore, {
+      titolo: "Nuova risposta in Bacheca", corpo: "Qualcuno ha risposto al tuo annuncio.",
+      sezione: "bacheca", annuncio: id,
+    }).catch(() => console.log("Avviso push per la risposta in Bacheca non inviato.")));
+  }
+
+  // Al massimo una email ogni 30 minuti per annuncio, anche con risposte simultanee.
   const trentaMinutiFa = new Date(Date.now() - 30 * 60000).toISOString();
-  if ((an.avvisi || an.autore) && an.autore !== autore && (!an.avvisato || an.avvisato < trentaMinutiFa)) {
+  if (an.avvisi && an.autore !== autore && (!an.avvisato || an.avvisato < trentaMinutiFa)) {
     waitUntil((async () => {
       const aggiornato = await db.prepare(
         `UPDATE annunci SET avvisato = ?1 WHERE id = ?2 AND stato = 'ok' AND avvisato < ?3`)
         .bind(new Date().toISOString(), id, trentaMinutiFa).run();
       if (!aggiornato.meta?.changes) return;
-      await Promise.all([
-        an.avvisi && avvisaAutore(env, new URL(request.url).origin, an, "💬 Nuovo messaggio sul tuo annuncio",
-          [`${nick} ha scritto: «${testo.length > 200 ? testo.slice(0, 200) + "…" : testo}»`,
-            "Rispondi nella discussione sotto l'annuncio. Ti avvisiamo al massimo una volta ogni 30 minuti."]),
-        an.autore && notificaAutore(env, an.autore, {
-          titolo: "Nuova risposta in Bacheca", corpo: "Qualcuno ha risposto al tuo annuncio.",
-          sezione: "bacheca", annuncio: id,
-        }),
-      ]);
-    })().catch(() => console.log("Avviso messaggio non inviato.")));
+      await avvisaAutore(env, new URL(request.url).origin, an, "💬 Nuovo messaggio sul tuo annuncio",
+        [`${nick} ha scritto: «${testo.length > 200 ? testo.slice(0, 200) + "…" : testo}»`,
+          "Rispondi nella discussione sotto l'annuncio. Ti mandiamo al massimo una email ogni 30 minuti."]);
+    })().catch(() => console.log("Email di avviso per la risposta in Bacheca non inviata.")));
   }
   // pulizia: discussioni di annunci scaduti da più di 7 giorni; email private degli annunci scaduti
   waitUntil(db.prepare(`DELETE FROM messaggi WHERE annuncio IN (SELECT id FROM annunci WHERE scade < ?1)`)

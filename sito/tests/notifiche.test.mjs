@@ -3,7 +3,8 @@ import { generateKeyPairSync, verify } from "node:crypto";
 import { DatabaseSync } from "node:sqlite";
 import { test } from "node:test";
 import { onRequestPost } from "../functions/api/notifiche.js";
-import { impronta } from "../lib/bacheca.js";
+import { impronta, preparaBacheca } from "../lib/bacheca.js";
+import { onRequestPost as scriviMessaggio } from "../functions/api/messaggi.js";
 import { notificaAutore } from "../lib/notifiche.js";
 
 const { privateKey, publicKey } = generateKeyPairSync("rsa", { modulusLength: 2048 });
@@ -129,4 +130,51 @@ test("limita le registrazioni ripetute dalla stessa rete", async t => {
   assert.equal((await post(env, dati)).status, 429);
   assert.equal((await post(env, dati, "192.0.2.2")).status, 200);
   assert.equal((await post(env, { azione: "disattiva", token })).status, 200);
+});
+
+test("invia una push per ogni risposta altrui e limita solo le email", async t => {
+  const db = database(t);
+  const env = {
+    VISITE: db, FCM_SERVICE_ACCOUNT: JSON.stringify(account),
+    MAILJET_API_KEY: "test", MAILJET_API_SECRET: "test"
+  };
+  const autore = await impronta("autore|" + token);
+  await preparaBacheca(db);
+  await db.prepare(`INSERT INTO annunci
+    (id, creato, stato, categoria, tipo, scade, citta, nome, contatto, autore, avvisi)
+    VALUES (42, ?1, 'ok', 'passaggio', 'cerco', '9999-12-31', 'Genova', 'Prova', '', ?2, 'prova@example.invalid')`)
+    .bind(new Date().toISOString(), autore).run();
+  assert.equal((await post(env, { azione: "attiva", token, dispositivo })).status, 200);
+
+  let push = 0;
+  let email = 0;
+  t.mock.method(globalThis, "fetch", async (url, options) => {
+    if (url === "https://oauth2.googleapis.com/token")
+      return Response.json({ access_token: "oauth-fittizio", expires_in: 3600 });
+    if (url === "https://api.mailjet.com/v3.1/send") {
+      email++;
+      return Response.json({ Messages: [{ Status: "success" }] });
+    }
+    assert.equal(url, "https://fcm.googleapis.com/v1/projects/siballa-test/messages:send");
+    assert.equal(JSON.parse(options.body).message.data.annuncio, "42");
+    push++;
+    return Response.json({});
+  });
+
+  for (const mittente of ["test-rispondente-estraneo", "test-secondo-rispondente", token]) {
+    const promesse = [];
+    const response = await scriviMessaggio({
+      env, waitUntil: promise => promesse.push(promise),
+      request: new Request("https://example.invalid/api/messaggi", {
+        method: "POST", body: JSON.stringify({
+          azione: "scrivi", annuncio: 42, nick: "Prova", testo: "Risposta", token: mittente
+        })
+      })
+    });
+    assert.equal(response.status, 200);
+    await Promise.all(promesse);
+  }
+
+  assert.equal(push, 2);
+  assert.equal(email, 1);
 });
