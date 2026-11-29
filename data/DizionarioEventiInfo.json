@@ -509,6 +509,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Balboa",
           "Lindy"
@@ -4664,15 +4665,15 @@
         "city": "Torino",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 45.07727813720703,
-        "lng": 7.683310031890869,
-        "geocodedAddress": null,
+        "venueName": "Mercato Centrale Torino",
+        "address": "Piazza della Repubblica 25",
+        "lat": 45.0770685,
+        "lng": 7.6834372,
+        "geocodedAddress": "Piazza della Repubblica 25",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «Mercato Centrale Torino – Piazza della Repubblica 25»; fonte: https://www.facebook.com/turincats/posts/%F0%9D%97%94%F0%9D%97%BD%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%84%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%94%F0%9D%97%BD%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%98%84%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%97%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%AE-%F0%9D%9F%AD%F0%9D%9F%B2-%F0%9D%97%A1%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%AF%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%A0%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%BC-%F0%9D%97%96%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B2-%F0%9D%97%A7%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%BC-%F0%9D%97%9C%F0%9D%97%BB%F0%9D%97%B4%F0%9D%97%BF%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%80%F0%9D%97%BC-%F0%9D%97%B4%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%98%82%F0%9D%97%B6/1407630801363323",
         "stili": [
           "Lindy"
         ]
@@ -12269,6 +12270,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -12580,6 +12582,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -19934,6 +19937,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
