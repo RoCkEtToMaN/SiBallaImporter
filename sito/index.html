@@ -132,7 +132,7 @@
   .per-te-nav { margin-bottom: 16px; }
   .per-te-nav a { text-decoration: none; }
   .per-te-nav [aria-current] { border-color: var(--accent); color: var(--accent); }
-  .per-te-box, #vistaPerTe details { background: var(--surface); padding: 16px; border: 1px solid var(--border); border-radius: 16px; }
+  .per-te-box { background: var(--surface); padding: 16px; border: 1px solid var(--border); border-radius: 16px; }
   .per-te-box a, #listaAnteprima a { color: var(--accent); }
   .per-te-nota { color: var(--muted); }
   .per-te-gruppi { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
@@ -140,7 +140,12 @@
   .per-te-gruppi ul { padding: 0; list-style: none; }
   .per-te-gruppi li { display: inline-flex; gap: 6px; align-items: center; margin: 0 6px 6px 0; }
   .per-te-gruppi button, #mostraCodice { padding: 5px 9px; }
-  #vistaPerTe summary { cursor: pointer; font-weight: 600; }
+  .per-te-intestazione { justify-content: space-between; }
+  dialog#modalePreferenze { width: min(800px, calc(100vw - 24px)); }
+  .preferenze-corpo { padding: clamp(12px, 3vw, 24px); }
+  #modalePreferenze .per-te-gruppi form { padding: 0; }
+  #modalePreferenze .per-te-box { background: var(--bg); margin: 16px 0 0; }
+  #modalePreferenze section > button { margin: 8px 4px 0 0; }
   .per-te-motivo { margin: 0 0 6px; color: var(--muted); font-size: .85rem; }
   /* filtri e mappa */
   .filtro-eventi { font: inherit; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--border);
@@ -268,6 +273,7 @@
     <select id="scuola" class="filtro-eventi" aria-label="Filtra per scuola" hidden></select>
     <select id="filtroCitta" class="filtro-eventi" aria-label="Filtra per città" hidden></select>
     <button type="button" class="vicino" id="btnMappa" aria-pressed="false">🗺️ Mappa</button>
+    <button type="button" class="btn" data-apri-preferenze aria-haspopup="dialog">Preferenze e sincronizzazione</button>
   </div>
   <div class="raggio" id="raggio" role="group" aria-label="Distanza massima">
     <span>Entro</span>
@@ -294,7 +300,10 @@
   <div class="vuoto" id="vuoto" hidden>Nessun evento trovato.</div>
   </div>
   <main id="vistaPerTe" hidden>
-    <h2>Per te</h2>
+    <div class="per-te-riga per-te-intestazione">
+      <h2>Per te</h2>
+      <button type="button" class="btn" data-apri-preferenze aria-haspopup="dialog">Preferenze e sincronizzazione</button>
+    </div>
     <section class="sezione" aria-labelledby="titoloConsigliati">
       <h2 id="titoloConsigliati">Consigliati</h2>
       <p class="per-te-nota" id="vuotoConsigliati">Segui una scuola, uno stile o una città per ricevere consigli sugli eventi in arrivo.</p>
@@ -305,12 +314,20 @@
       <p class="per-te-nota" id="vuotoSalvati">Premi Salva su un evento del calendario per ritrovarlo qui.</p>
       <div class="griglia" id="listaSalvati"></div>
     </section>
+  </main>
+</div>
+<dialog class="modulo" id="modalePreferenze" aria-labelledby="titoloPreferenze">
+  <div class="preferenze-corpo">
+    <div class="per-te-riga per-te-intestazione">
+      <h2 id="titoloPreferenze">Preferenze e sincronizzazione</h2>
+      <button type="button" id="chiudiPreferenze" class="btn sec" autofocus>Chiudi</button>
+    </div>
     <section class="sezione per-te-box" aria-labelledby="titoloSeguiti">
       <h2 id="titoloSeguiti">Seguiti</h2>
       <div id="sceltePreferenze"></div>
     </section>
-  <details class="sezione">
-    <summary>Sincronizza dispositivi</summary>
+  <section class="sezione per-te-box" aria-labelledby="titoloSincronizza">
+    <h2 id="titoloSincronizza">Sincronizza dispositivi</h2>
     <p>Per sincronizzare, genera un codice personale qui e inseriscilo sull'altro dispositivo. Chi ha il codice può accedere alle tue preferenze.</p>
     <input type="password" class="filtro-eventi" id="codicePreferenze" aria-label="Codice di collegamento" placeholder="Codice di collegamento" maxlength="64" autocomplete="off" spellcheck="false">
     <button type="button" class="vicino" id="mostraCodice">Mostra codice</button>
@@ -318,9 +335,9 @@
     <button type="button" class="vicino" id="scollegaPreferenze">Disattiva su questo browser</button>
     <button type="button" class="vicino" id="azzeraPreferenze">Azzera preferenze</button>
     <p id="statoPreferenze" role="status"></p>
-  </details>
-  </main>
-</div>
+  </section>
+  </div>
+</dialog>
 <dialog class="modulo" id="modulo" aria-labelledby="titoloModulo">
   <form id="formClandestino" novalidate>
     <h2 id="titoloModulo">Aggiungi un clandestino</h2>
@@ -739,6 +756,14 @@ import { preferenze } from "./preferenze.js";
       mappaCentrata = true;
     }
   }
+  var modalePreferenze = $("modalePreferenze");
+  document.querySelectorAll("[data-apri-preferenze]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      modalePreferenze.showModal();
+      if (dati) gusti.disegna(dati);
+    });
+  });
+  $("chiudiPreferenze").addEventListener("click", function () { modalePreferenze.close(); });
   $("btnMappa").addEventListener("click", function () {
     var apri = $("mappaBox").hidden;
     $("mappaBox").hidden = !apri;

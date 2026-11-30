@@ -65,7 +65,7 @@ export function preferenze({ ridisegna, esc, dataCondivisa, scheda, perTe }) {
     const catalogo = dati.scuole || {};
     const etichettaScuola = id => catalogo[id]?.nome || id;
     const eventi = dati.fogli.filter(f => !f._clandestini).flatMap(f => f.eventi);
-    if (perTe) disegnaSeguiti(eventi, catalogo);
+    if (document.getElementById("modalePreferenze").open) disegnaSeguiti(eventi, catalogo);
     const oggi = new Date(); oggi.setHours(0, 0, 0, 0);
     const proposte = new Map(), salvati = new Map();
     for (const ev of eventi) {
