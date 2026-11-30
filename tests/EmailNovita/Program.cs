@@ -23,4 +23,16 @@ Check(UltimaEmail.Nuovi([old, fresh, savona]).Count == 2, "Anteprima non aggiorn
 UltimaEmail.Ricorda([old, fresh, savona]);
 Check(UltimaEmail.Nuovi([old, fresh, savona]).Count == 0, "Nessun duplicato al giro successivo");
 Check(UltimaEmail.Nuovi([fresh, savona]).Count == 0, "Eventi usciti dalla finestra non generano novità");
+UltimaEmail.Ricorda([old, fresh], [old]);
+Check(UltimaEmail.Nuovi([old, fresh]).Count == 0, "La conferma non e un nuovo evento");
+Check(UltimaEmail.Confermati([fresh]).Count == 0, "Un evento ancora da verificare non genera un invio");
+Check(UltimaEmail.Confermati([old, fresh]).SequenceEqual([old]), "La conferma di un evento gia segnalato genera un invio");
+UltimaEmail.Ricorda([old, fresh]);
+Check(UltimaEmail.Confermati([old, fresh]).Count == 0, "La conferma viene notificata una sola volta");
+
+File.WriteAllText(Path.Combine(folder, "ultima-email.json"),
+    System.Text.Json.JsonSerializer.Serialize(new[] { $"serata nota|{old.DateStart:yyyy-MM-dd}" }));
+Check(UltimaEmail.Nuovi([old]).Count == 0, "Lo storico precedente conserva gli eventi gia inviati");
+UltimaEmail.InizializzaStati([old]);
+Check(UltimaEmail.Confermati([old]).SequenceEqual([old]), "Lo storico precedente registra gli eventi ancora da verificare");
 Console.WriteLine($"Anteprima: {settings.Email.PreviewFile}");
