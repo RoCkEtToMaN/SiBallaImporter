@@ -400,9 +400,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
         "Balboa",
-        "Shag"
+        "Shag",
+        "Lindy"
       ]
     },
     "events": {
@@ -4472,15 +4472,15 @@
         "city": "Vienna",
         "country": "Austria",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 48.20656967163086,
-        "lng": 16.354389190673828,
-        "geocodedAddress": null,
+        "venueName": "25hours Hotel",
+        "address": "Lerchenfelder Straße 1 3",
+        "lat": 48.2064774,
+        "lng": 16.3546214,
+        "geocodedAddress": "Lerchenfelder Straße 1 3",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-30 locale '25hours Hotel' trovato sulla mappa; il testo dice: «For almost a decade now, he’s been hosting Swing & Roll every Wednesday at the 25hours Hotel in Vienna»; fonte: https://www.kingd.at/d-j",
         "stili": [
           "Lindy"
         ]
@@ -4763,16 +4763,15 @@
         "city": "Roma",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 41.851810455322266,
-        "lng": 12.466970443725586,
-        "geocodedAddress": null,
+        "venueName": "Riva Marconi",
+        "address": "Lungotevere Dante, 275",
+        "lat": 41.850733,
+        "lng": 12.4700154,
+        "geocodedAddress": "Lungotevere Dante, 275",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-11-30 via confermata dalla mappa; il testo dice: «Riva Marconi Swing mer 2 dic 2026 ore 20:30 Riva Marconi — Roma Lungotevere Dante, 275»; fonte: https://www.swingdance.app",
         "stili": [
           "Lindy"
         ]
@@ -4810,6 +4809,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Balboa",
           "Lindy"
@@ -12888,6 +12888,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-18",
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Blues"
         ]
@@ -17702,7 +17703,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "november swing con lucio vallisneri": {
@@ -17722,6 +17727,24 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "pandoro in the jam con lucio vallisneri": {
+        "organizer": null,
+        "city": "Parma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -20063,6 +20086,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
