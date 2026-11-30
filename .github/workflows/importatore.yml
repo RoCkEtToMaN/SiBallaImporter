@@ -19,8 +19,8 @@ name: Importatore eventi
 
 on:
   schedule:
-    # Giro completo ogni ora; email degli eventi solo se ci sono novita.
-    - cron: "0 * * * *"
+    # Giro completo al minuto 37 di ogni ora, fuori dal picco di GitHub Actions.
+    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       enable_sending:
