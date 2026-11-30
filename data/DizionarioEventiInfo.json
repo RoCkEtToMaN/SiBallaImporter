@@ -400,9 +400,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
+        "Lindy",
         "Balboa",
-        "Shag",
-        "Lindy"
+        "Shag"
       ]
     },
     "events": {
@@ -949,7 +949,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       },
       "crazy swing ball capodanno da wham": {
         "organizer": null,
@@ -1756,6 +1759,24 @@
         ]
       },
       "rolli goes to chicago": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "wrapped il nostro in musica live music tba": {
         "organizer": null,
         "city": "Genova",
         "country": "Italia",
@@ -4979,7 +5000,12 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
       },
       "light town swing": {
         "organizer": null,
@@ -5012,7 +5038,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie",
+        "Lindy"
+      ]
     },
     "events": {
       "the rockodiles in concerto dj rocketeer": {
@@ -5028,7 +5058,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       },
       "jazz lab orchestra swing boogie dance night": {
         "organizer": null,
@@ -5163,7 +5196,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -5384,7 +5420,8 @@
         "verifiedOn": null,
         "notes": null,
         "stili": [
-          "Balboa"
+          "Balboa",
+          "SlowBal"
         ]
       },
       "brescia balboa series 4th february": {
@@ -17366,7 +17403,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swinginpratica": {
@@ -17382,7 +17422,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       },
       "swing in factory": {
         "organizer": null,
@@ -28244,6 +28287,43 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-11-30"
+      }
+    }
+  },
+  "swing philosophy kz kompaszaal e jazz events amsterdam|north holland": {
+    "default": {
+      "organizer": "Swing Philosophy, KZ - Kompaszaal e Jazz Events Amsterdam",
+      "city": "North Holland",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "big band night blue tone big band": {
+        "organizer": null,
+        "city": "North Holland",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
