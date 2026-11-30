@@ -48,6 +48,7 @@ internal static class ImportRunner
         var importDataFromWeb = new ImportDataFromWeb();
         var eventiSheet = ImportData.LoadFile();
         var sheetEvents = eventiSheet.Values.SelectMany(x => x).ToList();
+        DizionarioScuole.SegnalaVarianti(sheetEvents, store.Scuole);
 
         // PULIZIA: righe future dello Sheet che sono lezioni e non eventi (stessa regola del filtro sugli eventi trovati online)
         // --pulisci-lezioni le elenca soltanto, --pulisci-lezioni-scrivi le cancella dallo Sheet. Poi il programma si ferma
@@ -263,7 +264,10 @@ internal static class ImportRunner
             await appWriteService.ResetDbAsync();
 
         if (opzioni.EnableImportingOnDB)
+        {
+            DizionarioScuole.Associa(sheetEvents, store.Scuole);
             await SincronizzaDatabaseAsync(eventiSheet, sheetEvents, appWriteService);
+        }
     }
 
     // Stesso confronto dell?import, indipendente dalla durata e dalle varianti del titolo.
@@ -407,6 +411,7 @@ internal static class ImportRunner
         d.Duration = e.Duration;
         d.Type = e.Type;
         d.Organizer = e.Organizer;
+        d.IdScuola = e.IdScuola;
         d.NameAndData = e.NameAndData;
         d.MonthYear = e.MonthYear;
         d.TeachersConfirmed = e.TeachersConfirmed;

@@ -9,6 +9,9 @@ namespace SiBallaImportingData.Model
         [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
         public string? IdEvento { get; set; }
 
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+        public string? IdScuola { get; set; }
+
         public static string? NormalizzaIdEvento(string? valore) =>
             Guid.TryParseExact(valore?.Trim(), "D", out var id) && id != Guid.Empty ? id.ToString("D") : null;
 

@@ -14,6 +14,13 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 
 ## Cronologia
 
+### Dizionario delle scuole
+- Prima della pubblicazione su Appwrite, l'importatore aggiunge `IdScuola` al JSON degli eventi quando organizzatore o alias confermato identificano una scuola. Per gli omonimi usa la città solo se risolve l'ambiguità. I casi incerti restano senza ID. L'aggiornamento ordinario del documento `corrente` include il campo senza reset del database.
+- In `data/DizionarioEventiInfo.json` il blocco facoltativo `scuola` contiene le scuole dell'elenco del sito. Conserva l'`id` quando correggi un nome o aggiungi un indirizzo. Compila `scuola.indirizzo` con l'indirizzo della scuola e `scuola.alias` solo con varianti confermate. Gli indirizzi delle sedi evento restano nelle voci `default` e `events`.
+- L'importatore confronta gli organizzatori letti dallo Sheet e stampa `[scuole] Possibile variante` per nomi simili. Il controllo legge soltanto i dati e lascia a chi cura il dizionario la conferma degli abbinamenti.
+
+- L'export del calendario web legge lo stesso dizionario e pubblica `idScuola` e i nomi delle scuole presenti in `eventi.json`. Il filtro Scuola si combina con gli altri filtri e aggiorna anche i risultati sulla mappa.
+
 ### Eventi seguiti
 - `POST /api/eventi-seguiti` riceve `azione` e `token` nel corpo e restituisce `{ok, eventi, selezioni}`. Per aggiungere `segui_evento` usa `eventId, titolo, citta, data`. Per `segui_selezione` usa `citta, stili`, con gli stessi indici dello stile nell'app. Per rimuovere usa `smetti_evento` con `eventId` o `smetti_selezione` con `selezioneId`. `leggi` restituisce lo stato corrente.
 - Le preferenze in D1 usano l'impronta privata dell'installazione già registrata per le push. L'ID stabile dell'evento deriva dal GUID della colonna facoltativa `ID evento` dello Sheet. Lo stesso GUID va conservato quando si corregge una riga. L'indice della riga, il link o la data possono cambiare.

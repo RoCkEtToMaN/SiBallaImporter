@@ -58,3 +58,18 @@ Check(email.EventDetail.WebSite == shim.EventDetail.WebSite, "Conserva riferimen
 Check(shim.Duration == TimeSpan.Zero, "Non modifica evento originale");
 Check(EventIdentity.CompleteEmailTiming(new[] { complete }, new[] { shim }).Single().Duration == TimeSpan.FromHours(4), "Non cancella durata gia nota");
 Check(EventIdentity.CompleteEmailTiming(new[] { shim }, new[] { otherDay }).Single().Duration == TimeSpan.Zero, "Nessun recupero da eventi distinti");
+
+var scuole = new ScuolaInfo[]
+{
+    new("genova", "Swing & Jazz", "Genova", "", "", ["Scuola Swing Genova"]),
+    new("savona", "Swing & Jazz", "Savona", "", "", [])
+};
+var aliasScuola = new Event { Organizer = "scuola swing genova", City = "Chiavari" };
+var omonima = new Event { Organizer = "Swing &amp; Jazz", City = "Savona" };
+var ambigua = new Event { Organizer = "Swing & Jazz", City = "Milano" };
+var variante = new Event { Organizer = "Swing & Jazz ASD", City = "Genova", IdScuola = "vecchia" };
+DizionarioScuole.Associa([aliasScuola, omonima, ambigua, variante], scuole);
+Check(aliasScuola.IdScuola == "genova", "Alias confermato anche fuori citta");
+Check(omonima.IdScuola == "savona", "Citta risolve le scuole omonime");
+Check(ambigua.IdScuola is null, "Omonimia ambigua senza associazione");
+Check(variante.IdScuola is null, "Variante non confermata senza associazione");
