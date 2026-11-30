@@ -8,7 +8,7 @@ const scrivi = (archivio, k, v) => { try { v ? window[archivio].setItem(k, v) : 
 const chiave = (tipo, valore) => tipo + "|" + String(valore).trim().slice(0, 220);
 const mostra = (id, testo) => { document.getElementById(id).textContent = testo; };
 
-export function preferenze({ ridisegna, esc, dataCondivisa }) {
+export function preferenze({ ridisegna, esc, dataCondivisa, scheda, perTe }) {
   let profilo;
   try { profilo = JSON.parse(leggi("localStorage", storage)); } catch {}
   if (!valida(profilo)) profilo = vuoto();
@@ -61,21 +61,17 @@ export function preferenze({ ridisegna, esc, dataCondivisa }) {
     return ev.idEvento || JSON.stringify([ev._nome, ev._chi, ev.celle[0], citta(ev)]);
   }
 
-  function disegna(dati, filtri) {
+  function disegna(dati) {
     const catalogo = dati.scuole || {};
     const etichettaScuola = id => catalogo[id]?.nome || id;
-    const seguiti = document.getElementById("sceltePreferenze");
-    seguiti.innerHTML = filtri.filter(([, valore]) => valore).map(([tipo, valore]) => {
-      const seguito = profilo.voci[chiave(tipo, valore)]?.seguito;
-      const nome = tipo === "scuola" ? etichettaScuola(valore) : valore;
-      return '<button type="button" class="vicino" data-segui="' + esc(tipo) + '" data-valore="' + esc(valore) +
-        '" aria-pressed="' + !!seguito + '">' + (seguito ? "Smetti di seguire " : "Segui ") + esc(nome) + "</button>";
-    }).join(" ");
+    const eventi = dati.fogli.filter(f => !f._clandestini).flatMap(f => f.eventi);
+    if (perTe) disegnaSeguiti(eventi, catalogo);
     const oggi = new Date(); oggi.setHours(0, 0, 0, 0);
-    const proposte = new Map();
-    for (const ev of dati.fogli.filter(f => !f._clandestini).flatMap(f => f.eventi)) {
+    const proposte = new Map(), salvati = new Map();
+    for (const ev of eventi) {
       if (!ev._inizio || ev._inizio < oggi) continue;
       const id = evento(ev);
+      if (profilo.voci[chiave("evento", id)]?.seguito) salvati.set(id, ev);
       const criteri = [
         ["evento", id, "Hai salvato questo evento"],
         ["scuola", ev.idScuola, "Scuola: " + etichettaScuola(ev.idScuola)],
@@ -89,20 +85,81 @@ export function preferenze({ ridisegna, esc, dataCondivisa }) {
     }
     const risultati = Array.from(proposte.values())
       .sort((a, b) => b.punti - a.punti || a.ev._inizio - b.ev._inizio).slice(0, 5);
-    document.getElementById("consigliati").hidden = !risultati.length;
-    document.getElementById("listaConsigliati").innerHTML = risultati.map(({ ev, motivi }) => {
-      const href = "?q=" + encodeURIComponent(ev._nome) + "&d=" + dataCondivisa(ev._inizio);
-      return '<li><a href="' + esc(href) + '">' + esc(ev._nome) + '</a> · ' + esc(ev.celle[0]) +
-        " <small>" + esc(motivi.join(" · ")) + "</small></li>";
+    if (!perTe) {
+      document.getElementById("anteprimaPerTe").hidden = !risultati.length;
+      document.getElementById("listaAnteprima").innerHTML = risultati.slice(0, 3).map(({ ev }) => {
+        const href = "?q=" + encodeURIComponent(ev._nome) + "&d=" + dataCondivisa(ev._inizio);
+        return '<li><a href="' + esc(href) + '">' + esc(ev._nome) + '</a> · ' + esc(ev.celle[0]) + "</li>";
+      }).join("");
+      return;
+    }
+    document.getElementById("vuotoConsigliati").hidden = !!risultati.length;
+    document.getElementById("listaConsigliati").innerHTML = risultati.map(({ ev, motivi }) =>
+      '<div><p class="per-te-motivo">' + esc(motivi.join(" · ")) + '</p>' + scheda(ev) + '</div>').join("");
+    document.getElementById("vuotoSalvati").hidden = !!salvati.size;
+    document.getElementById("listaSalvati").innerHTML = Array.from(salvati.values())
+      .sort((a, b) => a._inizio - b._inizio).map(scheda).join("");
+  }
+
+  function disegnaSeguiti(eventi, catalogo) {
+    const gruppi = [
+      ["scuola", "Scuole", "Scegli una scuola", Object.entries(catalogo).map(([id, scuola]) =>
+        [id, scuola.nome + (scuola.citta ? " · " + scuola.citta : "")])],
+      ["stile", "Stili", "Scegli uno stile", Array.from(new Set(eventi.flatMap(ev => ev._stili))).map(v => [v, v])],
+      ["citta", "Città", "Scegli una città", Array.from(new Set(eventi.map(citta).filter(Boolean))).map(v => [v, v])]
+    ];
+    const seguiti = document.getElementById("sceltePreferenze");
+    seguiti.className = "per-te-gruppi";
+    seguiti.innerHTML = gruppi.map(([tipo, titolo, invito, valori]) => {
+      const etichette = new Map(valori);
+      const prefisso = tipo + "|";
+      const correnti = Object.keys(profilo.voci).filter(k => k.startsWith(prefisso) && profilo.voci[k].seguito)
+        .map(k => k.slice(prefisso.length)).sort((a, b) => (etichette.get(a) || a).localeCompare(etichette.get(b) || b, "it"));
+      const opzioni = valori.filter(([v]) => !profilo.voci[chiave(tipo, v)]?.seguito)
+        .sort((a, b) => a[1].localeCompare(b[1], "it"));
+      return '<section><h3>' + titolo + '</h3><ul>' + correnti.map(v => {
+        const nome = esc(etichette.get(v) || v);
+        return '<li>' + nome + ' <button type="button" class="vicino" data-segui="' + tipo +
+          '" data-valore="' + esc(v) + '" aria-label="Smetti di seguire ' + nome + '">×</button></li>';
+      }).join("") + '</ul>' + (opzioni.length ?
+        '<form data-segui="' + tipo + '" class="per-te-riga">' +
+        (tipo === "scuola" ? '<input type="search" class="filtro-eventi" aria-label="Cerca scuola" placeholder="Cerca scuola">' : "") +
+        '<select required class="filtro-eventi" aria-label="' + invito +
+        '"><option value="">' + invito + '</option>' + opzioni.map(([id, nome]) =>
+          '<option value="' + esc(id) + '">' + esc(nome) + '</option>').join("") +
+        '</select><button class="btn" type="submit">Segui</button></form>' : "") + '</section>';
     }).join("");
   }
 
   document.getElementById("sceltePreferenze").addEventListener("click", e => {
-    const b = e.target.closest("[data-segui]");
+    const b = e.target.closest("button[data-segui]");
     if (b) { cambia(b.dataset.segui, b.dataset.valore, true); ridisegna(); }
+  });
+  document.getElementById("sceltePreferenze").addEventListener("input", e => {
+    if (e.target.type !== "search") return;
+    const cerca = testo => testo.normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("it").trim();
+    const menu = e.target.form.querySelector("select");
+    const q = cerca(e.target.value);
+    for (const opzione of menu.options) {
+      opzione.hidden = !!opzione.value && !cerca(opzione.textContent).includes(q);
+      opzione.disabled = opzione.hidden;
+    }
+    if (menu.selectedOptions[0]?.hidden) menu.value = "";
+  });
+  document.getElementById("sceltePreferenze").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target;
+    cambia(f.dataset.segui, f.querySelector("select").value, true);
+    ridisegna();
   });
   const campo = document.getElementById("codicePreferenze");
   campo.value = codice;
+  mostra("statoPreferenze", codice ? "Questo browser è collegato." : "Sincronizzazione disattivata.");
+  document.getElementById("mostraCodice").addEventListener("click", e => {
+    const visibile = campo.type === "password";
+    campo.type = visibile ? "text" : "password";
+    e.currentTarget.textContent = visibile ? "Nascondi codice" : "Mostra codice";
+  });
   document.getElementById("collegaPreferenze").addEventListener("click", async () => {
     const collega = document.getElementById("collegaPreferenze");
     collega.disabled = true;

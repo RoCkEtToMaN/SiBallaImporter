@@ -127,6 +127,21 @@
     border-radius: 12px; padding: 9px 14px; cursor: pointer; white-space: nowrap; }
   .vicino:hover { border-color: rgba(255,212,0,.5); }
   .vicino[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .per-te-riga { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .per-te-riga h2 { margin: 0; }
+  .per-te-nav { margin-bottom: 16px; }
+  .per-te-nav a { text-decoration: none; }
+  .per-te-nav [aria-current] { border-color: var(--accent); color: var(--accent); }
+  .per-te-box, #vistaPerTe details { background: var(--surface); padding: 16px; border: 1px solid var(--border); border-radius: 16px; }
+  .per-te-box a, #listaAnteprima a { color: var(--accent); }
+  .per-te-nota { color: var(--muted); }
+  .per-te-gruppi { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+  .per-te-gruppi h3 { margin: 0 0 8px; }
+  .per-te-gruppi ul { padding: 0; list-style: none; }
+  .per-te-gruppi li { display: inline-flex; gap: 6px; align-items: center; margin: 0 6px 6px 0; }
+  .per-te-gruppi button, #mostraCodice { padding: 5px 9px; }
+  #vistaPerTe summary { cursor: pointer; font-weight: 600; }
+  .per-te-motivo { margin: 0 0 6px; color: var(--muted); font-size: .85rem; }
   /* filtri e mappa */
   .filtro-eventi { font: inherit; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--border);
     border-radius: 12px; padding: 9px 12px; max-width: 100%; cursor: pointer; }
@@ -240,6 +255,11 @@
       </div>
     </div>
   </header>
+  <nav class="per-te-riga per-te-nav" aria-label="Eventi">
+    <a class="vicino" id="navCalendario" href="/">Calendario</a>
+    <a class="vicino" id="navPerTe" href="/?vista=per-te">Per te</a>
+  </nav>
+  <div id="vistaCalendario">
   <div class="bar">
     <div class="tabs" role="tablist" id="tabs"></div>
     <input type="search" id="q" placeholder="Cerca per nome, città, organizzatore…" aria-label="Cerca">
@@ -258,20 +278,9 @@
     <span class="posizione" id="posizione"></span>
   </div>
   <div class="stili" id="stili" role="group" aria-label="Filtra per stile"></div>
-  <details class="sezione">
-    <summary>Preferenze e sincronizzazione</summary>
-    <p>Segui una scuola, uno stile o una città dopo averla selezionata nel calendario.</p>
-    <div id="sceltePreferenze"></div>
-    <p>Per sincronizzare, genera un codice personale qui e inseriscilo sull'altro dispositivo. Chi ha il codice può accedere alle tue preferenze.</p>
-    <input type="text" id="codicePreferenze" aria-label="Codice di collegamento" placeholder="Codice di collegamento" maxlength="64" autocomplete="off" spellcheck="false">
-    <button type="button" class="vicino" id="collegaPreferenze">Attiva o collega</button>
-    <button type="button" class="vicino" id="scollegaPreferenze">Disattiva su questo browser</button>
-    <button type="button" class="vicino" id="azzeraPreferenze">Azzera preferenze</button>
-    <p id="statoPreferenze" role="status"></p>
-  </details>
-  <section class="sezione" id="consigliati" aria-labelledby="titoloConsigliati" hidden>
-    <h2 id="titoloConsigliati">Consigliati per te</h2>
-    <ul id="listaConsigliati"></ul>
+  <section class="sezione per-te-box" id="anteprimaPerTe" aria-labelledby="titoloAnteprima" hidden>
+    <div class="per-te-riga"><h2 id="titoloAnteprima">Consigliati per te</h2><a href="/?vista=per-te">Vedi tutti</a></div>
+    <ul id="listaAnteprima"></ul>
   </section>
   <div class="proponi" id="proponi" hidden>
     <p><b>Hai voglia di ballare e conosci qualcuno che vorrebbe farlo?</b> <small>Organizzate un clandestino in piazza, al parco, sul lungomare… Aggiungilo qui: dopo un controllo compare sul sito.</small></p>
@@ -283,6 +292,34 @@
   </div>
   <main id="lista"></main>
   <div class="vuoto" id="vuoto" hidden>Nessun evento trovato.</div>
+  </div>
+  <main id="vistaPerTe" hidden>
+    <h2>Per te</h2>
+    <section class="sezione" aria-labelledby="titoloConsigliati">
+      <h2 id="titoloConsigliati">Consigliati</h2>
+      <p class="per-te-nota" id="vuotoConsigliati">Segui una scuola, uno stile o una città per ricevere consigli sugli eventi in arrivo.</p>
+      <div class="griglia" id="listaConsigliati"></div>
+    </section>
+    <section class="sezione" aria-labelledby="titoloSalvati">
+      <h2 id="titoloSalvati">Salvati</h2>
+      <p class="per-te-nota" id="vuotoSalvati">Premi Salva su un evento del calendario per ritrovarlo qui.</p>
+      <div class="griglia" id="listaSalvati"></div>
+    </section>
+    <section class="sezione per-te-box" aria-labelledby="titoloSeguiti">
+      <h2 id="titoloSeguiti">Seguiti</h2>
+      <div id="sceltePreferenze"></div>
+    </section>
+  <details class="sezione">
+    <summary>Sincronizza dispositivi</summary>
+    <p>Per sincronizzare, genera un codice personale qui e inseriscilo sull'altro dispositivo. Chi ha il codice può accedere alle tue preferenze.</p>
+    <input type="password" class="filtro-eventi" id="codicePreferenze" aria-label="Codice di collegamento" placeholder="Codice di collegamento" maxlength="64" autocomplete="off" spellcheck="false">
+    <button type="button" class="vicino" id="mostraCodice">Mostra codice</button>
+    <button type="button" class="vicino" id="collegaPreferenze">Attiva o collega</button>
+    <button type="button" class="vicino" id="scollegaPreferenze">Disattiva su questo browser</button>
+    <button type="button" class="vicino" id="azzeraPreferenze">Azzera preferenze</button>
+    <p id="statoPreferenze" role="status"></p>
+  </details>
+  </main>
 </div>
 <dialog class="modulo" id="modulo" aria-labelledby="titoloModulo">
   <form id="formClandestino" novalidate>
@@ -351,7 +388,11 @@ import { preferenze } from "./preferenze.js";
   var pos = null, raggioKm = 50;   // "Vicino a me": posizione dell'utente (solo in memoria) e distanza massima
   var $ = function (id) { return document.getElementById(id); };
   var cittaScelta = "";
-  var gusti = preferenze({ ridisegna: disegna, esc: esc, dataCondivisa: giornoIcs });
+  var perTe = new URLSearchParams(location.search).get("vista") === "per-te";
+  $("vistaCalendario").hidden = perTe;
+  $("vistaPerTe").hidden = !perTe;
+  $(perTe ? "navPerTe" : "navCalendario").setAttribute("aria-current", "page");
+  var gusti = preferenze({ ridisegna: disegna, esc: esc, dataCondivisa: giornoIcs, scheda: scheda, perTe: perTe });
   var GIORNI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
   var MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
   var MESI_LUNGHI = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto",
@@ -489,6 +530,8 @@ import { preferenze } from "./preferenze.js";
   function disegna() {
     var foglio = dati && dati.fogli[attivo];
     if (!foglio) return;
+    gusti.disegna(dati);
+    if (perTe) return;
     menuRegioni(foglio);
     menuScuole(foglio);
     var citta = Array.from(new Set(foglio.eventi.map(gusti.citta).filter(Boolean)))
@@ -555,8 +598,7 @@ import { preferenze } from "./preferenze.js";
     var chiave = [attivo, regioneScelta, scuolaScelta, cittaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
     if (chiave !== chiaveMappa) { chiaveMappa = chiave; mappaCentrata = false; }
     aggiornaMappa(eventi);
-    gusti.disegna(dati, [["scuola", scuolaScelta], ["citta", cittaScelta]]
-      .concat(attivi.map(function (stile) { return ["stile", stile]; })));
+
   }
   var chiaveMappa = "";
 
@@ -840,7 +882,7 @@ import { preferenze } from "./preferenze.js";
       else mostra();
     });
   }
-  $("lista").addEventListener("click", function (e) {
+  document.addEventListener("click", function (e) {
     var b = e.target.closest("button.calendario, button.condividi, button.segnala, button.salvaEvento");
     if (!b) return;
     var ev = EVENTI_PER_ID[+b.getAttribute("data-ev")];
