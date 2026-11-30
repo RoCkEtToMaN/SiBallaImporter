@@ -8,7 +8,7 @@ const scrivi = (archivio, k, v) => { try { v ? window[archivio].setItem(k, v) : 
 const chiave = (tipo, valore) => tipo + "|" + String(valore).trim().slice(0, 220);
 const mostra = (id, testo) => { document.getElementById(id).textContent = testo; };
 
-export function preferenze({ ridisegna, esc, dataCondivisa, scheda, perTe }) {
+export function preferenze({ ridisegna, esc, scheda, perTe }) {
   let profilo;
   try { profilo = JSON.parse(leggi("localStorage", storage)); } catch {}
   if (!valida(profilo)) profilo = vuoto();
@@ -61,6 +61,28 @@ export function preferenze({ ridisegna, esc, dataCondivisa, scheda, perTe }) {
     return ev.idEvento || JSON.stringify([ev._nome, ev._chi, ev.celle[0], citta(ev)]);
   }
 
+  const anteprima = document.getElementById("listaAnteprima");
+  const indietro = document.getElementById("consigliIndietro");
+  const avanti = document.getElementById("consigliAvanti");
+  let anteprimaHtml = "";
+  function aggiornaFrecce() {
+    indietro.disabled = anteprima.scrollLeft <= 1;
+    avanti.disabled = anteprima.scrollLeft + anteprima.clientWidth >= anteprima.scrollWidth - 1;
+  }
+  function scorri(direzione) {
+    const schede = anteprima.children;
+    if (schede.length < 2) return;
+    const passo = schede[1].offsetLeft - schede[0].offsetLeft;
+    const comportamento = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    anteprima.scrollBy({ left: direzione * passo, behavior: comportamento });
+  }
+  if (!perTe) {
+    anteprima.addEventListener("scroll", aggiornaFrecce, { passive: true });
+    window.addEventListener("resize", aggiornaFrecce);
+    indietro.addEventListener("click", () => scorri(-1));
+    avanti.addEventListener("click", () => scorri(1));
+  }
+
   function disegna(dati) {
     const catalogo = dati.scuole || {};
     const etichettaScuola = id => catalogo[id]?.nome || id;
@@ -87,10 +109,12 @@ export function preferenze({ ridisegna, esc, dataCondivisa, scheda, perTe }) {
       .sort((a, b) => b.punti - a.punti || a.ev._inizio - b.ev._inizio).slice(0, 5);
     if (!perTe) {
       document.getElementById("anteprimaPerTe").hidden = !risultati.length;
-      document.getElementById("listaAnteprima").innerHTML = risultati.slice(0, 3).map(({ ev }) => {
-        const href = "?q=" + encodeURIComponent(ev._nome) + "&d=" + dataCondivisa(ev._inizio);
-        return '<li><a href="' + esc(href) + '">' + esc(ev._nome) + '</a> · ' + esc(ev.celle[0]) + "</li>";
-      }).join("");
+      const schede = risultati.map(({ ev }) => scheda(ev)).join("");
+      if (schede !== anteprimaHtml) {
+        anteprima.innerHTML = schede;
+        anteprimaHtml = schede;
+      }
+      aggiornaFrecce();
       return;
     }
     document.getElementById("vuotoConsigliati").hidden = !!risultati.length;

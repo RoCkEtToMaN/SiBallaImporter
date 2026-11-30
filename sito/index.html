@@ -133,7 +133,14 @@
   .per-te-nav a { text-decoration: none; }
   .per-te-nav [aria-current] { border-color: var(--accent); color: var(--accent); }
   .per-te-box { background: var(--surface); padding: 16px; border: 1px solid var(--border); border-radius: 16px; }
-  .per-te-box a, #listaAnteprima a { color: var(--accent); }
+  #anteprimaPerTe .per-te-riga > a { color: var(--accent); }
+  #listaAnteprima { display: grid; grid-auto-flow: column; grid-auto-columns: min(390px, 86%);
+    gap: 12px; overflow-x: auto; overscroll-behavior-inline: contain; scroll-snap-type: x mandatory;
+    margin-top: 12px; padding: 2px 2px 8px; }
+  #listaAnteprima > .ev { scroll-snap-align: start; min-width: 0; }
+  .consigli-nav { margin-inline-start: auto; }
+  .consigli-nav button { padding: 6px 12px; }
+  .consigli-nav button:disabled { opacity: .4; cursor: default; }
   .per-te-nota { color: var(--muted); }
   .per-te-gruppi { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
   .per-te-gruppi h3 { margin: 0 0 8px; }
@@ -285,8 +292,15 @@
   </div>
   <div class="stili" id="stili" role="group" aria-label="Filtra per stile"></div>
   <section class="sezione per-te-box" id="anteprimaPerTe" aria-labelledby="titoloAnteprima" hidden>
-    <div class="per-te-riga"><h2 id="titoloAnteprima">Consigliati per te</h2><a href="/?vista=per-te">Vedi tutti</a></div>
-    <ul id="listaAnteprima"></ul>
+    <div class="per-te-riga">
+      <h2 id="titoloAnteprima">Consigliati per te</h2>
+      <a href="/?vista=per-te">Vedi tutti</a>
+      <div class="consigli-nav">
+        <button type="button" class="vicino" id="consigliIndietro" aria-label="Consigli precedenti" aria-controls="listaAnteprima" disabled>&larr;</button>
+        <button type="button" class="vicino" id="consigliAvanti" aria-label="Altri consigli" aria-controls="listaAnteprima" disabled>&rarr;</button>
+      </div>
+    </div>
+    <div id="listaAnteprima" role="region" aria-labelledby="titoloAnteprima" tabindex="0"></div>
   </section>
   <div class="proponi" id="proponi" hidden>
     <p><b>Hai voglia di ballare e conosci qualcuno che vorrebbe farlo?</b> <small>Organizzate un clandestino in piazza, al parco, sul lungomare… Aggiungilo qui: dopo un controllo compare sul sito.</small></p>
@@ -409,7 +423,7 @@ import { preferenze } from "./preferenze.js";
   $("vistaCalendario").hidden = perTe;
   $("vistaPerTe").hidden = !perTe;
   $(perTe ? "navPerTe" : "navCalendario").setAttribute("aria-current", "page");
-  var gusti = preferenze({ ridisegna: disegna, esc: esc, dataCondivisa: giornoIcs, scheda: scheda, perTe: perTe });
+  var gusti = preferenze({ ridisegna: disegna, esc: esc, scheda: scheda, perTe: perTe });
   var GIORNI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
   var MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
   var MESI_LUNGHI = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto",
