@@ -1678,6 +1678,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -7533,6 +7534,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -9984,6 +9986,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Blues"
         ]
@@ -20124,6 +20127,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -25988,12 +25992,12 @@
       "country": "France",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Boulevard de Yougoslavie",
+      "lat": 48.08879089355469,
+      "lng": -1.659409999847412,
+      "geocodedAddress": "Boulevard de Yougoslavie",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null
     },
@@ -26005,14 +26009,18 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 48.08879089355469,
+        "lng": -1.659409999847412,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-23"
+        "geminiNonTrovato": "2026-11-23",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -28201,6 +28209,41 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-11-29"
+      }
+    }
+  },
+  "mauro comparini e claudio brinati|firenze": {
+    "default": {
+      "organizer": "Mauro Comparini e Claudio Brinati",
+      "city": "Firenze",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "la febbre del giovedi swinghopp calenzano": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-11-30"
       }
     }
   }

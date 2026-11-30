@@ -1837,6 +1837,18 @@
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 30/11/2026: Festival internazionale di più giorni con workshop e serate live (Lindy Hop e Solo Jazz). Essendo un weekend con serate, va inserito come serata+workshop..",
     "quando": "2026-11-30"
   },
+  "2027-03-06|years on air||rimini": {
+    "data": "2027-03-06",
+    "scheda": "Serate",
+    "titolo": "10 YEARS ON AIR",
+    "organizzatore": "",
+    "citta": "Rimini",
+    "link": "https://www.riminiswing.it/it/eventi/10-years-on-air-202703061000",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 30/11/2026: Festival di più giorni con workshop e serate di social dance swing, corretto a serata+workshop come da regola curatore.. Fonti: https://www.riminiswing.it/it/eventi/10-years-on-air-202703061000",
+    "quando": "2026-11-30"
+  },
   "2027-03-11|initiation et soiree wcs a nantes|l a west e le bal pop nantes|metropolitan france": {
     "data": "2027-03-11",
     "titolo": "Initiation et soirée WCS à Nantes",
@@ -1912,6 +1924,18 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend dedicato interamente al Balboa.",
     "quando": "2026-11-25"
+  },
+  "2027-09-02|choreo camp europe|vanessa bachmann|augsburg": {
+    "data": "2027-09-02",
+    "scheda": "Workshop",
+    "titolo": "Choreo Camp Europe 2027",
+    "organizzatore": "Vanessa Bachmann",
+    "citta": "Augsburg",
+    "link": "https://www.choreocamp.eu",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 30/11/2026: È un camp di coreografia di West Coast Swing (esclusivamente WCS), quindi da regola del curatore va scartato (no).. Fonti: https://www.choreocamp.eu",
+    "quando": "2026-11-30"
   },
   "2027-10-15|west auvergn swing|west auvergn swing|metropolitan france": {
     "data": "2027-10-15",
