@@ -246,6 +246,7 @@
     <button type="button" class="vicino" id="vicino" aria-pressed="false">📍 Vicino a me</button>
     <select id="regione" class="filtro-eventi" aria-label="Filtra per regione" hidden></select>
     <select id="scuola" class="filtro-eventi" aria-label="Filtra per scuola" hidden></select>
+    <select id="filtroCitta" class="filtro-eventi" aria-label="Filtra per città" hidden></select>
     <button type="button" class="vicino" id="btnMappa" aria-pressed="false">🗺️ Mappa</button>
   </div>
   <div class="raggio" id="raggio" role="group" aria-label="Distanza massima">
@@ -257,6 +258,21 @@
     <span class="posizione" id="posizione"></span>
   </div>
   <div class="stili" id="stili" role="group" aria-label="Filtra per stile"></div>
+  <details class="sezione">
+    <summary>Preferenze e sincronizzazione</summary>
+    <p>Segui una scuola, uno stile o una città dopo averla selezionata nel calendario.</p>
+    <div id="sceltePreferenze"></div>
+    <p>Per sincronizzare, genera un codice personale qui e inseriscilo sull'altro dispositivo. Chi ha il codice può accedere alle tue preferenze.</p>
+    <input type="text" id="codicePreferenze" aria-label="Codice di collegamento" placeholder="Codice di collegamento" maxlength="64" autocomplete="off" spellcheck="false">
+    <button type="button" class="vicino" id="collegaPreferenze">Attiva o collega</button>
+    <button type="button" class="vicino" id="scollegaPreferenze">Disattiva su questo browser</button>
+    <button type="button" class="vicino" id="azzeraPreferenze">Azzera preferenze</button>
+    <p id="statoPreferenze" role="status"></p>
+  </details>
+  <section class="sezione" id="consigliati" aria-labelledby="titoloConsigliati" hidden>
+    <h2 id="titoloConsigliati">Consigliati per te</h2>
+    <ul id="listaConsigliati"></ul>
+  </section>
   <div class="proponi" id="proponi" hidden>
     <p><b>Hai voglia di ballare e conosci qualcuno che vorrebbe farlo?</b> <small>Organizzate un clandestino in piazza, al parco, sul lungomare… Aggiungilo qui: dopo un controllo compare sul sito.</small></p>
     <button type="button" class="btn" id="apriModulo">+ Aggiungi clandestino</button>
@@ -326,13 +342,16 @@
     </div>
   </form>
 </dialog>
-<script>
+<script type="module">
+import { preferenze } from "./preferenze.js";
 (function () {
   var dati = null, attivo = 0, scelti = {};
   // /?q=nome&d=AAAAMMGG (link condiviso): mostra solo l'evento di quel giorno, non tutte le date con lo stesso nome
   var soloGiorno = "";
   var pos = null, raggioKm = 50;   // "Vicino a me": posizione dell'utente (solo in memoria) e distanza massima
   var $ = function (id) { return document.getElementById(id); };
+  var cittaScelta = "";
+  var gusti = preferenze({ ridisegna: disegna, esc: esc, dataCondivisa: giornoIcs });
   var GIORNI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
   var MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
   var MESI_LUNGHI = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto",
@@ -446,7 +465,10 @@
       : '<div class="g">?</div>';
     var tag = ev._stili.map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") +
       (ev._gratis ? '<span class="gratis">Gratis</span>' : "");
-    var azioni = (ev._link ? '<a class="info" href="' + esc(ev._link) + '" target="_blank" rel="noopener">Info</a>' : "") +
+    var salvato = gusti.salvato(ev);
+    var azioni = (!ev._clandestino ? '<button type="button" class="salvaEvento" data-ev="' + ev._id +
+      '" aria-pressed="' + salvato + '">' + (salvato ? "Salvato" : "Salva") + '</button>' : "") +
+      (ev._link ? '<a class="info" href="' + esc(ev._link) + '" target="_blank" rel="noopener">Info</a>' : "") +
       (ev.mappa ? '<a href="' + esc(ev.mappa) + '" target="_blank" rel="noopener">Mappa</a>' : "") +
       (ev._inizio ? '<button type="button" class="calendario" data-ev="' + ev._id + '" title="Aggiungi al tuo calendario">📅 Calendario</button>' : "") +
       '<button type="button" class="condividi" data-ev="' + ev._id + '" title="Condividi questo evento">↗ Condividi</button>' +
@@ -465,10 +487,18 @@
   }
 
   function disegna() {
-    var foglio = dati.fogli[attivo];
+    var foglio = dati && dati.fogli[attivo];
     if (!foglio) return;
     menuRegioni(foglio);
     menuScuole(foglio);
+    var citta = Array.from(new Set(foglio.eventi.map(gusti.citta).filter(Boolean)))
+      .sort(function (a, b) { return a.localeCompare(b, "it"); });
+    if (!citta.includes(cittaScelta)) cittaScelta = "";
+    $("filtroCitta").hidden = !citta.length;
+    $("filtroCitta").innerHTML = '<option value="">Tutte le città</option>' + citta.map(function (nome) {
+      return '<option value="' + esc(nome) + '">' + esc(nome) + "</option>";
+    }).join("");
+    $("filtroCitta").value = cittaScelta;
     var q = $("q").value.trim().toLowerCase();
     var conteggio = {};
     foglio.eventi.forEach(function (ev) { ev._stili.forEach(function (s) { conteggio[s] = (conteggio[s] || 0) + 1; }); });
@@ -481,6 +511,7 @@
       if (pos && raggioKm && (ev._km == null || ev._km > raggioKm)) return false;
       if (regioneScelta && ev.regione !== regioneScelta) return false;
       if (scuolaScelta && ev.idScuola !== scuolaScelta) return false;
+      if (cittaScelta && gusti.citta(ev) !== cittaScelta) return false;
       if (soloGiorno && (!ev._inizio || giornoIcs(ev._inizio) !== soloGiorno)) return false;
       return !q || ev._testo.indexOf(q) >= 0;
     });
@@ -505,7 +536,7 @@
     });
     ordine.sort();
     // il titolo chiede "stasera": se stasera non c'è niente lo dico, prima delle prossime date
-    var filtri = q || attivi.length || (pos && raggioKm) || regioneScelta || scuolaScelta;
+    var filtri = q || attivi.length || (pos && raggioKm) || regioneScelta || scuolaScelta || cittaScelta;
     var nienteStasera = foglio._serate && eventi.length && !gruppi["1"]
       ? '<p class="stasera">Stasera ' + (foglio._clandestini ? "nessun clandestino" : "nessuna serata") + (pos && raggioKm ? " entro " + raggioKm + " km" : filtri ? " con questi filtri" : "") +
         ": ecco le prossime.</p>" : "";
@@ -521,9 +552,11 @@
       ? "Nessun clandestino in vista. Se ne conosci uno, aggiungilo!" : "Nessun evento trovato.";
     $("vuoto").hidden = eventi.length > 0;
     // mappa: se cambiano i filtri torna a inquadrare i segnaposti
-    var chiave = [attivo, regioneScelta, scuolaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
+    var chiave = [attivo, regioneScelta, scuolaScelta, cittaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
     if (chiave !== chiaveMappa) { chiaveMappa = chiave; mappaCentrata = false; }
     aggiornaMappa(eventi);
+    gusti.disegna(dati, [["scuola", scuolaScelta], ["citta", cittaScelta]]
+      .concat(attivi.map(function (stile) { return ["stile", stile]; })));
   }
   var chiaveMappa = "";
 
@@ -559,7 +592,7 @@
     var s = b.getAttribute("data-stile");
     if (!s) scelti = {};
     else if (scelti[s]) delete scelti[s];
-    else scelti[s] = true;
+    else { scelti[s] = true; gusti.cambia("stile", s, false); }
     disegna();
   });
 
@@ -602,7 +635,12 @@
     }).join("");
     menu.value = scuolaScelta;
   }
-  $("scuola").addEventListener("change", function () { scuolaScelta = this.value; disegna(); });
+  $("scuola").addEventListener("change", function () {
+    scuolaScelta = this.value; gusti.cambia("scuola", scuolaScelta, false); disegna();
+  });
+  $("filtroCitta").addEventListener("change", function () {
+    cittaScelta = this.value; gusti.cambia("citta", cittaScelta, false); disegna();
+  });
 
   // mappa: Leaflet + raggruppamento dei segnaposti, caricati solo quando si apre la mappa
   var mappa = null, gruppo = null, mappaCentrata = false, ultimiEventi = [];
@@ -803,11 +841,12 @@
     });
   }
   $("lista").addEventListener("click", function (e) {
-    var b = e.target.closest("button.calendario, button.condividi, button.segnala");
+    var b = e.target.closest("button.calendario, button.condividi, button.segnala, button.salvaEvento");
     if (!b) return;
     var ev = EVENTI_PER_ID[+b.getAttribute("data-ev")];
     if (!ev) return;
-    if (b.classList.contains("segnala")) apriTogli(ev);
+    if (b.classList.contains("salvaEvento")) { gusti.cambia("evento", gusti.evento(ev), true); disegna(); }
+    else if (b.classList.contains("segnala")) apriTogli(ev);
     else if (b.classList.contains("calendario")) sceltaCalendario(ev, b); else condividi(ev, b);
   });
 
