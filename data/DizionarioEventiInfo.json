@@ -4430,6 +4430,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -5129,6 +5130,21 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "perry boogie meets sery lee bowling seventies venerdi dicembre": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Bowling Seventies",
+        "address": "Via Ausa 101",
+        "lat": 43.9886925,
+        "lng": 12.5286808,
+        "geocodedAddress": "Via Ausa 101",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-11-30 via confermata dalla mappa; il testo dice: «Bowling Seventies – Via Ausa 101, Cerasolo Ausa (RN)»; fonte: https://e-swing.it/events/perry-boogie-amp-clai-stones-revue-bowling-seventies-venerdi-6-novembre/137928"
       }
     }
   },
@@ -5237,6 +5253,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -25829,7 +25846,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-11-30"
       }
     }
   },
@@ -28170,15 +28188,15 @@
         "city": "Oxfordshire",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "St Margaret's Institute",
+        "address": "30 Polstead Road",
+        "lat": 51.7678313,
+        "lng": -1.2687348,
+        "geocodedAddress": "30 Polstead Road",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-30 via confermata dalla mappa; il testo dice: «Hop The Holly 2026! St Margarets Institute 30 Polstead Road, OX2 6TN 04dec7:00 pm11:30 pmHop The Holly 2026!»; fonte: https://www.oxfordlindyhoppers.co.uk/",
         "stili": [
           "Lindy"
         ]

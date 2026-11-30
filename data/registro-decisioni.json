@@ -897,6 +897,16 @@
     "motivo": "Gemini: serata e anche workshop. Serata sociale con lezione taster inclusa nel programma.",
     "quando": "2026-11-29"
   },
+  "2026-12-04|lo swing del principe lindy hop boogie woogie night dj jivin charlie|lo swing del principe milano|milano": {
+    "data": "2026-12-04",
+    "titolo": "☆ Lo Swing del Principe ☆ Lindy Hop & Boogie Woogie Night ☆ Dj Jivin'Charlie ☆",
+    "organizzatore": "Lo swing del Principe Milano",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/loswingdelprincipemilano",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-30"
+  },
   "2026-12-04|negozio millelire temporaneo|millelire|fermo": {
     "data": "2026-12-04",
     "titolo": "Negozio Millelire TEMPORANEO",
@@ -1049,8 +1059,8 @@
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival swing con workshop e social dance.",
-    "quando": "2026-11-29"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e social dancing.",
+    "quando": "2026-11-30"
   },
   "2026-12-06|king swing in padua italien|annette achhammer e mobile tanzschule house of music annette wolf|padova": {
     "data": "2026-12-06",
@@ -1061,7 +1071,7 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con lezioni e serate.",
-    "quando": "2026-11-29"
+    "quando": "2026-11-30"
   },
   "2026-12-06|king swing in padua|annette achhammer e lindy hop deutschland|padova": {
     "data": "2026-12-06",
@@ -1108,6 +1118,16 @@
     "motivo": "Agente: pubblicata (ok, sicurezza alta) il 25/11/2026: Serata social dance swing organizzata da Sugar Swing Asd a Jesi (AN). Jesi è la città corretta per questo evento.. Fonti: https://sugar-swing-asd.s2.yapla.com/it/event-134228",
     "quando": "2026-11-25"
   },
+  "2026-12-07|wrapped il nostro in musica max vigilante trio live|the zenaswingers swing a genova|genova": {
+    "data": "2026-12-07",
+    "titolo": "2026 WRAPPED - Il nostro 2026 in musica - Max Vigilante Trio Live",
+    "organizzatore": "The Zenaswingers - Swing a Genova",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/zenaswingersofficialpage",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-30"
+  },
   "2026-12-08|anni di ca bottona carribb roots roll with the talking parrots|ca bottona e andrea sartori|verona": {
     "data": "2026-12-08",
     "scheda": "Serate",
@@ -1151,8 +1171,8 @@
     "link": "https://shanghailindyfestival.com/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e social dance.",
-    "quando": "2026-11-29"
+    "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop con lezioni e social dance.",
+    "quando": "2026-11-30"
   },
   "2026-12-11|balboa bay share your swing side event|the great coconut club|udine": {
     "data": "2026-12-11",
@@ -1163,6 +1183,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-28"
+  },
+  "2026-12-11|blue magic xmas party|carol almond e bluest blues dance club|suffolk": {
+    "data": "2026-12-11",
+    "titolo": "Blue Magic Xmas Party",
+    "organizzatore": "Carol Almond e Bluest Blues Dance Club",
+    "citta": "Suffolk",
+    "link": "https://www.facebook.com/sparrow6",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-30"
   },
   "2026-12-11|boogie invitational weekend||oslo": {
     "data": "2026-12-11",
@@ -1184,8 +1214,8 @@
     "link": "https://boogiefeetfestival.com/biw",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekend festival di boogie woogie con social dance.",
-    "quando": "2026-11-29"
+    "motivo": "Gemini: serata e anche workshop. Weekend di eventi boogie con workshop e social.",
+    "quando": "2026-11-30"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival|oslo": {
     "data": "2026-12-11",
@@ -1370,6 +1400,17 @@
     "chi": "gemini",
     "quando": "2026-11-25"
   },
+  "2026-12-12|swing roll party night|big apple dance|monza e brianza": {
+    "data": "2026-12-12",
+    "titolo": "SWING & ROLL party night",
+    "organizzatore": "Big Apple dance",
+    "citta": "Monza e Brianza",
+    "link": "https://www.facebook.com/bigappledance.novamilanese",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: swing come le altre date (0 confermate da te, 4 passate senza obiezioni)",
+    "quando": "2026-11-30"
+  },
   "2026-12-13|aperiswing party|swingfly dance|modena": {
     "data": "2026-12-13",
     "titolo": "APERISWING   Party",
@@ -1388,7 +1429,7 @@
     "link": "https://www.facebook.com/loswingdelprincipemilano",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-11-29"
+    "quando": "2026-11-30"
   },
   "2026-12-13|mighty rachel and the righteous boys live at mamagio|the good fellas italy mamagio cucina e musica e stelio lacchini|forli cesena": {
     "data": "2026-12-13",
@@ -1507,6 +1548,16 @@
     "chi": "gemini",
     "quando": "2026-11-29"
   },
+  "2026-12-18|swing weihnachtsfeier|some like it hot e juliette stremitzer|vienna": {
+    "data": "2026-12-18",
+    "titolo": "Swing Weihnachtsfeier",
+    "organizzatore": "Some Like It Hot e Juliette Stremitzer",
+    "citta": "Vienna",
+    "link": "https://www.facebook.com/somelikeithotvienna",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-30"
+  },
   "2026-12-19|boogie roll party night|big apple dance|monza e brianza": {
     "data": "2026-12-19",
     "titolo": "BOOGIE & ROLL party night",
@@ -1559,6 +1610,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Concerto rockabilly senza menzione di social dance swing (regola curatore: rockabilly senza social dance è no)..",
     "quando": "2026-11-29"
+  },
+  "2026-12-19|rock this house sab dicembre boogie jive christmas night|torino r b club e christian passarella|torino": {
+    "data": "2026-12-19",
+    "titolo": "Rock This House! • Sab. 19 Dicembre • Boogie&Jive Christmas night!",
+    "organizzatore": "Torino R&B Club e Christian Passarella",
+    "citta": "Torino",
+    "link": "https://fondazionersilia.it/r/rock-this-house-di-natale-19-dicembre-1xjf",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-30"
   },
   "2026-12-19|sardinia rockabilly christmas party|sardinia rockabilly family e maurizio rocca|cagliari": {
     "data": "2026-12-19",
@@ -1623,6 +1684,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-28"
+  },
+  "2026-12-20|swing bells pranzo di natale happy feet|happy feet swing dance school|perugia": {
+    "data": "2026-12-20",
+    "titolo": "Swing Bells   Pranzo di Natale Happy Feet",
+    "organizzatore": "Happy Feet - Swing Dance School",
+    "citta": "Perugia",
+    "link": "https://www.facebook.com/happyfeetswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-11-30"
   },
   "2026-12-20|xmas party live music con i cross stompers swing band aperidance|college 66|ancona": {
     "data": "2026-12-20",
@@ -1997,7 +2068,7 @@
     "link": "https://swingtyne.com/newcastle-lindy-festival",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e serate danzanti.",
+    "motivo": "Gemini: serata e anche workshop. Festival di weekend con lezioni e serate danzanti.",
     "quando": "2026-11-30"
   },
   "2027-06-19|slow bal weekender frankfurt||frankfurt am main": {
