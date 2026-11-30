@@ -28,6 +28,7 @@ import os
 import re
 import sys
 import unicodedata
+from pathlib import Path
 from datetime import date, datetime, timedelta
 from urllib.parse import quote, urlparse, parse_qs
 from zoneinfo import ZoneInfo
@@ -66,6 +67,40 @@ def norm(s: str) -> str:
     out = "".join(c if ("a" <= c <= "z" or "0" <= c <= "9") else " "
                   for c in d if unicodedata.category(c) != "Mn")
     return re.sub(r"\s+", " ", out).strip()
+
+
+def normalizza_scuola(testo: str) -> str:
+    """Stessa normalizzazione di DizionarioScuole nell'importatore."""
+    lettere = unicodedata.normalize("NFD", html.unescape(testo))
+    senza_accenti = "".join(c for c in lettere if unicodedata.category(c) != "Mn").lower()
+    parole = "".join(c if unicodedata.category(c)[0] in "LN" else " " for c in senza_accenti)
+    return " ".join(parole.split())
+
+
+def scuole_per_organizzatore() -> dict:
+    percorso = Path(__file__).resolve().parents[1] / "data" / "DizionarioEventiInfo.json"
+    with percorso.open(encoding="utf-8-sig") as f:
+        dizionario = json.load(f)
+    indice = {}
+    for voce in dizionario.values():
+        scuola = voce.get("scuola")
+        if not scuola or not scuola.get("id") or not scuola.get("nome"):
+            continue
+        for nome in [scuola["nome"], *(scuola.get("alias") or [])]:
+            chiave = normalizza_scuola(nome)
+            if chiave:
+                indice.setdefault(chiave, {}).setdefault(scuola["id"], scuola)
+    return indice
+
+
+def scuola_evento(indice: dict, organizzatore: str, luogo: str) -> dict | None:
+    candidati = list(indice.get(normalizza_scuola(organizzatore), {}).values())
+    if len(candidati) > 1:
+        parti = luogo.split(",", 2)
+        citta = normalizza_scuola(parti[1].split("(", 1)[0]) if len(parti) > 1 else ""
+        if citta:
+            candidati = [s for s in candidati if normalizza_scuola(s.get("citta") or "") == citta]
+    return candidati[0] if len(candidati) == 1 else None
 
 
 def normalizza_titolo(titolo: str) -> str:
@@ -392,7 +427,10 @@ def main() -> None:
     )["valueRanges"]
 
     oggi = datetime.now(ZoneInfo("Europe/Rome")).date()
-    uscita = {"aggiornato": datetime.now(ZoneInfo("Europe/Rome")).isoformat(timespec="minutes"), "fogli": []}
+    indice_scuole = scuole_per_organizzatore()
+    scuole_pubblicate = {}
+    uscita = {"aggiornato": datetime.now(ZoneInfo("Europe/Rome")).isoformat(timespec="minutes"),
+              "fogli": [], "scuole": scuole_pubblicate}
 
     cartella = os.path.dirname(os.path.abspath(sys.argv[1]))
     os.makedirs(cartella, exist_ok=True)
@@ -466,6 +504,10 @@ def main() -> None:
             if fine_scritta:
                 celle[1] = fine_scritta.strftime("%d/%m/%Y")
             evento = {"inizio": inizio.isoformat() if inizio else fine.isoformat(), "celle": celle}
+            if scuola := scuola_evento(indice_scuole, html.unescape(cella(rf, 6)), cella(rf, COL_LUOGO)):
+                id_scuola = scuola["id"]
+                evento["idScuola"] = id_scuola
+                scuole_pubblicate[id_scuola] = {"nome": scuola["nome"], "citta": scuola.get("citta") or ""}
             if immagine:
                 evento["img"] = immagine
             # colonna F: tolgo le coordinate dal testo e le uso per il link alla mappa

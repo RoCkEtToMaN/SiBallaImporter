@@ -127,10 +127,10 @@
     border-radius: 12px; padding: 9px 14px; cursor: pointer; white-space: nowrap; }
   .vicino:hover { border-color: rgba(255,212,0,.5); }
   .vicino[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-  /* filtro per regione e mappa */
-  .regione { font: inherit; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--border);
+  /* filtri e mappa */
+  .filtro-eventi { font: inherit; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--border);
     border-radius: 12px; padding: 9px 12px; max-width: 100%; cursor: pointer; }
-  .regione:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .filtro-eventi:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
   .mappa-box { margin: 4px 0 12px; }
   .mappa { height: min(460px, 62vh); border-radius: 16px; border: 1px solid var(--border); background: var(--surface); overflow: hidden; }
   /* OpenStreetMap è chiara: la scurisco (inverto i colori e riporto le tinte, mare blu scuro, strade grigie) */
@@ -244,7 +244,8 @@
     <div class="tabs" role="tablist" id="tabs"></div>
     <input type="search" id="q" placeholder="Cerca per nome, città, organizzatore…" aria-label="Cerca">
     <button type="button" class="vicino" id="vicino" aria-pressed="false">📍 Vicino a me</button>
-    <select id="regione" class="regione" aria-label="Filtra per regione" hidden></select>
+    <select id="regione" class="filtro-eventi" aria-label="Filtra per regione" hidden></select>
+    <select id="scuola" class="filtro-eventi" aria-label="Filtra per scuola" hidden></select>
     <button type="button" class="vicino" id="btnMappa" aria-pressed="false">🗺️ Mappa</button>
   </div>
   <div class="raggio" id="raggio" role="group" aria-label="Distanza massima">
@@ -467,6 +468,7 @@
     var foglio = dati.fogli[attivo];
     if (!foglio) return;
     menuRegioni(foglio);
+    menuScuole(foglio);
     var q = $("q").value.trim().toLowerCase();
     var conteggio = {};
     foglio.eventi.forEach(function (ev) { ev._stili.forEach(function (s) { conteggio[s] = (conteggio[s] || 0) + 1; }); });
@@ -478,6 +480,7 @@
       if (attivi.length && !ev._stili.some(function (s) { return scelti[s]; })) return false;
       if (pos && raggioKm && (ev._km == null || ev._km > raggioKm)) return false;
       if (regioneScelta && ev.regione !== regioneScelta) return false;
+      if (scuolaScelta && ev.idScuola !== scuolaScelta) return false;
       if (soloGiorno && (!ev._inizio || giornoIcs(ev._inizio) !== soloGiorno)) return false;
       return !q || ev._testo.indexOf(q) >= 0;
     });
@@ -502,7 +505,7 @@
     });
     ordine.sort();
     // il titolo chiede "stasera": se stasera non c'è niente lo dico, prima delle prossime date
-    var filtri = q || attivi.length || (pos && raggioKm) || regioneScelta;
+    var filtri = q || attivi.length || (pos && raggioKm) || regioneScelta || scuolaScelta;
     var nienteStasera = foglio._serate && eventi.length && !gruppi["1"]
       ? '<p class="stasera">Stasera ' + (foglio._clandestini ? "nessun clandestino" : "nessuna serata") + (pos && raggioKm ? " entro " + raggioKm + " km" : filtri ? " con questi filtri" : "") +
         ": ecco le prossime.</p>" : "";
@@ -518,7 +521,7 @@
       ? "Nessun clandestino in vista. Se ne conosci uno, aggiungilo!" : "Nessun evento trovato.";
     $("vuoto").hidden = eventi.length > 0;
     // mappa: se cambiano i filtri torna a inquadrare i segnaposti
-    var chiave = [attivo, regioneScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
+    var chiave = [attivo, regioneScelta, scuolaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
     if (chiave !== chiaveMappa) { chiaveMappa = chiave; mappaCentrata = false; }
     aggiornaMappa(eventi);
   }
@@ -575,6 +578,31 @@
     }).join("");
   }
   $("regione").addEventListener("change", function () { regioneScelta = this.value; mappaCentrata = false; disegna(); });
+
+  var scuolaScelta = "";
+  function menuScuole(foglio) {
+    var catalogo = dati.scuole || {};
+    var conteggi = new Map();
+    foglio.eventi.forEach(function (ev) {
+      if (ev.idScuola && Object.hasOwn(catalogo, ev.idScuola)) {
+        conteggi.set(ev.idScuola, (conteggi.get(ev.idScuola) || 0) + 1);
+      }
+    });
+    if (!conteggi.has(scuolaScelta)) scuolaScelta = "";
+    var opzioni = Array.from(conteggi.keys()).sort(function (a, b) {
+      return catalogo[a].nome.localeCompare(catalogo[b].nome, "it") ||
+        catalogo[a].citta.localeCompare(catalogo[b].citta, "it");
+    });
+    var menu = $("scuola");
+    menu.hidden = !opzioni.length;
+    menu.innerHTML = '<option value="">Tutte le scuole</option>' + opzioni.map(function (id) {
+      var scuola = catalogo[id];
+      var etichetta = scuola.nome + (scuola.citta ? " · " + scuola.citta : "");
+      return '<option value="' + esc(id) + '">' + esc(etichetta) + " (" + conteggi.get(id) + ")</option>";
+    }).join("");
+    menu.value = scuolaScelta;
+  }
+  $("scuola").addEventListener("change", function () { scuolaScelta = this.value; disegna(); });
 
   // mappa: Leaflet + raggruppamento dei segnaposti, caricati solo quando si apre la mappa
   var mappa = null, gruppo = null, mappaCentrata = false, ultimiEventi = [];
