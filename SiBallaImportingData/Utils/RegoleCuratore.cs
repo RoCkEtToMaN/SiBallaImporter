@@ -11,8 +11,15 @@ namespace SiBallaImportingData.Utils
         private const int MaxCaratteri = 6000;
         private static string? _testo;
 
-        /// <summary>Le regole, pronte da aggiungere alle istruzioni di Gemini ("" se non ce ne sono)</summary>
-        public static string PerPrompt()
+        private static string? _conIndizi;
+
+        /// <summary>
+        /// Le regole del curatore e, dopo, gli indizi imparati dalle sue decisioni (data/regole-proposte.md, ProposteRegole),
+        /// pronti da aggiungere alle istruzioni di Gemini ("" se non ce ne sono)
+        /// </summary>
+        public static string PerPrompt() => _conIndizi ??= SoloRegole() + SiBallaImportingData.Service.ProposteRegole.IndiziPerPrompt();
+
+        private static string SoloRegole()
         {
             if (_testo is not null) return _testo;
             _testo = "";

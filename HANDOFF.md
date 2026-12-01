@@ -74,7 +74,7 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12
 - Bacheca: condivisione dei mercatini (su `anteprima`, vedi sopra).
 
 ### 02/12/2026
-- Punto 3: regole proposte dalle decisioni del curatore + lavoro per settimana (`data/regole-proposte.md`, righe 📋 il lunedì).
+- Punto 3: indizi imparati dalle decisioni del curatore, usati da soli da Gemini e dall'agente; novità ogni notte, riepilogo il lunedì.
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
@@ -92,8 +92,8 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12
    Proposte: minuto diverso da 0 nel cron, oppure un Cron Trigger di Cloudflare che lancia il workflow (affidabile).
    (I giri falliti del 26-28/11 erano la chiave Google rinominata, già risolto.)
 2. Ricontrollare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
-3. **Punto 3** fatto il 02/12/2026 su `anteprima` (`Service/ProposteRegole.cs`, vedi CLAUDE.md): parte di notte solo quando arriva su `master`.
-   Poi guardare il primo riepilogo del lunedì e, se servono, abbassare/alzare le soglie. Resta: controllo automatico delle righe `nuovo`/`gemini`.
+3. **Punto 3** fatto il 02/12/2026 e portato su `master` (indizi imparati, vedi CLAUDE.md). Guardare le prime email (🆕/❌ ogni notte,
+   📋 il lunedì) e, se servono, ritoccare le soglie. Resta: controllo automatico delle righe `nuovo`/`gemini`.
 4. **Scopritore di eventi** (da rivedere insieme): agente che trova fonti nuove.
 5. Notifiche push: nuovo giro di prova.
 6. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.
