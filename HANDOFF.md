@@ -2,34 +2,39 @@
 
 Per riprendere il lavoro da un'altra postazione: dopo il `git pull` dire a Claude
 "leggi HANDOFF.md e CLAUDE.md e continuiamo". Le regole stabili del progetto sono in `CLAUDE.md`;
-qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11/2026**.
+qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12/2026**.
 
-## Dove eravamo rimasti (25/11/2026)
-- Ramo `anteprima`, un commit in più di `master`:
-  `4503f1b` Bacheca: "↗ Condividi" anche sui mercatini (link `/bacheca?mercatino=ID` con anteprima WhatsApp e foto).
-  Da provare su https://anteprima.siballa.pages.dev, poi merge su `master` quando l'utente lo chiede
-  (con eventuale voce nuova in `sito/novita.js`: oggi l'ultima è `1.3.0.0`, un ritocco sarebbe `1.3.1.0`).
-  Dopo il merge riallineare `anteprima` a `master`.
-- Tutto il resto è già su `master`.
+## Dove eravamo rimasti (01/12/2026)
+- Ramo `anteprima`, molti commit in più di `master` (notifiche Firebase, filtro Scuola, Per te, preferenze e sincronizzazione,
+  guida, Impara dai filtri, La mia zona, Segui, Primi passi, Azzera che riparte da zero, pulsante "⚙️ Preferenze" grigio nella barra).
+  Provato dall'utente. **Non portare ancora nulla sul pubblico**: il merge su `master` solo quando lo chiede
+  (allora: voce `1.4.0.0` in `sito/novita.js`, host in `sito/functions/api/preferenze.js`, pagine pubbliche, riallineare `anteprima`).
+- Notifiche push Android: arrivate e collaudate su un telefono vero (01/12/2026); da rifare un giro di prova più avanti.
+
+## Preferenze e consigli "Per te" (01/12/2026, solo su `anteprima`)
+- Il sito impara dai filtri (stile, scuola, città, regione, scheda Serate/Workshop) e dai clic sugli eventi (Info, Mappa,
+  Calendario, Condividi, Salva → scuola e giorno della settimana): una "visita" per sessione, abitudine dopo 2 visite in 90 giorni.
+- Avviso "Cerchi spesso …: vuoi riceverne i consigli?" (Segui / No, grazie = dimentica / × = non ora) sotto gli stili.
+- Scheda **"Primi passi"** (`#primiPassi`, `primiPassi()` in `sito/preferenze.js`) finché non si segue niente: città facoltativa + raggio
+  e stili (per numero di eventi) → Salva segue zona e stili e accende la zona; "Non ora" la nasconde su quel browser
+  (`siballa-preferenze-primi-passi-chiuso`). Ha la precedenza su "Cerchi spesso". Uguale nell'app (Scopri). Da provare nel browser.
+- "☆ Segui" su ogni scheda (serie, scuola, città, stili) e accanto al filtro scuola. Serie = titolo senza date/mesi/numeri + città
+  (`titoloSerie` in `sito/preferenze-dati.js`) in almeno 2 giorni diversi.
+- "La mia zona" (città + 0/25/50/100 km) nella modale: centro = media delle coordinate degli eventi di quella città (nessuna
+  posizione personale salvata). Nei consigli fuori zona passa solo ciò che l'utente segue; nel calendario il pulsante 🏠 si accende da solo.
+- Modale: per ogni gruppo seguiti + "Cerchi spesso" (Segui / Dimentica). Giorno e tipo di evento aiutano i consigli ma non bastano da soli.
+- Test: `node --test sito/tests/preferenze.test.mjs`.
+- App (SiBallaApp, 01/12/2026): stesso profilo e stesse regole in C# (`Service/RegolePreferenze.cs`, `Service/ProfiloPreferenze.cs`):
+  se cambiano le regole in `sito/preferenze-dati.js` vanno cambiate anche lì. L'app sincronizza con `https://siballa.pages.dev/api/preferenze`:
+  **al merge su `master` togliere il controllo `hostname !== "anteprima.siballa.pages.dev"` in `sito/functions/api/preferenze.js`**
+  (e valutare di rinominare la tabella `preferenze_anteprima`), altrimenti la sincronizzazione dall'app resta spenta.
 
 ## Cronologia
 
-### Dizionario delle scuole
-- Prima della pubblicazione su Appwrite, l'importatore aggiunge `IdScuola` al JSON degli eventi quando organizzatore o alias confermato identificano una scuola. Per gli omonimi usa la città solo se risolve l'ambiguità. I casi incerti restano senza ID. L'aggiornamento ordinario del documento `corrente` include il campo senza reset del database.
-- In `data/DizionarioEventiInfo.json` il blocco facoltativo `scuola` contiene le scuole dell'elenco del sito. Conserva l'`id` quando correggi un nome o aggiungi un indirizzo. Compila `scuola.indirizzo` con l'indirizzo della scuola e `scuola.alias` solo con varianti confermate. Gli indirizzi delle sedi evento restano nelle voci `default` e `events`.
-- L'importatore confronta gli organizzatori letti dallo Sheet e stampa `[scuole] Possibile variante` per nomi simili. Il controllo legge soltanto i dati e lascia a chi cura il dizionario la conferma degli abbinamenti.
-
-- L'export del calendario web legge lo stesso dizionario e pubblica `idScuola` e i nomi delle scuole presenti in `eventi.json`. Il filtro Scuola si combina con gli altri filtri e aggiorna anche i risultati sulla mappa.
-
-### Eventi seguiti
-- `POST /api/eventi-seguiti` riceve `azione` e `token` nel corpo e restituisce `{ok, eventi, selezioni}`. Per aggiungere `segui_evento` usa `eventId, titolo, citta, data`. Per `segui_selezione` usa `citta, stili`, con gli stessi indici dello stile nell'app. Per rimuovere usa `smetti_evento` con `eventId` o `smetti_selezione` con `selezioneId`. `leggi` restituisce lo stato corrente.
-- Le preferenze in D1 usano l'impronta privata dell'installazione già registrata per le push. L'ID stabile dell'evento deriva dal GUID della colonna facoltativa `ID evento` dello Sheet. Lo stesso GUID va conservato quando si corregge una riga. L'indice della riga, il link o la data possono cambiare.
-- Questo primo passaggio salva e rimuove le preferenze. Restano da collegare il confronto delle pubblicazioni e l'invio degli avvisi per cambi di programma o nuovi eventi. Una riga assente non basta a dichiarare un annullamento.
-
 ### Notifiche push Android
 - `POST /api/notifiche` gestisce il consenso con `{azione, token, dispositivo}`. `azione` vale `attiva` o `disattiva`. `token` è il codice segreto di Bacheca dal quale viene calcolata l'impronta dell'autore. `dispositivo` è il token FCM, richiesto per `attiva`. La risposta è `{ok:true}` oppure `{errore}` con HTTP 400, 409, 429 o 503.
-- `POST /api/clandestini` e `POST /api/community` accettano il campo facoltativo `tokenNotifiche` e conservano solo l'impronta. La moderazione avvisa l'autore in caso di approvazione o rifiuto. Ogni nuovo messaggio in Bacheca avvisa l'autore dell'annuncio e chi ha già scritto nella discussione, se ha attivato le push. Il mittente è escluso e ciascuna installazione riceve un solo avviso. Le email restano limitate a una ogni 30 minuti per annuncio.
-- Il backend usa il binding D1 `VISITE` e il segreto Pages `FCM_SERVICE_ACCOUNT` con il JSON del service account Firebase. L'app Android usa `google-services.json` dello stesso progetto. La configurazione e il collaudo con un dispositivo reale restano da fare. Le istruzioni sono anche nel relativo `HANDOFF.md` dell'app.
+- `POST /api/clandestini` e `POST /api/community` accettano il campo facoltativo `tokenNotifiche` e conservano solo l'impronta. La moderazione avvisa l'autore in caso di approvazione o rifiuto. Le risposte in Bacheca avvisano l'autore dell'annuncio, con un limite di un avviso ogni 30 minuti per annuncio, condiviso con l'email.
+- Il backend usa il binding D1 `VISITE` e il segreto Pages `FCM_SERVICE_ACCOUNT` con il JSON del service account Firebase. L'app Android usa `google-services.json` dello stesso progetto. Configurate e collaudate su un dispositivo reale il 01/12/2026. Le istruzioni sono anche nel relativo `HANDOFF.md` dell'app.
 - Verifica locale con `node --experimental-sqlite --test sito/tests/notifiche.test.mjs`.
 ### 21/11/2026
 - Novità 1.2.1.0: mercatini vintage in Bacheca (stato `mercatino` in "Luogo verificato" → `mercatini.json`).
@@ -68,6 +73,9 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 ### 25/11/2026
 - Bacheca: condivisione dei mercatini (su `anteprima`, vedi sopra).
 
+### 02/12/2026
+- Punto 3: regole proposte dalle decisioni del curatore + lavoro per settimana (`data/regole-proposte.md`, righe 📋 il lunedì).
+
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
 - **Il curatore controlla solo ogni tanto**: nessun flusso deve aspettare il suo "ok"; l'agente non scrive mai "ok" al posto suo.
@@ -79,14 +87,16 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 - Gemini gratuito: niente `AGENTE_MODELLO`, `INDIRIZZI_AGENTE_MAX=5`, ~300-370 richieste/giorno su 500.
 
 ## Da fare / idee aperte
-1. Provare e pubblicare la condivisione dei mercatini (merge `anteprima` → `master`).
-2. Controllare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
-3. **Punto 3**: proposta settimanale di regole nuove dalle correzioni del curatore (dal registro decisioni) +
-   conteggio delle righe toccate dal curatore per settimana; poi controllo delle righe `nuovo`/`gemini`.
-4. **Orari**: lo Sheet non ha orari (solo date). Decidere se salvarli (nella cella della data o in una colonna) e farli cercare all'agente.
-5. Scopritore di eventi (agente che trova fonti nuove).
-6. Bot Telegram AgenteRust: in pausa; se si riprende chiedere dove sta il codice (fuori dal repo).
-7. Vecchi punti di `ToDo.txt` "Da verificare" (qualità indirizzi `gemini`, colori righe, righe sul DB) e `sito/nicetohave.txt`.
+1. **Email del giro orario rare**: il cron `0 * * * *` su GitHub parte solo 2-3 volte al giorno (orari a caso: GitHub salta
+   i giri programmati allo scoccare dell'ora). In più l'email parte solo se c'è un evento nuovo nei prossimi 7 giorni entro 300 km.
+   Proposte: minuto diverso da 0 nel cron, oppure un Cron Trigger di Cloudflare che lancia il workflow (affidabile).
+   (I giri falliti del 26-28/11 erano la chiave Google rinominata, già risolto.)
+2. Ricontrollare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
+3. **Punto 3** fatto il 02/12/2026 su `anteprima` (`Service/ProposteRegole.cs`, vedi CLAUDE.md): parte di notte solo quando arriva su `master`.
+   Poi guardare il primo riepilogo del lunedì e, se servono, abbassare/alzare le soglie. Resta: controllo automatico delle righe `nuovo`/`gemini`.
+4. **Scopritore di eventi** (da rivedere insieme): agente che trova fonti nuove.
+5. Notifiche push: nuovo giro di prova.
+6. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.
 
 ## Note per l'altra postazione
 - Su questo PC (lavoro) mancano le chiavi di Gemini e Appwrite: ci sono sul PC di casa e nei secret di GitHub.

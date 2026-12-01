@@ -46,6 +46,7 @@ namespace SiBallaImportingData.Utils
             ["--indirizzi-agente"] = "Import:IndirizziConAgente",
             ["--agente-qualita"] = "Import:AgenteQualita",
             ["--agente-qualita-scrivi"] = "Import:AgenteQualitaScrivi",
+            ["--proposte-regole"] = "Import:ProposteRegole",
             ["--agente-stili"] = "Import:AgenteStili",
             ["--agente-stili-scrivi"] = "Import:AgenteStiliScrivi",
             ["--agente-decide"] = "Import:AgenteDecide",
@@ -202,6 +203,9 @@ namespace SiBallaImportingData.Utils
         public bool AgenteQualita { get; set; }
         // come AgenteQualita, ma cancella dallo Sheet i doppioni sicuri (tiene una riga per evento); il resto resta una proposta
         public bool AgenteQualitaScrivi { get; set; }
+        // regole proposte dalle decisioni del curatore (Service/ProposteRegole.cs, data/regole-proposte.md): anteprima del
+        // riepilogo del lunedì. Senza Gemini e senza scrivere nello Sheet; di notte lo fa da solo il giro con AgenteQualitaScrivi
+        public bool ProposteRegole { get; set; }
         // stili da confermare (Service/ConfermaStili.cs): celle H lilla confermate o corrette con le prove della pagina dell'evento;
         // senza -Scrivi mostra soltanto. Di notte dal workflow "Agente verifica", max AgenteStiliMax celle
         public bool AgenteStili { get; set; }

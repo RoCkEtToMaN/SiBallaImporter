@@ -97,7 +97,7 @@ internal static class ImportRunner
         // AGENTE DI VERIFICA: legge la pagina dell'evento, cerca nello Sheet e propone lo stato delle righe in attesa.
         // --agente-verifica sulle righe future "da verificare"/"nuovo"/"gemini", --agente-prova sulle righe che hai già deciso tu
         // (confronto). Non scrive niente nello Sheet. Poi il programma si ferma
-        if (opzioni.AgenteVerifica || opzioni.AgenteProva || opzioni.AgenteIndirizziProva || opzioni.AgenteDizionario || opzioni.AgenteDizionarioScrivi || opzioni.AgenteQualita || opzioni.AgenteQualitaScrivi || opzioni.AgenteStili || opzioni.AgenteStiliScrivi || opzioni.AgenteDecide || opzioni.AgenteDecideScrivi)
+        if (opzioni.AgenteVerifica || opzioni.AgenteProva || opzioni.AgenteIndirizziProva || opzioni.AgenteDizionario || opzioni.AgenteDizionarioScrivi || opzioni.AgenteQualita || opzioni.AgenteQualitaScrivi || opzioni.AgenteStili || opzioni.AgenteStiliScrivi || opzioni.AgenteDecide || opzioni.AgenteDecideScrivi || opzioni.ProposteRegole)
         {
             if (await ImportData.LeggiNoteVerificaAsync(sheetEvents))
             {
@@ -113,7 +113,9 @@ internal static class ImportRunner
                 // di notte: le correzioni e decisioni del curatore rispetto al registro (prima del controllo qualità, che cancella righe)
                 if (opzioni.AgenteQualitaScrivi) StampaCorrezioniCuratore(sheetEvents);
                 // di notte: le regole che la memoria ha imparato dalle parole dei titoli (righe "🧠" nell'email, file data/regole-imparate.md)
-                if (opzioni.AgenteQualitaScrivi) MemoriaSerie.Da(sheetEvents);
+                // e le regole proposte dalle tue decisioni (data/regole-proposte.md; righe "📋" nell'email del lunedì)
+                if (opzioni.AgenteQualitaScrivi || opzioni.ProposteRegole)
+                    ProposteRegole.Esegui(sheetEvents, MemoriaSerie.Da(sheetEvents), opzioni.ProposteRegole ? DateTime.Today.AddDays(-(((int)DateTime.Today.DayOfWeek + 6) % 7)) : null);
                 if (opzioni.AgenteQualita || opzioni.AgenteQualitaScrivi) await ControlloQualita.EseguiAsync(sheetEvents, opzioni.AgenteQualitaScrivi);
                 if (opzioni.AgenteProva) await ImportCommands.AgenteProvaAsync(settings, sheetEvents, store, resolver);
                 if (opzioni.AgenteVerifica) await ImportCommands.AgenteVerificaAsync(settings, sheetEvents, store, resolver);

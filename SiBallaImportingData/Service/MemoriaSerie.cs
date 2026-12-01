@@ -116,6 +116,28 @@ namespace SiBallaImportingData.Service
                 if (coppia.Split(' ').Any(_regoleParole.ContainsKey)) _regoleParole.Remove(coppia);
         }
 
+        /// <summary>Le parole che sono già diventate regole "no" da sole (le proposte settimanali le saltano)</summary>
+        public IReadOnlyCollection<string> ParoleImparate => _regoleParole.Keys;
+
+        /// <summary>Parole (e coppie di parole vicine) del titolo, come le usa la memoria</summary>
+        public static IReadOnlyCollection<string> ParoleDelTitolo(string? titolo) => Parole(titolo);
+
+        /// <summary>
+        /// Cosa dice una riga sulle scelte del curatore: "no", "mercatino", "workshop", "serata+workshop", "tenuto"
+        /// (confermata da lui, o passata senza obiezioni), null se non dice niente (in attesa, storico, decisa dal programma).
+        /// Una conferma nella scheda Workshop vale "workshop", come per le serie
+        /// </summary>
+        public static string? DecisioneDelCuratore(Event e) => VotoDi(e) switch
+        {
+            Voto.No => ImportData.VerifiedNo,
+            Voto.Mercatino => ImportData.VerifiedMercatino,
+            Voto.Workshop => ImportData.VerifiedWorkshop,
+            Voto.SerataWorkshop => ImportData.VerifiedSerataWorkshop,
+            Voto.SiTuo or Voto.SiTacito when e.SheetName == TipoEvento.Workshop.ToString() => ImportData.VerifiedWorkshop,
+            Voto.SiTuo or Voto.SiTacito => "tenuto",
+            _ => null,
+        };
+
         /// <summary>Le regole imparate, una per riga ("🧠 «parola»: N scartati da te, ..."), per il log, l'email e data/regole-imparate.md</summary>
         public List<string> RegoleImparate() => _regoleParole.OrderByDescending(x => x.Value.No)
             .Select(x => $"🧠 «{x.Key}» nel titolo -> no: {x.Value.No} eventi scartati da te ({x.Value.Organizzatori.Count} organizzatori), " +
