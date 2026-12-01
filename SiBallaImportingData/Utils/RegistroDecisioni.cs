@@ -139,6 +139,9 @@ namespace SiBallaImportingData.Utils
             return nuove;
         }
 
+        /// <summary>Tutte le voci del registro (decisioni del programma, con l'eventuale correzione del curatore)</summary>
+        public static IReadOnlyCollection<Voce> Tutte() => Voci().Values;
+
         /// <summary>Correzioni e decisioni del curatore degli ultimi giorni (per il riepilogo e per proporre regole)</summary>
         public static List<Voce> UltimeDelCuratore(int giorni)
         {

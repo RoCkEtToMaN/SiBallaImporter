@@ -2,7 +2,7 @@
 
 Per riprendere il lavoro da un'altra postazione: dopo il `git pull` dire a Claude
 "leggi HANDOFF.md e CLAUDE.md e continuiamo". Le regole stabili del progetto sono in `CLAUDE.md`;
-qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **01/12/2026**.
+qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12/2026**.
 
 ## Dove eravamo rimasti (01/12/2026)
 - Ramo `anteprima`, molti commit in più di `master` (notifiche Firebase, filtro Scuola, Per te, preferenze e sincronizzazione,
@@ -73,6 +73,9 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **01/12
 ### 25/11/2026
 - Bacheca: condivisione dei mercatini (su `anteprima`, vedi sopra).
 
+### 02/12/2026
+- Punto 3: regole proposte dalle decisioni del curatore + lavoro per settimana (`data/regole-proposte.md`, righe 📋 il lunedì).
+
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
 - **Il curatore controlla solo ogni tanto**: nessun flusso deve aspettare il suo "ok"; l'agente non scrive mai "ok" al posto suo.
@@ -89,8 +92,8 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **01/12
    Proposte: minuto diverso da 0 nel cron, oppure un Cron Trigger di Cloudflare che lancia il workflow (affidabile).
    (I giri falliti del 26-28/11 erano la chiave Google rinominata, già risolto.)
 2. Ricontrollare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
-3. **Punto 3** (da rivedere insieme): proposta settimanale di regole nuove dalle correzioni del curatore (registro decisioni) +
-   conteggio delle righe toccate dal curatore per settimana.
+3. **Punto 3** fatto il 02/12/2026 su `anteprima` (`Service/ProposteRegole.cs`, vedi CLAUDE.md): parte di notte solo quando arriva su `master`.
+   Poi guardare il primo riepilogo del lunedì e, se servono, abbassare/alzare le soglie. Resta: controllo automatico delle righe `nuovo`/`gemini`.
 4. **Scopritore di eventi** (da rivedere insieme): agente che trova fonti nuove.
 5. Notifiche push: nuovo giro di prova.
 6. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.

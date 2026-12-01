@@ -1,0 +1,2 @@
+# Parole da non proporre più come regole (data/regole-proposte.md): una o più parole per riga.
+# Le righe che iniziano con # sono spiegazioni. Si modifica da GitHub: matita in alto a destra, scrivi, "Commit changes".
