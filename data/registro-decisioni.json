@@ -930,6 +930,18 @@
     "motivo": "Agente: pubblicata (ok, sicurezza alta) il 25/11/2026: Serata social dance con musica dal vivo (Boogie Woogie, Swing e Rhythm & Blues) al Bowling Seventies..",
     "quando": "2026-11-25"
   },
+  "2026-12-05|country party|alessia bettini|brescia": {
+    "data": "2026-12-05",
+    "scheda": "Serate",
+    "titolo": "Country Party",
+    "organizzatore": "Alessia Bettini",
+    "citta": "Brescia",
+    "link": "https://www.facebook.com/share/1NRanbCsBz/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/12/2026: I balli country sono esclusi dalle regole del curatore (stato 'no')..",
+    "quando": "2026-12-01"
+  },
   "2026-12-05|country special guest|country freedom dance school|parma": {
     "data": "2026-12-05",
     "scheda": "Serate",
@@ -1139,6 +1151,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 25/11/2026: Concerto di musica roots e rock and roll senza social dance swing..",
     "quando": "2026-11-25"
+  },
+  "2026-12-08|mercatino del vintage|texans country dance sardegna|cagliari": {
+    "data": "2026-12-08",
+    "titolo": "Mercatino del Vintage",
+    "organizzatore": "Texans Country Dance Sardegna",
+    "citta": "Cagliari",
+    "link": "https://www.facebook.com/share/1JrNAW5DWs/",
+    "valore": "mercatino",
+    "chi": "gemini",
+    "motivo": "Gemini: mercatino, va in Bacheca. Evento di tipo mercatino vintage come da regole.",
+    "quando": "2026-12-01"
   },
   "2026-12-10|initiation et soiree wcs a nantes|l a west e le bal pop nantes|metropolitan france": {
     "data": "2026-12-10",
@@ -1610,6 +1633,18 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Concerto rockabilly senza menzione di social dance swing (regola curatore: rockabilly senza social dance è no)..",
     "quando": "2026-11-29"
+  },
+  "2026-12-19|ripassi country|salvatore greco|bergamo": {
+    "data": "2026-12-19",
+    "scheda": "Serate",
+    "titolo": "Ripassi Country",
+    "organizzatore": "Salvatore Greco",
+    "citta": "Bergamo",
+    "link": "https://www.facebook.com/share/1CQKRsb1jE/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/12/2026: Il country è escluso dalle regole del calendario, l'evento è 'no'..",
+    "quando": "2026-12-01"
   },
   "2026-12-19|rock this house sab dicembre boogie jive christmas night|torino r b club e christian passarella|torino": {
     "data": "2026-12-19",
