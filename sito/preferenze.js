@@ -406,6 +406,9 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
     if (!confirm(codice ? "Azzerare le preferenze anche sugli altri dispositivi collegati?" : "Azzerare le preferenze di questo browser?")) return;
     const ultimo = Math.max(profilo.azzerato, ...Object.values(profilo.voci).flatMap(v => [v.data, ...v.visite]));
     salva({ azzerato: Math.max(Date.now(), ultimo + 1), voci: {} });
+    // si riparte come un utente nuovo: tornano "Primi passi" e gli avvisi "Cerchi spesso" chiusi
+    scrivi("localStorage", primiPassiStorage, null);
+    scrivi("sessionStorage", nascosteStorage, null);
     ridisegna();
     sincronizza();
   });
