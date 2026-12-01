@@ -154,6 +154,16 @@
   #modalePreferenze .per-te-box { background: var(--bg); margin: 16px 0 0; }
   #modalePreferenze section > button { margin: 8px 4px 0 0; }
   .per-te-motivo { margin: 0 0 6px; color: var(--muted); font-size: .85rem; }
+  .per-te-gruppi .abitudini li { color: var(--muted); }
+  #sceltaZona p { margin: 0 0 10px; }
+  /* "Cerchi spesso…": il sito propone di seguire un'abitudine */
+  .suggerimento { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 4px 0 12px; padding: 10px 14px;
+    border-radius: 14px; border: 1px dashed rgba(255,212,0,.45); background: var(--accent-soft); font-size: 14px; }
+  .suggerimento[hidden] { display: none; }
+  .suggerimento p { margin: 0; flex: 1 1 220px; }
+  .suggerimento button { padding: 6px 12px; }
+  .pannello-segui button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .azioni button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   /* filtri e mappa */
   .filtro-eventi { font: inherit; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--border);
     border-radius: 12px; padding: 9px 12px; max-width: 100%; cursor: pointer; }
@@ -276,8 +286,10 @@
     <div class="tabs" role="tablist" id="tabs"></div>
     <input type="search" id="q" placeholder="Cerca per nome, città, organizzatore…" aria-label="Cerca">
     <button type="button" class="vicino" id="vicino" aria-pressed="false">📍 Vicino a me</button>
+    <button type="button" class="vicino" id="zona" aria-pressed="false" hidden>🏠 La mia zona</button>
     <select id="regione" class="filtro-eventi" aria-label="Filtra per regione" hidden></select>
     <select id="scuola" class="filtro-eventi" aria-label="Filtra per scuola" hidden></select>
+    <button type="button" class="vicino" id="seguiScuola" aria-pressed="false" hidden>☆ Segui scuola</button>
     <select id="filtroCitta" class="filtro-eventi" aria-label="Filtra per città" hidden></select>
     <button type="button" class="vicino" id="btnMappa" aria-pressed="false">🗺️ Mappa</button>
     <button type="button" class="btn" data-apri-preferenze aria-haspopup="dialog">Preferenze e sincronizzazione</button>
@@ -291,6 +303,12 @@
     <span class="posizione" id="posizione"></span>
   </div>
   <div class="stili" id="stili" role="group" aria-label="Filtra per stile"></div>
+  <div class="suggerimento" id="suggerimento" hidden>
+    <p id="testoSuggerimento"></p>
+    <button type="button" class="btn" id="suggerimentoSi">Segui</button>
+    <button type="button" class="vicino" id="suggerimentoNo">No, grazie</button>
+    <button type="button" class="vicino" id="suggerimentoChiudi" aria-label="Non ora">×</button>
+  </div>
   <section class="sezione per-te-box" id="anteprimaPerTe" aria-labelledby="titoloAnteprima" hidden>
     <div class="per-te-riga">
       <h2 id="titoloAnteprima">Consigliati per te</h2>
@@ -320,7 +338,7 @@
     </div>
     <section class="sezione" aria-labelledby="titoloConsigliati">
       <h2 id="titoloConsigliati">Consigliati</h2>
-      <p class="per-te-nota" id="vuotoConsigliati">Segui una scuola, uno stile o una città per ricevere consigli sugli eventi in arrivo.</p>
+      <p class="per-te-nota" id="vuotoConsigliati">Scegli la tua zona o segui una scuola, uno stile o una città per ricevere consigli sugli eventi in arrivo. Il sito impara anche dai filtri che usi più spesso.</p>
       <div class="griglia" id="listaConsigliati"></div>
     </section>
     <section class="sezione" aria-labelledby="titoloSalvati">
@@ -336,13 +354,20 @@
       <h2 id="titoloPreferenze">Preferenze e sincronizzazione</h2>
       <button type="button" id="chiudiPreferenze" class="btn sec" autofocus>Chiudi</button>
     </div>
+    <section class="sezione per-te-box" aria-labelledby="titoloZona">
+      <h2 id="titoloZona">La mia zona</h2>
+      <p class="per-te-nota">I consigli restano qui intorno, tranne gli eventi salvati e le scuole, serie, città o regioni che segui. Nel calendario il pulsante 🏠 mostra solo la tua zona.</p>
+      <div id="sceltaZona"></div>
+    </section>
     <section class="sezione per-te-box" aria-labelledby="titoloSeguiti">
       <h2 id="titoloSeguiti">Seguiti</h2>
+      <p class="per-te-nota">Sotto "Cerchi spesso" c'è ciò che il sito ha imparato dai filtri e dagli eventi che apri: puoi seguirlo o fargli dimenticare.</p>
       <div id="sceltePreferenze"></div>
     </section>
   <section class="sezione per-te-box" aria-labelledby="titoloSincronizza">
     <h2 id="titoloSincronizza">Sincronizza dispositivi</h2>
     <p>Per sincronizzare, genera un codice personale qui e inseriscilo sull'altro dispositivo. Chi ha il codice può accedere alle tue preferenze.</p>
+    <p class="per-te-nota">Senza sincronizzazione tutto resta in questo browser. Con la sincronizzazione seguiti, zona e abitudini (scuole, stili, città cercati) sono salvati sul server, legati solo al codice e non al tuo nome.</p>
     <input type="password" class="filtro-eventi" id="codicePreferenze" aria-label="Codice di collegamento" placeholder="Codice di collegamento" maxlength="64" autocomplete="off" spellcheck="false">
     <button type="button" class="vicino" id="mostraCodice">Mostra codice</button>
     <button type="button" class="vicino" id="collegaPreferenze">Attiva o collega</button>
@@ -539,9 +564,10 @@ import { preferenze } from "./preferenze.js";
       (ev._gratis ? '<span class="gratis">Gratis</span>' : "");
     var salvato = gusti.salvato(ev);
     var azioni = (!ev._clandestino ? '<button type="button" class="salvaEvento" data-ev="' + ev._id +
-      '" aria-pressed="' + salvato + '">' + (salvato ? "Salvato" : "Salva") + '</button>' : "") +
-      (ev._link ? '<a class="info" href="' + esc(ev._link) + '" target="_blank" rel="noopener">Info</a>' : "") +
-      (ev.mappa ? '<a href="' + esc(ev.mappa) + '" target="_blank" rel="noopener">Mappa</a>' : "") +
+      '" aria-pressed="' + salvato + '">' + (salvato ? "Salvato" : "Salva") + '</button>' +
+      '<button type="button" class="seguiEvento" data-ev="' + ev._id + '" aria-expanded="false" title="Segui la scuola, la serie, la città o gli stili di questo evento">☆ Segui</button>' : "") +
+      (ev._link ? '<a class="info" data-ev="' + ev._id + '" href="' + esc(ev._link) + '" target="_blank" rel="noopener">Info</a>' : "") +
+      (ev.mappa ? '<a data-ev="' + ev._id + '" href="' + esc(ev.mappa) + '" target="_blank" rel="noopener">Mappa</a>' : "") +
       (ev._inizio ? '<button type="button" class="calendario" data-ev="' + ev._id + '" title="Aggiungi al tuo calendario">📅 Calendario</button>' : "") +
       '<button type="button" class="condividi" data-ev="' + ev._id + '" title="Condividi questo evento">↗ Condividi</button>' +
       (ev._clandestino ? '<button type="button" class="segnala" data-ev="' + ev._id + '" title="Annullato o sbagliato? Chiedi di toglierlo">⚑ Chiedi di toglierlo</button>' : "");
@@ -563,6 +589,7 @@ import { preferenze } from "./preferenze.js";
     if (!foglio) return;
     gusti.disegna(dati);
     if (perTe) return;
+    disegnaZona();
     menuRegioni(foglio);
     menuScuole(foglio);
     var citta = Array.from(new Set(foglio.eventi.map(gusti.citta).filter(Boolean)))
@@ -573,6 +600,7 @@ import { preferenze } from "./preferenze.js";
       return '<option value="' + esc(nome) + '">' + esc(nome) + "</option>";
     }).join("");
     $("filtroCitta").value = cittaScelta;
+    disegnaSuggerimento();
     var q = $("q").value.trim().toLowerCase();
     var conteggio = {};
     foglio.eventi.forEach(function (ev) { ev._stili.forEach(function (s) { conteggio[s] = (conteggio[s] || 0) + 1; }); });
@@ -652,6 +680,7 @@ import { preferenze } from "./preferenze.js";
     var b = e.target.closest("button");
     if (!b) return;
     attivo = +b.dataset.i;
+    if (!dati.fogli[attivo]._clandestini) gusti.cambia("foglio", dati.fogli[attivo].nome, false);
     tabs(); disegna();
     if (dati.fogli[attivo]._clandestini) aggiornaClandestini();
   });
@@ -683,7 +712,9 @@ import { preferenze } from "./preferenze.js";
         " (" + conta[r] + ")</option>";
     }).join("");
   }
-  $("regione").addEventListener("change", function () { regioneScelta = this.value; mappaCentrata = false; disegna(); });
+  $("regione").addEventListener("change", function () {
+    regioneScelta = this.value; gusti.cambia("regione", regioneScelta, false); mappaCentrata = false; disegna();
+  });
 
   var scuolaScelta = "";
   function menuScuole(foglio) {
@@ -707,7 +738,73 @@ import { preferenze } from "./preferenze.js";
       return '<option value="' + esc(id) + '">' + esc(etichetta) + " (" + conteggi.get(id) + ")</option>";
     }).join("");
     menu.value = scuolaScelta;
+    // "☆ Segui scuola" accanto al filtro, solo con una scuola scelta
+    var segue = !!scuolaScelta && gusti.seguito("scuola", scuolaScelta);
+    $("seguiScuola").hidden = !scuolaScelta;
+    $("seguiScuola").setAttribute("aria-pressed", String(segue));
+    $("seguiScuola").textContent = segue ? "★ Scuola seguita" : "☆ Segui scuola";
   }
+  $("seguiScuola").addEventListener("click", function () {
+    if (scuolaScelta) { gusti.cambia("scuola", scuolaScelta, true); disegna(); }
+  });
+
+  // ---- "La mia zona": città + raggio scelti nelle preferenze, nel calendario si accende con 🏠 ----
+  var zonaAttiva = false, zonaIniziale = true, zonaApplicata = "";
+  function disegnaZona() {
+    var z = gusti.zona();
+    $("zona").hidden = !z;
+    if (!z) {
+      if (zonaAttiva) spegniZona();
+      return;
+    }
+    $("zona").title = "Solo eventi a " + z.etichetta;
+    // si accende da sola alla prima apertura, ma non sui link condivisi o con una ricerca già compilata
+    if (zonaIniziale) {
+      zonaIniziale = false;
+      if (!soloGiorno && !$("q").value) accendiZona(z);
+    } else if (zonaAttiva && zonaApplicata !== z.citta + "|" + z.km) accendiZona(z);   // zona cambiata nelle preferenze
+  }
+  function accendiZona(z) {
+    zonaAttiva = true;
+    zonaApplicata = z.citta + "|" + z.km;
+    $("zona").setAttribute("aria-pressed", "true");
+    $("vicino").setAttribute("aria-pressed", "false");
+    if (z.km && z.lat != null) {
+      pos = { lat: z.lat, lng: z.lng, zona: true };
+      raggioKm = z.km;
+      [].forEach.call($("raggio").querySelectorAll("button"), function (x) { x.setAttribute("aria-pressed", String(+x.getAttribute("data-km") === raggioKm)); });
+      $("raggio").classList.add("on");
+      stato("dalla tua zona (" + z.citta + ")");
+    } else {
+      if (pos && pos.zona) { pos = null; $("raggio").classList.remove("on"); stato(""); }
+      cittaScelta = z.citta;
+    }
+  }
+  function spegniZona() {
+    zonaAttiva = false;
+    $("zona").setAttribute("aria-pressed", "false");
+    if (pos && pos.zona) { pos = null; $("raggio").classList.remove("on"); stato(""); }
+    var z = gusti.zona();
+    if (z && cittaScelta === z.citta) cittaScelta = "";
+  }
+  $("zona").addEventListener("click", function () {
+    var z = gusti.zona();
+    if (zonaAttiva || !z) spegniZona(); else accendiZona(z);
+    mappaCentrata = false;
+    disegna();
+  });
+
+  // ---- "Cerchi spesso…": il sito propone di seguire un'abitudine (una alla volta) ----
+  var proposta = null;
+  function disegnaSuggerimento() {
+    proposta = gusti.proposta();
+    $("suggerimento").hidden = !proposta;
+    if (proposta) $("testoSuggerimento").textContent = "Cerchi spesso " + proposta.articolo + " " + proposta.etichetta +
+      ": vuoi riceverne i consigli in “Per te”?";
+  }
+  $("suggerimentoSi").addEventListener("click", function () { if (proposta) { gusti.imposta(proposta.tipo, proposta.valore, true); disegna(); } });
+  $("suggerimentoNo").addEventListener("click", function () { if (proposta) { gusti.imposta(proposta.tipo, proposta.valore, false); disegna(); } });
+  $("suggerimentoChiudi").addEventListener("click", function () { if (proposta) { gusti.nascondiProposta(proposta.k); disegna(); } });
   $("scuola").addEventListener("change", function () {
     scuolaScelta = this.value; gusti.cambia("scuola", scuolaScelta, false); disegna();
   });
@@ -906,8 +1003,8 @@ import { preferenze } from "./preferenze.js";
       navigator.share({ title: ev._nome, text: testo, url: url }).catch(function () {});
       return;
     }
-    var azioni = bottone.closest(".azioni"), vecchio = azioni.parentNode.querySelector(".condividi-pannello:not(.pannello-cal)");
-    [].forEach.call(azioni.parentNode.querySelectorAll(".pannello-cal"), function (x) { x.remove(); });
+    var azioni = bottone.closest(".azioni"), vecchio = azioni.parentNode.querySelector(".condividi-pannello:not(.pannello-cal):not(.pannello-segui)");
+    [].forEach.call(azioni.parentNode.querySelectorAll(".pannello-cal, .pannello-segui"), function (x) { x.remove(); });
     if (vecchio) { vecchio.remove(); return; }
     var p = document.createElement("div");
     p.className = "condividi-pannello";
@@ -921,12 +1018,43 @@ import { preferenze } from "./preferenze.js";
       else mostra();
     });
   }
+  // "☆ Segui" sulla scheda: pannello con serie, scuola, città e stili di quell'evento
+  function pannelloSegui(ev, bottone) {
+    var azioni = bottone.closest(".azioni"), corpo = azioni.parentNode;
+    var vecchio = corpo.querySelector(".pannello-segui");
+    [].forEach.call(corpo.querySelectorAll(".condividi-pannello"), function (x) { x.remove(); });
+    bottone.setAttribute("aria-expanded", String(!vecchio));
+    if (vecchio) return;
+    var p = document.createElement("div");
+    p.className = "condividi-pannello pannello-segui";
+    p.innerHTML = '<span>Segui:</span>' + gusti.opzioniSegui(ev).map(function (o) {
+      return '<button type="button" data-tipo="' + o.tipo + '" data-valore="' + esc(o.valore) + '" aria-pressed="' + o.seguito + '">' +
+        (o.seguito ? "★ " : "☆ ") + esc(o.nome) + "</button>";
+    }).join("");
+    azioni.parentNode.insertBefore(p, azioni.nextSibling);
+    p.addEventListener("click", function (e) {
+      var o = e.target.closest("button[data-tipo]");
+      if (!o) return;
+      gusti.cambia(o.dataset.tipo, o.dataset.valore, true);
+      var segue = gusti.seguito(o.dataset.tipo, o.dataset.valore);
+      o.setAttribute("aria-pressed", String(segue));
+      o.textContent = (segue ? "★ " : "☆ ") + o.textContent.slice(2);
+    });
+  }
+  // Info e Mappa aperti: segnale d'interesse (scuola e giorno della settimana)
   document.addEventListener("click", function (e) {
-    var b = e.target.closest("button.calendario, button.condividi, button.segnala, button.salvaEvento");
+    var a = e.target.closest(".azioni a[data-ev]");
+    var ev = a && EVENTI_PER_ID[+a.getAttribute("data-ev")];
+    if (ev) gusti.interesse(ev);
+  });
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("button.calendario, button.condividi, button.segnala, button.salvaEvento, button.seguiEvento");
     if (!b) return;
     var ev = EVENTI_PER_ID[+b.getAttribute("data-ev")];
     if (!ev) return;
-    if (b.classList.contains("salvaEvento")) { gusti.cambia("evento", gusti.evento(ev), true); disegna(); }
+    if (!b.classList.contains("segnala") && !b.classList.contains("seguiEvento")) gusti.interesse(ev);
+    if (b.classList.contains("seguiEvento")) pannelloSegui(ev, b);
+    else if (b.classList.contains("salvaEvento")) { gusti.cambia("evento", gusti.evento(ev), true); disegna(); }
     else if (b.classList.contains("segnala")) apriTogli(ev);
     else if (b.classList.contains("calendario")) sceltaCalendario(ev, b); else condividi(ev, b);
   });
@@ -943,7 +1071,7 @@ import { preferenze } from "./preferenze.js";
 
   function stato(t) { $("posizione").textContent = t || ""; }
   $("vicino").addEventListener("click", function () {
-    if (pos) {   // secondo clic: spengo
+    if (pos && !pos.zona) {   // secondo clic: spengo
       pos = null;
       this.setAttribute("aria-pressed", "false");
       $("raggio").classList.remove("on");
@@ -954,6 +1082,7 @@ import { preferenze } from "./preferenze.js";
     var b = this;
     b.textContent = "📍 Cerco la posizione…";
     navigator.geolocation.getCurrentPosition(function (p) {
+      if (zonaAttiva) spegniZona();
       pos = { lat: p.coords.latitude, lng: p.coords.longitude };
       b.textContent = "📍 Vicino a me";
       b.setAttribute("aria-pressed", "true");

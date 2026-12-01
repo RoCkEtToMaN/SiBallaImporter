@@ -1,5 +1,4 @@
-
-import { unisci, valida, vuoto, punteggio } from "./preferenze-dati.js";
+import { unisci, valida, vuoto, punteggio, abitudine, titoloSerie } from "./preferenze-dati.js";
 
 const storage = "siballa-preferenze";
 const codiceStorage = storage + "-codice";
@@ -7,6 +6,18 @@ const leggi = (archivio, k) => { try { return window[archivio].getItem(k); } cat
 const scrivi = (archivio, k, v) => { try { v ? window[archivio].setItem(k, v) : window[archivio].removeItem(k); } catch {} };
 const chiave = (tipo, valore) => tipo + "|" + String(valore).trim().slice(0, 220);
 const mostra = (id, testo) => { document.getElementById(id).textContent = testo; };
+const NOMI_GIORNI = ["domenica", "lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato"];
+const TITOLI = { scuola: "Scuola", stile: "Stile", citta: "Città", regione: "Regione", giorno: "Giorno", foglio: "Tipo", serie: "Serie" };
+// abitudini che il sito propone di seguire ("Cerchi spesso…"): giorni e tipi di evento restano solo un aiuto ai consigli
+const PROPONIBILI = ["stile", "scuola", "citta", "regione"];
+const ARTICOLI = { stile: "lo stile", scuola: "la scuola", citta: "la città", regione: "la regione" };
+const KM = [[0, "solo la città"], [25, "entro 25 km"], [50, "entro 50 km"], [100, "entro 100 km"]];
+
+function distanza(lat1, lng1, lat2, lng2) {
+  const r = Math.PI / 180, dLat = (lat2 - lat1) * r, dLng = (lng2 - lng1) * r;
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(dLng / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(a));
+}
 
 export function preferenze({ ridisegna, esc, scheda, perTe }) {
   let profilo;
@@ -16,6 +27,8 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
   let coda = Promise.resolve();
   const visita = Number(leggi("sessionStorage", storage + "-visita")) || Date.now();
   scrivi("sessionStorage", storage + "-visita", String(visita));
+  let dati = null;
+  const nomiSerie = new Map(), dateSerie = new Map();
 
   function salva(p) {
     profilo = unisci(p, vuoto());
@@ -43,22 +56,123 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
     return coda;
   }
 
-  function cambia(tipo, valore, esplicito) {
-    if (!valore) return;
+  const voce = (tipo, valore) => profilo.voci[chiave(tipo, valore)];
+  const seguito = (tipo, valore) => !!voce(tipo, valore)?.seguito;
+
+  // abitudine: al massimo un segnale per visita al sito
+  function registra(tipo, valore) {
+    if (valore === "" || valore == null) return false;
     const k = chiave(tipo, valore);
-    const voce = profilo.voci[k] || { seguito: false, data: 0, visite: [] };
-    const segnale = Math.max(visita, profilo.azzerato + 1);
-    if (!esplicito && voce.visite.includes(segnale)) return;
-    const ora = Math.max(Date.now(), profilo.azzerato + 1, voce.data + 1);
-    salva({ ...profilo, voci: { ...profilo.voci, [k]: esplicito
-      ? { seguito: !voce.seguito, data: ora, visite: voce.visite }
-      : { ...voce, visite: [segnale, ...voce.visite] } } });
+    const v = profilo.voci[k] || { seguito: false, data: 0, visite: [] };
+    const segnale = Math.max(visita, profilo.azzerato + 1, v.data + 1);
+    if (v.visite.includes(segnale)) return false;
+    salva({ ...profilo, voci: { ...profilo.voci, [k]: { ...v, visite: [segnale, ...v.visite] } } });
+    return true;
+  }
+
+  // scelta esplicita: segui / smetti di seguire (cancella anche l'abitudine fin qui)
+  function imposta(tipo, valore, segui) {
+    if (valore === "" || valore == null) return;
+    const k = chiave(tipo, valore);
+    const v = profilo.voci[k] || { seguito: false, data: 0, visite: [] };
+    const voci = { ...profilo.voci };
+    if (tipo === "zona" && segui) {   // una sola zona seguita
+      for (const [altra, x] of Object.entries(voci))
+        if (altra.startsWith("zona|") && altra !== k && x.seguito) voci[altra] = { ...x, seguito: false, data: Math.max(Date.now(), x.data + 1) };
+    }
+    voci[k] = { seguito: segui, data: Math.max(Date.now(), profilo.azzerato + 1, v.data + 1), visite: v.visite };
+    salva({ ...profilo, voci });
     sincronizza();
+  }
+
+  function cambia(tipo, valore, esplicito) {
+    if (esplicito) imposta(tipo, valore, !seguito(tipo, valore));
+    else if (registra(tipo, valore)) sincronizza();
+  }
+
+  // clic su Info, Mappa, Calendario, Condividi, Salva: la scuola e il giorno della settimana interessano
+  function interesse(ev) {
+    let nuovo = false;
+    if (ev._inizio) nuovo = registra("giorno", ev._inizio.getDay()) || nuovo;
+    if (ev.idScuola) nuovo = registra("scuola", ev.idScuola) || nuovo;
+    if (nuovo) sincronizza();
   }
 
   function citta(ev) { return (ev.celle[5] || "").split(",")[1]?.trim() || ""; }
   function evento(ev) {
     return ev.idEvento || JSON.stringify([ev._nome, ev._chi, ev.celle[0], citta(ev)]);
+  }
+  const serie = ev => titoloSerie(ev._nome, citta(ev));
+  // serie = stesso titolo (senza date e numeri) e stessa città in almeno due giorni diversi
+  const ricorrente = ev => (dateSerie.get(serie(ev))?.size || 0) >= 2;
+
+  function tuttiEventi() {
+    return dati ? dati.fogli.filter(f => !f._clandestini).flatMap(f => f.eventi.map(ev => (ev._foglioNome = f.nome, ev))) : [];
+  }
+
+  function etichetta(tipo, valore) {
+    if (tipo === "scuola") {
+      const s = dati?.scuole?.[valore];
+      return s ? s.nome + (s.citta ? " · " + s.citta : "") : valore;
+    }
+    if (tipo === "giorno") return NOMI_GIORNI[+valore] || valore;
+    if (tipo === "serie") return nomiSerie.get(valore) || valore.split("|")[0];
+    if (tipo === "zona") {
+      const z = leggiZona(valore);
+      return z.citta + " · " + (KM.find(([n]) => n === z.km)?.[1] || "entro " + z.km + " km");
+    }
+    return valore;
+  }
+
+  function leggiZona(valore) {
+    const i = valore.lastIndexOf("|");
+    return { citta: valore.slice(0, i), km: Number(valore.slice(i + 1)) || 0 };
+  }
+
+  // la zona seguita, con il centro calcolato dagli eventi di quella città (nessuna posizione personale salvata)
+  function zona() {
+    const k = Object.keys(profilo.voci).find(x => x.startsWith("zona|") && profilo.voci[x].seguito);
+    if (!k) return null;
+    const z = leggiZona(k.slice(5));
+    const punti = tuttiEventi().filter(ev => citta(ev) === z.citta && ev.lat != null);
+    z.lat = punti.length ? punti.reduce((s, ev) => s + ev.lat, 0) / punti.length : null;
+    z.lng = punti.length ? punti.reduce((s, ev) => s + ev.lng, 0) / punti.length : null;
+    z.etichetta = etichetta("zona", k.slice(5));
+    return z;
+  }
+  function inZona(ev, z) {
+    if (z.km && z.lat != null && ev.lat != null) return distanza(z.lat, z.lng, ev.lat, ev.lng) <= z.km;
+    return citta(ev) === z.citta;
+  }
+
+  // "Cerchi spesso…": l'abitudine più forte non ancora seguita né rifiutata, una alla volta
+  const nascosteStorage = storage + "-proposte-nascoste";
+  function proposta() {
+    let nascoste = [];
+    try { nascoste = JSON.parse(leggi("sessionStorage", nascosteStorage)) || []; } catch {}
+    let migliore = null;
+    for (const [k, v] of Object.entries(profilo.voci)) {
+      const tipo = k.slice(0, k.indexOf("|"));
+      if (!PROPONIBILI.includes(tipo) || !abitudine(v) || nascoste.includes(k)) continue;
+      const punti = punteggio(v);
+      if (!migliore || punti > migliore.punti) migliore = { k, tipo, valore: k.slice(tipo.length + 1), punti };
+    }
+    return migliore && { ...migliore, articolo: ARTICOLI[migliore.tipo], etichetta: etichetta(migliore.tipo, migliore.valore) };
+  }
+  function nascondiProposta(k) {
+    let nascoste = [];
+    try { nascoste = JSON.parse(leggi("sessionStorage", nascosteStorage)) || []; } catch {}
+    scrivi("sessionStorage", nascosteStorage, JSON.stringify([...nascoste, k]));
+  }
+
+  // pulsante "☆ Segui" sulla scheda: cosa si può seguire di questo evento
+  function opzioniSegui(ev) {
+    const out = [];
+    if (ricorrente(ev)) out.push(["serie", serie(ev), "Questa serie"]);
+    if (ev.idScuola) out.push(["scuola", ev.idScuola, etichetta("scuola", ev.idScuola)]);
+    if (citta(ev)) out.push(["citta", citta(ev), citta(ev)]);
+    for (const s of ev._stili) out.push(["stile", s, s]);
+    return out.map(([tipo, valore, nome]) => ({ tipo, valore, nome, seguito: seguito(tipo, valore) }));
   }
 
   const anteprima = document.getElementById("listaAnteprima");
@@ -83,30 +197,57 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
     avanti.addEventListener("click", () => scorri(1));
   }
 
-  function disegna(dati) {
-    const catalogo = dati.scuole || {};
-    const etichettaScuola = id => catalogo[id]?.nome || id;
-    const eventi = dati.fogli.filter(f => !f._clandestini).flatMap(f => f.eventi);
-    if (document.getElementById("modalePreferenze").open) disegnaSeguiti(eventi, catalogo);
+  function motivo(tipo, valore) {
+    const v = voce(tipo, valore), punti = punteggio(v);
+    if (!punti) return null;
+    const nome = etichetta(tipo, valore);
+    if (tipo === "serie") return [punti, "Segui la serie"];
+    if (tipo === "giorno") return [punti, v.seguito ? "Giorno: " + nome : "Ti interessano spesso eventi di " + nome];
+    return [punti, v.seguito ? TITOLI[tipo] + ": " + nome : "Cerchi spesso: " + nome];
+  }
+
+  function disegna(d) {
+    dati = d;
+    const eventi = tuttiEventi();
+    nomiSerie.clear(); dateSerie.clear();
+    for (const ev of eventi) {
+      const s = serie(ev);
+      if (!s) continue;
+      if (!nomiSerie.has(s)) nomiSerie.set(s, ev._nome + (citta(ev) ? " · " + citta(ev) : ""));
+      if (!dateSerie.has(s)) dateSerie.set(s, new Set());
+      if (ev._inizio) dateSerie.get(s).add(+ev._inizio);
+    }
+    if (document.getElementById("modalePreferenze").open) disegnaSeguiti(eventi);
+    const z = zona();
     const oggi = new Date(); oggi.setHours(0, 0, 0, 0);
     const proposte = new Map(), salvati = new Map();
     for (const ev of eventi) {
       if (!ev._inizio || ev._inizio < oggi) continue;
       const id = evento(ev);
-      if (profilo.voci[chiave("evento", id)]?.seguito) salvati.set(id, ev);
+      if (seguito("evento", id)) salvati.set(id, ev);
+      if (proposte.has(id)) continue;
       const criteri = [
-        ["evento", id, "Hai salvato questo evento"],
-        ["scuola", ev.idScuola, "Scuola: " + etichettaScuola(ev.idScuola)],
-        ["citta", citta(ev), "Città: " + citta(ev)],
-        ...ev._stili.map(stile => ["stile", stile, "Stile: " + stile])
-      ].filter(([, valore]) => valore).map(([tipo, valore, motivo]) => [
-        punteggio(profilo.voci[chiave(tipo, valore)]), motivo
-      ]).filter(([punti]) => punti);
-      if (!criteri.length || proposte.has(id)) continue;
+        seguito("evento", id) ? [10, "Hai salvato questo evento"] : null,
+        ricorrente(ev) ? motivo("serie", serie(ev)) : null,
+        ev.idScuola ? motivo("scuola", ev.idScuola) : null,
+        citta(ev) ? motivo("citta", citta(ev)) : null,
+        ev.regione ? motivo("regione", ev.regione) : null,
+        ...ev._stili.map(s => motivo("stile", s))
+      ].filter(Boolean);
+      // con una zona, fuori zona solo ciò che l'utente ha scelto (evento salvato, scuola, serie, città o regione seguite):
+      // le abitudini e gli stili da soli non bastano
+      if (z && !inZona(ev, z)) {
+        if (!seguito("evento", id) && !seguito("scuola", ev.idScuola || "") && !(ricorrente(ev) && seguito("serie", serie(ev))) &&
+          !seguito("citta", citta(ev)) && !seguito("regione", ev.regione || "")) continue;
+      } else if (z) criteri.push([1, "Nella tua zona"]);
+      if (!criteri.length) continue;
+      // giorno della settimana e tipo di evento: solo un aiuto in più, non bastano da soli
+      for (const extra of [motivo("giorno", ev._inizio.getDay()), motivo("foglio", ev._foglioNome)])
+        if (extra) criteri.push(extra);
       proposte.set(id, { ev, punti: criteri.reduce((n, [p]) => n + p, 0), motivi: criteri.map(([, m]) => m) });
     }
     const risultati = Array.from(proposte.values())
-      .sort((a, b) => b.punti - a.punti || a.ev._inizio - b.ev._inizio).slice(0, 5);
+      .sort((a, b) => b.punti - a.punti || a.ev._inizio - b.ev._inizio).slice(0, perTe ? 12 : 5);
     if (!perTe) {
       document.getElementById("anteprimaPerTe").hidden = !risultati.length;
       const schede = risultati.map(({ ev }) => scheda(ev)).join("");
@@ -125,39 +266,73 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
       .sort((a, b) => a._inizio - b._inizio).map(scheda).join("");
   }
 
-  function disegnaSeguiti(eventi, catalogo) {
+  const pulsante = (azione, tipo, valore, testo, etichettaAria) =>
+    '<button type="button" class="vicino" data-azione="' + azione + '" data-tipo="' + tipo + '" data-valore="' + esc(valore) +
+    '"' + (etichettaAria ? ' aria-label="' + esc(etichettaAria) + '"' : "") + '>' + testo + '</button>';
+
+  function disegnaZona(eventi) {
+    const z = zona();
+    const citta_ = Array.from(new Set(eventi.map(citta).filter(Boolean))).sort((a, b) => a.localeCompare(b, "it"));
+    document.getElementById("sceltaZona").innerHTML =
+      (z ? '<p>La tua zona: <b>' + esc(z.etichetta) + '</b> ' +
+        pulsante("togli", "zona", z.citta + "|" + z.km, "Rimuovi", "Rimuovi la tua zona") + '</p>' : "") +
+      '<form id="formZona" class="per-te-riga">' +
+      '<select required class="filtro-eventi" aria-label="Città della tua zona"><option value="">Scegli una città</option>' +
+      citta_.map(c => '<option value="' + esc(c) + '"' + (z?.citta === c ? " selected" : "") + '>' + esc(c) + '</option>').join("") +
+      '</select><select class="filtro-eventi" aria-label="Distanza dalla città">' +
+      KM.map(([n, t]) => '<option value="' + n + '"' + ((z ? z.km : 50) === n ? " selected" : "") + '>' + t + '</option>').join("") +
+      '</select><button class="btn" type="submit">' + (z ? "Cambia zona" : "Salva zona") + '</button></form>';
+  }
+
+  function disegnaSeguiti(eventi) {
+    disegnaZona(eventi);
+    const catalogo = dati?.scuole || {};
+    const ordine = [1, 2, 3, 4, 5, 6, 0];
     const gruppi = [
-      ["scuola", "Scuole", "Scegli una scuola", Object.entries(catalogo).map(([id, scuola]) =>
-        [id, scuola.nome + (scuola.citta ? " · " + scuola.citta : "")])],
-      ["stile", "Stili", "Scegli uno stile", Array.from(new Set(eventi.flatMap(ev => ev._stili))).map(v => [v, v])],
-      ["citta", "Città", "Scegli una città", Array.from(new Set(eventi.map(citta).filter(Boolean))).map(v => [v, v])]
+      ["scuola", "Scuole", "Scegli una scuola", Object.keys(catalogo)],
+      ["stile", "Stili", "Scegli uno stile", Array.from(new Set(eventi.flatMap(ev => ev._stili)))],
+      ["citta", "Città", "Scegli una città", Array.from(new Set(eventi.map(citta).filter(Boolean)))],
+      ["regione", "Regioni", "Scegli una regione", Array.from(new Set(eventi.map(ev => ev.regione).filter(Boolean)))],
+      ["giorno", "Giorni", "Scegli un giorno", ordine.map(String)],
+      ["foglio", "Tipo di evento", "Scegli un tipo", (dati?.fogli || []).filter(f => !f._clandestini).map(f => f.nome)],
+      ["serie", "Serie", "", []]
     ];
     const seguiti = document.getElementById("sceltePreferenze");
     seguiti.className = "per-te-gruppi";
     seguiti.innerHTML = gruppi.map(([tipo, titolo, invito, valori]) => {
-      const etichette = new Map(valori);
       const prefisso = tipo + "|";
-      const correnti = Object.keys(profilo.voci).filter(k => k.startsWith(prefisso) && profilo.voci[k].seguito)
-        .map(k => k.slice(prefisso.length)).sort((a, b) => (etichette.get(a) || a).localeCompare(etichette.get(b) || b, "it"));
-      const opzioni = valori.filter(([v]) => !profilo.voci[chiave(tipo, v)]?.seguito)
-        .sort((a, b) => a[1].localeCompare(b[1], "it"));
-      return '<section><h3>' + titolo + '</h3><ul>' + correnti.map(v => {
-        const nome = esc(etichette.get(v) || v);
-        return '<li>' + nome + ' <button type="button" class="vicino" data-segui="' + tipo +
-          '" data-valore="' + esc(v) + '" aria-label="Smetti di seguire ' + nome + '">×</button></li>';
-      }).join("") + '</ul>' + (opzioni.length ?
+      const mie = Object.entries(profilo.voci).filter(([k]) => k.startsWith(prefisso))
+        .map(([k, v]) => [k.slice(prefisso.length), v]);
+      const nome = v => etichetta(tipo, v);
+      const confronta = (a, b) => tipo === "giorno" ? ordine.indexOf(+a) - ordine.indexOf(+b) : nome(a).localeCompare(nome(b), "it");
+      const correnti = mie.filter(([, v]) => v.seguito).map(([k]) => k).sort(confronta);
+      const abitudini = mie.filter(([, v]) => abitudine(v)).sort(([, a], [, b]) => punteggio(b) - punteggio(a)).map(([k]) => k);
+      const opzioni = valori.filter(v => !seguito(tipo, v)).sort(confronta);
+      if (tipo === "serie" && !correnti.length) return "";
+      return '<section><h3>' + titolo + '</h3>' +
+        (correnti.length ? '<ul>' + correnti.map(v => '<li>' + esc(nome(v)) + ' ' +
+          pulsante("togli", tipo, v, "×", "Smetti di seguire " + nome(v)) + '</li>').join("") + '</ul>' : "") +
+        (abitudini.length ? '<p class="per-te-motivo">Cerchi spesso:</p><ul class="abitudini">' + abitudini.map(v =>
+          '<li>' + esc(nome(v)) + ' ' + pulsante("segui", tipo, v, "Segui", "Segui " + nome(v)) +
+          pulsante("dimentica", tipo, v, "×", "Dimentica " + nome(v)) + '</li>').join("") + '</ul>' : "") +
+        (invito && opzioni.length ?
         '<form data-segui="' + tipo + '" class="per-te-riga">' +
         (tipo === "scuola" ? '<input type="search" class="filtro-eventi" aria-label="Cerca scuola" placeholder="Cerca scuola">' : "") +
         '<select required class="filtro-eventi" aria-label="' + invito +
-        '"><option value="">' + invito + '</option>' + opzioni.map(([id, nome]) =>
-          '<option value="' + esc(id) + '">' + esc(nome) + '</option>').join("") +
+        '"><option value="">' + invito + '</option>' + opzioni.map(v =>
+          '<option value="' + esc(v) + '">' + esc(nome(v)) + '</option>').join("") +
         '</select><button class="btn" type="submit">Segui</button></form>' : "") + '</section>';
     }).join("");
   }
 
-  document.getElementById("sceltePreferenze").addEventListener("click", e => {
-    const b = e.target.closest("button[data-segui]");
-    if (b) { cambia(b.dataset.segui, b.dataset.valore, true); ridisegna(); }
+  const modale = document.getElementById("modalePreferenze");
+  modale.addEventListener("click", e => {
+    const b = e.target.closest("button[data-azione]");
+    if (!b) return;
+    const { azione, tipo, valore } = b.dataset;
+    imposta(tipo, valore, azione === "segui");
+    ridisegna();
+    if (modale.open) disegnaSeguiti(tuttiEventi());
   });
   document.getElementById("sceltePreferenze").addEventListener("input", e => {
     if (e.target.type !== "search") return;
@@ -170,11 +345,15 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
     }
     if (menu.selectedOptions[0]?.hidden) menu.value = "";
   });
-  document.getElementById("sceltePreferenze").addEventListener("submit", e => {
+  modale.addEventListener("submit", e => {
     e.preventDefault();
     const f = e.target;
-    cambia(f.dataset.segui, f.querySelector("select").value, true);
+    if (f.id === "formZona") {
+      const [c, km] = f.querySelectorAll("select");
+      if (c.value) imposta("zona", c.value + "|" + km.value, true);
+    } else imposta(f.dataset.segui, f.querySelector("select").value, true);
     ridisegna();
+    if (modale.open) disegnaSeguiti(tuttiEventi());
   });
   const campo = document.getElementById("codicePreferenze");
   campo.value = codice;
@@ -217,5 +396,8 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
   window.addEventListener("focus", () => sincronizza());
   sincronizza();
 
-  return { citta, disegna, cambia, evento, salvato: ev => !!profilo.voci[chiave("evento", evento(ev))]?.seguito };
+  return {
+    citta, disegna, cambia, imposta, interesse, evento, seguito, zona, proposta, nascondiProposta, opzioniSegui,
+    salvato: ev => seguito("evento", evento(ev))
+  };
 }

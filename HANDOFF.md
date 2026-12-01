@@ -12,6 +12,17 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
   Dopo il merge riallineare `anteprima` a `master`.
 - Tutto il resto è già su `master`.
 
+## Preferenze e consigli "Per te" (01/12/2026, solo su `anteprima`)
+- Il sito impara dai filtri (stile, scuola, città, regione, scheda Serate/Workshop) e dai clic sugli eventi (Info, Mappa,
+  Calendario, Condividi, Salva → scuola e giorno della settimana): una "visita" per sessione, abitudine dopo 2 visite in 90 giorni.
+- Avviso "Cerchi spesso …: vuoi riceverne i consigli?" (Segui / No, grazie = dimentica / × = non ora) sotto gli stili.
+- "☆ Segui" su ogni scheda (serie, scuola, città, stili) e accanto al filtro scuola. Serie = titolo senza date/mesi/numeri + città
+  (`titoloSerie` in `sito/preferenze-dati.js`) in almeno 2 giorni diversi.
+- "La mia zona" (città + 0/25/50/100 km) nella modale: centro = media delle coordinate degli eventi di quella città (nessuna
+  posizione personale salvata). Nei consigli fuori zona passa solo ciò che l'utente segue; nel calendario il pulsante 🏠 si accende da solo.
+- Modale: per ogni gruppo seguiti + "Cerchi spesso" (Segui / Dimentica). Giorno e tipo di evento aiutano i consigli ma non bastano da soli.
+- Test: `node --test sito/tests/preferenze.test.mjs`.
+
 ## Cronologia
 
 ### Notifiche push Android
