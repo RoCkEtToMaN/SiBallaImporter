@@ -22,6 +22,10 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
   posizione personale salvata). Nei consigli fuori zona passa solo ciò che l'utente segue; nel calendario il pulsante 🏠 si accende da solo.
 - Modale: per ogni gruppo seguiti + "Cerchi spesso" (Segui / Dimentica). Giorno e tipo di evento aiutano i consigli ma non bastano da soli.
 - Test: `node --test sito/tests/preferenze.test.mjs`.
+- App (SiBallaApp, 01/12/2026): stesso profilo e stesse regole in C# (`Service/RegolePreferenze.cs`, `Service/ProfiloPreferenze.cs`):
+  se cambiano le regole in `sito/preferenze-dati.js` vanno cambiate anche lì. L'app sincronizza con `https://siballa.pages.dev/api/preferenze`:
+  **al merge su `master` togliere il controllo `hostname !== "anteprima.siballa.pages.dev"` in `sito/functions/api/preferenze.js`**
+  (e valutare di rinominare la tabella `preferenze_anteprima`), altrimenti la sincronizzazione dall'app resta spenta.
 
 ## Cronologia
 
