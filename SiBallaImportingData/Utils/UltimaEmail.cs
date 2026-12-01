@@ -5,12 +5,15 @@ namespace SiBallaImportingData.Utils
 {
     /// <summary>
     /// Ricorda gli eventi dell'ultima email mandata (ultima-email.json nella cartella dati), per mandarla
-    /// solo quando ce n'è almeno uno nuovo. Gli eventi che spariscono perché sono passati non contano:
+    /// quando c'è un evento nuovo o una conferma. Gli eventi che spariscono perché sono passati non contano:
     /// con la finestra dei prossimi Giorni che scorre, la lista cambierebbe tutti i giorni
     /// </summary>
     public static class UltimaEmail
     {
         private static string Percorso => DataPaths.Get("ultima-email.json");
+
+        private const string StatiRegistrati = "stati-verifica:v1";
+        private static string ChiaveInVerifica(Event e) => $"in-verifica:{Chiave(e)}";
 
         internal static string Chiave(Event e) => $"{e.PartyName?.Trim().ToLowerInvariant()}|{e.DateStart:yyyy-MM-dd}";
 
@@ -21,11 +24,35 @@ namespace SiBallaImportingData.Utils
             return eventi.Where(e => !precedenti.Contains(Chiave(e))).ToList();
         }
 
-        public static void Ricorda(List<Event> eventi)
+        public static List<Event> Confermati(IEnumerable<Event> bollettino)
+        {
+            var precedenti = Leggi();
+            return bollettino.Where(e => precedenti.Contains(ChiaveInVerifica(e))).ToList();
+        }
+
+        public static void InizializzaStati(IEnumerable<Event> inVerifica)
+        {
+            var precedenti = Leggi();
+            if (precedenti.Count == 0 || !precedenti.Add(StatiRegistrati))
+                return;
+
+            precedenti.UnionWith(inVerifica.Where(e => precedenti.Contains(Chiave(e))).Select(ChiaveInVerifica));
+            Salva(precedenti);
+        }
+
+        public static void Ricorda(List<Event> eventi, IEnumerable<Event>? inVerifica = null)
+        {
+            var chiavi = eventi.Select(Chiave).ToHashSet();
+            chiavi.Add(StatiRegistrati);
+            chiavi.UnionWith((inVerifica ?? []).Select(ChiaveInVerifica));
+            Salva(chiavi);
+        }
+
+        private static void Salva(HashSet<string> chiavi)
         {
             try
             {
-                File.WriteAllText(Percorso, JsonSerializer.Serialize(eventi.Select(Chiave).Distinct().ToList()));
+                File.WriteAllText(Percorso, JsonSerializer.Serialize(chiavi));
             }
             catch (Exception ex)
             {

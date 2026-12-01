@@ -70,10 +70,8 @@ namespace SiBallaImportingData.Utils
                 {
                     string firstSheetName = sheet.Properties.Title;
 
-                    // Se il nome contiene spazi, usa gli apostrofi
-                    string range = firstSheetName.Contains(" ")
-                        ? $"'{firstSheetName}'!A:Z"
-                        : $"{firstSheetName}!A:Z";
+                    // L'intestazione ID evento può essere dopo la colonna Z.
+                    string range = $"'{firstSheetName}'";
 
                     Console.WriteLine($"Usando range: {range}");
 
@@ -86,6 +84,7 @@ namespace SiBallaImportingData.Utils
                     {
                         // colonna "Luogo verificato": la cerco per nome nell'intestazione (riga 2), così non dipende dalla posizione
                         int? verifiedCol = FindHeaderColumn(values[1], VerifiedHeader);
+                        int? idEventoCol = FindHeaderColumn(values[1], IdEventoHeader);
                         if (verifiedCol is null)
                             Console.WriteLine($"[sheet] '{sheet.Properties.Title}': manca la colonna '{VerifiedHeader}' (scrivi l'intestazione nella riga 2, dopo l'ultima colonna)");
                         // colonna "Immagine": "sì" = l'immagine è su Appwrite Storage
@@ -149,6 +148,8 @@ namespace SiBallaImportingData.Utils
                                 var loc = ParseLocationCell(row[5]?.ToString());
                                 eventList.Add(new Event
                                 {
+                                    IdEvento = idEventoCol is int ie && row.Count > ie
+                                        ? Event.NormalizzaIdEvento(row[ie]?.ToString()) : null,
                                     SheetName = sheet.Properties.Title,
                                     SheetRow = values.IndexOf(row) + 1,
                                     SheetLocationRaw = row[5]?.ToString(),
@@ -367,6 +368,7 @@ namespace SiBallaImportingData.Utils
                     Console.WriteLine($"[sheet] '{sheetName}': manca la colonna '{ImageHeader}', le immagini caricate non vengono segnate");
                 // "Luogo verificato": "nuovo" se Gemini lo considera swing (va sul DB), altrimenti "da verificare" (resta fuori finché non scrivi "ok")
                 int? verifiedCol = header is null ? null : FindHeaderColumn(header, VerifiedHeader);
+                int? idEventoCol = header is null ? null : FindHeaderColumn(header, IdEventoHeader);
                 if (verifiedCol is null)
                     Console.WriteLine($"[sheet] '{sheetName}': manca la colonna '{VerifiedHeader}', le righe nuove non vengono segnate e andranno tutte sul DB");
 
@@ -428,6 +430,8 @@ namespace SiBallaImportingData.Utils
                         Set(ic2, ImageYes);
                     if (verifiedCol is int vc)
                         Set(vc, ev.StatoNuovaRiga ?? VerifiedPending);
+                    if (idEventoCol is int ie)
+                        Set(ie, Event.NormalizzaIdEvento(ev.IdEvento) ?? Guid.NewGuid().ToString("D"));
                     return (IList<object>)row;
                 }).ToList();
 
@@ -1407,6 +1411,7 @@ namespace SiBallaImportingData.Utils
         public static bool Scartato(Event e) => e.LuogoVerificato is VerifiedNo or VerifiedMercatino or VerifiedWorkshop;
 
         public const string ImageHeader = "Immagine";
+        private const string IdEventoHeader = "ID evento";
         public const string ImageYes = "sì";
         public const string ImageNo = "no";   // cercata sul sito della riga senza trovarla: non la ricerco a ogni giro
         public const string ImageLogo = "logo";   // nessuna immagine dell'evento: logo dell'organizzatore (data/loghi)

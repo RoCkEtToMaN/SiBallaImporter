@@ -71,19 +71,74 @@ export async function rimuoviDispositivo(db, autore) {
   await db.prepare("DELETE FROM dispositivi_notifiche WHERE autore = ?1").bind(autore).run();
 }
 
-export async function notificaAutore(env, autore, { titolo, corpo, sezione, annuncio }) {
+export async function notificaAutore(env, autore, avviso) {
+  if (!autore) return;
+  await notificaDestinatari(env, avviso, async (db, soglia) => {
+    const destinatario = await db.prepare("SELECT dispositivo FROM dispositivi_notifiche WHERE autore = ?1 AND aggiornato >= ?2")
+      .bind(autore, soglia).first();
+    return destinatario ? [{ autore, dispositivo: destinatario.dispositivo }] : [];
+  });
+}
+
+export function notificaDiscussione(env, { annuncio, messaggio, mittente, autoreAnnuncio }) {
+  const avviso = {
+    titolo: "Nuova risposta in Bacheca",
+    corpo: "C’è un nuovo messaggio in una discussione a cui partecipi.",
+    sezione: "bacheca", annuncio,
+  };
+  return notificaDestinatari(env, avviso, async (db, soglia) => {
+    const { results } = await db.prepare(`
+      SELECT d.autore, d.dispositivo
+      FROM (
+        SELECT ?1 AS autore
+        UNION
+        SELECT autore FROM messaggi WHERE annuncio = ?2 AND id < ?3 AND nascosto = 0
+      ) AS partecipanti
+      JOIN dispositivi_notifiche d ON d.autore = partecipanti.autore
+      WHERE d.autore <> ?4 AND d.autore <> '' AND d.aggiornato >= ?5
+    `).bind(autoreAnnuncio, annuncio, messaggio, mittente, soglia).all();
+    return results;
+  });
+}
+
+async function notificaDestinatari(env, { titolo, corpo, sezione, annuncio }, seleziona) {
   const account = configurazioneFcm(env);
   const db = env.VISITE;
-  if (!account || !db || !autore) return;
+  if (!account || !db) {
+    console.warn("Push siBalla: configurazione mancante", sezione);
+    return;
+  }
 
   await preparaNotifiche(db);
-  const destinatario = await db.prepare("SELECT dispositivo FROM dispositivi_notifiche WHERE autore = ?1 AND aggiornato >= ?2")
-    .bind(autore, Date.now() - DURATA_REGISTRAZIONE).first();
-  if (!destinatario) return;
+  const destinatari = await seleziona(db, Date.now() - DURATA_REGISTRAZIONE);
+  if (!destinatari.length) {
+    console.info("Push siBalla: dispositivo non registrato", sezione);
+    return;
+  }
 
   const data = { titolo, corpo, sezione };
   if (Number.isSafeInteger(annuncio) && annuncio > 0) data.annuncio = String(annuncio);
-  const token = await tokenGoogle(account);
+  let token;
+  try { token = await tokenGoogle(account); }
+  catch (errore) {
+    const stato = /^OAuth HTTP [0-9]{3}$/.test(errore?.message) ? errore.message : "errore di autenticazione";
+    console.warn("Push siBalla:", sezione, stato);
+    throw errore;
+  }
+
+  // Cloudflare consente sei connessioni in parallelo, incluse quelle degli altri avvisi.
+  const dimensioneGruppo = 4;
+  let primoRifiuto;
+  for (let i = 0; i < destinatari.length; i += dimensioneGruppo) {
+    const risultati = await Promise.allSettled(destinatari.slice(i, i + dimensioneGruppo)
+      .map(destinatario => inviaNotifica(db, account, token, destinatario, data)));
+    primoRifiuto ??= risultati.find(risultato => risultato.status === "rejected");
+  }
+  if (primoRifiuto) throw primoRifiuto.reason;
+}
+
+async function inviaNotifica(db, account, token, destinatario, data) {
+  const { sezione } = data;
   const risposta = await fetch(`https://fcm.googleapis.com/v1/projects/${account.project_id}/messages:send`, {
     method: "POST",
     signal: AbortSignal.timeout(8000),
@@ -92,13 +147,21 @@ export async function notificaAutore(env, autore, { titolo, corpo, sezione, annu
       message: { token: destinatario.dispositivo, data, android: { priority: "high", ttl: "86400s" } }
     })
   });
-  if (risposta.ok) return;
+  if (risposta.ok) {
+    console.info("Push siBalla: accettata da Firebase", sezione);
+    return;
+  }
   if (risposta.status === 401 && oauth?.token === token) oauth = undefined;
   const errore = await risposta.json().catch(() => null);
-  if (risposta.status === 404 && errore?.error?.details?.some(d =>
-    d["@type"] === "type.googleapis.com/google.firebase.fcm.v1.FcmError" && d.errorCode === "UNREGISTERED")) {
+  const dettagli = Array.isArray(errore?.error?.details) ? errore.error.details : [];
+  const codiceFcm = dettagli.find(d => d?.["@type"] === "type.googleapis.com/google.firebase.fcm.v1.FcmError")?.errorCode;
+  const motivoGoogle = dettagli.find(d => d?.["@type"] === "type.googleapis.com/google.rpc.ErrorInfo")?.reason;
+  const codici = [errore?.error?.status, codiceFcm, motivoGoogle]
+    .filter(codice => typeof codice === "string" && /^[A-Z_0-9]{1,80}$/.test(codice));
+  console.warn("Push siBalla: rifiutata da Firebase", sezione, risposta.status, account.project_id, ...codici);
+  if (risposta.status === 404 && codiceFcm === "UNREGISTERED") {
     await db.prepare("DELETE FROM dispositivi_notifiche WHERE autore = ?1 AND dispositivo = ?2")
-      .bind(autore, destinatario.dispositivo).run();
+      .bind(destinatario.autore, destinatario.dispositivo).run();
     return;
   }
   throw new Error("FCM HTTP " + risposta.status);

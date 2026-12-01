@@ -6,6 +6,15 @@ namespace SiBallaImportingData.Model
     {
         public int Id { get; set; }
 
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+        public string? IdEvento { get; set; }
+
+        [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+        public string? IdScuola { get; set; }
+
+        public static string? NormalizzaIdEvento(string? valore) =>
+            Guid.TryParseExact(valore?.Trim(), "D", out var id) && id != Guid.Empty ? id.ToString("D") : null;
+
         // Copia per il bollettino: integrare gli orari non deve modificare lo Sheet in memoria.
         public Event Copy() => (Event)MemberwiseClone();
 

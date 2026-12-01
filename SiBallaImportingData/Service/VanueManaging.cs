@@ -1,4 +1,4 @@
-﻿using SiBallaImportingData.Model;
+using SiBallaImportingData.Model;
 using SiBallaImportingData.Utils;
 using System.Globalization;
 using System.Net;
@@ -36,6 +36,8 @@ public class VenueInfo
 
 public class OrganizerVenues
 {
+    [System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
+    public ScuolaInfo? Scuola { get; set; }
     public VenueInfo Default { get; set; } = new();
     public Dictionary<string, VenueInfo> Events { get; set; } = new();
 }
@@ -82,6 +84,10 @@ public class KnownVenueStore
         _dirty = false;
         Console.WriteLine($"[store] Salvato in {_path}");
     }
+
+    public IEnumerable<ScuolaInfo> Scuole => _data.Values.Select(v => v.Scuola).OfType<ScuolaInfo>()
+        .OrderBy(s => s.Nome, StringComparer.CurrentCultureIgnoreCase)
+        .ThenBy(s => s.Citta, StringComparer.CurrentCultureIgnoreCase);
 
     // ---------- Ricerca ----------
 

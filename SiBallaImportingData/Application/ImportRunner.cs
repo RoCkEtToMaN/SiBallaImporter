@@ -48,6 +48,7 @@ internal static class ImportRunner
         var importDataFromWeb = new ImportDataFromWeb();
         var eventiSheet = ImportData.LoadFile();
         var sheetEvents = eventiSheet.Values.SelectMany(x => x).ToList();
+        DizionarioScuole.SegnalaVarianti(sheetEvents, store.Scuole);
 
         // PULIZIA: righe future dello Sheet che sono lezioni e non eventi (stessa regola del filtro sugli eventi trovati online)
         // --pulisci-lezioni le elenca soltanto, --pulisci-lezioni-scrivi le cancella dallo Sheet. Poi il programma si ferma
@@ -265,7 +266,10 @@ internal static class ImportRunner
             await appWriteService.ResetDbAsync();
 
         if (opzioni.EnableImportingOnDB)
+        {
+            DizionarioScuole.Associa(sheetEvents, store.Scuole);
             await SincronizzaDatabaseAsync(eventiSheet, sheetEvents, appWriteService);
+        }
     }
 
     // Stesso confronto dell?import, indipendente dalla durata e dalle varianti del titolo.
@@ -314,14 +318,19 @@ internal static class ImportRunner
             $"{altriOnline.Count} online non nello Sheet, {luogoSconosciuto.Count} con luogo sconosciuto");
 
         // giro quotidiano: niente email (e niente Gemini) se non c'è nessun evento nuovo dall'ultima
+        var inVerifica = daVerificare.Select(x => x.Evento).ToList();
         var nuovi = UltimaEmail.Nuovi(eventiEmail);
-        if (opzioni.EmailSoloSeCambia && nuovi.Count == 0)
+        var confermati = UltimaEmail.Confermati(bollettino);
+        if (opzioni.EmailSoloSeCambia && nuovi.Count == 0 && confermati.Count == 0)
         {
-            Console.WriteLine($"📭 Nessun evento nuovo rispetto all'ultima email ({eventiEmail.Count} eventi): email non inviata");
+            if (string.IsNullOrWhiteSpace(settings.Email.PreviewFile))
+                UltimaEmail.InizializzaStati(inVerifica);
+            Console.WriteLine($"Nessun evento nuovo o confermato rispetto all'ultima email ({eventiEmail.Count} eventi): email non inviata");
         }
         else
         {
             Console.WriteLine($"📬 Eventi nuovi rispetto all'ultima email: {nuovi.Count} su {eventiEmail.Count}");
+            Console.WriteLine($"Eventi passati da da verificare al bollettino: {confermati.Count}");
             // le righe dello Sheet le hai già curate tu; l'AI controlla solo gli eventi online rimasti fuori
             if (altriOnline.Count > 0)
             {
@@ -333,7 +342,7 @@ internal static class ImportRunner
             // se non è partita gli eventi restano "nuovi" e il programma esce con errore:
             // su GitHub il run fallisce (arriva la mail) e il tentativo dell'ora dopo la rimanda
             if (inviata && string.IsNullOrWhiteSpace(settings.Email.PreviewFile))
-                UltimaEmail.Ricorda(eventiEmail);
+                UltimaEmail.Ricorda(eventiEmail, inVerifica);
             else if (!inviata)
                 Environment.ExitCode = 1;
         }
@@ -404,6 +413,7 @@ internal static class ImportRunner
         d.Duration = e.Duration;
         d.Type = e.Type;
         d.Organizer = e.Organizer;
+        d.IdScuola = e.IdScuola;
         d.NameAndData = e.NameAndData;
         d.MonthYear = e.MonthYear;
         d.TeachersConfirmed = e.TeachersConfirmed;

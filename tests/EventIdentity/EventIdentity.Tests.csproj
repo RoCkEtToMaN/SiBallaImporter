@@ -4,5 +4,6 @@
 <Compile Include="../../SiBallaImportingData/Model/Event.cs" Link="Event.cs" />
 <Compile Include="../../SiBallaImportingData/Model/EventDetail.cs" Link="EventDetail.cs" />
 <Compile Include="../../SiBallaImportingData/Utils/EventIdentity.cs" Link="EventIdentity.cs" />
+<Compile Include="../../SiBallaImportingData/Utils/DizionarioScuole.cs" Link="DizionarioScuole.cs" />
 </ItemGroup>
 </Project>

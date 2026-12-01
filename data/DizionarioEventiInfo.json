@@ -509,6 +509,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Balboa",
           "Lindy"
@@ -568,6 +569,25 @@
         "stili": [
           "Balboa",
           "Shag"
+        ]
+      },
+      "lo swing del principe lindy hop boogie woogie night dj jivin charlie": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-01",
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -784,6 +804,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Blues"
         ]
@@ -927,6 +948,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Balboa",
           "Lindy",
@@ -946,7 +968,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       },
       "crazy swing ball capodanno da wham": {
         "organizer": null,
@@ -1233,6 +1258,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Balboa"
         ]
@@ -1364,6 +1390,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy",
           "Blues"
@@ -1461,7 +1488,11 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
       },
       "swing aperidance senigallia an college": {
         "organizer": null,
@@ -1478,6 +1509,24 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "xmas party live music con i cross stompers swing band aperidance": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -1651,6 +1700,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -1744,6 +1794,42 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "wrapped il nostro in musica live music tba": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "wrapped il nostro in musica max vigilante trio live": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -1781,6 +1867,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -1934,7 +2021,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing n shout halloween night": {
@@ -1953,6 +2043,24 @@
         "notes": null
       },
       "festa della matricola swing ball at brooklyn": {
+        "organizer": null,
+        "city": "Perugia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "swing bells pranzo di natale happy feet": {
         "organizer": null,
         "city": "Perugia",
         "country": "Italia",
@@ -2094,7 +2202,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
     },
     "events": {
       "1er booster balboa danse swing bordeaux atelier sante": {
@@ -2128,6 +2240,25 @@
         "notes": null,
         "stili": [
           "Balboa"
+        ]
+      },
+      "soiree swing claribol stompers festival asc": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
         ]
       }
     }
@@ -2522,7 +2653,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "il ballo dei fantasmi": {
@@ -2828,6 +2962,25 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "ballificio fast feet": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Shag"
+        ]
       }
     }
   },
@@ -3006,6 +3159,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-08",
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Balboa",
           "Shag"
@@ -3027,6 +3181,25 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "boogie roll party night": {
+        "organizer": null,
+        "city": "Monza e Brianza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Shag"
         ]
       }
     }
@@ -3114,6 +3287,24 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "aperiswing della domenica evento gratuito": {
+        "organizer": null,
+        "city": "Fermo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -3264,6 +3455,24 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "the party before christmas show social dance": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -3481,6 +3690,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -3534,7 +3744,12 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Shag",
+        "Balboa"
+      ]
     },
     "events": {
       "fly me to the moon": {
@@ -3555,6 +3770,24 @@
           "Lindy",
           "Shag",
           "Balboa"
+        ]
+      },
+      "santa l oca social fast feet": {
+        "organizer": null,
+        "city": "Parma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -3765,15 +3998,15 @@
         "city": "Palermo",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 38.1195182800293,
-        "lng": 13.362680435180664,
-        "geocodedAddress": null,
+        "venueName": "Radici",
+        "address": "Via Antonio Gagini, 23",
+        "lat": 38.1202217,
+        "lng": 13.3621221,
+        "geocodedAddress": "Via Antonio Gagini, 23",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «Le domeniche da Radici SocialLezionePratica Via Antonio Gagini, 23, 90133 Palermo PA, Italia»; fonte: https://socialswing.it",
         "stili": [
           "Lindy"
         ]
@@ -3981,6 +4214,24 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "sunday sinners swing social dance by nat marty": {
+        "organizer": null,
+        "city": "Ascoli Piceno",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -4237,11 +4488,30 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
       },
       "follower style": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "savoy swingtime ball sunday": {
         "organizer": null,
         "city": "Rimini",
         "country": "Italia",
@@ -4283,15 +4553,15 @@
         "city": "Vienna",
         "country": "Austria",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 48.20656967163086,
-        "lng": 16.354389190673828,
-        "geocodedAddress": null,
+        "venueName": "25hours Hotel",
+        "address": "Lerchenfelder Straße 1 3",
+        "lat": 48.2064774,
+        "lng": 16.3546214,
+        "geocodedAddress": "Lerchenfelder Straße 1 3",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-30 locale '25hours Hotel' trovato sulla mappa; il testo dice: «For almost a decade now, he’s been hosting Swing & Roll every Wednesday at the 25hours Hotel in Vienna»; fonte: https://www.kingd.at/d-j",
         "stili": [
           "Lindy"
         ]
@@ -4380,7 +4650,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing jazz charleston livello aperto piazza bologna": {
@@ -4427,7 +4700,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-11-23"
+        "agenteNonTrovato": "2026-11-23",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -4476,15 +4752,15 @@
         "city": "Torino",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 45.07727813720703,
-        "lng": 7.683310031890869,
-        "geocodedAddress": null,
+        "venueName": "Mercato Centrale Torino",
+        "address": "Piazza della Repubblica 25",
+        "lat": 45.0770685,
+        "lng": 7.6834372,
+        "geocodedAddress": "Piazza della Repubblica 25",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «Mercato Centrale Torino – Piazza della Repubblica 25»; fonte: https://www.facebook.com/turincats/posts/%F0%9D%97%94%F0%9D%97%BD%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%98%80%F0%9D%98%84%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4-%F0%9D%97%94%F0%9D%97%BD%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B6%F0%9D%98%84%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%81-%F0%9D%97%97%F0%9D%97%BC%F0%9D%97%BA%F0%9D%97%B2%F0%9D%97%BB%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%AE-%F0%9D%9F%AD%F0%9D%9F%B2-%F0%9D%97%A1%F0%9D%97%BC%F0%9D%98%83%F0%9D%97%B2%F0%9D%97%BA%F0%9D%97%AF%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%A0%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%B0%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%BC-%F0%9D%97%96%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%BF%F0%9D%97%AE%F0%9D%97%B9%F0%9D%97%B2-%F0%9D%97%A7%F0%9D%97%BC%F0%9D%97%BF%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%BC-%F0%9D%97%9C%F0%9D%97%BB%F0%9D%97%B4%F0%9D%97%BF%F0%9D%97%B2%F0%9D%98%80%F0%9D%98%80%F0%9D%97%BC-%F0%9D%97%B4%F0%9D%97%BF%F0%9D%97%AE%F0%9D%98%81%F0%9D%98%82%F0%9D%97%B6/1407630801363323",
         "stili": [
           "Lindy"
         ]
@@ -4568,16 +4844,15 @@
         "city": "Roma",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 41.851810455322266,
-        "lng": 12.466970443725586,
-        "geocodedAddress": null,
+        "venueName": "Riva Marconi",
+        "address": "Lungotevere Dante, 275",
+        "lat": 41.850733,
+        "lng": 12.4700154,
+        "geocodedAddress": "Lungotevere Dante, 275",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-11-30 via confermata dalla mappa; il testo dice: «Riva Marconi Swing mer 2 dic 2026 ore 20:30 Riva Marconi — Roma Lungotevere Dante, 275»; fonte: https://www.swingdance.app",
         "stili": [
           "Lindy"
         ]
@@ -4615,6 +4890,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Balboa",
           "Lindy"
@@ -4783,7 +5059,12 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
       },
       "light town swing": {
         "organizer": null,
@@ -4816,7 +5097,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie",
+        "Lindy"
+      ]
     },
     "events": {
       "the rockodiles in concerto dj rocketeer": {
@@ -4832,7 +5117,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       },
       "jazz lab orchestra swing boogie dance night": {
         "organizer": null,
@@ -4900,6 +5188,21 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "perry boogie meets sery lee bowling seventies venerdi dicembre": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Bowling Seventies",
+        "address": "Via Ausa 101",
+        "lat": 43.9886925,
+        "lng": 12.5286808,
+        "geocodedAddress": "Via Ausa 101",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-11-30 via confermata dalla mappa; il testo dice: «Bowling Seventies – Via Ausa 101, Cerasolo Ausa (RN)»; fonte: https://e-swing.it/events/perry-boogie-amp-clai-stones-revue-bowling-seventies-venerdi-6-novembre/137928"
       }
     }
   },
@@ -4967,7 +5270,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -5005,6 +5311,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -5079,7 +5386,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Balboa"
+        "Balboa",
+        "SlowBal"
       ]
     },
     "events": {
@@ -5123,14 +5431,14 @@
         "country": "Italia",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": 45.52241134643555,
-        "lng": 10.182049751281738,
-        "geocodedAddress": null,
+        "address": "Via Genova 76/b",
+        "lat": 45.5220517,
+        "lng": 10.1822592,
+        "geocodedAddress": "Via Genova 76/b",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-01 via confermata dalla mappa; il testo dice: «Brescia Balboa Series 4TH Edition December, Via Genova 76/b, 25125 Brescia, Italy, 4 December to 6 December»; fonte: https://allevents.in/brescia/brescia-balboa-series-4th-edition-december/200030803440404",
         "stili": [
           "Balboa"
         ]
@@ -5187,7 +5495,46 @@
         "verifiedOn": null,
         "notes": null,
         "stili": [
-          "Balboa"
+          "Balboa",
+          "SlowBal"
+        ]
+      },
+      "brescia balboa series 4th february": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "SlowBal"
+        ]
+      },
+      "brescia balboa series 4th march": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "SlowBal"
         ]
       }
     }
@@ -5222,7 +5569,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -6960,7 +7310,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing park events al jester club": {
@@ -6975,6 +7328,24 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "swing park events al jester club il": {
+        "organizer": null,
+        "city": "Cagliari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -7115,7 +7486,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -7275,6 +7649,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -7442,6 +7817,24 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "manhattan in swing": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -7904,7 +8297,13 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Blues",
+        "Lindy",
+        "Shag"
+      ]
     },
     "events": {
       "solo jazz lindy hop vikend delavnica remy kouakou kouame": {
@@ -7921,6 +8320,67 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "fast slow mix jam session swing plesni vecer v kazini": {
+        "organizer": null,
+        "city": "Lubiana",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag",
+          "SlowBal"
+        ]
+      },
+      "fast slow mix swing plesni vecer": {
+        "organizer": null,
+        "city": "Lubiana",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "st louis shag vikend delavnica za zacetnike in nadaljevalce": {
+        "organizer": null,
+        "city": "Lubiana",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "StLouisShag"
+        ]
       }
     }
   },
@@ -8743,7 +9203,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -9638,6 +10101,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Blues"
         ]
@@ -9675,6 +10139,24 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "gheswingers nel paese delle meraviglie": {
+        "organizer": null,
+        "city": "Treviso",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -10579,7 +11061,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "the jukebox sabato novembre": {
@@ -10598,6 +11084,25 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "the jukebox sabato dicembre": {
+        "organizer": null,
+        "city": "Verona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
         ]
       }
     }
@@ -10749,6 +11254,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
+        "Lindy",
         "Balboa"
       ]
     },
@@ -10783,6 +11289,25 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-11-29",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "pratica di lindy hop": {
+        "organizer": null,
+        "city": "Como",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -11888,6 +12413,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -11927,6 +12453,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -12051,6 +12578,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Blues",
           "Lindy"
@@ -12107,6 +12635,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -12236,6 +12765,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -12312,6 +12842,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -12368,6 +12899,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -12396,15 +12928,15 @@
         "city": "Treviso",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 45.629451751708984,
-        "lng": 12.16466999053955,
-        "geocodedAddress": null,
+        "venueName": "Hera’s Cocktail Club",
+        "address": "Via Zagaria 2",
+        "lat": 45.627691,
+        "lng": 12.1729246,
+        "geocodedAddress": "Via Zagaria 2",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Hera’s Cocktail Club Via Zagaria 2, Quinto di Treviso (TV)»; fonte: https://www.facebook.com/doowopboogie"
       }
     }
   },
@@ -12474,6 +13006,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-18",
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Blues"
         ]
@@ -12512,6 +13045,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-01",
         "stili": [
           "Lindy"
         ]
@@ -12623,6 +13157,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-01",
         "stili": [
           "Balboa"
         ]
@@ -13291,6 +13826,24 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-10"
+      },
+      "coup de foudre rock swing sur la piste": {
+        "organizer": null,
+        "city": "Occitania",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -16930,7 +17483,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swinginpratica": {
@@ -16946,7 +17502,28 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "swing in factory": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -17048,7 +17625,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -17249,7 +17829,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "november swing con lucio vallisneri": {
@@ -17269,6 +17853,24 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "pandoro in the jam con lucio vallisneri": {
+        "organizer": null,
+        "city": "Parma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -18222,6 +18824,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -18250,15 +18853,15 @@
         "city": "Verona",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Brothers Valpolicella",
+        "address": "Via Torino 30c",
+        "lat": 45.4412447,
+        "lng": 10.9958661,
+        "geocodedAddress": "Via Torino 30c",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-28 via confermata dalla mappa; il testo dice: «BACK TO SWING DJ Set - Facebook - Music event in Verona by The Brothers Valpolicella on Monday, October 26 2026. Via Torino 30c Arbizzano VR, Verona, Veneto, It…»; fonte: https://www.facebook.com/events/the-brothers-valpolicella/back-to-swing-dj-set/1590516305560716",
         "stili": [
           "Lindy"
         ]
@@ -18970,6 +19573,27 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "soiree lindy hop": {
+        "organizer": null,
+        "city": "Estrie",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Charleston",
+          "Lindy",
+          "Shag"
+        ]
       }
     }
   },
@@ -19391,6 +20015,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Lindy"
         ]
@@ -19467,6 +20092,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Balboa",
           "Charleston",
@@ -19507,6 +20133,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-28",
         "stili": [
           "Balboa"
         ]
@@ -19547,6 +20174,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-29",
         "stili": [
           "Lindy"
         ]
@@ -19584,6 +20212,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -19621,6 +20250,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-11-30",
         "stili": [
           "Lindy"
         ]
@@ -19983,7 +20613,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
     },
     "events": {
       "bluest blues epic day new years event": {
@@ -20002,6 +20636,24 @@
         "notes": null,
         "stili": [
           "Blues"
+        ]
+      },
+      "blue magic xmas party": {
+        "organizer": null,
+        "city": "Suffolk",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -22512,15 +23164,15 @@
         "city": "Bergamo",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Daste",
+        "address": "via Daste e Spalenga 15",
+        "lat": 45.6939476,
+        "lng": 9.704314,
+        "geocodedAddress": "via Daste e Spalenga 15",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-28 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Dove? Al Daste, via Daste e Spalenga 15, Bergamo»; fonte: https://allevents.in/bergamo/swing-home-night-daste/200030849911315",
         "stili": [
           "Lindy"
         ]
@@ -22552,15 +23204,15 @@
         "city": "Roma",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Ellington Club",
+        "address": "Via Anassimandro",
+        "lat": 41.8837896,
+        "lng": 12.5348836,
+        "geocodedAddress": "Via Anassimandro",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-11-28 via confermata dalla mappa; il testo dice: «Swing Dream Factory all’Ellington Club. 28 novembre 2026 Via Anassimandro, Roma.»; fonte: https://www.swingdreamfactory.com/lindy-hop-a-roma",
         "stili": [
           "Lindy"
         ]
@@ -22734,6 +23386,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-01",
         "stili": [
           "Balboa",
           "Lindy"
@@ -24348,6 +25001,21 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "boogie drop vol voodoo rockets dj lucio vallisneri": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Bounce to Bounce",
+        "address": "Via Carlo Carli, 56",
+        "lat": 44.4793976,
+        "lng": 11.3987972,
+        "geocodedAddress": "Via Carlo Carli, 56",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «New Boogie Drop vol.1 - Voodoo Rockets + dj Lucio Vallisneri dom 29 nov 2026 ore 16:00 Bounce to Bounce — Bologna Via Carlo Carli, 56, Bologna»; fonte: https://www.swingdance.app/events/bologna/boogie-woogie"
       }
     }
   },
@@ -24408,13 +25076,13 @@
         "country": "Italia",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
-        "verified": false,
-        "source": null,
-        "verifiedOn": null,
+        "address": "Viale Brigata Bisagno 2",
+        "lat": 44.403629302978516,
+        "lng": 8.947310447692871,
+        "geocodedAddress": "Viale Brigata Bisagno 2",
+        "verified": true,
+        "source": "manuale",
+        "verifiedOn": "2026-11-28",
         "notes": null,
         "geminiNonTrovato": "2026-11-21",
         "stili": [
@@ -25264,7 +25932,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-11-30"
       }
     }
   },
@@ -25282,7 +25951,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Blues"
+      ]
     },
     "events": {
       "swing night social dance con strictly di priscio": {
@@ -25301,6 +25974,24 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "the blues corner social dance": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
         ]
       }
     }
@@ -25386,14 +26077,18 @@
       "country": "France",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Rue Amélie",
+      "lat": 48.85906982421875,
+      "lng": 2.307460069656372,
+      "geocodedAddress": "Rue Amélie",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "paris stops routine": {
@@ -25416,6 +26111,24 @@
           "Lindy",
           "SoloJazz"
         ]
+      },
+      "jazzy feet years a party weekend": {
+        "organizer": null,
+        "city": "Ile-de-France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 48.85906982421875,
+        "lng": 2.307460069656372,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -25426,12 +26139,12 @@
       "country": "France",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Boulevard de Yougoslavie",
+      "lat": 48.08879089355469,
+      "lng": -1.659409999847412,
+      "geocodedAddress": "Boulevard de Yougoslavie",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null
     },
@@ -25443,14 +26156,18 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 48.08879089355469,
+        "lng": -1.659409999847412,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-23"
+        "geminiNonTrovato": "2026-11-23",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -25962,7 +26679,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing in the city mit dj king d": {
@@ -25983,6 +26703,24 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "swing weihnachtsfeier": {
+        "organizer": null,
+        "city": "Vienna",
+        "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -26000,7 +26738,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Balboa",
+        "Shag"
+      ]
     },
     "events": {
       "snowball session chaaange partner": {
@@ -26021,6 +26764,24 @@
           "Balboa",
           "Lindy",
           "Shag"
+        ]
+      },
+      "after xmas party": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -26614,12 +27375,1084 @@
       }
     }
   },
-  "annette wolf house of music|": {
+  "alessandro capaccioli|firenze": {
     "default": {
-      "organizer": "Annette & Wolf (House of Music)",
-      "city": ""
+      "organizer": "Alessandro Capaccioli",
+      "city": "Firenze",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
     },
-    "events": {},
+    "events": {
+      "il boogie e non solo e qui": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
+      }
+    }
+  },
+  "swing n rhythm e myriam tetreault|montreal": {
+    "default": {
+      "organizer": "Swing 'N' Rhythm e Myriam Tétreault",
+      "city": "Montreal",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dimanche apero swing solo jazz special noel competition solo jazz": {
+        "organizer": null,
+        "city": "Montreal",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "andreas hoppe e swing connects|cologne": {
+    "default": {
+      "organizer": "Andreas Hoppe e Swing Connects !!!",
+      "city": "Cologne",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "der vorhang fallt der abschieds lindy hop heaven": {
+        "organizer": null,
+        "city": "Cologne",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "balboa baby vienna e sandra hartbach|vienna": {
+    "default": {
+      "organizer": "Balboa, Baby Vienna e Sandra Hartbach",
+      "city": "Vienna",
+      "country": "Austria",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "shuffle cafe silvester": {
+        "organizer": null,
+        "city": "Vienna",
+        "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
+  },
+  "mr pingle|hamburg": {
+    "default": {
+      "organizer": "Mr. Pingle",
+      "city": "Hamburg",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy lights ball": {
+        "organizer": null,
+        "city": "Hamburg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "fast feet friday pdx|multnomah county": {
+    "default": {
+      "organizer": "Fast Feet Friday PDX",
+      "city": "Multnomah County",
+      "country": "Stati Uniti d'America",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "SlowBal"
+      ]
+    },
+    "events": {
+      "save the date keep bal weird pdx": {
+        "organizer": null,
+        "city": "Multnomah County",
+        "country": "Stati Uniti d'America",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "SlowBal"
+        ]
+      }
+    }
+  },
+  "hot rock n boogie|greater lincolnshire": {
+    "default": {
+      "organizer": "Hot Rock n Boogie",
+      "city": "Greater Lincolnshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "hot rock n boogie": {
+        "organizer": null,
+        "city": "Greater Lincolnshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
+      }
+    }
+  },
+  "rocking hop lauris laeti e altri 2|metropolitan france": {
+    "default": {
+      "organizer": "Rocking'hop, Lauris & Laeti e altri 2",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "micro festival swing 5eme samedi janvier": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "annette achhammer e swing dance lindy hop events|padova": {
+    "default": {
+      "organizer": "Annette Achhammer e Swing Dance / Lindy Hop Events",
+      "city": "Padova",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "king swing in padua abano terme": {
+        "organizer": null,
+        "city": "Padova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "daniele ferraris world dance academy|alessandria": {
+    "default": {
+      "organizer": "Daniele Ferraris World Dance Academy",
+      "city": "Alessandria",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "serata lindy hop spettacolo drag": {
+        "organizer": null,
+        "city": "Alessandria",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "katrien greven e veronique dullers|limburg": {
+    "default": {
+      "organizer": "Katrien Greven e Veronique Dullers",
+      "city": "Limburg",
+      "country": "Belgium",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy blues social": {
+        "organizer": null,
+        "city": "Limburg",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "rock swing easy|pisa": {
+    "default": {
+      "organizer": "Rock & Swing Easy",
+      "city": "Pisa",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "ballast che ti passa": {
+        "organizer": null,
+        "city": "Pisa",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "salento swing people|lecce": {
+    "default": {
+      "organizer": "Salento Swing People",
+      "city": "Lecce",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "c era una volta lo swing vintage party": {
+        "organizer": null,
+        "city": "Lecce",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "sax ale le 14b e altri 2|brussels capital": {
+    "default": {
+      "organizer": "Sax & Ale, Le 14B e altri 2",
+      "city": "Brussels-Capital",
+      "country": "Belgium",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "salt peanuts atelier aperitif dansant swing": {
+        "organizer": null,
+        "city": "Brussels-Capital",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the great coconut club|udine": {
+    "default": {
+      "organizer": "The Great Coconut Club",
+      "city": "Udine",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "balboa bay share your swing side event": {
+        "organizer": null,
+        "city": "Udine",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
+  },
+  "|regional unit of central athens": {
+    "default": {
+      "organizer": "Τζαζ Αντιδραστήρας",
+      "city": "Regional Unit of Central Athens",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "yrs party w soul peanuts live": {
+        "organizer": null,
+        "city": "Regional Unit of Central Athens",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "gheswingers hot rod garage treviso by alby for friends e altri 3|treviso": {
+    "default": {
+      "organizer": "GheswingerS, Hot Rod Garage Treviso by Alby For Friends e altri 3",
+      "city": "Treviso",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the boogie express": {
+        "organizer": null,
+        "city": "Treviso",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "jazz factory|uusimaa": {
+    "default": {
+      "organizer": "Jazz Factory",
+      "city": "Uusimaa",
+      "country": "Finland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "jazz factory s christmas special": {
+        "organizer": null,
+        "city": "Uusimaa",
+        "country": "Finland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "karl brochard|ile de france": {
+    "default": {
+      "organizer": "Karl Brochard",
+      "city": "Ile-de-France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "whisper not time to celebrate": {
+        "organizer": null,
+        "city": "Ile-de-France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "asso tap swing e bernard cluzel|metropolitan france": {
+    "default": {
+      "organizer": "Asso TAP SWING e Bernard Cluzel",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "lindy hop decouverte soiree swing danse swing wave surf cafe": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "solo swing soiree swing bordeaux wave surf cafe": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "love swing e dance in west|metropolitan france": {
+    "default": {
+      "organizer": "Love & Swing e Dance-in-west",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "love swing": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "all swing with yuval hod e juls slavikas|miami dade county": {
+    "default": {
+      "organizer": "All Swing with Yuval Hod e Juls Slavikas",
+      "city": "Miami-Dade County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Ocean Drive 1144",
+      "lat": 25.782339096069336,
+      "lng": -80.13034057617188,
+      "geocodedAddress": "Ocean Drive 1144",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "mblx miami beach lindy xchange": {
+        "organizer": null,
+        "city": "Miami-Dade County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 25.782339096069336,
+        "lng": -80.13034057617188,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cotton swing|napoli": {
+    "default": {
+      "organizer": "Cotton Swing",
+      "city": "Napoli",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "let s swing nel foyer del teatro bellini": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "oxford lindy hoppers|oxfordshire": {
+    "default": {
+      "organizer": "Oxford Lindy Hoppers",
+      "city": "Oxfordshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "hop the holly hop the hall december with a taster class included": {
+        "organizer": null,
+        "city": "Oxfordshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": "St Margaret's Institute",
+        "address": "30 Polstead Road",
+        "lat": 51.7678313,
+        "lng": -1.2687348,
+        "geocodedAddress": "30 Polstead Road",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-11-30 via confermata dalla mappa; il testo dice: «Hop The Holly 2026! St Margarets Institute 30 Polstead Road, OX2 6TN 04dec7:00 pm11:30 pmHop The Holly 2026!»; fonte: https://www.oxfordlindyhoppers.co.uk/",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "scuola di ballo swing hopp florence|firenze": {
+    "default": {
+      "organizer": "Scuola Di Ballo Swing hopp Florence",
+      "city": "Firenze",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "te swing club swinghopp calenzano": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-11-29"
+      }
+    }
+  },
+  "vie en rose discoteque e boogie imola|bologna": {
+    "default": {
+      "organizer": "Vie•En•Rose discoteque e Boogie Imola",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the stars boogie sunday": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-11-29"
+      }
+    }
+  },
+  "mauro comparini e claudio brinati|firenze": {
+    "default": {
+      "organizer": "Mauro Comparini e Claudio Brinati",
+      "city": "Firenze",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "la febbre del giovedi swinghopp calenzano": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-11-30"
+      }
+    }
+  },
+  "swing philosophy kz kompaszaal e jazz events amsterdam|north holland": {
+    "default": {
+      "organizer": "Swing Philosophy, KZ - Kompaszaal e Jazz Events Amsterdam",
+      "city": "North Holland",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "big band night blue tone big band": {
+        "organizer": null,
+        "city": "North Holland",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "annette wolf house of music|": {
     "scuola": {
       "id": "13c44a62af14a495",
       "nome": "Annette & Wolf (House of Music)",
@@ -26627,14 +28460,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Annette & Wolf (House of Music)",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "asd dusty jazz aps|": {
-    "default": {
-      "organizer": "ASD Dusty Jazz Aps",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "5126c950dee8cac2",
       "nome": "ASD Dusty Jazz Aps",
@@ -26642,14 +28486,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "ASD Dusty Jazz Aps",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "asd new happy dance piacenza|": {
-    "default": {
-      "organizer": "ASD New Happy Dance Piacenza",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "8b7dd053eadf04d8",
       "nome": "ASD New Happy Dance Piacenza",
@@ -26657,14 +28512,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "ASD New Happy Dance Piacenza",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "back to billy|": {
-    "default": {
-      "organizer": "Back to Billy",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "b88bff19a7206bb0",
       "nome": "Back to Billy",
@@ -26672,14 +28538,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Back to Billy",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "bal wave|": {
-    "default": {
-      "organizer": "bal-wave",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "30ca973c14a99db6",
       "nome": "bal-wave",
@@ -26687,14 +28564,25 @@
       "regione": "Sicilia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "bal-wave",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "balbo fast swing|": {
-    "default": {
-      "organizer": "BalBo Fast Swing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "2a58a894c5e563b3",
       "nome": "BalBo Fast Swing",
@@ -26702,14 +28590,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "BalBo Fast Swing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "barakka blues|": {
-    "default": {
-      "organizer": "Barakka Blues",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "0d196e9e209f75b5",
       "nome": "Barakka Blues",
@@ -26717,14 +28616,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Barakka Blues",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "barakka boogie|": {
-    "default": {
-      "organizer": "Barakka Boogie",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "12dacedc2569b431",
       "nome": "Barakka Boogie",
@@ -26732,14 +28642,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Barakka Boogie",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "be bop a swap|": {
-    "default": {
-      "organizer": "Be bop a Swap",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "2149e7537fe99c93",
       "nome": "Be bop a Swap",
@@ -26747,14 +28668,25 @@
       "regione": "Lazio",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Be bop a Swap",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "big apple dance|": {
-    "default": {
-      "organizer": "Big Apple dance",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "79f8f8d8bdbc8087",
       "nome": "Big Apple dance",
@@ -26762,14 +28694,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Big Apple dance",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "bigodino pin up|": {
-    "default": {
-      "organizer": "Bigodino Pin Up",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "5c2cbeb4539d0a9e",
       "nome": "Bigodino Pin Up",
@@ -26777,14 +28720,25 @@
       "regione": "Marche",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Bigodino Pin Up",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "blue energy rock|": {
-    "default": {
-      "organizer": "Blue Energy Rock",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "d65c3dc5126fdfe8",
       "nome": "Blue Energy Rock",
@@ -26792,14 +28746,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Blue Energy Rock",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "blues dance genova|": {
-    "default": {
-      "organizer": "Blues Dance Genova",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "c2c1af4d77836ba2",
       "nome": "Blues Dance Genova",
@@ -26807,14 +28772,25 @@
       "regione": "Liguria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Blues Dance Genova",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "bounce swing lovers|": {
-    "default": {
-      "organizer": "Bounce - Swing Lovers",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "28baa0fc552bd253",
       "nome": "Bounce - Swing Lovers",
@@ -26822,14 +28798,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Bounce - Swing Lovers",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "brescia balboa series|": {
-    "default": {
-      "organizer": "Brescia Balboa Series",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "9d29107df1048e60",
       "nome": "Brescia Balboa Series",
@@ -26837,14 +28824,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Brescia Balboa Series",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "centro accademico carma torino|": {
-    "default": {
-      "organizer": "Centro Accademico Carma Torino",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "6f8356283dc87a32",
       "nome": "Centro Accademico Carma Torino",
@@ -26852,14 +28850,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Centro Accademico Carma Torino",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "college 66|": {
-    "default": {
-      "organizer": "College 66",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "0343cdea55aabf36",
       "nome": "College 66",
@@ -26867,14 +28876,25 @@
       "regione": "Marche",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "College 66",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "crazy ballet|": {
-    "default": {
-      "organizer": "Crazy Ballet",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "13fe16e18cd9de65",
       "nome": "Crazy Ballet",
@@ -26882,14 +28902,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Crazy Ballet",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "crazy blues|": {
-    "default": {
-      "organizer": "Crazy Blues",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "64c6ca0a5caf7f93",
       "nome": "Crazy Blues",
@@ -26897,14 +28928,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Crazy Blues",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "crazy swing school|": {
-    "default": {
-      "organizer": "Crazy Swing School",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "c34537dcd16cd06f",
       "nome": "Crazy Swing School",
@@ -26912,14 +28954,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Crazy Swing School",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "dance point asd|": {
-    "default": {
-      "organizer": "Dance Point asd",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "46fcf92bcd6b06cb",
       "nome": "Dance Point asd",
@@ -26927,14 +28980,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Dance Point asd",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "dance vibe studio asd|": {
-    "default": {
-      "organizer": "Dance vibe studio asd",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "5d8594d4a5560ed2",
       "nome": "Dance vibe studio asd",
@@ -26942,14 +29006,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Dance vibe studio asd",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "di palma s swing school happy days|": {
-    "default": {
-      "organizer": "Di Palma's Swing School & Happy Days",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "9dcefbdced270211",
       "nome": "Di Palma's Swing School & Happy Days",
@@ -26957,14 +29032,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Di Palma's Swing School & Happy Days",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "doo wop boogiedancers|": {
-    "default": {
-      "organizer": "Doo-Wop Boogiedancers",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "8643266829eab2ba",
       "nome": "Doo-Wop Boogiedancers",
@@ -26972,14 +29058,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Doo-Wop Boogiedancers",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "etoile swing club|": {
-    "default": {
-      "organizer": "Etoile Swing Club",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "2304522a37877f32",
       "nome": "Etoile Swing Club",
@@ -26987,14 +29084,25 @@
       "regione": "Lazio",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Etoile Swing Club",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "exwide|": {
-    "default": {
-      "organizer": "Exwide",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "516544252df9a896",
       "nome": "Exwide",
@@ -27002,14 +29110,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Exwide",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "feel good swing|": {
-    "default": {
-      "organizer": "Feel Good Swing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "8f3c1e6ffb13f566",
       "nome": "Feel Good Swing",
@@ -27017,14 +29136,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Feel Good Swing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "garage hoppers|": {
-    "default": {
-      "organizer": "Garage Hoppers",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "249d6cfecd83d01a",
       "nome": "Garage Hoppers",
@@ -27032,14 +29162,25 @@
       "regione": "Liguria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Garage Hoppers",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "gemma club aps|": {
-    "default": {
-      "organizer": "Gemma Club Aps",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "becaa48c78f7297b",
       "nome": "Gemma Club Aps",
@@ -27047,14 +29188,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Gemma Club Aps",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "genova balboa dance|": {
-    "default": {
-      "organizer": "Genova Balboa Dance",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "d65ec183c9582cee",
       "nome": "Genova Balboa Dance",
@@ -27062,14 +29214,25 @@
       "regione": "Liguria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Genova Balboa Dance",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "gheswingers|": {
-    "default": {
-      "organizer": "GheswingerS",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "99cbed15c71fe599",
       "nome": "GheswingerS",
@@ -27077,14 +29240,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "GheswingerS",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "giada nicola 50sjive|": {
-    "default": {
-      "organizer": "Giada&Nicola 50sjive",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "8b6168d51cb1c299",
       "nome": "Giada&Nicola 50sjive",
@@ -27092,14 +29266,25 @@
       "regione": "Puglia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Giada&Nicola 50sjive",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "gipsy swing|": {
-    "default": {
-      "organizer": "GIPSY SWING",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "d48f169b3ab55c85",
       "nome": "GIPSY SWING",
@@ -27107,14 +29292,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "GIPSY SWING",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "happy feet swing dance school|": {
-    "default": {
-      "organizer": "Happy Feet - Swing Dance School",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "2fb38b790b658e59",
       "nome": "Happy Feet - Swing Dance School",
@@ -27122,14 +29318,25 @@
       "regione": "Umbria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Happy Feet - Swing Dance School",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "in the swing stefano benedetti|": {
-    "default": {
-      "organizer": "In the swing -Stefano Benedetti",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "d1d2b7ced86d3c80",
       "nome": "In the swing -Stefano Benedetti",
@@ -27137,14 +29344,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "In the swing -Stefano Benedetti",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "inno swing|": {
-    "default": {
-      "organizer": "Inno Swing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "4c722981437f5cb9",
       "nome": "Inno Swing",
@@ -27152,14 +29370,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Inno Swing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "italia swing charlie|": {
-    "default": {
-      "organizer": "Italia Swing Charlie",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "f7b815ecc09ca18a",
       "nome": "Italia Swing Charlie",
@@ -27167,14 +29396,25 @@
       "regione": "Marche",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Italia Swing Charlie",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "jam jar of art melting pot|": {
-    "default": {
-      "organizer": "JAM - Jar of Art Melting Pot",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "b9bf0002368df9af",
       "nome": "JAM - Jar of Art Melting Pot",
@@ -27182,14 +29422,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "JAM - Jar of Art Melting Pot",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "jazz road swing dance|": {
-    "default": {
-      "organizer": "Jazz Road - Swing Dance",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "6d95728e60cb254b",
       "nome": "Jazz Road - Swing Dance",
@@ -27197,14 +29448,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Jazz Road - Swing Dance",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "jump n joy|": {
-    "default": {
-      "organizer": "Jump n' Joy",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "aa9259c9027ef756",
       "nome": "Jump n' Joy",
@@ -27212,14 +29474,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Jump n' Joy",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "level 059 dance academy|": {
-    "default": {
-      "organizer": "Level 059 Dance Academy",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "ea06e76e1b17258c",
       "nome": "Level 059 Dance Academy",
@@ -27227,14 +29500,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Level 059 Dance Academy",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "lindy hop in florence|": {
-    "default": {
-      "organizer": "Lindy Hop in Florence",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "7cf3eb425a8f69af",
       "nome": "Lindy Hop in Florence",
@@ -27242,14 +29526,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Lindy Hop in Florence",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "lo swing del principe milano|": {
-    "default": {
-      "organizer": "Lo swing del Principe Milano",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "44fb78f4e390b0ae",
       "nome": "Lo swing del Principe Milano",
@@ -27257,14 +29552,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Lo swing del Principe Milano",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "lost in the shuffle|": {
-    "default": {
-      "organizer": "Lost in the Shuffle",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "06170d471b95bbfa",
       "nome": "Lost in the Shuffle",
@@ -27272,14 +29578,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Lost in the Shuffle",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "millelire|": {
-    "default": {
-      "organizer": "MilleLire",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "de3e519d25961ada",
       "nome": "MilleLire",
@@ -27287,14 +29604,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "MilleLire",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "move your bal|": {
-    "default": {
-      "organizer": "Move your Bal",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "3407b6aafafb5132",
       "nome": "Move your Bal",
@@ -27302,14 +29630,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Move your Bal",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "movet aps|": {
-    "default": {
-      "organizer": "MoveT Aps",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "f59ff77539d41bfc",
       "nome": "MoveT Aps",
@@ -27317,14 +29656,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "MoveT Aps",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "movin re|": {
-    "default": {
-      "organizer": "Movin'RE",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "a17efcf490abd498",
       "nome": "Movin'RE",
@@ -27332,14 +29682,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Movin'RE",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "only swing dance asd|": {
-    "default": {
-      "organizer": "Only Swing Dance ASD",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "df64fbf25835a61c",
       "nome": "Only Swing Dance ASD",
@@ -27347,14 +29708,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Only Swing Dance ASD",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "ost west club est ovest|": {
-    "default": {
-      "organizer": "Ost West Club Est Ovest",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "1963804308866856",
       "nome": "Ost West Club Est Ovest",
@@ -27362,14 +29734,25 @@
       "regione": "Trentino-Alto Adige",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Ost West Club Est Ovest",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "p 51 airplanes|": {
-    "default": {
-      "organizer": "P-51 Airplanes",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "f1ad7fd75a6a9c42",
       "nome": "P-51 Airplanes",
@@ -27377,14 +29760,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "P-51 Airplanes",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "pumpyourswing|": {
-    "default": {
-      "organizer": "pumpyourswing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "8deb077cfcb31eaa",
       "nome": "pumpyourswing",
@@ -27392,14 +29786,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "pumpyourswing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "raffaele kohler swing|": {
-    "default": {
-      "organizer": "Raffaele Kohler Swing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "faa6843364f91dd6",
       "nome": "Raffaele Kohler Swing",
@@ -27407,14 +29812,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Raffaele Kohler Swing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "retro dream verona|": {
-    "default": {
-      "organizer": "Retro Dream Verona",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "61899bbfbf882f3b",
       "nome": "Retro Dream Verona",
@@ -27422,14 +29838,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Retro Dream Verona",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "rockin rumble|": {
-    "default": {
-      "organizer": "Rockin’ Rumble",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "68ebd0f9bb0a2159",
       "nome": "Rockin’ Rumble",
@@ -27437,14 +29864,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Rockin’ Rumble",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "savoy swing italy|": {
-    "default": {
-      "organizer": "Savoy Swing Italy",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "e9312dc253f858ae",
       "nome": "Savoy Swing Italy",
@@ -27452,14 +29890,25 @@
       "regione": "Lazio",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Savoy Swing Italy",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "scuola di ballo arianna|": {
-    "default": {
-      "organizer": "Scuola di Ballo Arianna",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "c7aa1816d1e46d22",
       "nome": "Scuola di Ballo Arianna",
@@ -27467,14 +29916,25 @@
       "regione": "Friuli-Venezia Giulia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Scuola di Ballo Arianna",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "scuola di ballo baila|": {
-    "default": {
-      "organizer": "Scuola di ballo Baila",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "9e3a6276425204a0",
       "nome": "Scuola di ballo Baila",
@@ -27482,14 +29942,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Scuola di ballo Baila",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "scuola di ballo swing hopp florence|": {
-    "default": {
-      "organizer": "Scuola Di Ballo Swing hopp Florence",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "ab9a33bad8cf6382",
       "nome": "Scuola Di Ballo Swing hopp Florence",
@@ -27497,14 +29968,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Scuola Di Ballo Swing hopp Florence",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "sicilyinswing|": {
-    "default": {
-      "organizer": "Sicilyinswing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "9fa464c5a74a94bb",
       "nome": "Sicilyinswing",
@@ -27512,14 +29994,25 @@
       "regione": "Sicilia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Sicilyinswing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "slidin shoes swing dancers|": {
-    "default": {
-      "organizer": "Slidin' Shoes Swing Dancers",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "50755adbdb8bd582",
       "nome": "Slidin' Shoes Swing Dancers",
@@ -27527,14 +30020,25 @@
       "regione": "Liguria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Slidin' Shoes Swing Dancers",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "slow town blues|": {
-    "default": {
-      "organizer": "Slow Town Blues",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "936d6e28b710fad9",
       "nome": "Slow Town Blues",
@@ -27542,14 +30046,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Slow Town Blues",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "spirit de milan|": {
-    "default": {
-      "organizer": "Spirit de Milan",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "ad9f5f6e9c681425",
       "nome": "Spirit de Milan",
@@ -27557,14 +30072,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Spirit de Milan",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "stay swing asd|": {
-    "default": {
-      "organizer": "Stay Swing ASD",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "3999c5561866c904",
       "nome": "Stay Swing ASD",
@@ -27572,14 +30098,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Stay Swing ASD",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "sugar swing asd|": {
-    "default": {
-      "organizer": "Sugar Swing Asd",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "78ffdde710ddbd6c",
       "nome": "Sugar Swing Asd",
@@ -27587,14 +30124,25 @@
       "regione": "Marche",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Sugar Swing Asd",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing smile|": {
-    "default": {
-      "organizer": "SWING & SMILE",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "a1d48a2ee7353109",
       "nome": "SWING & SMILE",
@@ -27602,14 +30150,25 @@
       "regione": "Lazio",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "SWING & SMILE",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing dance society|": {
-    "default": {
-      "organizer": "Swing Dance Society",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "cd38c30d938c5467",
       "nome": "Swing Dance Society",
@@ -27617,14 +30176,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing Dance Society",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing dream factory|": {
-    "default": {
-      "organizer": "Swing Dream Factory",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "0512cfa624d3ff23",
       "nome": "Swing Dream Factory",
@@ -27632,14 +30202,25 @@
       "regione": "Lazio",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing Dream Factory",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing family|": {
-    "default": {
-      "organizer": "Swing Family",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "03ccaaa0fd432d5a",
       "nome": "Swing Family",
@@ -27647,14 +30228,25 @@
       "regione": "Marche",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing Family",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing for fun|": {
-    "default": {
-      "organizer": "Swing For Fun",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "4d9bf21570c449b8",
       "nome": "Swing For Fun",
@@ -27662,14 +30254,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing For Fun",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing lab|": {
-    "default": {
-      "organizer": "Swing LAB",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "6fa996ab17cd5592",
       "nome": "Swing LAB",
@@ -27677,14 +30280,25 @@
       "regione": "Lazio",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing LAB",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing mood|": {
-    "default": {
-      "organizer": "Swing Mood",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "3128dabd4702d460",
       "nome": "Swing Mood",
@@ -27692,14 +30306,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing Mood",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing on sudtirol|": {
-    "default": {
-      "organizer": "Swing On Südtirol",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "496bf431521caa5a",
       "nome": "Swing On Südtirol",
@@ -27707,14 +30332,25 @@
       "regione": "Trentino-Alto Adige",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing On Südtirol",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing social club|": {
-    "default": {
-      "organizer": "Swing Social Club",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "5bad33241b91ce74",
       "nome": "Swing Social Club",
@@ -27722,14 +30358,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing Social Club",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing studio 22 asd|": {
-    "default": {
-      "organizer": "Swing Studio 22 asd",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "8debffd1cd6ce2f6",
       "nome": "Swing Studio 22 asd",
@@ -27737,14 +30384,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing Studio 22 asd",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing tonic napoli|": {
-    "default": {
-      "organizer": "Swing Tonic Napoli",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "b121c23886096387",
       "nome": "Swing Tonic Napoli",
@@ -27752,14 +30410,25 @@
       "regione": "Campania",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing Tonic Napoli",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swing s angels dance cool|": {
-    "default": {
-      "organizer": "Swing's Angels - dance cool",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "cf226a278c0840f7",
       "nome": "Swing's Angels - dance cool",
@@ -27767,14 +30436,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swing's Angels - dance cool",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swingadoo|": {
-    "default": {
-      "organizer": "Swingadoo",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "eedddd088f10c787",
       "nome": "Swingadoo",
@@ -27782,14 +30462,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swingadoo",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swingage palermo|": {
-    "default": {
-      "organizer": "SwingAge Palermo",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "215b3f4f0b37c451",
       "nome": "SwingAge Palermo",
@@ -27797,14 +30488,25 @@
       "regione": "Sicilia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "SwingAge Palermo",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swingare swing a reggio emilia|": {
-    "default": {
-      "organizer": "Swingare - Swing A Reggio Emilia",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "68540e733f7a5279",
       "nome": "Swingare - Swing A Reggio Emilia",
@@ -27812,14 +30514,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swingare - Swing A Reggio Emilia",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swingfly dance|": {
-    "default": {
-      "organizer": "SwingFly Dance",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "41a28c5569a69763",
       "nome": "SwingFly Dance",
@@ -27827,14 +30540,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "SwingFly Dance",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swingin folks|": {
-    "default": {
-      "organizer": "Swingin'Folks",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "250b82c262a0a135",
       "nome": "Swingin'Folks",
@@ -27842,14 +30566,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swingin'Folks",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swinging ballroom|": {
-    "default": {
-      "organizer": "Swinging Ballroom",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "674751c5a4403485",
       "nome": "Swinging Ballroom",
@@ -27857,14 +30592,25 @@
       "regione": "Emilia-Romagna",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swinging Ballroom",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swingin up academy|": {
-    "default": {
-      "organizer": "Swingin’ Up Academy",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "7192687a5ff05fd3",
       "nome": "Swingin’ Up Academy",
@@ -27872,14 +30618,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swingin’ Up Academy",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "swingset palermo|": {
-    "default": {
-      "organizer": "Swingset Palermo",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "1c77058a2c271369",
       "nome": "Swingset Palermo",
@@ -27887,14 +30644,25 @@
       "regione": "Sicilia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Swingset Palermo",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "the brothers valpolicella|": {
-    "default": {
-      "organizer": "The Brothers Valpolicella",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "9d50b10218b6304a",
       "nome": "The Brothers Valpolicella",
@@ -27902,14 +30670,25 @@
       "regione": "Veneto",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "The Brothers Valpolicella",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "the great coconut club|": {
-    "default": {
-      "organizer": "The Great Coconut Club",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "304b0a1c04b07ef7",
       "nome": "The Great Coconut Club",
@@ -27917,14 +30696,25 @@
       "regione": "Friuli-Venezia Giulia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "The Great Coconut Club",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "the swing club|": {
-    "default": {
-      "organizer": "The Swing Club",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "8985637f2d9417cb",
       "nome": "The Swing Club",
@@ -27932,14 +30722,25 @@
       "regione": "Umbria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "The Swing Club",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "the swing freaks|": {
-    "default": {
-      "organizer": "The Swing Freaks",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "5690769e8e4753fe",
       "nome": "The Swing Freaks",
@@ -27947,14 +30748,25 @@
       "regione": "Friuli-Venezia Giulia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "The Swing Freaks",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "the swing home|": {
-    "default": {
-      "organizer": "The Swing Home",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "02db8017155a5ccc",
       "nome": "The Swing Home",
@@ -27962,14 +30774,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "The Swing Home",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "the zenaswingers swing a genova|": {
-    "default": {
-      "organizer": "The Zenaswingers - Swing a Genova",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "93dd617e15c2fe07",
       "nome": "The Zenaswingers - Swing a Genova",
@@ -27977,14 +30800,25 @@
       "regione": "Liguria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "The Zenaswingers - Swing a Genova",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "tuballoswing|": {
-    "default": {
-      "organizer": "Tuballoswing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "0734ded4a11d011e",
       "nome": "Tuballoswing",
@@ -27992,14 +30826,25 @@
       "regione": "Toscana",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Tuballoswing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "turin cats|": {
-    "default": {
-      "organizer": "Turin Cats",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "4639892725e4d16b",
       "nome": "Turin Cats",
@@ -28007,14 +30852,25 @@
       "regione": "Piemonte",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Turin Cats",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "west coast swing lake garda|": {
-    "default": {
-      "organizer": "West Coast Swing Lake Garda",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "56c905c8ac6bbb61",
       "nome": "West Coast Swing Lake Garda",
@@ -28022,14 +30878,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "West Coast Swing Lake Garda",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "west coast swing roma|": {
-    "default": {
-      "organizer": "West Coast Swing Roma",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "3d3cdeeb926a32cf",
       "nome": "West Coast Swing Roma",
@@ -28037,14 +30904,25 @@
       "regione": "Lazio",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "West Coast Swing Roma",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "wham swing vibes brescia|": {
-    "default": {
-      "organizer": "Wham - Swing Vibes Brescia",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "20febd9c06dbda72",
       "nome": "Wham - Swing Vibes Brescia",
@@ -28052,14 +30930,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Wham - Swing Vibes Brescia",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "william pisani alice faraone|": {
-    "default": {
-      "organizer": "William Pisani & Alice Faraone",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "cd48abb94a03e3a1",
       "nome": "William Pisani & Alice Faraone",
@@ -28067,14 +30956,25 @@
       "regione": "Lombardia",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "William Pisani & Alice Faraone",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   },
   "your swing|": {
-    "default": {
-      "organizer": "Your Swing",
-      "city": ""
-    },
-    "events": {},
     "scuola": {
       "id": "1128441e76430faa",
       "nome": "Your Swing",
@@ -28082,6 +30982,22 @@
       "regione": "Liguria",
       "indirizzo": "",
       "alias": []
-    }
+    },
+    "default": {
+      "organizer": "Your Swing",
+      "city": "",
+      "country": null,
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   }
 }

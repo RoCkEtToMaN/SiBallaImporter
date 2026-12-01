@@ -19,8 +19,8 @@ name: Importatore eventi
 
 on:
   schedule:
-    # Giro completo ogni ora; email degli eventi solo se ci sono novita.
-    - cron: "0 * * * *"
+    # Giro completo al minuto 37 di ogni ora, fuori dal picco di GitHub Actions.
+    - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
       enable_sending:
@@ -118,9 +118,8 @@ jobs:
           key: email-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: email-
 
-      # se l'ultimo keep-alive di Appwrite è fallito, l'email degli eventi lo dice in cima (⚠️):
-      # dal 12 al 27/11/2026 è fallito ogni giorno senza che ce ne accorgessimo e il progetto è andato in pausa
-      - name: Stato del keep-alive Appwrite
+      # Mostra nel bollettino l'esito dell'ultimo controllo Appwrite se è fallito.
+      - name: Stato del controllo Appwrite
         id: keepalive
         continue-on-error: true
         env:
@@ -128,10 +127,10 @@ jobs:
         run: |
           read -r esito quando url < <(gh run list -R "$GITHUB_REPOSITORY" --workflow appwrite-keepalive.yml -L 1 \
             --json conclusion,createdAt,url -q '.[0] | "\(.conclusion) \(.createdAt) \(.url)"' || true) || true
-          echo "ultimo keep-alive: ${esito:-?} ${quando:-} ${url:-}"
+          echo "ultimo controllo Appwrite: ${esito:-?} ${quando:-} ${url:-}"
           if [ "$esito" = "failure" ]; then
             giorno=$(TZ=Europe/Rome date -d "$quando" +%d/%m)
-            echo "avviso=Appwrite keep-alive FALLITO il $giorno: il progetto rischia la pausa (o è già in pausa) e l'app non riceve gli eventi. Controlla la console Appwrite (Restore) e il run: $url" >> "$GITHUB_OUTPUT"
+            echo "avviso=Controllo Appwrite fallito il $giorno. Apri il run per la diagnosi: $url. Se il log riporta project_paused, premi Restore nella Console Appwrite." >> "$GITHUB_OUTPUT"
           fi
 
       - name: Esegui importatore
