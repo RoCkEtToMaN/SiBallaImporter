@@ -162,6 +162,11 @@
   .suggerimento[hidden] { display: none; }
   .suggerimento p { margin: 0; flex: 1 1 220px; }
   .suggerimento button { padding: 6px 12px; }
+  /* "Primi passi": zona e stili da scegliere finché non si segue niente */
+  .primi-passi { flex-direction: column; align-items: stretch; }
+  .primi-passi-riga { display: flex; flex-wrap: wrap; gap: 8px; }
+  .primi-passi-riga:empty { display: none; }
+  .primi-passi button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   .pannello-segui button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   .azioni button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   /* filtri e mappa */
@@ -303,6 +308,18 @@
     <span class="posizione" id="posizione"></span>
   </div>
   <div class="stili" id="stili" role="group" aria-label="Filtra per stile"></div>
+  <form class="suggerimento primi-passi" id="primiPassi" hidden>
+    <p><b>Consigli su misura:</b> scegli la tua zona e gli stili che balli. Puoi cambiarli quando vuoi nelle preferenze.</p>
+    <div class="primi-passi-riga">
+      <select class="filtro-eventi" id="primiPassiCitta" aria-label="Città della tua zona"></select>
+      <select class="filtro-eventi" id="primiPassiKm" aria-label="Distanza dalla città"></select>
+    </div>
+    <div class="primi-passi-riga" id="primiPassiStili" role="group" aria-label="Stili che balli"></div>
+    <div class="primi-passi-riga">
+      <button type="submit" class="btn" id="primiPassiSalva" disabled>Salva</button>
+      <button type="button" class="vicino" id="primiPassiChiudi">Non ora</button>
+    </div>
+  </form>
   <div class="suggerimento" id="suggerimento" hidden>
     <p id="testoSuggerimento"></p>
     <button type="button" class="btn" id="suggerimentoSi">Segui</button>
@@ -797,11 +814,58 @@ import { preferenze } from "./preferenze.js";
   // ---- "Cerchi spesso…": il sito propone di seguire un'abitudine (una alla volta) ----
   var proposta = null;
   function disegnaSuggerimento() {
-    proposta = gusti.proposta();
+    proposta = disegnaPrimiPassi() ? null : gusti.proposta();   // un avviso alla volta: prima i primi passi
     $("suggerimento").hidden = !proposta;
     if (proposta) $("testoSuggerimento").textContent = "Cerchi spesso " + proposta.articolo + " " + proposta.etichetta +
       ": vuoi riceverne i consigli in “Per te”?";
   }
+  // ---- "Primi passi": finché non segui niente, zona e stili da scegliere subito ----
+  var primiPassiPronti = false;
+  function disegnaPrimiPassi() {
+    var p = gusti.primiPassi();
+    $("primiPassi").hidden = !p;
+    if (!p) { primiPassiPronti = false; return false; }
+    if (primiPassiPronti) return true;   // già disegnato: non perdere le scelte in corso
+    primiPassiPronti = true;
+    $("primiPassiCitta").innerHTML = '<option value="">La tua città (facoltativa)</option>' + p.citta.map(function (c) {
+      return '<option value="' + esc(c) + '">' + esc(c) + "</option>";
+    }).join("");
+    $("primiPassiKm").innerHTML = p.km.map(function (k) {
+      return '<option value="' + k[0] + '"' + (k[0] === 50 ? " selected" : "") + ">" + k[1] + "</option>";
+    }).join("");
+    $("primiPassiKm").hidden = true;
+    $("primiPassiStili").innerHTML = p.stili.map(function (s) {
+      return '<button type="button" class="vicino" aria-pressed="false" data-stile="' + esc(s) + '">' + esc(s) + "</button>";
+    }).join("");
+    $("primiPassiSalva").disabled = true;
+    return true;
+  }
+  function stiliPrimiPassi() {
+    return [].map.call($("primiPassiStili").querySelectorAll('button[aria-pressed="true"]'), function (b) { return b.dataset.stile; });
+  }
+  function abilitaPrimiPassi() {
+    $("primiPassiKm").hidden = !$("primiPassiCitta").value;
+    $("primiPassiSalva").disabled = !$("primiPassiCitta").value && !stiliPrimiPassi().length;
+  }
+  $("primiPassiCitta").addEventListener("change", abilitaPrimiPassi);
+  $("primiPassiStili").addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-stile]");
+    if (!b) return;
+    b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true"));
+    abilitaPrimiPassi();
+  });
+  $("primiPassi").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var c = $("primiPassiCitta").value;
+    if (c) gusti.imposta("zona", c + "|" + $("primiPassiKm").value, true);
+    stiliPrimiPassi().forEach(function (s) { gusti.imposta("stile", s, true); });
+    var z = c && gusti.zona();
+    if (z) accendiZona(z);
+    mappaCentrata = false;
+    disegna();
+  });
+  $("primiPassiChiudi").addEventListener("click", function () { gusti.chiudiPrimiPassi(); disegna(); });
+
   $("suggerimentoSi").addEventListener("click", function () { if (proposta) { gusti.imposta(proposta.tipo, proposta.valore, true); disegna(); } });
   $("suggerimentoNo").addEventListener("click", function () { if (proposta) { gusti.imposta(proposta.tipo, proposta.valore, false); disegna(); } });
   $("suggerimentoChiudi").addEventListener("click", function () { if (proposta) { gusti.nascondiProposta(proposta.k); disegna(); } });

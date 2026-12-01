@@ -16,6 +16,9 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 - Il sito impara dai filtri (stile, scuola, città, regione, scheda Serate/Workshop) e dai clic sugli eventi (Info, Mappa,
   Calendario, Condividi, Salva → scuola e giorno della settimana): una "visita" per sessione, abitudine dopo 2 visite in 90 giorni.
 - Avviso "Cerchi spesso …: vuoi riceverne i consigli?" (Segui / No, grazie = dimentica / × = non ora) sotto gli stili.
+- Scheda **"Primi passi"** (`#primiPassi`, `primiPassi()` in `sito/preferenze.js`) finché non si segue niente: città facoltativa + raggio
+  e stili (per numero di eventi) → Salva segue zona e stili e accende la zona; "Non ora" la nasconde su quel browser
+  (`siballa-preferenze-primi-passi-chiuso`). Ha la precedenza su "Cerchi spesso". Uguale nell'app (Scopri). Da provare nel browser.
 - "☆ Segui" su ogni scheda (serie, scuola, città, stili) e accanto al filtro scuola. Serie = titolo senza date/mesi/numeri + città
   (`titoloSerie` in `sito/preferenze-dati.js`) in almeno 2 giorni diversi.
 - "La mia zona" (città + 0/25/50/100 km) nella modale: centro = media delle coordinate degli eventi di quella città (nessuna

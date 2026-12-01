@@ -165,6 +165,22 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
     scrivi("sessionStorage", nascosteStorage, JSON.stringify([...nascoste, k]));
   }
 
+  // "Primi passi": finché non segui niente, zona e stili da scegliere subito (chiuso con "Non ora" non torna su questo browser)
+  const primiPassiStorage = storage + "-primi-passi-chiuso";
+  function primiPassi() {
+    if (leggi("localStorage", primiPassiStorage) || Object.values(profilo.voci).some(v => v.seguito)) return null;
+    const eventi = tuttiEventi();
+    if (!eventi.length) return null;
+    const conta = new Map();
+    for (const ev of eventi) for (const s of ev._stili) conta.set(s, (conta.get(s) || 0) + 1);
+    return {
+      citta: Array.from(new Set(eventi.map(citta).filter(Boolean))).sort((a, b) => a.localeCompare(b, "it")),
+      stili: Array.from(conta.keys()).sort((a, b) => conta.get(b) - conta.get(a) || a.localeCompare(b, "it")),
+      km: KM
+    };
+  }
+  function chiudiPrimiPassi() { scrivi("localStorage", primiPassiStorage, "1"); }
+
   // pulsante "☆ Segui" sulla scheda: cosa si può seguire di questo evento
   function opzioniSegui(ev) {
     const out = [];
@@ -398,6 +414,7 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
 
   return {
     citta, disegna, cambia, imposta, interesse, evento, seguito, zona, proposta, nascondiProposta, opzioniSegui,
+    primiPassi, chiudiPrimiPassi,
     salvato: ev => seguito("evento", evento(ev))
   };
 }
