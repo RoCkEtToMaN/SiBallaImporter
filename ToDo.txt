@@ -29,6 +29,16 @@ Da fare
 Da valutare
 -----------
 
+[ ] Bot Telegram AgenteRust (in pausa dal 24/11/2026)
+    L'importer continua a scrivere eventi-bot.json. Se si riprende, chiedere all'utente dove sta il codice (fuori dal repo).
+
+[ ] Orari degli eventi (lo Sheet ha solo le date)
+    Decidere se salvarli nella cella della data o in una colonna nuova, poi farli cercare all'agente.
+
+[ ] Righe "nuovo"/"gemini": controllo automatico dopo il punto 3 (regole proposte dalle correzioni del curatore)
+
+[ ] Punti vecchi di sito/nicetohave.txt da riguardare
+
 [ ] Ricerca Google di Gemini (Gemini:UseGoogleSearch) - richiede il piano a pagamento
     Oggi Gemini legge solo il sito in "Riferimento": 200 eventi su ~300 senza indirizzo vengono
     saltati perché il link è Facebook/Instagram/WhatsApp/Telegram. Con la ricerca Google li potrebbe cercare.

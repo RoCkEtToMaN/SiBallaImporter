@@ -2,15 +2,14 @@
 
 Per riprendere il lavoro da un'altra postazione: dopo il `git pull` dire a Claude
 "leggi HANDOFF.md e CLAUDE.md e continuiamo". Le regole stabili del progetto sono in `CLAUDE.md`;
-qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11/2026**.
+qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **01/12/2026**.
 
-## Dove eravamo rimasti (25/11/2026)
-- Ramo `anteprima`, un commit in più di `master`:
-  `4503f1b` Bacheca: "↗ Condividi" anche sui mercatini (link `/bacheca?mercatino=ID` con anteprima WhatsApp e foto).
-  Da provare su https://anteprima.siballa.pages.dev, poi merge su `master` quando l'utente lo chiede
-  (con eventuale voce nuova in `sito/novita.js`: oggi l'ultima è `1.3.0.0`, un ritocco sarebbe `1.3.1.0`).
-  Dopo il merge riallineare `anteprima` a `master`.
-- Tutto il resto è già su `master`.
+## Dove eravamo rimasti (01/12/2026)
+- Ramo `anteprima`, molti commit in più di `master` (notifiche Firebase, filtro Scuola, Per te, preferenze e sincronizzazione,
+  guida, Impara dai filtri, La mia zona, Segui, Primi passi, Azzera che riparte da zero, pulsante "⚙️ Preferenze" grigio nella barra).
+  Provato dall'utente. **Non portare ancora nulla sul pubblico**: il merge su `master` solo quando lo chiede
+  (allora: voce `1.4.0.0` in `sito/novita.js`, host in `sito/functions/api/preferenze.js`, pagine pubbliche, riallineare `anteprima`).
+- Notifiche push Android: arrivate e collaudate su un telefono vero (01/12/2026); da rifare un giro di prova più avanti.
 
 ## Preferenze e consigli "Per te" (01/12/2026, solo su `anteprima`)
 - Il sito impara dai filtri (stile, scuola, città, regione, scheda Serate/Workshop) e dai clic sugli eventi (Info, Mappa,
@@ -35,7 +34,7 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 ### Notifiche push Android
 - `POST /api/notifiche` gestisce il consenso con `{azione, token, dispositivo}`. `azione` vale `attiva` o `disattiva`. `token` è il codice segreto di Bacheca dal quale viene calcolata l'impronta dell'autore. `dispositivo` è il token FCM, richiesto per `attiva`. La risposta è `{ok:true}` oppure `{errore}` con HTTP 400, 409, 429 o 503.
 - `POST /api/clandestini` e `POST /api/community` accettano il campo facoltativo `tokenNotifiche` e conservano solo l'impronta. La moderazione avvisa l'autore in caso di approvazione o rifiuto. Le risposte in Bacheca avvisano l'autore dell'annuncio, con un limite di un avviso ogni 30 minuti per annuncio, condiviso con l'email.
-- Il backend usa il binding D1 `VISITE` e il segreto Pages `FCM_SERVICE_ACCOUNT` con il JSON del service account Firebase. L'app Android usa `google-services.json` dello stesso progetto. La configurazione e il collaudo con un dispositivo reale restano da fare. Le istruzioni sono anche nel relativo `HANDOFF.md` dell'app.
+- Il backend usa il binding D1 `VISITE` e il segreto Pages `FCM_SERVICE_ACCOUNT` con il JSON del service account Firebase. L'app Android usa `google-services.json` dello stesso progetto. Configurate e collaudate su un dispositivo reale il 01/12/2026. Le istruzioni sono anche nel relativo `HANDOFF.md` dell'app.
 - Verifica locale con `node --experimental-sqlite --test sito/tests/notifiche.test.mjs`.
 ### 21/11/2026
 - Novità 1.2.1.0: mercatini vintage in Bacheca (stato `mercatino` in "Luogo verificato" → `mercatini.json`).
@@ -85,14 +84,16 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **25/11
 - Gemini gratuito: niente `AGENTE_MODELLO`, `INDIRIZZI_AGENTE_MAX=5`, ~300-370 richieste/giorno su 500.
 
 ## Da fare / idee aperte
-1. Provare e pubblicare la condivisione dei mercatini (merge `anteprima` → `master`).
-2. Controllare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
-3. **Punto 3**: proposta settimanale di regole nuove dalle correzioni del curatore (dal registro decisioni) +
-   conteggio delle righe toccate dal curatore per settimana; poi controllo delle righe `nuovo`/`gemini`.
-4. **Orari**: lo Sheet non ha orari (solo date). Decidere se salvarli (nella cella della data o in una colonna) e farli cercare all'agente.
-5. Scopritore di eventi (agente che trova fonti nuove).
-6. Bot Telegram AgenteRust: in pausa; se si riprende chiedere dove sta il codice (fuori dal repo).
-7. Vecchi punti di `ToDo.txt` "Da verificare" (qualità indirizzi `gemini`, colori righe, righe sul DB) e `sito/nicetohave.txt`.
+1. **Email del giro orario rare**: il cron `0 * * * *` su GitHub parte solo 2-3 volte al giorno (orari a caso: GitHub salta
+   i giri programmati allo scoccare dell'ora). In più l'email parte solo se c'è un evento nuovo nei prossimi 7 giorni entro 300 km.
+   Proposte: minuto diverso da 0 nel cron, oppure un Cron Trigger di Cloudflare che lancia il workflow (affidabile).
+   (I giri falliti del 26-28/11 erano la chiave Google rinominata, già risolto.)
+2. Ricontrollare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
+3. **Punto 3** (da rivedere insieme): proposta settimanale di regole nuove dalle correzioni del curatore (registro decisioni) +
+   conteggio delle righe toccate dal curatore per settimana.
+4. **Scopritore di eventi** (da rivedere insieme): agente che trova fonti nuove.
+5. Notifiche push: nuovo giro di prova.
+6. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.
 
 ## Note per l'altra postazione
 - Su questo PC (lavoro) mancano le chiavi di Gemini e Appwrite: ci sono sul PC di casa e nei secret di GitHub.
