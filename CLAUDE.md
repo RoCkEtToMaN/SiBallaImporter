@@ -132,13 +132,14 @@ Cronologia, decisioni recenti e lavori aperti (passaggio tra postazioni, da aggi
   `StiliEvento.RhythmNBlues`); "Blues" da solo non scatta più dentro "Rhythm 'n' Blues". Sul sito: sinonimi in `sito/index.html` e glossario in `sito/storia.html`. Nel DB è `StileEvento.RhythmNBlues` = 11: l'app (SiBallaApp, cartella fuori da git) ha gli stessi numeri espliciti (Charleston=8 … RhythmNBlues=11) e i nomi in `DiscoverViewModel.StyleName`.
   Il Rock 'n' Roll NON è uno stile: la parola "rock" (e jive, fifties) non fa più dedurre Boogie Woogie; serate solo rock'n'roll = no
   (regola in data/regole-curatore.md).
-- Regole proposte (punto 3, 02/12/2026, `Service/ProposteRegole.cs`, anteprima `--proposte-regole`): ogni notte il giro qualità scrive
-  `data/regole-proposte.md` e il lunedì le righe 📋 nell'email notturna: parole del titolo decise dal curatore sempre allo stesso modo
-  sotto la soglia della memoria (no: >= 3 eventi di >= 3 organizzatori; mercatino/serata+workshop: >= 2 organizzatori; workshop: >= 5),
-  correzioni raggruppate ("dove il programma sbaglia") e il lavoro del curatore per settimana dal registro. Non le applica: il curatore
-  le copia in `regole-curatore.md` o le zittisce in `data/proposte-ignorate.txt`. Saltate: stagioni/feste, parole già imparate o scritte,
-  i "no" già spiegati da una regola (senza questo uscivano "cours"/"lesson" dalle serate West Coast), le conferme della scheda Workshop.
-  Test: `dotnet run --project tests/ProposteRegole`. Al 02/12/2026 sui dati veri: 0 candidate (tutto coperto da regole esistenti).
+- Indizi imparati (punto 3, 02/12/2026, `Service/ProposteRegole.cs`, anteprima `--proposte-regole`): ogni notte il giro "Agente verifica"
+  scrive `data/regole-proposte.md` ("Cosa sto imparando"): parole del titolo decise dal curatore sempre allo stesso modo sotto la soglia
+  delle regole fisse (no: >= 3 eventi di >= 3 organizzatori; mercatino/serata+workshop: >= 2 organizzatori; workshop: >= 5), correzioni
+  raggruppate e lavoro del curatore per settimana. Gli indizi entrano DA SOLI nelle istruzioni di Gemini e dell'agente (dopo le regole del
+  curatore, `RegoleCuratore.PerPrompt`): il curatore non deve copiare niente (decisione del 02/12/2026). Email notturna: ogni notte 🆕 imparato /
+  ❌ dimenticato, il lunedì il riepilogo 📋. Zittire: parola in `data/proposte-ignorate.txt` o un evento con quella parola confermato.
+  Saltati: stagioni/feste, parole già imparate o scritte, i "no" già spiegati da una regola (senza questo uscivano "cours"/"lesson" dalle
+  serate West Coast), le conferme della scheda Workshop. Test: `dotnet run --project tests/ProposteRegole`.
 - Regole del curatore: `data/regole-curatore.md` (righe "- " sotto i titoli "## "), lette da `Utils/RegoleCuratore.cs` e aggiunte alle
   istruzioni della classificazione (SwingEventClassifier) e dell'agente; valgono più delle regole generali. Il curatore le modifica da GitHub.
 - Comandi una tantum: `--pulisci-lezioni[-scrivi]`, `--riclassifica-sheet[-scrivi]`, `--riclassifica-storico[-scrivi]`

@@ -8,12 +8,14 @@ namespace SiBallaImportingData.Service
 {
     /// <summary>
     /// Punto 3 (02/12/2026): ogni notte, dalle decisioni del curatore nello Sheet e dal registro delle decisioni, scrive
-    /// data/regole-proposte.md; il lunedì lo riassume anche nell'email notturna (righe "📋").
-    ///  - regole candidate: parole del titolo che il curatore ha deciso sempre allo stesso modo (no / mercatino / workshop /
-    ///    serata+workshop), sotto la soglia con cui la memoria le applica da sola. Non vengono applicate: se il curatore è
-    ///    d'accordo copia la riga in data/regole-curatore.md; se non le vuole più vedere, mette la parola in data/proposte-ignorate.txt
+    /// data/regole-proposte.md ("Cosa sto imparando").
+    ///  - indizi imparati: parole del titolo che il curatore ha deciso sempre allo stesso modo (no / mercatino / workshop /
+    ///    serata+workshop), sotto la soglia con cui la memoria le applica da sola come regole fisse. Diventano da soli indizi nelle
+    ///    istruzioni di Gemini e dell'agente (dopo le regole del curatore, IndiziPerPrompt): il curatore non deve fare niente.
+    ///    Per zittirne uno: la parola in data/proposte-ignorate.txt, oppure un evento con quella parola confermato
     ///  - dove il programma sbaglia: le correzioni del curatore delle ultime 4 settimane raggruppate (chi, cosa → cosa), con esempi
     ///  - il lavoro del curatore settimana per settimana: righe decise dal programma, correzioni e righe "da verificare" decise da lui
+    /// Email notturna: ogni notte le novità (🆕 imparato / ❌ dimenticato), il lunedì il riepilogo completo (📋).
     /// Solo conteggi nel codice, niente Gemini
     /// </summary>
     public static class ProposteRegole
@@ -48,7 +50,7 @@ namespace SiBallaImportingData.Service
             public readonly Dictionary<string, List<string>> Esempi = new();
         }
 
-        /// <summary>Calcola tutto, scrive data/regole-proposte.md e stampa il riepilogo (completo il lunedì, una riga gli altri giorni)</summary>
+        /// <summary>Calcola tutto, scrive data/regole-proposte.md e stampa le novità (ogni notte) e il riepilogo (il lunedì)</summary>
         public static void Esegui(List<Event> sheetEvents, MemoriaSerie memoria, DateTime? oggi = null)
         {
             var giorno = (oggi ?? DateTime.Today).Date;
@@ -56,26 +58,59 @@ namespace SiBallaImportingData.Service
             var settimane = LavoroPerSettimana(RegistroDecisioni.Tutte(), giorno);
             var errori = DovSbaglia(RegistroDecisioni.Tutte(), giorno);
 
-            Salva(proposte, settimane, errori, giorno);
+            var prima = IndiziNelFile();
+            Salva(proposte, settimane, errori);
 
-            var questa = settimane.LastOrDefault();
             Console.WriteLine();
-            Console.WriteLine($"===== Regole proposte: {proposte.Count} candidate (elenco in {RepoRelativePath}) =====");
-            if (giorno.DayOfWeek != DayOfWeek.Monday)
-            {
-                Console.WriteLine("   (il riepilogo completo arriva il lunedì)");
-                return;
-            }
+            Console.WriteLine($"===== Indizi imparati dalle tue decisioni: {proposte.Count} (elenco in {RepoRelativePath}) =====");
+            foreach (var p in proposte.Where(p => !prima.Contains(Chiave(p.Parola, p.Stato))))
+                Console.WriteLine("🆕 ho imparato: " + TestoIndizio(p));
+            var adesso = proposte.Select(p => Chiave(p.Parola, p.Stato)).ToHashSet();
+            foreach (var k in prima.Where(k => !adesso.Contains(k)))
+                Console.WriteLine($"❌ ho dimenticato: {k} (confermato un evento con quella parola, regola tua o fissa, o parola ignorata)");
+            if (giorno.DayOfWeek != DayOfWeek.Monday) return;
+
             foreach (var s in settimane)
                 Console.WriteLine($"📋 settimana dal {s.Lunedi:dd/MM}: il programma ha deciso {s.DeciseDalProgramma} righe, " +
                                   $"tu ne hai corrette {s.Correzioni} e decise {s.DeciseDaTe} da verificare");
             foreach (var e in errori)
                 Console.WriteLine($"📋 il programma sbaglia: {e.Volte}× {e.Chi} '{e.Da}' → tu '{e.A}'; es. {string.Join(", ", e.Esempi.Select(t => $"\"{t}\""))}");
             foreach (var p in proposte)
-                Console.WriteLine("📋 proposta: " + TestoRegola(p) + $" ({Prove(p)})");
+                Console.WriteLine("📋 indizio: " + TestoIndizio(p));
             if (proposte.Count == 0 && errori.Count == 0)
-                Console.WriteLine("📋 nessuna regola nuova da proporre questa settimana");
+                Console.WriteLine("📋 niente di nuovo da imparare questa settimana");
         }
+
+        /// <summary>
+        /// Gli indizi di data/regole-proposte.md per le istruzioni di Gemini e dell'agente ("" se non ce ne sono). Li legge il giro
+        /// orario dal file committato dal giro notturno
+        /// </summary>
+        public static string IndiziPerPrompt()
+        {
+            var righe = RigheIndizi();
+            if (righe.Count == 0) return "";
+            Console.WriteLine($"[regole] {righe.Count} indizi imparati letti da {RepoRelativePath}");
+            return "\n\nINDIZI IMPARATI DALLE DECISIONI DEL CURATORE (meno sicuri delle sue regole: parole dei titoli che ha sempre deciso " +
+                   "allo stesso modo, ma in pochi casi. Usali quando il resto è ambiguo; non bastano da soli per scartare un evento che " +
+                   "nomina Lindy Hop, Balboa, Blues, Shag, Charleston, Boogie Woogie, Solo Jazz o Rhythm 'n' Blues):\n" +
+                   string.Join("\n", righe.Select(r => "- " + System.Text.RegularExpressions.Regex.Replace(r, @"; toccherebbe [^;]*", "")));
+        }
+
+        private const string TitoloIndizi = "## Indizi imparati";
+        private static string Chiave(string parola, string stato) => $"«{parola}» → {stato}";
+
+        // righe "- …" della sezione degli indizi nel file
+        private static List<string> RigheIndizi()
+        {
+            if (DictionaryRepoSync.RepoPath(RepoRelativePath) is not { } p || !File.Exists(p)) return [];
+            return File.ReadAllLines(p).Select(r => r.Trim())
+                .SkipWhile(r => r != TitoloIndizi).Skip(1).TakeWhile(r => !r.StartsWith("## "))
+                .Where(r => r.StartsWith("- ")).Select(r => r[2..].Trim()).ToList();
+        }
+
+        private static HashSet<string> IndiziNelFile() => RigheIndizi()
+            .Select(r => System.Text.RegularExpressions.Regex.Match(r, @"^«([^»]+)» nel titolo → ""?([^"":]+)""?:"))
+            .Where(m => m.Success).Select(m => Chiave(m.Groups[1].Value, m.Groups[2].Value)).ToHashSet();
 
         /// <summary>Parole del titolo decise dal curatore sempre allo stesso modo, che non sono ancora regole</summary>
         public static List<Proposta> Candidate(IEnumerable<Event> sheetEvents, IReadOnlyCollection<string> giaImparate,
@@ -181,18 +216,10 @@ namespace SiBallaImportingData.Service
                 .ToList();
         }
 
-        internal static string TestoRegola(Proposta p) => p.Stato switch
-        {
-            ImportData.VerifiedNo => $"Gli eventi con «{p.Parola}» nel titolo sono \"no\".",
-            ImportData.VerifiedMercatino => $"Gli eventi con «{p.Parola}» nel titolo sono \"mercatino\".",
-            ImportData.VerifiedWorkshop => $"Gli eventi con «{p.Parola}» nel titolo sono \"workshop\".",
-            _ => $"Gli eventi con «{p.Parola}» nel titolo sono \"{p.Stato}\".",
-        };
-
-        private static string Prove(Proposta p) =>
-            $"{p.Eventi} decisi così da te, {p.Organizzatori} organizzatori, mai diversamente" +
+        internal static string TestoIndizio(Proposta p) =>
+            $"«{p.Parola}» nel titolo → \"{p.Stato}\": {p.Eventi} eventi decisi così dal curatore ({p.Organizzatori} organizzatori), mai diversamente" +
             (p.RigheFuture switch { 0 => "", 1 => "; toccherebbe 1 riga futura", var n => $"; toccherebbe {n} righe future" }) +
-            $"; es. {string.Join(", ", p.Esempi.Select(t => $"\"{t}\""))}";
+            $"; es. {string.Join(", ", p.Esempi.Select(t => $"\"{t.Replace("\"", "'")}\""))}";
 
         private static DateTime Lunedi(DateTime giorno) => giorno.Date.AddDays(-(((int)giorno.DayOfWeek + 6) % 7));
 
@@ -213,25 +240,25 @@ namespace SiBallaImportingData.Service
             return w => normalizzato.Contains(" " + w + " ");
         }
 
-        private static void Salva(List<Proposta> proposte, List<Settimana> settimane, List<Errore> errori, DateTime oggi)
+        private static void Salva(List<Proposta> proposte, List<Settimana> settimane, List<Errore> errori)
         {
             if (DictionaryRepoSync.RepoPath(RepoRelativePath) is not { } path) return;
             var sb = new StringBuilder();
-            sb.Append("# Regole proposte\n\n");
-            sb.Append("Le scrive da solo il giro notturno, dalle tue decisioni in \"Luogo verificato\" (non modificarle qui). ");
-            sb.Append("Il lunedì il riepilogo arriva anche nell'email notturna (righe 📋).\n");
-            sb.Append("Non vengono applicate: se sei d'accordo copia la riga in regole-curatore.md (sotto il titolo giusto); ");
-            sb.Append("se una parola non la vuoi più vedere qui, scrivila in proposte-ignorate.txt.\n");
-            sb.Append("Le regole sicure il programma le applica già da solo (regole-imparate.md e la memoria delle serie e degli organizzatori).\n\n");
+            sb.Append("# Cosa sto imparando dalle tue decisioni\n\n");
+            sb.Append("Lo scrive da solo il giro notturno (\"Agente verifica\") dalle tue decisioni in \"Luogo verificato\": non modificarlo qui.\n");
+            sb.Append("Gli indizi li uso da solo: Gemini e l'agente li leggono quando decidono gli eventi nuovi, dopo le tue regole.\n");
+            sb.Append("Le novità arrivano ogni notte nell'email (🆕 imparato, ❌ dimenticato), il riepilogo il lunedì (📋).\n");
+            sb.Append("Se un indizio è sbagliato: conferma un evento con quella parola, oppure scrivi la parola in proposte-ignorate.txt.\n");
+            sb.Append("Le regole più sicure le applico già come regole fisse (regole-imparate.md, memoria delle serie e degli organizzatori).\n\n");
 
-            sb.Append("## Regole candidate\n\n");
-            if (proposte.Count == 0) sb.Append("Nessuna per ora.\n");
-            foreach (var p in proposte) sb.Append("- ").Append(TestoRegola(p)).Append("\n  ").Append(Prove(p)).Append('\n');
+            sb.Append(TitoloIndizi).Append("\n\n");
+            if (proposte.Count == 0) sb.Append("Nessuno per ora.\n");
+            foreach (var p in proposte) sb.Append("- ").Append(TestoIndizio(p)).Append('\n');
 
             sb.Append($"\n## Dove il programma sbaglia (ultime {SettimaneErrori} settimane)\n\n");
             if (errori.Count == 0) sb.Append("Nessuna tua correzione.\n");
             foreach (var e in errori)
-                sb.Append($"- {e.Volte}× {e.Chi} aveva messo \"{e.Da}\", tu \"{e.A}\"; es. {string.Join(", ", e.Esempi.Select(t => $"\"{t}\""))}\n");
+                sb.Append($"* {e.Volte}× {e.Chi} aveva messo \"{e.Da}\", tu \"{e.A}\"; es. {string.Join(", ", e.Esempi.Select(t => $"\"{t}\""))}\n");
 
             sb.Append("\n## Il tuo lavoro per settimana\n\n");
             sb.Append("| Settimana dal | Righe decise dal programma | Tue correzioni | \"Da verificare\" decise da te |\n|---|---|---|---|\n");
