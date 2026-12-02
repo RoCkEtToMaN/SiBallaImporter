@@ -1424,6 +1424,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-04|country night allo stomp|chaltrones originalcountry|varese": {
+    "data": "2026-12-04",
+    "scheda": "Serate",
+    "titolo": "Country Night allo Stomp",
+    "organizzatore": "Chaltrones OriginalCountry",
+    "citta": "Varese",
+    "link": "https://www.facebook.com/CountryWesternLineDance",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/12/2026: Il titolo e l'organizzatore indicano un evento di country line dance, escluso dalle regole del curatore..",
+    "quando": "2026-12-02"
+  },
   "2026-12-04|fast feet freies training|some like it hot|vienna": {
     "data": "2026-12-04",
     "titolo": "Fast Feet Freies Training",
@@ -4542,7 +4554,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Il West Coast Swing quando e l'unico stile e escluso dal calendario.",
+    "motivo": "Gemini: Il West Coast Swing quando è l'unico stile è escluso.",
     "quando": "2026-12-02"
   },
   "2026-12-16|free wednesday swing|brian pletcher|middlesex county": {
@@ -6257,7 +6269,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Eventi basati unicamente sul West Coast Swing non sono ammessi.",
+    "motivo": "Gemini: Il West Coast Swing come unico stile non è ammesso.",
     "quando": "2026-12-02"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
