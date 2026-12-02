@@ -33676,6 +33676,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33713,6 +33714,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33753,6 +33755,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33808,6 +33811,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -41917,6 +41921,214 @@
         "notes": null,
         "stili": [
           "Blues"
+        ]
+      }
+    }
+  },
+  "swing maniacs|barcelona": {
+    "default": {
+      "organizer": "Swing Maniacs",
+      "city": "Barcelona",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "fast jam a sm": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "friday jam a sm": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "festa de nadal amb la swing shot band": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "blues jam a sm": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      },
+      "especial blues jam amb chino swingslide": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      },
+      "swing jam al passeig de sant joan": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "general dancing|bologna": {
+    "default": {
+      "organizer": "General Dancing",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas party": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "calabria swing e the swing era|cosenza": {
+    "default": {
+      "organizer": "Calabria Swing e The Swing Era",
+      "city": "Cosenza",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the swing era vintage dance party": {
+        "organizer": null,
+        "city": "Cosenza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
