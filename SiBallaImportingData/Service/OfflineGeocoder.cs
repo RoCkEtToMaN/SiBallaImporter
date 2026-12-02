@@ -138,32 +138,10 @@ namespace SiBallaImportingData.Service
         public static string? CittaDalleCoordinate(string? citta, string? nomeOrganizzatore, string? paese, double lat, double lon)
         {
             if (!_worldCities.Any() || (lat == 0 && lon == 0)) return citta;
-            const double vicinoKm = 25, piuVicinaKm = 15;
-
-            // città entro 25 km (filtro sulla distanza prima di confrontare i nomi: sono 34.000)
-            var vicine = _worldCities
-                .Select(c => (Citta: c, Km: DistanzaKm(lat, lon, c.Latitude, c.Longitude)))
-                .Where(x => x.Km <= vicinoKm)
-                .OrderBy(x => x.Km)
-                .ToList();
-
-            static bool StessoNome(ExtendedGeoName c, string nome) =>
-                c.Name.Equals(nome, StringComparison.OrdinalIgnoreCase) ||
-                c.NameASCII?.Equals(nome, StringComparison.OrdinalIgnoreCase) == true ||
-                (c.AlternateNames != null && c.AlternateNames.Contains(nome, StringComparer.OrdinalIgnoreCase));
-
-            var indicata = citta?.Trim();
-            bool italia = string.Equals(CountryCodeHelper.ToIso2Code(paese ?? ""), "IT", StringComparison.OrdinalIgnoreCase)
-                          || string.Equals(paese?.Trim(), "Italia", StringComparison.OrdinalIgnoreCase);
-            if (!string.IsNullOrEmpty(indicata) && !indicata.Equals("undefined", StringComparison.OrdinalIgnoreCase))
-            {
-                if (vicine.Any(x => StessoNome(x.Citta, indicata)))
-                    return citta;
-                // in Italia una città vera resta anche se l'evento è in un paese vicino ("Torino" per Roletto, "Ancona" per
-                // Senigallia): le serie nello Sheet stanno sotto quella città. Si cambiano solo province e regioni
-                if (italia && _worldCities.Any(c => c.CountryCode == "IT" && StessoNome(c, indicata)))
-                    return citta;
-            }
+            var vicine = Vicine(lat, lon);
+            bool italia = Italia(paese);
+            if (CittaVera(citta, italia, vicine))
+                return citta;
 
             // "Wien, Österreich" -> "Wien"
             var scritta = nomeOrganizzatore?.Split(',')[0].Trim();
@@ -176,11 +154,82 @@ namespace SiBallaImportingData.Service
                     return scritta;
             }
 
-            // la più popolosa entro 10 km (la città, non il quartiere: "Paris" e non "Paris 05 Panthéon", "Brussels" e non
-            // "Saint-Gilles"), altrimenti la più vicina entro 15 km
-            var grande = vicine.Where(x => x.Km <= 10).OrderByDescending(x => x.Citta.Population).FirstOrDefault().Citta;
-            var piuVicina = grande ?? vicine.FirstOrDefault(x => x.Km <= piuVicinaKm).Citta;
-            return piuVicina != null ? piuVicina.Name : citta;
+            return CittaGrandeVicina(vicine)?.Nome ?? citta;
+        }
+
+        /// <summary>
+        /// Per le righe già nello Sheet (senza il nome scritto dall'organizzatore): null se la città va bene (città vera vicina alle
+        /// coordinate, in Italia una città italiana qualsiasi), altrimenti la città proposta dalle coordinate e la sua distanza
+        /// (Proposta null = nessuna città entro 15 km)
+        /// </summary>
+        public static (string? Proposta, double Km)? CittaDaCorreggere(string? citta, string? paese, double lat, double lon)
+        {
+            if (!_worldCities.Any() || (lat == 0 && lon == 0)) return null;
+            var vicine = Vicine(lat, lon);
+            if (CittaVera(citta, Italia(paese), vicine)) return null;
+            var grande = CittaGrandeVicina(vicine);
+            return (grande?.Nome, grande?.Km ?? 0);
+        }
+
+        // città entro 25 km, dalla più vicina (filtro sulla distanza prima di confrontare i nomi: sono 34.000)
+        private static List<(ExtendedGeoName Citta, double Km)> Vicine(double lat, double lon) => _worldCities
+            .Select(c => (Citta: c, Km: DistanzaKm(lat, lon, c.Latitude, c.Longitude)))
+            .Where(x => x.Km <= 25)
+            .OrderBy(x => x.Km)
+            .ToList();
+
+        private static bool StessoNome(ExtendedGeoName c, string nome) =>
+            c.Name.Equals(nome, StringComparison.OrdinalIgnoreCase) ||
+            c.NameASCII?.Equals(nome, StringComparison.OrdinalIgnoreCase) == true ||
+            (c.AlternateNames != null && c.AlternateNames.Contains(nome, StringComparer.OrdinalIgnoreCase));
+
+        public static bool Italia(string? paese) =>
+            string.Equals(paese?.Trim(), "Italia", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(CountryCodeHelper.ToIso2Code(paese ?? ""), "IT", StringComparison.OrdinalIgnoreCase);
+
+        // nomi (con le varianti) delle città italiane di GeoNames: calcolati una volta sola
+        private static HashSet<string>? _nomiItaliani;
+        private static HashSet<string> NomiItaliani => _nomiItaliani ??= _worldCities
+            .Where(c => c.CountryCode == "IT")
+            .SelectMany(c => new[] { c.Name, c.NameASCII }.Concat(c.AlternateNames ?? Enumerable.Empty<string>()))
+            .Where(n => !string.IsNullOrWhiteSpace(n))
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+        // nomi delle località dell'elenco mondiale dei CAP (GeoNames, anche i paesi piccoli: Titchfield, Cefalù, Ginzling)
+        private static HashSet<string>? _localitaCap;
+        private static HashSet<string> LocalitaCap => _localitaCap ??=
+            IstatDownloader.ZipToCityMap.Values.ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+        // parole da ente amministrativo: con queste il nome non è una città anche se esiste una località omonima
+        private static readonly System.Text.RegularExpressions.Regex Amministrativo = new(
+            @"\b(county|region|regional|bezirk|district|province|provincia|prefecture|okres|obvod|landkreis|kreis|canton|kanton|" +
+            @"wahlkreis|administrative|municipio|d[ée]partement|metropolitan|community of|comunidad|voivodeship|oblast)\b",
+            System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+        /// <summary>
+        /// La città scritta va bene (si cambia solo un nome che non è una località: provincia, regione, contea…):
+        /// città vicina alle coordinate, in Italia una città italiana qualsiasi ("Torino" anche per un evento a Roletto: le serie
+        /// nello Sheet stanno sotto quella città), oppure una località dell'elenco dei CAP (paesi sotto i 15.000 abitanti)
+        /// </summary>
+        private static bool CittaVera(string? citta, bool italia, List<(ExtendedGeoName Citta, double Km)> vicine)
+        {
+            var indicata = System.Net.WebUtility.HtmlDecode(citta ?? "").Trim();
+            if (string.IsNullOrEmpty(indicata) || indicata.Equals("undefined", StringComparison.OrdinalIgnoreCase)) return false;
+            if (vicine.Any(x => StessoNome(x.Citta, indicata))) return true;
+            if (Amministrativo.IsMatch(indicata)) return false;
+            if (italia && NomiItaliani.Contains(indicata)) return true;
+            return LocalitaCap.Contains(indicata);
+        }
+
+        // la più popolosa entro 10 km (la città, non il quartiere: "Paris" e non "Paris 05 Panthéon", "Brussels" e non
+        // "Saint-Gilles"), altrimenti la più vicina entro 15 km
+        private static (string Nome, double Km)? CittaGrandeVicina(List<(ExtendedGeoName Citta, double Km)> vicine)
+        {
+            // niente quartieri (GeoNames PPLX = parte di una città: "Quarto Oggiaro", "West Town", "Favoriten")
+            var citta = vicine.Where(x => x.Citta.FeatureCode != "PPLX").ToList();
+            var scelta = citta.Where(x => x.Km <= 10).OrderByDescending(x => x.Citta.Population).FirstOrDefault();
+            if (scelta.Citta is null) scelta = citta.FirstOrDefault(x => x.Km <= 15);
+            return scelta.Citta is null ? null : (scelta.Citta.Name, scelta.Km);
         }
 
         private static double DistanzaKm(double lat1, double lon1, double lat2, double lon2)
