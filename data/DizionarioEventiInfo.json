@@ -400,9 +400,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Shag"
+        "Lindy"
       ]
     },
     "events": {
@@ -1039,6 +1037,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -1133,6 +1132,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -5536,6 +5536,25 @@
           "Balboa",
           "SlowBal"
         ]
+      },
+      "brescia balboa series 4th may": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "SlowBal"
+        ]
       }
     }
   },
@@ -5561,15 +5580,15 @@
         "city": "Genova",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 44.405338287353516,
-        "lng": 8.935759544372559,
-        "geocodedAddress": null,
+        "venueName": "Biblos PUB",
+        "address": "Piazza Dante 31/R",
+        "lat": 44.4055741,
+        "lng": 8.936197,
+        "geocodedAddress": "Piazza Dante 31/R",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Dove Biblos PUB Piazza Dante 31/R, Genova · zona Sant'Andrea»; fonte: https://www.swingdance.app/events/2358/il-tuo-bacio-e-come-un-rock",
         "stili": [
           "Boogie Woogie"
         ]
@@ -5643,7 +5662,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -5677,7 +5699,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Shag"
+        ]
       }
     }
   },
@@ -5779,7 +5804,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -5847,7 +5875,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -5881,7 +5912,12 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Charleston",
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -5915,7 +5951,11 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Shag"
+        ]
       }
     }
   },
@@ -5949,7 +5989,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -5983,7 +6026,11 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
       }
     }
   },
@@ -6017,7 +6064,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -6085,7 +6135,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
@@ -6627,6 +6680,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Boogie Woogie"
         ]
@@ -7819,6 +7873,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -8670,16 +8725,15 @@
         "city": "District Zurich",
         "country": "Switzerland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 47.39263916015625,
-        "lng": 8.524649620056152,
-        "geocodedAddress": null,
+        "venueName": "Swing Productions",
+        "address": "Röschibachstrasse 22",
+        "lat": 47.3924775,
+        "lng": 8.5245441,
+        "geocodedAddress": "Röschibachstrasse 22",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Location: Swing Productions, Röschibachstrasse 22, 8037 Zürich»; fonte: https://swing.ch/partys",
         "stili": [
           "Charleston",
           "Lindy"
@@ -13074,16 +13128,15 @@
         "city": "District de Lausanne",
         "country": "Switzerland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 46.52024841308594,
-        "lng": 6.6249799728393555,
-        "geocodedAddress": null,
+        "venueName": "Swingtime Lausanne",
+        "address": "Rue de Genève 97",
+        "lat": 46.5247625,
+        "lng": 6.6120085,
+        "geocodedAddress": "Rue de Genève 97",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Swingtime Lausanne, Rue de Genève 97, 1004 Lausanne»; fonte: https://swingplaylist.com/fr/events/199-winter-swingtime",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -13196,6 +13249,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Charleston",
           "Lindy",
@@ -13236,6 +13290,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -13336,16 +13391,15 @@
         "city": "Brighton and Hove",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 50.84400177001953,
-        "lng": -0.17590999603271484,
-        "geocodedAddress": null,
+        "venueName": "The British Engineerium",
+        "address": "The Droveway",
+        "lat": 50.8419635,
+        "lng": -0.1618672,
+        "geocodedAddress": "The Droveway",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «The British Engineerium, The Droveway, Brighton and Hove, Hove BN3 7QA, UK»; fonte: https://after-supper-swing.dancecloud.com/dance/events/brighton-stomp-with-elze-and-marcus-202612051200",
         "stili": [
           "SoloJazz"
         ]
@@ -15566,7 +15620,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -18748,6 +18805,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy",
           "Balboa"
@@ -19950,16 +20008,15 @@
         "city": "Greater London",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Chiswick Town Hall",
+        "address": "Heathfield Terrace",
+        "lat": 51.4922424,
+        "lng": -0.2628462,
+        "geocodedAddress": "Heathfield Terrace",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-11",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Chiswick Town Hall, Heathfield Terrace, Turnham Green, Chiswick, London W4 4JN»; fonte: https://swingdanceuk.cademy.io/black-white-ball",
         "stili": [
           "Lindy"
         ]
@@ -22599,6 +22656,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Lindy"
@@ -22637,6 +22695,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues",
           "Lindy"
@@ -22676,6 +22735,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -23268,6 +23328,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -24224,16 +24285,15 @@
         "city": "Grosseto",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Centro Fiere Grosseto",
+        "address": "Strada Comunale del Madonnino",
+        "lat": 42.7673228,
+        "lng": 11.10675,
+        "geocodedAddress": "Strada Comunale del Madonnino",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-17",
+        "notes": "2026-12-02 locale 'Grosseto' trovato sulla mappa; il testo dice: «VINTAGE Fest Grosseto - 2ª edizione \uD83D\uDDD3️ Sabato 5 e Domenica 6 dicembre 2026 Centro Fiere Grosseto (Strada Comunale del Madonnino, GR)»; fonte: https://www.facebook.com/GanzoEventiCulturali/videos/se-per-te-il-vintage-%C3%A8-uno-stile-di-vita-e-se-ami-gli-articoli-che-hanno-stile-c/1508230434511301",
         "stili": [
           "Lindy"
         ]
@@ -24345,6 +24405,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -25122,7 +25183,8 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-21"
+        "geminiNonTrovato": "2026-11-21",
+        "agenteNonTrovato": "2026-12-02"
       }
     }
   },
@@ -25895,6 +25957,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-22",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "SoloJazz",
           "Lindy"
