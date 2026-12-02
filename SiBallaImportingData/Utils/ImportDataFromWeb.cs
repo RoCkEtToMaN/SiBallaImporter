@@ -21,15 +21,19 @@ namespace SiBallaImportingData.Utils
 
         public async Task<List<ESwingIt>> GetESwing()
         {
-            //string url = "https://e-swing.it/php/get-events-full.php?nazione=Italia";
-            string url = "https://e-swing.it/php/get-events-full.php";
+            // dal 02/12/2026 (sito rifatto) gli eventi arrivano in uno ZIP con dentro events.json, nello stesso formato
+            // (array di righe da 35 colonne) del vecchio get-events-full.php, che ora risponde 404: resta come riserva
+            const string urlZip = "https://e-swing.it/php/get-events-zip.php";
+            const string urlVecchio = "https://e-swing.it/php/get-events-full.php";
 
-            using HttpClient client = new();
+            using HttpClient client = new(new HttpClientHandler { AutomaticDecompression = DecompressionMethods.All })
+            {
+                Timeout = TimeSpan.FromSeconds(60)
+            };
             // Aggiungi tutti gli header necessari
             client.DefaultRequestHeaders.Add("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36");
             client.DefaultRequestHeaders.Add("Accept", "application/json, text/javascript, */*; q=0.01");
             client.DefaultRequestHeaders.Add("Accept-Language", "it-IT,it;q=0.9,en-US;q=0.8,en;q=0.7");
-            client.DefaultRequestHeaders.Add("Accept-Encoding", "gzip, deflate, br");
             client.DefaultRequestHeaders.Add("Referer", "https://e-swing.it/index.html");
             client.DefaultRequestHeaders.Add("X-Requested-With", "myXMLHttpRequest");
             client.DefaultRequestHeaders.Add("sec-ch-ua", "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"");
@@ -43,24 +47,9 @@ namespace SiBallaImportingData.Utils
 
             try
             {
-                HttpResponseMessage response = await client.GetAsync(url);
-                string responseContent = await response.Content.ReadAsStringAsync();
-                //Console.WriteLine($"Response Content: {responseContent}");
-
-                // Deserializza direttamente il JSON nell'elenco di eventi
-                //var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-                //listOfEvents = JsonSerializer.Deserialize<List<ESwingIt>>(responseContent, options) ?? new();
-                var doc = new HtmlDocument();
-                if (response.IsSuccessStatusCode)
-                {
-                    
-                    doc.LoadHtml(responseContent);
-                    // ... processa il documento
-                }
-
-                //using HttpClient client = new();
-                string text = doc.DocumentNode.InnerText;
-                string html2 = doc.DocumentNode.InnerHtml;
+                string html2 = (await ScaricaESwingAsync(client, urlZip, urlVecchio)).Trim();
+                if (!html2.StartsWith("["))
+                    throw new InvalidOperationException($"risposta inattesa (non è l'elenco degli eventi): {html2[..Math.Min(120, html2.Length)]}");
 
                 //var jsonString = await response.Content.ReadAsStringAsync();
                 bool canExit = true;
@@ -199,13 +188,39 @@ namespace SiBallaImportingData.Utils
                 }
                 while (canExit);                
 
+                Console.WriteLine($"[e-swing] eventi letti: {listOfEvents.Count}");
                 return listOfEvents;
             }
             catch (Exception ex)
             {
-                Console.WriteLine($"Error: {ex.Message}");
-                return null;
+                // niente null: il chiamante (DaFonte) scrive il motivo vero nel log e salta solo e-swing
+                throw new InvalidOperationException($"e-swing non letto: {ex.Message}", ex);
             }
+        }
+
+        /// <summary>Testo JSON degli eventi: prima lo ZIP del sito nuovo (events.json), poi il vecchio indirizzo</summary>
+        private static async Task<string> ScaricaESwingAsync(HttpClient client, string urlZip, string urlVecchio)
+        {
+            using var richiesta = new HttpRequestMessage(HttpMethod.Get, $"{urlZip}?t={DateTimeOffset.UtcNow.ToUnixTimeMilliseconds()}");
+            richiesta.Headers.Add("X-Requested-With", "myXMLHttpRequest");
+            using var risposta = await client.SendAsync(richiesta);
+            if (risposta.IsSuccessStatusCode)
+            {
+                var dati = await risposta.Content.ReadAsByteArrayAsync();
+                // "PK": è davvero uno ZIP (altrimenti è la pagina di errore del sito)
+                if (dati.Length > 4 && dati[0] == (byte)'P' && dati[1] == (byte)'K')
+                {
+                    using var zip = new System.IO.Compression.ZipArchive(new MemoryStream(dati));
+                    var voce = zip.GetEntry("events.json") ?? throw new InvalidOperationException("events.json non trovato nello ZIP");
+                    using var lettore = new StreamReader(voce.Open(), Encoding.UTF8);
+                    return await lettore.ReadToEndAsync();
+                }
+            }
+            Console.WriteLine($"[e-swing] ZIP non disponibile ({(int)risposta.StatusCode}): provo il vecchio indirizzo");
+            var vecchia = await client.GetAsync(urlVecchio);
+            if (!vecchia.IsSuccessStatusCode)
+                throw new HttpRequestException($"HTTP {(int)vecchia.StatusCode} sia da {urlZip} che da {urlVecchio}");
+            return await vecchia.Content.ReadAsStringAsync();
         }
         private string? GetStile(string? stili)
         {
