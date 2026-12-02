@@ -5579,15 +5579,15 @@
         "city": "Genova",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 44.405338287353516,
-        "lng": 8.935759544372559,
-        "geocodedAddress": null,
+        "venueName": "Biblos PUB",
+        "address": "Piazza Dante 31/R",
+        "lat": 44.4055741,
+        "lng": 8.936197,
+        "geocodedAddress": "Piazza Dante 31/R",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Dove Biblos PUB Piazza Dante 31/R, Genova · zona Sant'Andrea»; fonte: https://www.swingdance.app/events/2358/il-tuo-bacio-e-come-un-rock",
         "stili": [
           "Boogie Woogie"
         ]
@@ -7871,6 +7871,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -13287,6 +13288,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -13387,16 +13389,15 @@
         "city": "Brighton and Hove",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 50.84400177001953,
-        "lng": -0.17590999603271484,
-        "geocodedAddress": null,
+        "venueName": "The British Engineerium",
+        "address": "The Droveway",
+        "lat": 50.8419635,
+        "lng": -0.1618672,
+        "geocodedAddress": "The Droveway",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «The British Engineerium, The Droveway, Brighton and Hove, Hove BN3 7QA, UK»; fonte: https://after-supper-swing.dancecloud.com/dance/events/brighton-stomp-with-elze-and-marcus-202612051200",
         "stili": [
           "SoloJazz"
         ]
@@ -18802,6 +18803,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy",
           "Balboa"
