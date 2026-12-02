@@ -1131,6 +1131,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -8721,16 +8722,15 @@
         "city": "District Zurich",
         "country": "Switzerland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 47.39263916015625,
-        "lng": 8.524649620056152,
-        "geocodedAddress": null,
+        "venueName": "Swing Productions",
+        "address": "Röschibachstrasse 22",
+        "lat": 47.3924775,
+        "lng": 8.5245441,
+        "geocodedAddress": "Röschibachstrasse 22",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Location: Swing Productions, Röschibachstrasse 22, 8037 Zürich»; fonte: https://swing.ch/partys",
         "stili": [
           "Charleston",
           "Lindy"
@@ -20004,16 +20004,15 @@
         "city": "Greater London",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Chiswick Town Hall",
+        "address": "Heathfield Terrace",
+        "lat": 51.4922424,
+        "lng": -0.2628462,
+        "geocodedAddress": "Heathfield Terrace",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-11",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Chiswick Town Hall, Heathfield Terrace, Turnham Green, Chiswick, London W4 4JN»; fonte: https://swingdanceuk.cademy.io/black-white-ball",
         "stili": [
           "Lindy"
         ]
@@ -23325,6 +23324,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -25952,6 +25952,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-22",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "SoloJazz",
           "Lindy"
