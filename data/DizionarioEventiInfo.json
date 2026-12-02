@@ -400,9 +400,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Shag"
+        "Lindy"
       ]
     },
     "events": {
@@ -5536,6 +5534,25 @@
           "Balboa",
           "SlowBal"
         ]
+      },
+      "brescia balboa series 4th may": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "SlowBal"
+        ]
       }
     }
   },
@@ -5643,7 +5660,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -5677,7 +5697,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Shag"
+        ]
       }
     }
   },
@@ -5779,7 +5802,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -5847,7 +5873,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -5881,7 +5910,12 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Charleston",
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -5915,7 +5949,11 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Shag"
+        ]
       }
     }
   },
@@ -5949,7 +5987,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -5983,7 +6024,11 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
       }
     }
   },
@@ -6017,7 +6062,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -6085,7 +6133,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
@@ -13074,16 +13125,15 @@
         "city": "District de Lausanne",
         "country": "Switzerland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 46.52024841308594,
-        "lng": 6.6249799728393555,
-        "geocodedAddress": null,
+        "venueName": "Swingtime Lausanne",
+        "address": "Rue de Genève 97",
+        "lat": 46.5247625,
+        "lng": 6.6120085,
+        "geocodedAddress": "Rue de Genève 97",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Swingtime Lausanne, Rue de Genève 97, 1004 Lausanne»; fonte: https://swingplaylist.com/fr/events/199-winter-swingtime",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -13196,6 +13246,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Charleston",
           "Lindy",
@@ -15566,7 +15617,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -22599,6 +22653,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Lindy"
@@ -22637,6 +22692,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues",
           "Lindy"
@@ -22676,6 +22732,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy",
           "SoloJazz"
