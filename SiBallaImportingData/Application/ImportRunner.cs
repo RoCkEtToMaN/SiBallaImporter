@@ -321,7 +321,15 @@ internal static class ImportRunner
         var inVerifica = daVerificare.Select(x => x.Evento).ToList();
         var nuovi = UltimaEmail.Nuovi(eventiEmail);
         var confermati = UltimaEmail.Confermati(bollettino);
-        if (opzioni.EmailSoloSeCambia && nuovi.Count == 0 && confermati.Count == 0)
+        // da verificare -> no / mercatino / workshop (se la stessa data è anche nel bollettino, ad es. copiata in Workshop, conta come conferma)
+        var nelBollettino = bollettino.Select(UltimaEmail.Chiave).ToHashSet();
+        var scartati = UltimaEmail.Scartati(sheetEvents
+                .Where(ImportData.Scartato)
+                .Where(NelPeriodo)
+                .Where(x => !nelBollettino.Contains(UltimaEmail.Chiave(x))))
+            .GroupBy(UltimaEmail.Chiave).Select(g => g.First())
+            .ToList();
+        if (opzioni.EmailSoloSeCambia && nuovi.Count == 0 && confermati.Count == 0 && scartati.Count == 0)
         {
             if (string.IsNullOrWhiteSpace(settings.Email.PreviewFile))
                 UltimaEmail.InizializzaStati(inVerifica);
@@ -331,6 +339,7 @@ internal static class ImportRunner
         {
             Console.WriteLine($"📬 Eventi nuovi rispetto all'ultima email: {nuovi.Count} su {eventiEmail.Count}");
             Console.WriteLine($"Eventi passati da da verificare al bollettino: {confermati.Count}");
+            Console.WriteLine($"Eventi passati da da verificare a scartati (no/mercatino/workshop): {scartati.Count}");
             // le righe dello Sheet le hai già curate tu; l'AI controlla solo gli eventi online rimasti fuori
             if (altriOnline.Count > 0)
             {
@@ -338,7 +347,7 @@ internal static class ImportRunner
                 bollettino.AddRange(swingOnline);
                 daVerificare.AddRange(nonSwingOnline);
             }
-            var inviata = await EmailSender.SendWithMailjetAnonymous(bollettino, settings, daVerificare, luogoSconosciuto, nuovi);
+            var inviata = await EmailSender.SendWithMailjetAnonymous(bollettino, settings, daVerificare, luogoSconosciuto, nuovi, scartati);
             // se non è partita gli eventi restano "nuovi" e il programma esce con errore:
             // su GitHub il run fallisce (arriva la mail) e il tentativo dell'ora dopo la rimanda
             if (inviata && string.IsNullOrWhiteSpace(settings.Email.PreviewFile))

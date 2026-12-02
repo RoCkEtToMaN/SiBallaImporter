@@ -30,6 +30,16 @@ namespace SiBallaImportingData.Utils
             return bollettino.Where(e => precedenti.Contains(ChiaveInVerifica(e))).ToList();
         }
 
+        /// <summary>
+        /// Righe che nell'ultima email erano "da verificare" e ora sono scartate (no / mercatino / workshop).
+        /// Dopo l'invio non vengono ricordate, quindi fanno scattare l'email una volta sola
+        /// </summary>
+        public static List<Event> Scartati(IEnumerable<Event> righeScartate)
+        {
+            var precedenti = Leggi();
+            return righeScartate.Where(e => precedenti.Contains(ChiaveInVerifica(e))).ToList();
+        }
+
         public static void InizializzaStati(IEnumerable<Event> inVerifica)
         {
             var precedenti = Leggi();

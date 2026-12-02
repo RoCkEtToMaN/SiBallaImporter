@@ -87,10 +87,12 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12
 - Gemini gratuito: niente `AGENTE_MODELLO`, `INDIRIZZI_AGENTE_MAX=5`, ~300-370 richieste/giorno su 500.
 
 ## Da fare / idee aperte
-1. **Email del giro orario rare**: il cron `0 * * * *` su GitHub parte solo 2-3 volte al giorno (orari a caso: GitHub salta
-   i giri programmati allo scoccare dell'ora). In più l'email parte solo se c'è un evento nuovo nei prossimi 7 giorni entro 300 km.
-   Proposte: minuto diverso da 0 nel cron, oppure un Cron Trigger di Cloudflare che lancia il workflow (affidabile).
-   (I giri falliti del 26-28/11 erano la chiave Google rinominata, già risolto.)
+1. **Email del giro orario rare**: il cron di GitHub parte solo 2-3 volte al giorno (anche al minuto 37: dall'01/12 11:10 UTC
+   più nessun giro per ~20 ore). 02/12/2026: il giro orario lo lancia lo script dello Sheet (trigger `giroOrario` in
+   `sito/apps-script/AggiornaSito.gs`, input `orario: true`), il cron resta di riserva; menu "Cerca eventi nuovi ora".
+   **Da fare dall'utente**: ricopiare lo script in Apps Script e rieseguire `installa`. Attenzione: la voce
+   "Carica immagini e aggiorna excel e sito" è il giro "solo immagini" (niente ricerca, niente email).
+   L'email parte se ci sono eventi nuovi/confermati, o righe "da verificare" diventate no/mercatino/workshop.
 2. Ricontrollare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
 3. **Punto 3** fatto il 02/12/2026 e portato su `master` (indizi imparati, vedi CLAUDE.md). Guardare le prime email (🆕/❌ ogni notte,
    📋 il lunedì) e, se servono, ritoccare le soglie. Resta: controllo automatico delle righe `nuovo`/`gemini`.

@@ -19,7 +19,9 @@ name: Importatore eventi
 
 on:
   schedule:
-    # Giro completo al minuto 37 di ogni ora, fuori dal picco di GitHub Actions.
+    # Giro completo al minuto 37 di ogni ora. GitHub ne esegue solo 2-3 al giorno: il giro orario vero lo lancia
+    # lo script dello Sheet (trigger "giroOrario" in sito/apps-script/AggiornaSito.gs, input orario = true);
+    # questo resta come riserva (i giri non si sovrappongono: concurrency).
     - cron: "37 * * * *"
   workflow_dispatch:
     inputs:
@@ -48,6 +50,11 @@ on:
         default: "7"
       solo_immagini:
         description: "Giro veloce: solo immagini (data/immagini, siti, loghi) e DB, senza ricerca online, email e Gemini"
+        type: choice
+        options: ["false", "true"]
+        default: "false"
+      orario:
+        description: "Giro orario automatico (lanciato ogni ora dallo script dello Sheet): email del log solo in caso di errore"
         type: choice
         options: ["false", "true"]
         default: "false"
@@ -244,9 +251,9 @@ jobs:
       # log del giro per email (stessi destinatari dell'email degli eventi) con un riepilogo in cima;
       # nei giri automatici solo in caso di errore; nei manuali mantiene il comportamento precedente.
       # parte anche se il programma è andato in errore e non fa mai fallire il run
-      # nel giro veloce "solo immagini" solo se va in errore
+      # nel giro veloce "solo immagini" e nel giro orario lanciato dallo Sheet (orario = true) solo se va in errore
       - name: Email con il log
-        if: always() && steps.importatore.outcome != 'skipped' && (github.event_name != 'schedule' || steps.importatore.outcome == 'failure') && (inputs.solo_immagini != 'true' || steps.importatore.outcome == 'failure')
+        if: always() && steps.importatore.outcome != 'skipped' && ((github.event_name != 'schedule' && inputs.orario != 'true' && inputs.solo_immagini != 'true') || steps.importatore.outcome == 'failure')
         env:
           MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
           MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}

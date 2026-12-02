@@ -385,6 +385,14 @@ immagini", vedi sotto) senza entrare su GitHub: è il modo normale dopo aver agg
 `data/immagini` o modificato lo Sheet. Ci mette 5-10 minuti; un avviso in basso a destra conferma
 l'avvio.
 
+**Dallo Sheet: menu SiBalla → Cerca eventi nuovi ora (giro completo).** Lo stesso giro di ogni ora, subito:
+ricerca online, righe nuove nello Sheet, email entro 300 km se ci sono novità, DB e sito. Arriva anche
+l'email con il log.
+
+**Giro orario.** Il cron di GitHub parte solo 2-3 volte al giorno, quindi il giro di ogni ora lo lancia lo
+script dello Sheet (trigger a tempo `giroOrario`, creato dalla funzione `installa`). Il cron di GitHub resta
+come riserva. Nel giro orario l'email del log arriva solo in caso di errore.
+
 **Da GitHub: Actions → Importatore eventi → Run workflow**: compare un modulo con le stesse opzioni.
 Serve per esempio a caricare lo Sheet su Appwrite dopo averlo modificato (metti "Carica gli eventi
 dello Sheet su Appwrite" a `true` e, se non vuoi l'email, "Invia l'email" a `false`).

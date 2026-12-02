@@ -12,6 +12,9 @@
  *   su Storage le immagini di data/immagini, dei siti e i loghi, scrive "sì" nella colonna Immagine e
  *   aggiorna il DB dell'app; applica anche la memoria delle serie, che segna i mercatini), poi aggiorna il sito.
  *   Ci mette 5-10 minuti.
+ * - Giro orario (trigger a tempo "giroOrario", creato da installa): ogni ora avvia l'importatore completo (ricerca online,
+ *   righe nuove nello Sheet, email entro 300 km se ci sono novità, DB, sito). Serve perché il cron di GitHub parte solo
+ *   2-3 volte al giorno. Menu SiBalla > Cerca eventi nuovi ora: lo stesso giro, subito (arriva anche l'email con il log).
  * - Menu SiBalla > Eventi passati: controllo con Gemini delle righe "storico" (workflow "Riclassifica storico"):
  *   "anteprima" manda l'esito per email (elenco dei non swing); "controlla e scrivi" mette la nota (swing) oppure "no" + motivo.
  *   Le righe già controllate hanno la nota e vengono saltate. Ci mette 5-15 minuti.
@@ -19,7 +22,8 @@
  * Configurazione (una volta sola):
  * 1. Impostazioni progetto (rotella) > Proprietà script > aggiungi GITHUB_TOKEN = token GitHub con permesso
  *    "Actions: Read and write" sul repo (vedi il documento "Configurazione sito pubblico").
- * 2. Nell'editor scegli la funzione "installa" ed esegui: crea il trigger e chiede le autorizzazioni.
+ * 2. Nell'editor scegli la funzione "installa" ed esegui: crea i trigger (alla modifica + giro orario) e chiede le
+ *    autorizzazioni. Va rieseguita ogni volta che si ricopia questo file.
  *
  * Le modifiche scritte dall'importatore tramite API non avviano lo script: per quelle c'è il giro orario.
  */
@@ -38,6 +42,7 @@ function onOpen() {
     .createMenu('SiBalla')
     .addItem('Aggiorna sito ora', 'aggiornaSitoOra')
     .addItem('Carica immagini e aggiorna excel e sito', 'caricaImmagini')
+    .addItem('Cerca eventi nuovi ora (giro completo)', 'cercaEventiOra')
     .addSeparator()
     .addItem('Aggiorna versione di prova', 'aggiornaProva')
     .addSeparator()
@@ -83,6 +88,22 @@ function caricaImmagini() {
     'SiBalla', 10);
 }
 
+/** Voce di menu: giro completo dell'importatore adesso (come quello orario, ma con l'email del log). */
+function cercaEventiOra() {
+  const esito = avviaWorkflow_(WORKFLOW_IMPORTATORE, {});
+  SpreadsheetApp.getActive().toast(
+    esito.ok
+      ? 'Giro completo avviato: ricerca online, righe nuove nello Sheet, email se ci sono novità, DB e sito. Ci mette 10-20 minuti.'
+      : 'Errore: ' + esito.messaggio,
+    'SiBalla', 10);
+}
+
+/** Trigger a tempo (ogni ora): giro completo dell'importatore; l'email del log arriva solo se il giro va in errore. */
+function giroOrario() {
+  const esito = avviaWorkflow_(WORKFLOW_IMPORTATORE, { orario: 'true' });
+  if (!esito.ok) throw new Error(esito.messaggio); // compare in Esecuzioni e Google manda un'email di errore
+}
+
 /** Voce di menu: avvia subito l'aggiornamento. */
 function aggiornaSitoOra() {
   const esito = avviaWorkflow_();
@@ -99,16 +120,17 @@ function aggiornaProva() {
     'SiBalla', 10);
 }
 
-/** Da eseguire una volta dall'editor: crea il trigger "alla modifica" (eliminando eventuali doppioni). */
+/** Da eseguire dall'editor: crea il trigger "alla modifica" e il giro orario (eliminando eventuali doppioni). */
 function installa() {
   if (!PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN')) {
     throw new Error('Manca la proprietà script GITHUB_TOKEN (Impostazioni progetto > Proprietà script).');
   }
   ScriptApp.getProjectTriggers()
-    .filter(t => ['allaModifica', 'pubblicaSeFermo'].includes(t.getHandlerFunction()))
+    .filter(t => ['allaModifica', 'pubblicaSeFermo', 'giroOrario'].includes(t.getHandlerFunction()))
     .forEach(t => ScriptApp.deleteTrigger(t));
   ScriptApp.newTrigger('allaModifica').forSpreadsheet(SpreadsheetApp.getActive()).onChange().create();
-  Logger.log('Trigger installato: il sito si aggiornerà %s minuti dopo l\'ultima modifica.', ATTESA_MINUTI);
+  ScriptApp.newTrigger('giroOrario').timeBased().everyHours(1).create();
+  Logger.log('Trigger installati: il sito si aggiornerà %s minuti dopo l\'ultima modifica; giro dell\'importatore ogni ora.', ATTESA_MINUTI);
 }
 
 /** Trigger "alla modifica": segna l'ora e programma un controllo, se non ce n'è già uno. */
