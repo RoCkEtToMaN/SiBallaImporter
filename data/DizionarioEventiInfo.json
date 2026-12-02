@@ -1037,6 +1037,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -6679,6 +6680,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Boogie Woogie"
         ]
@@ -24283,16 +24285,15 @@
         "city": "Grosseto",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Centro Fiere Grosseto",
+        "address": "Strada Comunale del Madonnino",
+        "lat": 42.7673228,
+        "lng": 11.10675,
+        "geocodedAddress": "Strada Comunale del Madonnino",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-17",
+        "notes": "2026-12-02 locale 'Grosseto' trovato sulla mappa; il testo dice: «VINTAGE Fest Grosseto - 2ª edizione \uD83D\uDDD3️ Sabato 5 e Domenica 6 dicembre 2026 Centro Fiere Grosseto (Strada Comunale del Madonnino, GR)»; fonte: https://www.facebook.com/GanzoEventiCulturali/videos/se-per-te-il-vintage-%C3%A8-uno-stile-di-vita-e-se-ami-gli-articoli-che-hanno-stile-c/1508230434511301",
         "stili": [
           "Lindy"
         ]
@@ -24404,6 +24405,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -25181,7 +25183,8 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-21"
+        "geminiNonTrovato": "2026-11-21",
+        "agenteNonTrovato": "2026-12-02"
       }
     }
   },
