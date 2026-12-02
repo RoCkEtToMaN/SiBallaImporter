@@ -126,6 +126,72 @@ namespace SiBallaImportingData.Service
                 return (0, 0);
             }
 
+        /// <summary>
+        /// Città da scrivere per un evento con coordinate (e-swing manda spesso provincia o regione al posto della città,
+        /// es. "Metropolitan France", "Trentino Alto Adige", "District de Lausanne"):
+        /// 1. la città indicata è una città vera vicina alle coordinate (in Italia: una città italiana qualsiasi) -> resta com'è;
+        /// 2. il nome scritto dall'organizzatore (es. "Nizza", "Losanna", "Bolzano") è una città vicina -> quello
+        ///    (in Italia così com'è scritto, all'estero col nome GeoNames: "Nice", "Lausanne", come nello Sheet);
+        /// 3. in Italia il nome dell'organizzatore anche se è un paese piccolo (GeoNames ha solo le città sopra 15.000 abitanti);
+        /// 4. la città GeoNames più popolosa entro 10 km, o la più vicina entro 15 km; altrimenti resta quella indicata.
+        /// </summary>
+        public static string? CittaDalleCoordinate(string? citta, string? nomeOrganizzatore, string? paese, double lat, double lon)
+        {
+            if (!_worldCities.Any() || (lat == 0 && lon == 0)) return citta;
+            const double vicinoKm = 25, piuVicinaKm = 15;
+
+            // città entro 25 km (filtro sulla distanza prima di confrontare i nomi: sono 34.000)
+            var vicine = _worldCities
+                .Select(c => (Citta: c, Km: DistanzaKm(lat, lon, c.Latitude, c.Longitude)))
+                .Where(x => x.Km <= vicinoKm)
+                .OrderBy(x => x.Km)
+                .ToList();
+
+            static bool StessoNome(ExtendedGeoName c, string nome) =>
+                c.Name.Equals(nome, StringComparison.OrdinalIgnoreCase) ||
+                c.NameASCII?.Equals(nome, StringComparison.OrdinalIgnoreCase) == true ||
+                (c.AlternateNames != null && c.AlternateNames.Contains(nome, StringComparer.OrdinalIgnoreCase));
+
+            var indicata = citta?.Trim();
+            bool italia = string.Equals(CountryCodeHelper.ToIso2Code(paese ?? ""), "IT", StringComparison.OrdinalIgnoreCase)
+                          || string.Equals(paese?.Trim(), "Italia", StringComparison.OrdinalIgnoreCase);
+            if (!string.IsNullOrEmpty(indicata) && !indicata.Equals("undefined", StringComparison.OrdinalIgnoreCase))
+            {
+                if (vicine.Any(x => StessoNome(x.Citta, indicata)))
+                    return citta;
+                // in Italia una città vera resta anche se l'evento è in un paese vicino ("Torino" per Roletto, "Ancona" per
+                // Senigallia): le serie nello Sheet stanno sotto quella città. Si cambiano solo province e regioni
+                if (italia && _worldCities.Any(c => c.CountryCode == "IT" && StessoNome(c, indicata)))
+                    return citta;
+            }
+
+            // "Wien, Österreich" -> "Wien"
+            var scritta = nomeOrganizzatore?.Split(',')[0].Trim();
+            if (!string.IsNullOrEmpty(scritta))
+            {
+                var trovata = vicine.FirstOrDefault(x => StessoNome(x.Citta, scritta)).Citta;
+                if (trovata != null)
+                    return italia ? scritta : trovata.Name;
+                if (italia)
+                    return scritta;
+            }
+
+            // la più popolosa entro 10 km (la città, non il quartiere: "Paris" e non "Paris 05 Panthéon", "Brussels" e non
+            // "Saint-Gilles"), altrimenti la più vicina entro 15 km
+            var grande = vicine.Where(x => x.Km <= 10).OrderByDescending(x => x.Citta.Population).FirstOrDefault().Citta;
+            var piuVicina = grande ?? vicine.FirstOrDefault(x => x.Km <= piuVicinaKm).Citta;
+            return piuVicina != null ? piuVicina.Name : citta;
+        }
+
+        private static double DistanzaKm(double lat1, double lon1, double lat2, double lon2)
+        {
+            const double R = 6371;
+            double dLat = (lat2 - lat1) * Math.PI / 180, dLon = (lon2 - lon1) * Math.PI / 180;
+            double a = Math.Sin(dLat / 2) * Math.Sin(dLat / 2) +
+                       Math.Cos(lat1 * Math.PI / 180) * Math.Cos(lat2 * Math.PI / 180) * Math.Sin(dLon / 2) * Math.Sin(dLon / 2);
+            return R * 2 * Math.Atan2(Math.Sqrt(a), Math.Sqrt(1 - a));
+        }
+
         private static async Task<(double Latitude, double Longitude)> FetchFromWebAndSaveAsync(string cityName, string countryIso)
         {
             try

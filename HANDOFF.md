@@ -75,6 +75,11 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12
 
 ### 02/12/2026
 - Punto 3: indizi imparati dalle decisioni del curatore, usati da soli da Gemini e dall'agente; novità ogni notte, riepilogo il lunedì.
+- e-swing rifatto: eventi dallo ZIP `get-events-zip.php` (il vecchio `get-events-full.php` dà 404).
+- e-swing: città vera al posto di provincia/regione (`OfflineGeocoder.CittaDalleCoordinate`, dalle coordinate + nome scritto
+  dall'organizzatore); in Italia una città vera resta (Torino, Ancona), si cambiano solo province/regioni. Solo righe nuove.
+- Email: gli eventi online senza nessun luogo (città "undefined", coordinate 0,0, quasi sempre esteri) non vanno più nell'email
+  (solo nel log); restano quelli con una città non trovata. Email anche per righe "da verificare" diventate no/mercatino/workshop.
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.

@@ -139,9 +139,16 @@ namespace SiBallaImportingData.Utils
                                 }
                             }
 
-                            if(cityVal == "" || countryVal == "" || stateVal == "")
+                            // al posto di provincia/regione ("Metropolitan France", "Trentino Alto Adige") la città vera, dalle coordinate
+                            if (latRaw != null && lngRaw != null)
                             {
-                                int y = 0;
+                                var nomeScritto = innerArray[21].ValueKind == JsonValueKind.String ? innerArray[21].GetString() : null;
+                                var cittaVera = OfflineGeocoder.CittaDalleCoordinate(cityVal, nomeScritto, countryVal, latRaw.Value, lngRaw.Value);
+                                if (!string.Equals(cittaVera, cityVal, StringComparison.Ordinal))
+                                {
+                                    Console.WriteLine($"[e-swing] città: '{cityVal}' -> '{cittaVera}' ({innerArray[9].GetString()?.Trim()})");
+                                    cityVal = cittaVera;
+                                }
                             }
 
                             listOfEvents.Add(
