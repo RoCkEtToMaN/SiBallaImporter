@@ -1342,6 +1342,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-03|swing social dance night dj elena dj vanellope|jump n jive athens swing team|regional unit of central athens": {
+    "data": "2026-12-03",
+    "titolo": "Swing Social Dance Night | Dj Elena & Dj Vanellope",
+    "organizzatore": "Jump n Jive Athens Swing Team",
+    "citta": "Regional Unit of Central Athens",
+    "link": "https://www.facebook.com/JumpJiveAthensSwingTeam",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-02"
+  },
   "2026-12-03|swingsters planet swing|swingsters swing dancers of luton dunstable e altri 2|bedford": {
     "data": "2026-12-03",
     "titolo": "Swingsters Planet Swing",
@@ -2730,6 +2740,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-08|big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm|big band alumni|los angeles county": {
+    "data": "2026-12-08",
+    "titolo": "Big Band Alumni Tuesday Morning Rehearsal and Dance - Canoga Park Elks Lodge, 11am-1pm",
+    "organizzatore": "Big Band Alumni",
+    "citta": "Los Angeles County",
+    "link": "https://www.facebook.com/BigBandAlumni",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-02"
+  },
   "2026-12-08|boogiewalk|patrizia chiodo|roma": {
     "data": "2026-12-08",
     "titolo": "Boogiewalk",
@@ -2906,6 +2926,16 @@
     "organizzatore": "After Supper Swing, Marcus Burnell-Spector e Katharina Rüberg",
     "citta": "Brighton and Hove",
     "link": "https://www.facebook.com/AfterSupperSwing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-02"
+  },
+  "2026-12-09|blues dancing at the goat|nathan deland e dallas bluesdance network|dallas county": {
+    "data": "2026-12-09",
+    "titolo": "Blues Dancing at The Goat",
+    "organizzatore": "Nathan DeLand e Dallas BluesDance Network",
+    "citta": "Dallas County",
+    "link": "https://www.facebook.com/nathan.deland",
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
@@ -3121,6 +3151,16 @@
     "organizzatore": "Swingsters, Swing Dancers of Luton & Dunstable e Melanie Lipman",
     "citta": "Bedford",
     "link": "https://www.facebook.com/dance.swingsters",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-02"
+  },
+  "2026-12-10|thecadillac passogatto2027|the cadillac e gabriele orioli|ravenna": {
+    "data": "2026-12-10",
+    "titolo": "TheCadillac@Passogatto2027",
+    "organizzatore": "The Cadillac e Gabriele Orioli",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/TheCadillacOriginal",
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
@@ -3735,13 +3775,14 @@
   },
   "2026-12-12|saturdays with the underground|westie underground|eastern ontario": {
     "data": "2026-12-12",
+    "scheda": "Serate",
     "titolo": "Saturdays With The Underground",
     "organizzatore": "Westie Underground",
     "citta": "Eastern Ontario",
     "link": "https://www.facebook.com/westieunderground",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: L'organizzatore è Westie Underground e il West Coast Swing è l'unico stile.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/12/2026: L'organizzatore è Westie Underground e l'evento è di solo West Coast Swing, che da regola del curatore è 'no'..",
     "quando": "2026-12-02"
   },
   "2026-12-12|snowball session chaaange partner|vintage club|munich": {
@@ -4554,7 +4595,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Il West Coast Swing quando è l'unico stile è escluso.",
+    "motivo": "Gemini: Il West Coast Swing quando è l'unico stile è no.",
     "quando": "2026-12-02"
   },
   "2026-12-16|free wednesday swing|brian pletcher|middlesex county": {
@@ -4867,6 +4908,16 @@
     "organizzatore": "Les Salons d'Edgar",
     "citta": "Capitale-Nationale",
     "link": "https://www.facebook.com/salonsdedgar",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-02"
+  },
+  "2026-12-18|martesana christmas swing|di palma s swing school happy days|milano": {
+    "data": "2026-12-18",
+    "titolo": "Martesana Christmas Swing",
+    "organizzatore": "Di Palma's Swing School & Happy Days",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/profile.php?id=100042367526063",
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
@@ -5807,6 +5858,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-25|swinging ballroom christmas special|swinging ballroom|reggio emilia": {
+    "data": "2026-12-25",
+    "titolo": "Swinging Ballroom Christmas Special",
+    "organizzatore": "Swinging Ballroom",
+    "citta": "Reggio Emilia",
+    "link": "https://www.facebook.com/profile.php?id=100084161858623",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-02"
+  },
   "2026-12-26|after xmas party|vintage club|munich": {
     "data": "2026-12-26",
     "titolo": "AFTER XMAS-PARTY",
@@ -5816,6 +5877,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-28"
+  },
+  "2026-12-26|comet club christmas party|the comet club|west yorkshire": {
+    "data": "2026-12-26",
+    "titolo": "Comet Club Christmas Party",
+    "organizzatore": "The Comet Club",
+    "citta": "West Yorkshire",
+    "link": "https://www.facebook.com/profile.php?id=61586834444545",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-02"
   },
   "2026-12-26|lindy boxing day pyjama dance party|rock n swing dance club comets|uusimaa": {
     "data": "2026-12-26",
@@ -6269,7 +6340,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Il West Coast Swing come unico stile non è ammesso.",
+    "motivo": "Gemini: Stage di West Coast Swing puro senza stili swing consentiti.",
     "quando": "2026-12-02"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
