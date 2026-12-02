@@ -11592,7 +11592,12 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "Shag"
+      ]
     },
     "events": {
       "swinging ballroom": {
@@ -11607,6 +11612,26 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "swinging ballroom christmas special": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -12018,6 +12043,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Lindy"
@@ -19388,7 +19414,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "martesana swing dance": {
@@ -19406,6 +19435,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-11-24",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "martesana christmas swing": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -33088,6 +33135,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33119,15 +33167,15 @@
         "city": "Douglas County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Omaha Jitterbugs Upstairs",
+        "address": "201 S. 24th St.",
+        "lat": 39.7910929,
+        "lng": -88.2912006,
+        "geocodedAddress": "201 S. 24th St.",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Where Omaha Jitterbugs Upstairs at 201 S. 24th St. Omaha, NE 68102»; fonte: https://jitterbugs.org/events/jitterbugs-night-out",
         "stili": [
           "Lindy"
         ]
@@ -33165,6 +33213,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -41056,6 +41105,192 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-02"
+      }
+    }
+  },
+  "jump n jive athens swing team|regional unit of central athens": {
+    "default": {
+      "organizer": "Jump n Jive Athens Swing Team",
+      "city": "Regional Unit of Central Athens",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing social dance night dj elena dj vanellope": {
+        "organizer": null,
+        "city": "Regional Unit of Central Athens",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "big band alumni|los angeles county": {
+    "default": {
+      "organizer": "Big Band Alumni",
+      "city": "Los Angeles County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm": {
+        "organizer": null,
+        "city": "Los Angeles County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "nathan deland e dallas bluesdance network|dallas county": {
+    "default": {
+      "organizer": "Nathan DeLand e Dallas BluesDance Network",
+      "city": "Dallas County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues dancing at the goat": {
+        "organizer": null,
+        "city": "Dallas County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "the cadillac e gabriele orioli|ravenna": {
+    "default": {
+      "organizer": "The Cadillac e Gabriele Orioli",
+      "city": "Ravenna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "thecadillac passogatto2027": {
+        "organizer": null,
+        "city": "Ravenna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the comet club|west yorkshire": {
+    "default": {
+      "organizer": "The Comet Club",
+      "city": "West Yorkshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "comet club christmas party": {
+        "organizer": null,
+        "city": "West Yorkshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
