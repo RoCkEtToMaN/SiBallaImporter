@@ -8,13 +8,13 @@ namespace SiBallaImportingData.Utils
     public static class EmailSender
     {
         /// <summary>true se l'email è partita (o è stata salvata l'anteprima)</summary>
-        public static async Task<bool> SendWithMailjetAnonymous(List<Event> eventi, AppSettings settings, List<(Event Evento, string Motivo)>? daVerificare = null, List<Event>? luogoDaVerificare = null, List<Event>? nuovi = null)
+        public static async Task<bool> SendWithMailjetAnonymous(List<Event> eventi, AppSettings settings, List<(Event Evento, string Motivo)>? daVerificare = null, List<Event>? luogoDaVerificare = null, List<Event>? nuovi = null, List<Event>? scartati = null)
         {
             try
             {
                 if (!string.IsNullOrWhiteSpace(settings.Email.PreviewFile))
                 {
-                    await File.WriteAllTextAsync(settings.Email.PreviewFile, TextEmail(eventi, settings.Import, daVerificare, luogoDaVerificare, nuovi));
+                    await File.WriteAllTextAsync(settings.Email.PreviewFile, TextEmail(eventi, settings.Import, daVerificare, luogoDaVerificare, nuovi, scartati));
                     Console.WriteLine($"📄 Email non inviata, anteprima salvata in {settings.Email.PreviewFile}");
                     return true;
                 }
@@ -57,8 +57,8 @@ namespace SiBallaImportingData.Utils
                                 .Select(email => new { Email = email }).ToArray(),
                             Subject = (Avvisi().Count > 0 ? "⚠️ " : "") + $"Bollettino settimanale {DateTime.Today.ToString("dd/MM/yyyy")} - " +
                                 $"{DateTime.Today.AddDays(settings.Import.Giorni).ToString("dd/MM/yyyy")}",
-                            TextPart = TextEmail(eventi, settings.Import, daVerificare, luogoDaVerificare, nuovi),
-                            HTMLPart = TextEmail(eventi, settings.Import, daVerificare, luogoDaVerificare, nuovi)
+                            TextPart = TextEmail(eventi, settings.Import, daVerificare, luogoDaVerificare, nuovi, scartati),
+                            HTMLPart = TextEmail(eventi, settings.Import, daVerificare, luogoDaVerificare, nuovi, scartati)
                         }
                     }
                 };
@@ -116,7 +116,7 @@ namespace SiBallaImportingData.Utils
                 .Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
                 .ToList();
 
-        private static string TextEmail(List<Event> eventi, ImportOptions opzioni, List<(Event Evento, string Motivo)>? daVerificare = null, List<Event>? luogoDaVerificare = null, List<Event>? nuovi = null)
+        private static string TextEmail(List<Event> eventi, ImportOptions opzioni, List<(Event Evento, string Motivo)>? daVerificare = null, List<Event>? luogoDaVerificare = null, List<Event>? nuovi = null, List<Event>? scartati = null)
         {
             string text = string.Concat(Avvisi().Select(a => $"<b>⚠️ {System.Net.WebUtility.HtmlEncode(a)}</b><br><br>"));
             text += $"Buongiorno ecco a voi il bollettino provvisorio per il range di date " +
@@ -183,6 +183,23 @@ namespace SiBallaImportingData.Utils
 
                 foreach (var ev in luogoDaVerificare.OrderBy(x => x.DateStart))
                     text += $"  ·{Segno(ev)}{ev.DateStart.Day}/{ev.DateStart.Month}; {ev.Country}; {ev.PartyName}; {ev.Organizer}; {ev.EventDetail.WebSite} — <i>{ev.ProblemaLuogo}</i><br>";
+            }
+
+            // erano "da verificare" nell'ultima email e ora sono state decise come non serate (dal curatore, dall'agente o dalla memoria)
+            if (scartati != null && scartati.Count > 0)
+            {
+                text += $"<br><br>*Tolti dagli eventi da verificare*🚫:<br>";
+
+                foreach (var ev in scartati.OrderBy(x => x.DateStart))
+                {
+                    var esito = ev.LuogoVerificato switch
+                    {
+                        ImportData.VerifiedMercatino => "mercatino (in Bacheca)",
+                        ImportData.VerifiedWorkshop => "spostato in Workshop",
+                        _ => "scartato",
+                    };
+                    text += $"  ·{ev.DateStart.Day}/{ev.DateStart.Month}; {ev.City}; {ev.PartyName}; {ev.Organizer}; {ev.EventDetail.WebSite} — <b>{esito}</b><br>";
+                }
             }
 
             //Togliere la data nel titolo e mettere durata in ore
