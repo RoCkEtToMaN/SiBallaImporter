@@ -132,6 +132,24 @@
         "source": "sheet",
         "verifiedOn": "2026-10-30",
         "notes": null
+      },
+      "anni ballo swing": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -10904,6 +10922,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -18188,6 +18207,24 @@
         ]
       },
       "swing in factory": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "swingin pratica": {
         "organizer": null,
         "city": "Napoli",
         "country": "Italia",
@@ -33515,6 +33552,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Blues",
@@ -33559,6 +33597,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33596,6 +33635,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -41408,6 +41448,475 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "cats corner e oresund swing blues dance calendar|skane county": {
+    "default": {
+      "organizer": "Cats' Corner e Öresund Swing & Blues Dance Calendar",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy",
+        "Shag"
+      ]
+    },
+    "events": {
+      "wednesday night hop lindy blues social dance micro blues dance taster": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "arci baccano|la spezia": {
+    "default": {
+      "organizer": "Arci Baccano",
+      "city": "La Spezia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "repeal day roaring twenties swing night": {
+        "organizer": null,
+        "city": "La Spezia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "comune di castellaneta|taranto": {
+    "default": {
+      "organizer": "Comune di Castellaneta",
+      "city": "Taranto",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "valentino christmas castellaneta in swing winter": {
+        "organizer": null,
+        "city": "Taranto",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "hops bari|bari": {
+    "default": {
+      "organizer": "HOPS Bari",
+      "city": "Bari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing night social dance secret santa recycle": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "marina badteacher martinelli|bergamo": {
+    "default": {
+      "organizer": "Marina BadTeacher Martinelli",
+      "city": "Bergamo",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "speakeasy swing night al backdoor secret bar": {
+        "organizer": null,
+        "city": "Bergamo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "studio53 rovato scuola di danza e sala da ballo|brescia": {
+    "default": {
+      "organizer": "Studio53 Rovato - scuola di danza e sala da ballo",
+      "city": "Brescia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing night at studio": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Charleston",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "heptown e oresund swing blues dance calendar|skane county": {
+    "default": {
+      "organizer": "HepTown e Öresund Swing & Blues Dance Calendar",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "monday night swing lindy hop social dance": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cats corner moriska paviljongen e oresund swing blues dance calendar|skane county": {
+    "default": {
+      "organizer": "Cats' Corner, Moriska Paviljongen e Öresund Swing & Blues Dance Calendar",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "wednesday night hop social dance": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "west coast jitterbugs e rabbani bagaskara|vastra gotaland county": {
+    "default": {
+      "organizer": "West Coast Jitterbugs e Rabbani Bagaskara",
+      "city": "Västra Götaland County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues monday live music with martin": {
+        "organizer": null,
+        "city": "Västra Götaland County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "aarhus lindy hoppers e fairbar|central denmark region": {
+    "default": {
+      "organizer": "Aarhus Lindy Hoppers e Fairbar",
+      "city": "Central Denmark Region",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues dance at fairbar live music": {
+        "organizer": null,
+        "city": "Central Denmark Region",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "daina sidaras aarhus lindy hoppers e aarhus blues dancers|central denmark region": {
+    "default": {
+      "organizer": "Daina Sidaras, Aarhus Lindy Hoppers e Aarhus Blues dancers",
+      "city": "Central Denmark Region",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
+    },
+    "events": {
+      "mini blues festival": {
+        "organizer": null,
+        "city": "Central Denmark Region",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "heptown|skane county": {
+    "default": {
+      "organizer": "HepTown",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
+    },
+    "events": {
+      "the blues malmo": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
         ]
       }
     }
