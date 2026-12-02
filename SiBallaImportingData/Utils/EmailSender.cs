@@ -121,7 +121,7 @@ namespace SiBallaImportingData.Utils
             string text = string.Concat(Avvisi().Select(a => $"<b>⚠️ {System.Net.WebUtility.HtmlEncode(a)}</b><br><br>"));
             text += $"Buongiorno ecco a voi il bollettino provvisorio per il range di date " +
                           $"{DateTime.Now} - {DateTime.Today.AddDays(opzioni.Giorni)} ,<br>" +
-                          $"con raggio d'azione di {opzioni.Radius} Km.<br><br>" +
+                          $"con raggio d'azione di {opzioni.RadiusEmail ?? opzioni.Radius} Km da Genova.<br><br>" +
                           $"Bollettino ({DateTime.Today.Day}/{DateTime.Today.Month} - " +
                           $"{DateTime.Today.AddDays(opzioni.Giorni).Day}/" +
                           $"{DateTime.Today.AddDays(opzioni.Giorni).Month})<br><br>";
