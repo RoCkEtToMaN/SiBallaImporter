@@ -829,6 +829,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -28394,6 +28395,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa"
         ]
@@ -32273,6 +32275,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32310,6 +32313,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues"
         ]
@@ -37586,15 +37590,15 @@
         "city": "Canton Luxembourg",
         "country": "Luxembourg",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Come à la maison",
+        "address": "Rue Nicolas van Werveke",
+        "lat": 49.6017474,
+        "lng": 6.1198081,
+        "geocodedAddress": "Rue Nicolas van Werveke",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-02 locale 'Come à la maison' scritto nel titolo, trovato sulla mappa come 'Come à la maison'; fonte: titolo dell'evento + mappa",
         "stili": [
           "Lindy"
         ]
@@ -40997,6 +41001,41 @@
           "Lindy",
           "SoloJazz"
         ]
+      }
+    }
+  },
+  "brian pletcher|middlesex county": {
+    "default": {
+      "organizer": "Brian Pletcher",
+      "city": "Middlesex County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "free wednesday swing": {
+        "organizer": null,
+        "city": "Middlesex County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02"
       }
     }
   }
