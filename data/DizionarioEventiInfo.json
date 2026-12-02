@@ -3289,6 +3289,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -3397,6 +3398,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -7892,6 +7894,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -20534,7 +20537,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02"
       }
     }
   },
@@ -27962,6 +27966,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
