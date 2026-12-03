@@ -5095,13 +5095,14 @@
   },
   "2026-12-16||beyou dance studio|geneva": {
     "data": "2026-12-16",
+    "scheda": "Serate",
     "titolo": "\uD835\uDDD5\uD835\uDDD8\uD835\uDDEC\uD835\uDDE2\uD835\uDDE8 \uD835\uDDE3\uD835\uDDD4\uD835\uDDE5\uD835\uDDE7\uD835\uDDEC ⏐ \uD835\uDDEA\uD835\uDDD8\uD835\uDDE6\uD835\uDDE7 \uD835\uDDD6\uD835\uDDE2\uD835\uDDD4\uD835\uDDE6\uD835\uDDE7 \uD835\uDDE6\uD835\uDDEA\uD835\uDDDC\uD835\uDDE1\uD835\uDDDA ⏐ \uD835\uDDD7\uD835\uDDDD \uD835\uDDE5\uD835\uDDD8\uD835\uDDE6\uD835\uDDE4",
     "organizzatore": "BeYou Dance Studio",
     "citta": "Geneva",
     "link": "https://www.facebook.com/BeYouDanceStudio",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento focalizzato unicamente sul West Coast Swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile non è ammesso dal calendario..",
     "quando": "2026-12-03"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -6984,13 +6985,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
+    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Stage intensivo di West Coast Swing, unico stile presente.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Evento di solo West Coast Swing, escluso dalle regole del curatore..",
     "quando": "2026-12-03"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {

@@ -4748,6 +4748,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -9952,6 +9953,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -10587,6 +10589,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -20883,6 +20886,24 @@
           "Blues",
           "Charleston"
         ]
+      },
+      "some like it swing": {
+        "organizer": null,
+        "city": "Greater London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -27047,7 +27068,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "orti swing speak easy": {
@@ -27064,6 +27088,24 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-11-25 via confermata dalla mappa; il testo dice: «Orti Swing - Speak Easy ven 27 nov 2026 ore 20:00 ORTI - Casa di Quartiere — Reggio Emilia Via Toscanini, 20 — Social Dance Lindy Balboa Charleston»; fonte: https://www.swingdance.app/events/reggio-emilia",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "orti swing": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -36510,7 +36552,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "live band dance a rockabilly christmas with nic roulette and the ricochets": {
@@ -39514,7 +39559,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Blues"
+      ]
     },
     "events": {
       "monthly blues meetup at the raven lounge": {
@@ -39532,7 +39581,7 @@
         "verifiedOn": null,
         "notes": null,
         "stili": [
-          "Lindy"
+          "Blues"
         ]
       }
     }
@@ -42368,6 +42417,292 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      }
+    }
+  },
+  "juanjo lindy hop pacheco|community of madrid": {
+    "default": {
+      "organizer": "Juanjo Lindy Hop Pacheco",
+      "city": "Community of Madrid",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jueves en farandula swing club baile social swing rock roll y blues": {
+        "organizer": null,
+        "city": "Community of Madrid",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "brooklyn swings e jennifer sowden|kings county": {
+    "default": {
+      "organizer": "Brooklyn Swings e Jennifer Sowden",
+      "city": "Kings County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jazz roof social greenpoint with rafael and the rhythm ruckus": {
+        "organizer": null,
+        "city": "Kings County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "christine lebel e the lindy league of western massachusetts swing dancing|hampshire county": {
+    "default": {
+      "organizer": "Christine LeBel e The Lindy League of Western Massachusetts (Swing Dancing)",
+      "city": "Hampshire County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "first sunday swing dance lesson w butterfly swing at marigold": {
+        "organizer": null,
+        "city": "Hampshire County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the blues joint|north holland": {
+    "default": {
+      "organizer": "The Blues Joint",
+      "city": "North Holland",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "backroom blues live with theo sieben": {
+        "organizer": null,
+        "city": "North Holland",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "treviblues|treviso": {
+    "default": {
+      "organizer": "TreviBlues",
+      "city": "Treviso",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "treviblues christmas special n": {
+        "organizer": null,
+        "city": "Treviso",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "cornebarrieu danse e swing pres de toulouse|occitania": {
+    "default": {
+      "organizer": "Cornebarrieu Danse e Swing près de Toulouse",
+      "city": "Occitania",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "soiree dansante rock swing avec orchestres good evening mr jack miss brenda et djs": {
+        "organizer": null,
+        "city": "Occitania",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "soiree dansante rock swing avec orchestres flap pockets miss brenda et djs": {
+        "organizer": null,
+        "city": "Occitania",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "some blues thing sara hughes e candra marr|metro vancouver regional district": {
+    "default": {
+      "organizer": "Some Blues Thing, Sara Hughes e Candra Marr",
+      "city": "Metro Vancouver Regional District",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dec blues thing": {
+        "organizer": null,
+        "city": "Metro Vancouver Regional District",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
       }
     }
   }
