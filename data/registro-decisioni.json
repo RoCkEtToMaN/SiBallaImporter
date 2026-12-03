@@ -5666,6 +5666,18 @@
     "chi": "gemini",
     "quando": "2026-11-28"
   },
+  "2026-12-19|centro socialo falcone di riale bo|monteveglio country|bologna": {
+    "data": "2026-12-19",
+    "scheda": "Serate",
+    "titolo": "Centro Socialo Falcone di Riale (BO)",
+    "organizzatore": "Monteveglio Country",
+    "citta": "Bologna",
+    "link": "https://www.facebook.com/MonteveglioCountry",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'organizzatore Monteveglio Country è dedito al ballo country e l'altra data della serie è già stata scartata (no). Le regole escludono il country.. Fonti: https://www.facebook.com/MonteveglioCountry",
+    "quando": "2026-12-03"
+  },
   "2026-12-19|christmas party dicembre royal dancing club|boogiesti anonimi|novara": {
     "data": "2026-12-19",
     "titolo": "CHRISTMAS PARTY 2026 - 19 dicembre @ Royal Dancing Club",
@@ -7487,6 +7499,17 @@
     "link": "https://www.facebook.com/Tuesdayswingdance",
     "valore": "nuovo",
     "chi": "gemini",
+    "quando": "2026-12-03"
+  },
+  "2027-01-29|are you ready for swing and boogie woogie|new dance dance|modena": {
+    "data": "2027-01-29",
+    "titolo": "ARE YOU READY FOR SWING AND BOOGIE WOOGIE?",
+    "organizzatore": "New Dance & Dance",
+    "citta": "Modena",
+    "link": "https://www.facebook.com/profile.php?id=61571256815286",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-03"
   },
   "2027-01-29|friday rock and roll|swing maniacs|barcelona": {

@@ -14304,7 +14304,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
       }
     }
   },
@@ -19294,6 +19295,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -23815,6 +23817,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -23855,6 +23858,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -41652,6 +41656,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
