@@ -867,6 +867,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34341,15 +34342,15 @@
         "city": "District Zurich",
         "country": "Switzerland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Bananenreiferei",
+        "address": "Pfingstweidstrasse 101",
+        "lat": 47.3902416,
+        "lng": 8.5090106,
+        "geocodedAddress": "Pfingstweidstrasse 101",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Bananenreiferei, Pfingstweidstrasse 101, 8005 Zürich, Switzerland.»; fonte: https://www.facebook.com/TeaTimeSwingZuerich",
         "stili": [
           "Lindy"
         ]
@@ -34390,6 +34391,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34427,6 +34429,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -34466,6 +34469,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
