@@ -5144,7 +5144,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing come unico stile non è ammesso dal calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile non è ammesso dal calendario..",
     "quando": "2026-12-03"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -7315,13 +7315,14 @@
   },
   "2027-01-22|rip it up live rock n roll|the lawns taunton|somerset": {
     "data": "2027-01-22",
+    "scheda": "Serate",
     "titolo": "Rip It Up live Rock n Roll",
     "organizzatore": "The Lawns Taunton",
     "citta": "Somerset",
     "link": "https://www.facebook.com/thelawnssocialclubtaunton",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto rock'n'roll generico senza social dance swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Concerto rock'n'roll generico senza menzione di social dance swing, coerente con le decisioni simili del curatore.. Fonti: https://www.facebook.com/thelawnssocialclubtaunton",
     "quando": "2026-12-03"
   },
   "2027-01-22|some like it swing|swingdanceuk|greater london": {
