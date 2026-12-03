@@ -1,4 +1,148 @@
 {
+  "2026-10-08|wcs insomnia slovenia|wcs insomnia slovenia|ljubljana": {
+    "data": "2026-10-08",
+    "scheda": "Workshop",
+    "titolo": "WCS Insomnia 2026, Slovenia",
+    "organizzatore": "WCS Insomnia Slovenia",
+    "citta": "Ljubljana",
+    "link": "http://www.wcsinsomnia.si",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è un festival dedicato interamente al West Coast Swing (WCS Insomnia), che per le regole del curatore è 'no'.. Fonti: http://www.wcsinsomnia.si",
+    "quando": "2026-12-03"
+  },
+  "2026-10-10|rdv wcs|loreto lilou|metropolitan france": {
+    "data": "2026-10-10",
+    "scheda": "Serate",
+    "titolo": "RDV WCS #",
+    "organizzatore": "Loreto Lilou",
+    "citta": "Metropolitan France",
+    "link": "https://www.helloasso.com/associations/loreto-et-lilou/evenements/rdv-wcs-10-11-octobre-1",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è un raduno di solo West Coast Swing (WCS), stile che quando è l'unico non rientra nei balli swing del calendario..",
+    "quando": "2026-12-03"
+  },
+  "2026-10-11|happy birthday country storm|happy birthday country storm alby countrydj laura zulian e altri 6|padova": {
+    "data": "2026-10-11",
+    "scheda": "Serate",
+    "titolo": "HAPPY BIRTHDAY COUNTRY STORM",
+    "organizzatore": "HAPPY BIRTHDAY COUNTRY STORM .\nAlby Countrydj, Laura Zulian e altri 6",
+    "citta": "Padova",
+    "link": "https://www.facebook.com/alby.countrydj",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è un raduno/festa di musica country (Country Storm, Alby Countrydj), non ballo swing. Regola del curatore: il country è no..",
+    "quando": "2026-12-03"
+  },
+  "2026-10-15|wcs festival dusseldorf germany wsdc|wcs festival dusseldorf|dusseldorf": {
+    "data": "2026-10-15",
+    "scheda": "Workshop",
+    "titolo": "WCS Festival 2026 Düsseldorf/Germany (WSDC)",
+    "organizzatore": "WCS Festival Düsseldorf",
+    "citta": "Dusseldorf",
+    "link": "https://wcs-festival.de",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: È un festival di West Coast Swing (WSDC), stile escluso dalle regole del curatore (no).. Fonti: https://wcs-festival.de",
+    "quando": "2026-12-03"
+  },
+  "2026-10-16|cours soiree wcs olympiades paris xiii|sylvain pele|ile de france": {
+    "data": "2026-10-16",
+    "scheda": "Serate",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Ile-de-France",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è interamente dedicato al West Coast Swing (WCS), che per le regole del curatore è 'no' quando è l'unico stile..",
+    "quando": "2026-12-03"
+  },
+  "2026-10-22|initiation et soiree wcs a nantes|l a west|metropolitan france": {
+    "data": "2026-10-22",
+    "scheda": "Serate",
+    "titolo": "Initiation et soirée WCS à Nantes",
+    "organizzatore": "L.A. WEST",
+    "citta": "Metropolitan France",
+    "link": "https://www.facebook.com/L.A.West.44",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole del curatore..",
+    "quando": "2026-12-03"
+  },
+  "2026-10-23|cours soiree wcs olympiades paris xiii|sylvain pele|ile de france": {
+    "data": "2026-10-23",
+    "scheda": "Serate",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Ile-de-France",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è interamente dedicato al West Coast Swing (WCS), che per le regole del curatore è 'no' se è l'unico stile..",
+    "quando": "2026-12-03"
+  },
+  "2026-11-03|bellmer balboa w the roaring cats live|bellmer balboa|berlin": {
+    "data": "2026-11-03",
+    "scheda": "Serate",
+    "titolo": "Bellmer Balboa w/ The Roaring Cats - LIVE ! ! !",
+    "organizzatore": "Bellmer Balboa",
+    "citta": "Berlin",
+    "link": "https://www.facebook.com/bellmerbalboa",
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 03/12/2026: Serata Balboa con musica dal vivo al Crack Bellmer di Berlino..",
+    "quando": "2026-12-03"
+  },
+  "2026-11-04|social dance turincats lindy hop boogie woogie west coast swing|turin cats|torino": {
+    "data": "2026-11-04",
+    "scheda": "Serate",
+    "titolo": "Social Dance Turincats | Lindy Hop, Boogie-Woogie & West Coast Swing",
+    "organizzatore": "Turin Cats",
+    "citta": "Torino",
+    "link": "https://go.turincats.com/whatsapp",
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 03/12/2026: Serata social dance regolare di Turin Cats al Mercato Centrale Torino, con Lindy Hop e Boogie-Woogie (non solo West Coast Swing)..",
+    "quando": "2026-12-03"
+  },
+  "2026-11-05|big apple|jazz road swing dance|pisa": {
+    "data": "2026-11-05",
+    "scheda": "Serate",
+    "titolo": "Big Apple",
+    "organizzatore": "Jazz Road - Swing Dance",
+    "citta": "Pisa",
+    "link": "https://www.facebook.com/jazzroadswingdance",
+    "valore": "workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (workshop, sicurezza alta) il 03/12/2026: Corso settimanale di Solo Jazz (Big Apple) organizzato da Jazz Road a Pisa..",
+    "quando": "2026-12-03"
+  },
+  "2026-11-05|let s swing it lindy hop balboa swing on sudtirol|ost west club est ovest|trentino alto adige": {
+    "data": "2026-11-05",
+    "scheda": "Serate",
+    "titolo": "Let’s swing it! – Lindy Hop & Balboa (Swing On Südtirol)",
+    "organizzatore": "Ost West Club Est Ovest",
+    "citta": "Trentino Alto Adige",
+    "link": "https://www.facebook.com/ostwestclub",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 03/12/2026: Serata swing con taster iniziale organizzata da Swing On Südtirol presso l'Ost West Club a Merano. Stessa serie confermata..",
+    "quando": "2026-12-03"
+  },
+  "2026-11-05|slow town blues night dodo charlie live cccp|slow town blues e fred palizzi|torino": {
+    "data": "2026-11-05",
+    "scheda": "Serate",
+    "titolo": "Slow Town Blues Night  > Dodo & Charlie live @CCCP",
+    "organizzatore": "Slow Town Blues e Fred Palizzi",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/slowtownblues",
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 03/12/2026: Serata di blues social dance con musica dal vivo confermata su Facebook, parte della serie Slow Town Blues.. Fonti: https://www.facebook.com/events/circolo-corso-parigi-aps/slow-town-blues-night-dodo-charlie-live-cccp/1832187151440739",
+    "quando": "2026-12-03"
+  },
   "2026-11-06|absolutely shag||brno": {
     "data": "2026-11-06",
     "scheda": "Workshop",
@@ -274,6 +418,18 @@
     "chi": "agente",
     "motivo": "Agente: pubblicata (ok, sicurezza alta) il 30/11/2026: Serata Rockabilly & Boogie Nights con concerto e DJ set di social dance swing presso La Scighera..",
     "quando": "2026-11-30"
+  },
+  "2026-11-06|westie pink city wsdc registry event|westie pink city|occitania": {
+    "data": "2026-11-06",
+    "scheda": "Workshop",
+    "titolo": "Westie Pink City 2026 — WSDC Registry Event",
+    "organizzatore": "Westie Pink City",
+    "citta": "Occitania",
+    "link": "http://www.westiepinkcity.fr",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è un festival interamente dedicato al West Coast Swing (WSDC Registry Event), che secondo le regole del curatore è 'no'..",
+    "quando": "2026-12-03"
   },
   "2026-11-06|wham social night special live con sam ghezzi roaring cats|wham swing vibes brescia|brescia": {
     "data": "2026-11-06",
@@ -5497,14 +5653,15 @@
   },
   "2026-12-19|saturdays with the underground|westie underground|eastern ontario": {
     "data": "2026-12-19",
+    "scheda": "Serate",
     "titolo": "Saturdays With The Underground",
     "organizzatore": "Westie Underground",
     "citta": "Eastern Ontario",
     "link": "https://www.facebook.com/westieunderground",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento organizzato da Westie Underground, solo West Coast Swing.",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Organizzato da Westie Underground, l'evento è incentrato esclusivamente sul West Coast Swing, come confermato dalle altre date della stessa serie. Regola del curatore: il West Coast Swing quando è l'u….",
+    "quando": "2026-12-03"
   },
   "2026-12-19|shall we blues|michelle lee|mapo gu": {
     "data": "2026-12-19",
@@ -6116,14 +6273,15 @@
   },
   "2026-12-24|five go jiving rfh|barry press|greater london": {
     "data": "2026-12-24",
+    "scheda": "Serate",
     "titolo": "Five Go Jiving @ RFH 24/12/2026",
     "organizzatore": "Barry Press",
     "citta": "Greater London",
     "link": "https://www.southbankcentre.co.uk/whats-on/five-go-jiving",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto o evento musicale senza social dance swing esplicita.",
-    "quando": "2026-12-02"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 03/12/2026: Evento di social dance swing con lezioni e musica dal vivo al Southbank Centre..",
+    "quando": "2026-12-03"
   },
   "2026-12-24|osaka swingin night every thursday 5th week is off|osaka swing|osaka prefecture": {
     "data": "2026-12-24",
@@ -6683,13 +6841,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
+    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Il West Coast Swing quando è l'unico stile è escluso.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole..",
     "quando": "2026-12-03"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
