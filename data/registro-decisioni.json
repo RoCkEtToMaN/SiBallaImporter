@@ -2096,6 +2096,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-05|beyond the beat weekend con eloisa montevecchi aka dj big mama|centrale swing|latina": {
+    "data": "2026-12-05",
+    "titolo": "BEYOND THE BEAT - Weekend con Eloisa Montevecchi aka DJ Big Mama",
+    "organizzatore": "Centrale Swing",
+    "citta": "Latina",
+    "link": "https://www.facebook.com/profile.php?id=61555289909059",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend swing di più giorni con social dance e DJ set.",
+    "quando": "2026-12-03"
+  },
   "2026-12-05|blues beyond chapter lindy hop|ania rucka e natalia domaga a|poznan": {
     "data": "2026-12-05",
     "titolo": "Blues & Beyond | Chapter: Lindy Hop",
@@ -2116,6 +2127,26 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-05|che note quella notte banda larga mozzate|swingin folks|varese": {
+    "data": "2026-12-05",
+    "titolo": "Che note quella notte!! & Banda Larga - Mozzate",
+    "organizzatore": "Swingin'Folks",
+    "citta": "Varese",
+    "link": "https://www.facebook.com/swinginfolks",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-03"
+  },
+  "2026-12-05|christmas is coming musica e ballo|roberto zanda|cagliari": {
+    "data": "2026-12-05",
+    "titolo": "Christmas is Coming - Musica e ballo",
+    "organizzatore": "Roberto Zanda",
+    "citta": "Cagliari",
+    "link": "https://www.christmasiscoming.eu",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-03"
   },
   "2026-12-05|country party|alessia bettini|brescia": {
     "data": "2026-12-05",
@@ -4207,6 +4238,17 @@
     "chi": "gemini",
     "quando": "2026-11-25"
   },
+  "2026-12-12|pratica natalizia lindy hop swing secret santa|swingin folks|como": {
+    "data": "2026-12-12",
+    "titolo": "Pratica natalizia Lindy Hop - Swing & Secret Santa",
+    "organizzatore": "Swingin'Folks",
+    "citta": "Como",
+    "link": "https://www.facebook.com/swinginfolks",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Pratica di Lindy Hop, classificata come serata e workshop.",
+    "quando": "2026-12-03"
+  },
   "2026-12-12|samedi balboa|l ilot balboa|metropolitan france": {
     "data": "2026-12-12",
     "titolo": "Samedi balboa # 2",
@@ -5102,7 +5144,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è interamente dedicato al West Coast Swing (unico stile), che da regola del curatore è escluso dal calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile non è ammesso dal calendario..",
     "quando": "2026-12-03"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -6036,6 +6078,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-20|joshua sunday blues|swingin folks|como": {
+    "data": "2026-12-20",
+    "titolo": "Joshua Sunday Blues",
+    "organizzatore": "Swingin'Folks",
+    "citta": "Como",
+    "link": "https://www.facebook.com/swinginfolks",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-03"
   },
   "2026-12-20|jump the shark black swan hotel|jump the shark australian jump swing band e black swan hotel bendigo|victoria": {
     "data": "2026-12-20",
@@ -6985,13 +7037,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
+    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Il West Coast Swing come unico stile non rientra tra i balli ammessi.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Evento di solo West Coast Swing, escluso dalle regole del curatore..",
     "quando": "2026-12-03"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
