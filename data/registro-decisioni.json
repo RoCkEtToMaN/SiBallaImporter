@@ -2042,6 +2042,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival swing invernale con serate e workshop.",
     "quando": "2026-12-02"
   },
+  "2026-12-04|venerdi vintage cherry lady|ristorante freccia azzurra|ancona": {
+    "data": "2026-12-04",
+    "titolo": "Venerdì Vintage - Cherry Lady",
+    "organizzatore": "Ristorante Freccia Azzurra",
+    "citta": "Ancona",
+    "link": "https://www.facebook.com/profile.php?id=100048919915542",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Serata vintage generica senza menzione esplicita di social dance swing.",
+    "quando": "2026-12-03"
+  },
   "2026-12-04|west coast swing den haag social dancing party sinterklaas|west coast swing den haag|south holland": {
     "data": "2026-12-04",
     "titolo": "West Coast Swing Den Haag - Social Dancing Party (Sinterklaas edition)",
@@ -3881,6 +3892,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-11|retro style live little risolo the spinaches|ristorante freccia azzurra|ancona": {
+    "data": "2026-12-11",
+    "scheda": "Serate",
+    "titolo": "Retro Style - Live Little Risolo & the Spinaches",
+    "organizzatore": "Ristorante Freccia Azzurra",
+    "citta": "Ancona",
+    "link": "https://www.facebook.com/profile.php?id=100048919915542",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Concerto o serata retro/rock'n'roll senza social dance swing esplicita menzionata nel titolo o nella pagina.. Fonti: https://www.facebook.com/profile.php?id=100048919915542",
+    "quando": "2026-12-03"
+  },
   "2026-12-11|rhythm a night music dance party|house of hoofing stepp steppdans tap dance bagarmossens folkets hus e svenska rytmsektionen|stockholm county": {
     "data": "2026-12-11",
     "titolo": "Rhythm-A-Night - music & dance party!",
@@ -5174,7 +5197,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile non è ammesso dal calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile è considerato 'no' secondo le regole del calendario..",
     "quando": "2026-12-03"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -5582,6 +5605,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-29"
+  },
+  "2026-12-18|retro style live rockingo fifties band|ristorante freccia azzurra|ancona": {
+    "data": "2026-12-18",
+    "titolo": "Retro Style - Live Rockingo Fifties Band",
+    "organizzatore": "Ristorante Freccia Azzurra",
+    "citta": "Ancona",
+    "link": "https://www.facebook.com/profile.php?id=100048919915542",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Concerto o serata rock'n'roll senza social dance swing.",
+    "quando": "2026-12-03"
   },
   "2026-12-18|soiree de fin d annee rock swing west coast concours de pull moche demos|rythmes cie e dance in west|metropolitan france": {
     "data": "2026-12-18",
@@ -6563,6 +6597,17 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Festa country, esclusa dalle regole del curatore (country, line dance, ecc. sono no)..",
     "quando": "2026-11-29"
   },
+  "2026-12-25|mega christmas party retro style|ristorante freccia azzurra|ancona": {
+    "data": "2026-12-25",
+    "titolo": "Mega Christmas Party - Retro Style",
+    "organizzatore": "Ristorante Freccia Azzurra",
+    "citta": "Ancona",
+    "link": "https://www.facebook.com/profile.php?id=100048919915542",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Serata di stile retrò generico senza indicazioni di ballo swing.",
+    "quando": "2026-12-03"
+  },
   "2026-12-25|monthly blues meetup at the raven lounge|lindy hop detroit|wayne county": {
     "data": "2026-12-25",
     "titolo": "Monthly Blues Meetup at the Raven Lounge!",
@@ -7130,14 +7175,13 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
-    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Evento di solo West Coast Swing, escluso dalle regole del curatore..",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento di solo West Coast Swing, escluso dalle regole del calendario.",
     "quando": "2026-12-03"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
