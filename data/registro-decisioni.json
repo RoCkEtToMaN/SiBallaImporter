@@ -7987,14 +7987,15 @@
   },
   "2027-03-04|balboa crash course|swing philosophy kz kompaszaal e jazz events amsterdam|north holland": {
     "data": "2027-03-04",
+    "scheda": "Serate",
     "titolo": "Balboa Crash Course",
     "organizzatore": "Swing Philosophy, KZ - Kompaszaal e Jazz Events Amsterdam",
     "citta": "North Holland",
     "link": "https://jazzeventsamsterdam.com/baldamn-2027-tickets",
-    "valore": "workshop",
-    "chi": "gemini",
-    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Corso intensivo di approfondimento focalizzato sullo stile.",
-    "quando": "2026-12-02"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 03/12/2026: È un festival di più giorni (BAL'DAMn! 2027) con lezioni, practice e serate danzanti, quindi va classificato come serata+workshop.. Fonti: https://jazzeventsamsterdam.com/baldamn-2027-tickets",
+    "quando": "2026-12-03"
   },
   "2027-03-04|fuse the blues|fuse the blues|district zurich": {
     "data": "2027-03-04",
