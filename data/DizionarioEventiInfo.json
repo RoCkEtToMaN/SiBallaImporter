@@ -1512,6 +1512,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy",
           "Blues"
@@ -3942,15 +3943,15 @@
         "city": "Parma",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 44.802249908447266,
-        "lng": 10.329609870910645,
-        "geocodedAddress": null,
+        "venueName": "Borgo Santa Brigida",
+        "address": "Borgo Santa Brigida 5/a",
+        "lat": 44.8022822,
+        "lng": 10.3294488,
+        "geocodedAddress": "Borgo Santa Brigida 5/a",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Prosegue la meravigliosa stagione di musica e danza a Borgo Santa Brigida 5/a con \"Fly me to the Moon\"»; fonte: https://www.facebook.com/events/borgo-santa-brigida-5a/fly-me-to-the-moon-3/2615810738866211",
         "stili": [
           "Lindy",
           "Shag",
@@ -4011,6 +4012,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -4084,6 +4086,21 @@
         "stili": [
           "Charleston"
         ]
+      },
+      "tea dance swap party dicembre": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Caffè Letterario",
+        "address": "Via Ostiense 95",
+        "lat": 41.8710739,
+        "lng": 12.4802094,
+        "geocodedAddress": "Via Ostiense 95",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Tea Dance Swap Party - 6 Dicembre - DOMENICA 6 DICEMBRE dalle ore 16.00 alle 20.00 Caffè Letterario || Via Ostiense 95 - ROMA»; fonte: https://www.facebook.com/events/rome-italy/tea-dance-swap-party-6-dicembre/1774698806941906"
       }
     }
   },
@@ -10089,6 +10106,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
