@@ -8485,14 +8485,15 @@
   },
   "2027-04-23|ceroc perth fresh weekender|ceroc scotland|perth and kinross": {
     "data": "2027-04-23",
+    "scheda": "Serate",
     "titolo": "Ceroc Perth: Fresh Weekender 2027",
     "organizzatore": "Ceroc Scotland",
     "citta": "Perth and Kinross",
     "link": "https://www.facebook.com/cerocscotland",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Gli eventi Ceroc sono esclusi dalle regole del calendario.",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il Ceroc non è uno stile del calendario swing (è una forma di Modern Jive, affine al WCS/partner dance moderna), quindi l'evento va scartato..",
+    "quando": "2026-12-03"
   },
   "2027-04-25|swing jam al passeig de sant joan|swing maniacs|barcelona": {
     "data": "2027-04-25",
