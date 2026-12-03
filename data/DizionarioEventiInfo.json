@@ -3667,6 +3667,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -5078,7 +5079,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
     },
     "events": {
       "let s swing it lindy hop balboa swing on sudtirol": {
@@ -5230,7 +5235,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
@@ -6671,6 +6679,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -7264,7 +7273,10 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy"
+        "Lindy",
+        "Balboa",
+        "Charleston",
+        "Shag"
       ]
     },
     "events": {
@@ -9079,7 +9091,12 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "Blues"
+      ]
     },
     "events": {
       "lindy hop e balboa social dance al soleluna": {
@@ -9099,6 +9116,26 @@
         "stili": [
           "Balboa",
           "Lindy"
+        ]
+      },
+      "lindy hop balboa party": {
+        "organizer": null,
+        "city": "Savona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Balboa",
+          "Blues"
         ]
       }
     }
@@ -14026,6 +14063,26 @@
           "Lindy",
           "SoloJazz"
         ]
+      },
+      "ausgebucht king swing in padua italien": {
+        "organizer": null,
+        "city": "Padova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -18133,7 +18190,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -20605,6 +20665,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -20779,6 +20840,28 @@
           "Balboa",
           "Lindy",
           "Shag"
+        ]
+      },
+      "swing by the riverside post christmas boogie sunday swing dance": {
+        "organizer": null,
+        "city": "Greater London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Shag",
+          "Lindy",
+          "Blues",
+          "Charleston"
         ]
       }
     }
@@ -34498,15 +34581,15 @@
         "city": "Wellington City",
         "country": "New Zealand",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Thistle Hall Community Venue",
+        "address": "Cuba Street 293",
+        "lat": -41.2973612,
+        "lng": 174.7736646,
+        "geocodedAddress": "Cuba Street 293",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 locale 'Thistle Hall' trovato sulla mappa; il testo dice: «Venue: - Thistle Hall Community Venue»; fonte: https://www.sugarfootstomp.co.nz/events",
         "stili": [
           "Lindy"
         ]
@@ -34544,6 +34627,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -42193,6 +42277,74 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-02"
+      }
+    }
+  },
+  "boogie feet festival e boogie invitational weekend biw|oslo": {
+    "default": {
+      "organizer": "Boogie Feet Festival e Boogie Invitational Weekend - BIW",
+      "city": "Oslo",
+      "country": "Norway",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Nordahl Bruns gate 22c",
+      "lat": 59.918418884277344,
+      "lng": 10.73840045928955,
+      "geocodedAddress": "Nordahl Bruns gate 22c",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie invitational weekend": {
+        "organizer": null,
+        "city": "Oslo",
+        "country": "Norway",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 59.918418884277344,
+        "lng": 10.73840045928955,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "barry press|greater london": {
+    "default": {
+      "organizer": "Barry Press",
+      "city": "Greater London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Southbank Centre Square",
+      "lat": 51.505760192871094,
+      "lng": -0.11670999974012375,
+      "geocodedAddress": "Southbank Centre Square",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "five go jiving rfh": {
+        "organizer": null,
+        "city": "Greater London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 51.505760192871094,
+        "lng": -0.11670999974012375,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
       }
     }
   }
