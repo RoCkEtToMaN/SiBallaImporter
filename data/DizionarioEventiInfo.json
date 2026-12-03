@@ -11837,8 +11837,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa"
+        "Lindy"
       ]
     },
     "events": {
@@ -11895,6 +11894,42 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "pratica natalizia lindy hop swing secret santa": {
+        "organizer": null,
+        "city": "Como",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "joshua sunday blues": {
+        "organizer": null,
+        "city": "Como",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
         ]
       }
     }
@@ -24112,7 +24147,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "che note quella notte": {
@@ -24129,6 +24167,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "che note quella notte banda larga mozzate": {
+        "organizer": null,
+        "city": "Varese",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35123,6 +35180,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -35160,6 +35218,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -42751,6 +42810,87 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-03"
+      }
+    }
+  },
+  "centrale swing|latina": {
+    "default": {
+      "organizer": "Centrale Swing",
+      "city": "Latina",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Blues"
+      ]
+    },
+    "events": {
+      "beyond the beat weekend con eloisa montevecchi aka dj big mama": {
+        "organizer": null,
+        "city": "Latina",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy",
+          "Blues"
+        ]
+      }
+    }
+  },
+  "roberto zanda|cagliari": {
+    "default": {
+      "organizer": "Roberto Zanda",
+      "city": "Cagliari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas is coming musica e ballo": {
+        "organizer": null,
+        "city": "Cagliari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
