@@ -5580,6 +5580,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -9194,6 +9195,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -14137,6 +14139,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -14175,7 +14178,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
       }
     }
   },
@@ -28965,6 +28969,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
