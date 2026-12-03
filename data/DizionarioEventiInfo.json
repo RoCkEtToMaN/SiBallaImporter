@@ -3745,6 +3745,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35602,6 +35603,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35657,6 +35659,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -35694,6 +35697,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -42934,6 +42938,80 @@
         "organizer": null,
         "city": "Venezia",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
+      }
+    }
+  },
+  "sarah lynn mullin|rockingham county": {
+    "default": {
+      "organizer": "Sarah Lynn Mullin",
+      "city": "Rockingham County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing junction": {
+        "organizer": null,
+        "city": "Rockingham County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "bruce mcbruce e kingston swing|hull and east yorkshire": {
+    "default": {
+      "organizer": "Bruce McBruce e Kingston Swing",
+      "city": "Hull and East Yorkshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "kingston swing s christmas party": {
+        "organizer": null,
+        "city": "Hull and East Yorkshire",
+        "country": "United Kingdom",
         "eventCount": null,
         "venueName": null,
         "address": null,
