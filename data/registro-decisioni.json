@@ -4048,7 +4048,7 @@
     "link": "https://www.facebook.com/Gdsclarascuoladiballo",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-03"
+    "quando": "2026-12-04"
   },
   "2026-12-12|2eme booster balboa danse swing bordeaux atelier sante|asso tap swing bernard cluzel e audrey caudan|metropolitan france": {
     "data": "2026-12-12",
@@ -5197,8 +5197,8 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile è considerato 'no' secondo le regole del calendario..",
-    "quando": "2026-12-03"
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing come unico stile è escluso dal calendario..",
+    "quando": "2026-12-04"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
     "data": "2026-12-16",
@@ -6599,14 +6599,15 @@
   },
   "2026-12-25|mega christmas party retro style|ristorante freccia azzurra|ancona": {
     "data": "2026-12-25",
+    "scheda": "Serate",
     "titolo": "Mega Christmas Party - Retro Style",
     "organizzatore": "Ristorante Freccia Azzurra",
     "citta": "Ancona",
     "link": "https://www.facebook.com/profile.php?id=100048919915542",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Serata di stile retrò generico senza indicazioni di ballo swing.",
-    "quando": "2026-12-03"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Serata retrò natalizia senza indicazioni esplicite di ballo swing, in linea con gli eventi simili della stessa serie.. Fonti: https://www.facebook.com/profile.php?id=100048919915542",
+    "quando": "2026-12-04"
   },
   "2026-12-25|monthly blues meetup at the raven lounge|lindy hop detroit|wayne county": {
     "data": "2026-12-25",
@@ -7181,8 +7182,8 @@
     "link": "http://www.moveandswing.com",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Evento di solo West Coast Swing, escluso dalle regole del calendario.",
-    "quando": "2026-12-03"
+    "motivo": "Gemini: Evento di West Coast Swing, non incluso nel calendario.",
+    "quando": "2026-12-04"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
     "data": "2027-01-08",
@@ -7246,7 +7247,7 @@
     "link": "https://www.facebook.com/laswingambassade",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-03"
+    "quando": "2026-12-04"
   },
   "2027-01-09|modena country polisportiva san faustino modena|wild angels country dance|modena": {
     "data": "2027-01-09",
@@ -8125,7 +8126,7 @@
     "link": "https://www.facebook.com/laswingambassade",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-03"
+    "quando": "2026-12-04"
   },
   "2027-03-06|crazy party west coast swing|crazy arts studios e laurence poillon|geneva": {
     "data": "2027-03-06",
@@ -8695,7 +8696,7 @@
     "link": "https://www.facebook.com/laswingambassade",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-03"
+    "quando": "2026-12-04"
   },
   "2027-05-11|tuesday swing dance|tuesday swing dance|capital region of denmark": {
     "data": "2027-05-11",
