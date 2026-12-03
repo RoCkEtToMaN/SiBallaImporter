@@ -7912,14 +7912,15 @@
   },
   "2027-02-26|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-02-26",
+    "scheda": "Serate",
     "titolo": "Friday Rock and Roll!",
     "organizzatore": "Swing Maniacs",
     "citta": "Barcelona",
     "link": "https://www.facebook.com/SwingManiacsBarcelona",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Serata solo rock and roll senza stili swing citati.",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Serata rock and roll senza stili swing citati, coerente con le decisioni sulle altre date della stessa serie..",
+    "quando": "2026-12-03"
   },
   "2027-03-02|debut septembre nouvelle saison west coast swing fit n gym danse club|fabrice crozet|metropolitan france": {
     "data": "2027-03-02",

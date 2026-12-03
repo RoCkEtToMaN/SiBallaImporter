@@ -36229,15 +36229,15 @@
         "city": "San Francisco",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Mabuhay Gardens",
+        "address": "435 Broadway Street",
+        "lat": 37.7978517,
+        "lng": -122.4044991,
+        "geocodedAddress": "435 Broadway Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Location On Broadway at Mabuhay Gardens.435 Broadway Street, SF (near Columbus)»; fonte: http://www.CatsCornerSF.com",
         "stili": [
           "Lindy"
         ]
@@ -36275,6 +36275,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -41009,6 +41010,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Boogie Woogie"
         ]
@@ -42695,6 +42697,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -42732,6 +42735,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -43247,5 +43251,23 @@
         ]
       }
     }
+  },
+  "gds clara|pordenone": {
+    "default": {
+      "organizer": "GDS CLARA",
+      "city": "Pordenone",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {}
   }
 }
