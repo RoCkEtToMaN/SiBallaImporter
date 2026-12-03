@@ -4761,6 +4761,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-13|swing junction|sarah lynn mullin|rockingham county": {
+    "data": "2026-12-13",
+    "titolo": "Swing Junction",
+    "organizzatore": "Sarah Lynn Mullin",
+    "citta": "Rockingham County",
+    "link": "https://www.facebook.com/sarah.l.mullin",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-03"
+  },
   "2026-12-13|swing party reunion s|ivan mutti|milano": {
     "data": "2026-12-13",
     "titolo": "SWING PARTY       REUNION 90*s",
@@ -5144,7 +5154,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile non è incluso nel calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile non è ammesso dal calendario..",
     "quando": "2026-12-03"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -7369,14 +7379,15 @@
   },
   "2027-01-29|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-01-29",
+    "scheda": "Serate",
     "titolo": "Friday Rock and Roll!",
     "organizzatore": "Swing Maniacs",
     "citta": "Barcelona",
     "link": "https://www.facebook.com/SwingManiacsBarcelona",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Serata solo rock and roll senza stili swing citati.",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Serata solo rock and roll senza stili swing citati nel titolo della scuola Swing Maniacs.. Fonti: https://www.facebook.com/SwingManiacsBarcelona",
+    "quando": "2026-12-03"
   },
   "2027-01-29|international lindy intensive jazz sass party|the cherry dots|west flanders": {
     "data": "2027-01-29",
