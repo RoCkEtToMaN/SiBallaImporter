@@ -2874,6 +2874,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -37459,6 +37460,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Balboa",
           "Blues",
@@ -37491,15 +37493,15 @@
         "city": "New York County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Hungarian House",
+        "address": "213 East 82nd Street",
+        "lat": 40.7761103,
+        "lng": -73.9549583,
+        "geocodedAddress": "213 East 82nd Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «Hungarian House 213 East 82nd Street New York, NY 10028»; fonte: https://www.eventbrite.com/e/lindyland-dance-party-the-alex-owen-swing-band-w-special-guest-kay-lewis-tickets-1994525520523?aff=ebdssbcategorybrowse",
         "stili": [
           "Lindy"
         ]
@@ -45210,6 +45212,41 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "trieste swing boat|trieste": {
+    "default": {
+      "organizer": "Trieste Swing Boat",
+      "city": "Trieste",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas party in villa brigido": {
+        "organizer": null,
+        "city": "Trieste",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
       }
     }
   }
