@@ -43828,12 +43828,12 @@
       "country": "United States",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Landmark Drive 156",
+      "lat": 34.91128921508789,
+      "lng": -82.32127380371094,
+      "geocodedAddress": "Landmark Drive 156",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null
     },
@@ -43845,11 +43845,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 34.91128921508789,
+        "lng": -82.32127380371094,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-04",
@@ -45059,6 +45059,43 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "happy feet studio|capital region of denmark": {
+    "default": {
+      "organizer": "Happy Feet Studio",
+      "city": "Capital Region of Denmark",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "hfs friday party with tuxen lockjaw": {
+        "organizer": null,
+        "city": "Capital Region of Denmark",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
