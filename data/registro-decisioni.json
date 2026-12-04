@@ -5197,7 +5197,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: L'evento è interamente dedicato al West Coast Swing come unico stile, quindi non è ammesso dal calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: L'evento è interamente dedicato al West Coast Swing (unico stile), che non è ammesso dal calendario..",
     "quando": "2026-12-04"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -7183,7 +7183,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento interamente dedicato al West Coast Swing, escluso dalle regole del curatore..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento di solo West Coast Swing, escluso dalle regole del curatore..",
     "quando": "2026-12-04"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
@@ -8660,14 +8660,15 @@
   },
   "2027-05-06|albany westies hosting back champion john lindo|albany westies|albany county": {
     "data": "2027-05-06",
+    "scheda": "Serate",
     "titolo": "Albany Westies Hosting Back Champion John Lindo",
     "organizzatore": "Albany Westies",
     "citta": "Albany County",
     "link": "https://www.facebook.com/profile.php?id=61589295703677",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento basato esclusivamente su West Coast Swing.",
-    "quando": "2026-12-03"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento incentrato esclusivamente sul West Coast Swing (organizzato da Albany Westies con John Lindo), da considerarsi 'no' secondo le regole del curatore..",
+    "quando": "2026-12-04"
   },
   "2027-05-06|fuse the blues|fuse the blues|district zurich": {
     "data": "2027-05-06",
