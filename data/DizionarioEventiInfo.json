@@ -419,7 +419,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy"
+        "Lindy",
+        "Balboa",
+        "Shag"
       ]
     },
     "events": {
@@ -14390,6 +14392,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -14501,6 +14504,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -14679,6 +14683,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues",
           "Lindy"
@@ -27959,6 +27964,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -41091,15 +41097,15 @@
         "city": "Monongalia County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Andrew White Guitars",
+        "address": "198 Foundry St",
+        "lat": 39.6277545,
+        "lng": -79.9581438,
+        "geocodedAddress": "198 Foundry St",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Andrew White Guitars: 198 Foundry St, Morgantown WV»; fonte: https://events.ticketleap.com/tickets/allthingsswingwv/december-shake-off-the-cold-with-swing-dance-lessons-in-morgantown",
         "stili": [
           "Lindy"
         ]
