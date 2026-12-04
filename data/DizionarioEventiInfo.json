@@ -132,6 +132,25 @@
         "source": "sheet",
         "verifiedOn": "2026-10-30",
         "notes": null
+      },
+      "anni ballo swing": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -829,6 +848,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -847,6 +867,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -905,6 +926,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -963,6 +985,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Charleston",
@@ -1231,6 +1254,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -1491,6 +1515,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy",
           "Blues"
@@ -1589,6 +1614,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -1799,6 +1825,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -1889,6 +1916,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -1907,7 +1935,27 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
+          "Lindy"
+        ]
+      },
+      "belindy zena weekend xmas": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
           "Lindy"
         ]
       }
@@ -2210,8 +2258,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa"
+        "Lindy"
       ]
     },
     "events": {
@@ -2264,6 +2311,24 @@
         "notes": null,
         "stili": [
           "Balboa"
+        ]
+      },
+      "swingin christmas": {
+        "organizer": null,
+        "city": "Terni",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -2357,7 +2422,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lindy hop beginner weekend": {
@@ -2437,6 +2505,24 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "augsburg xmaswing": {
+        "organizer": null,
+        "city": "Augsburg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -2609,6 +2695,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -3631,6 +3718,25 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "swinging christmas ball": {
+        "organizer": null,
+        "city": "Parma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -3701,9 +3807,26 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
+      },
+      "swing movie nights dal grande schermo alla pista da ballo": {
+        "organizer": null,
+        "city": "Torino",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -3902,15 +4025,15 @@
         "city": "Parma",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 44.802249908447266,
-        "lng": 10.329609870910645,
-        "geocodedAddress": null,
+        "venueName": "Borgo Santa Brigida",
+        "address": "Borgo Santa Brigida 5/a",
+        "lat": 44.8022822,
+        "lng": 10.3294488,
+        "geocodedAddress": "Borgo Santa Brigida 5/a",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Prosegue la meravigliosa stagione di musica e danza a Borgo Santa Brigida 5/a con \"Fly me to the Moon\"»; fonte: https://www.facebook.com/events/borgo-santa-brigida-5a/fly-me-to-the-moon-3/2615810738866211",
         "stili": [
           "Lindy",
           "Shag",
@@ -3971,6 +4094,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -4044,6 +4168,21 @@
         "stili": [
           "Charleston"
         ]
+      },
+      "tea dance swap party dicembre": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Caffè Letterario",
+        "address": "Via Ostiense 95",
+        "lat": 41.8710739,
+        "lng": 12.4802094,
+        "geocodedAddress": "Via Ostiense 95",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Tea Dance Swap Party - 6 Dicembre - DOMENICA 6 DICEMBRE dalle ore 16.00 alle 20.00 Caffè Letterario || Via Ostiense 95 - ROMA»; fonte: https://www.facebook.com/events/rome-italy/tea-dance-swap-party-6-dicembre/1774698806941906"
       }
     }
   },
@@ -4673,6 +4812,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -4691,6 +4831,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -4945,6 +5086,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -5039,7 +5181,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
     },
     "events": {
       "let s swing it lindy hop balboa swing on sudtirol": {
@@ -5191,7 +5337,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
@@ -5513,6 +5662,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -5588,6 +5738,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -6409,6 +6560,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Shag"
@@ -6632,6 +6784,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -7225,7 +7378,10 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy"
+        "Lindy",
+        "Balboa",
+        "Charleston",
+        "Shag"
       ]
     },
     "events": {
@@ -7540,6 +7696,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -7804,6 +7961,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -8005,6 +8163,26 @@
           "Lindy",
           "SoloJazz"
         ]
+      },
+      "nils bianca weekend in leuven december apollo swing": {
+        "organizer": null,
+        "city": "Flemish Brabant",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -8043,6 +8221,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy"
@@ -8305,6 +8484,22 @@
         "stili": [
           "Blues"
         ]
+      },
+      "soiree dansante rock swing fusion": {
+        "organizer": null,
+        "city": "Occitania",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -8700,6 +8895,27 @@
         "stili": [
           "StLouisShag"
         ]
+      },
+      "all genre swing jam session swing plesni vecer v kazini": {
+        "organizer": null,
+        "city": "Lubiana",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
       }
     }
   },
@@ -9019,7 +9235,12 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "Blues"
+      ]
     },
     "events": {
       "lindy hop e balboa social dance al soleluna": {
@@ -9039,6 +9260,26 @@
         "stili": [
           "Balboa",
           "Lindy"
+        ]
+      },
+      "lindy hop balboa party": {
+        "organizer": null,
+        "city": "Savona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Balboa",
+          "Blues"
         ]
       }
     }
@@ -9077,6 +9318,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -9114,6 +9356,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -9433,6 +9676,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -9780,7 +10024,9 @@
       "notes": null,
       "stili": [
         "Lindy",
-        "Blues"
+        "Blues",
+        "Balboa",
+        "SoloJazz"
       ]
     },
     "events": {
@@ -9838,8 +10084,51 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
+        ]
+      },
+      "pratica": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "christmas hop": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy"
         ]
       }
     }
@@ -9992,6 +10281,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -10472,6 +10762,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -10864,6 +11155,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -10882,6 +11174,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -10986,16 +11279,15 @@
         "city": "Dortmund",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 51.52217102050781,
-        "lng": 7.544869899749756,
-        "geocodedAddress": null,
+        "venueName": "Kulturzentrum balou e.V.",
+        "address": "Oberdorfstraße 23",
+        "lat": 51.5221421,
+        "lng": 7.5448488,
+        "geocodedAddress": "Oberdorfstraße 23",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «LOCATION: Kulturzentrum balou e.V. | Oberdorfstraße 23, 44309 Dortmund»; fonte: https://www.lindypott.de/events-details/social-dance-a-night-of-swing-im-balou.html",
         "stili": [
           "Lindy"
         ]
@@ -11428,6 +11720,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -11591,7 +11884,12 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "Shag"
+      ]
     },
     "events": {
       "swinging ballroom": {
@@ -11606,6 +11904,26 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "swinging ballroom christmas special": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -11690,8 +12008,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa"
+        "Lindy"
       ]
     },
     "events": {
@@ -11748,6 +12065,43 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "pratica natalizia lindy hop swing secret santa": {
+        "organizer": null,
+        "city": "Como",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "joshua sunday blues": {
+        "organizer": null,
+        "city": "Como",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
         ]
       }
     }
@@ -12017,6 +12371,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Lindy"
@@ -12092,6 +12447,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -12666,6 +13022,22 @@
         "stili": [
           "Shag"
         ]
+      },
+      "swingin castle balboa": {
+        "organizer": null,
+        "city": "Hesse",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -13133,7 +13505,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Balboa"
+      ]
     },
     "events": {
       "new lindy top terza hornsgatan ramblers": {
@@ -13151,6 +13527,45 @@
         "verifiedOn": null,
         "notes": null,
         "stili": [
+          "Lindy"
+        ]
+      },
+      "holy swing night milanoans dalila del giudice": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "slide pistons": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
           "Lindy"
         ]
       }
@@ -13486,7 +13901,10 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lindy hop week end 30th birthday": {
@@ -13525,7 +13943,11 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "winter swingtime": {
@@ -13597,7 +14019,10 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "european balboa festival": {
@@ -13636,7 +14061,12 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Charleston",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "strasbourg christmas swing": {
@@ -13915,7 +14345,12 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "king swing in padua italien": {
@@ -13933,6 +14368,27 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "ausgebucht king swing in padua italien": {
+        "organizer": null,
+        "city": "Padova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -13971,7 +14427,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
       }
     }
   },
@@ -14073,7 +14530,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
       }
     }
   },
@@ -14142,6 +14600,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -14163,7 +14622,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
     },
     "events": {
       "hop swing hop festival pose ton manteau prends le tempo": {
@@ -14180,6 +14643,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues",
           "Lindy"
@@ -14253,6 +14717,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -14358,7 +14823,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Shag"
+        ]
       }
     }
   },
@@ -14376,7 +14844,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "dresden winter balboa": {
@@ -14413,7 +14884,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
     },
     "events": {
       "west coast swing blues experience": {
@@ -14431,6 +14906,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues",
           "Lindy"
@@ -14470,6 +14946,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -14507,6 +14984,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -14720,6 +15198,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -14852,6 +15331,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -16080,7 +16560,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie"
+      ]
     },
     "events": {
       "boogie back": {
@@ -16326,6 +16809,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -16841,7 +17325,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing family festival": {
@@ -17376,7 +17863,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "bal wave": {
@@ -17596,8 +18086,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Balboa",
-        "Lindy"
+        "Lindy",
+        "Balboa"
       ]
     },
     "events": {
@@ -17634,6 +18124,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -18044,7 +18535,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -18134,6 +18628,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "swingin pratica": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -18280,6 +18793,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-08",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -18656,6 +19170,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Charleston",
@@ -19021,7 +19536,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
     },
     "events": {
       "blues fever festival": {
@@ -19039,6 +19557,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -19059,7 +19578,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "mond on swing festival swing du lindy au wcs a mondonville": {
@@ -19077,6 +19601,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Lindy",
@@ -19269,7 +19794,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Balboa",
+        "Shag"
+      ]
     },
     "events": {
       "giovedi social swinghopp club": {
@@ -19288,6 +19818,25 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "c era una volta a calenzano serata swing del proibizionismo": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Shag"
         ]
       }
     }
@@ -19386,7 +19935,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "martesana swing dance": {
@@ -19404,6 +19956,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-11-24",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "martesana christmas swing": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -19516,6 +20086,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -19747,6 +20318,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -19968,6 +20540,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Blues",
@@ -20011,6 +20584,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -20109,6 +20683,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -20454,6 +21029,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Blues",
@@ -20476,6 +21052,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -20637,6 +21214,26 @@
         "city": "Greater London",
         "country": "United Kingdom",
         "eventCount": null,
+        "venueName": "National Army Museum",
+        "address": "Ormonde Gate",
+        "lat": 51.4862582,
+        "lng": -0.1602867,
+        "geocodedAddress": "Ormonde Gate",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-03 locale 'National Army Museum' trovato sulla mappa; il testo dice: «Event details Dance 6 Dec 2026 6.00pm - 10.00pm Adults National Army Museum»; fonte: https://www.nam.ac.uk/whats-on/jingle-bell-jive-2",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "swing by the riverside post christmas boogie sunday swing dance": {
+        "organizer": null,
+        "city": "Greater London",
+        "country": "United Kingdom",
+        "eventCount": null,
         "venueName": null,
         "address": null,
         "lat": null,
@@ -20648,8 +21245,28 @@
         "notes": null,
         "stili": [
           "Balboa",
+          "Shag",
           "Lindy",
-          "Shag"
+          "Blues",
+          "Charleston"
+        ]
+      },
+      "some like it swing": {
+        "organizer": null,
+        "city": "Greater London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -20959,6 +21576,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -20996,6 +21614,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -21130,6 +21749,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -21286,8 +21906,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Blues",
-        "Lindy"
+        "Lindy",
+        "Blues"
       ]
     },
     "events": {
@@ -21323,6 +21943,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -22431,6 +23052,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -22817,6 +23439,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Blues"
@@ -22944,6 +23567,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -23080,6 +23704,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -23314,7 +23939,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
     },
     "events": {
       "kaohsiung lindy exchange klx": {
@@ -23353,7 +23982,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
     },
     "events": {
       "seabeck dance camp": {
@@ -23392,7 +24025,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "festival": {
@@ -23449,6 +24086,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -23492,6 +24130,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -23514,7 +24153,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "shanghai lindy festival": {
@@ -23532,6 +24176,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -23554,7 +24199,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "foshan balboa bliss": {
@@ -23571,6 +24219,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -23591,7 +24240,13 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Balboa",
+        "Blues",
+        "SoloJazz"
+      ]
     },
     "events": {
       "the snowball": {
@@ -23631,7 +24286,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "new year s jam": {
@@ -23670,7 +24329,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "spotlight new year s celebration": {
@@ -23854,7 +24516,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "che note quella notte": {
@@ -23871,6 +24536,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "che note quella notte banda larga mozzate": {
+        "organizer": null,
+        "city": "Varese",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -24102,7 +24786,6 @@
       "notes": null,
       "stili": [
         "Balboa",
-        "Shag",
         "Lindy"
       ]
     },
@@ -24215,7 +24898,8 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-11"
+        "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -24458,6 +25142,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -24534,6 +25219,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues"
         ]
@@ -24767,6 +25453,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -24787,7 +25474,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "karlskrona december swing": {
@@ -24804,6 +25495,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -24842,6 +25534,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -25176,6 +25869,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -25312,9 +26006,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
+        "Lindy",
         "Balboa",
-        "Shag",
-        "Lindy"
+        "Shag"
       ]
     },
     "events": {
@@ -25371,7 +26065,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "cross flow festival": {
@@ -25762,6 +26459,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -26317,6 +27015,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -26354,6 +27053,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -26813,7 +27513,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "orti swing speak easy": {
@@ -26830,6 +27533,24 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-11-25 via confermata dalla mappa; il testo dice: «Orti Swing - Speak Easy ven 27 nov 2026 ore 20:00 ORTI - Casa di Quartiere — Reggio Emilia Via Toscanini, 20 — Social Dance Lindy Balboa Charleston»; fonte: https://www.swingdance.app/events/reggio-emilia",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "orti swing": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -26858,15 +27579,15 @@
         "city": "Bologna",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Villa Torchi",
+        "address": "Via Colombarola, 40",
+        "lat": 44.5442948,
+        "lng": 11.3589,
+        "geocodedAddress": "Via Colombarola, 40",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Villa Torchi Via Colombarola 40 – Bologna»; fonte: https://allevents.in/bologna/serata-boogie-woogie-and-rock-n-roll-villa-torchi/200031135706203",
         "stili": [
           "Lindy"
         ]
@@ -27539,6 +28260,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -27557,6 +28279,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -27635,6 +28358,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -27983,7 +28707,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "king swing in padua": {
@@ -28000,6 +28727,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -28394,6 +29122,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa"
         ]
@@ -28412,6 +29141,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Blues",
@@ -28570,7 +29300,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "micro festival swing 5eme samedi janvier": {
@@ -28607,7 +29340,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "king swing in padua abano terme": {
@@ -28624,6 +29360,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -28851,6 +29588,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -28888,6 +29626,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -29161,7 +29900,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "let s swing nel foyer del teatro bellini": {
@@ -29181,6 +29924,25 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "cotton swing social dance al cafe cabeceo": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -29337,16 +30099,15 @@
       "country": "Netherlands",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Surinamekade 32",
+      "lat": 52.377349853515625,
+      "lng": 4.940080165863037,
+      "geocodedAddress": "Surinamekade 32",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
         "Balboa"
       ]
     },
@@ -29376,11 +30137,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 52.377349853515625,
+        "lng": 4.940080165863037,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -31990,6 +32751,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32273,6 +33035,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32310,6 +33073,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues"
         ]
@@ -32330,10 +33094,32 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
     },
     "events": {
       "tuesday blues poc queer jam feat karen maria capo live blues social": {
+        "organizer": null,
+        "city": "Multnomah County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Blues"
+        ]
+      },
+      "tuesday blues feat ben rice for nyeee live blues social having the blues never felt so good": {
         "organizer": null,
         "city": "Multnomah County",
         "country": "United States",
@@ -32384,6 +33170,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32421,6 +33208,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32458,6 +33246,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32498,6 +33287,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32538,6 +33328,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues"
         ]
@@ -32578,6 +33369,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues"
         ]
@@ -32618,6 +33410,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32677,6 +33470,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues",
           "SoloJazz"
@@ -32718,6 +33512,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32755,6 +33550,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32792,6 +33588,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32829,6 +33626,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Blues",
@@ -32873,6 +33671,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32913,6 +33712,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -32953,6 +33753,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa"
         ]
@@ -32990,6 +33791,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33027,6 +33829,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33064,6 +33867,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33095,15 +33899,15 @@
         "city": "Douglas County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Omaha Jitterbugs Upstairs",
+        "address": "201 S. 24th St.",
+        "lat": 39.7910929,
+        "lng": -88.2912006,
+        "geocodedAddress": "201 S. 24th St.",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-02 via confermata dalla mappa; il testo dice: «Where Omaha Jitterbugs Upstairs at 201 S. 24th St. Omaha, NE 68102»; fonte: https://jitterbugs.org/events/jitterbugs-night-out",
         "stili": [
           "Lindy"
         ]
@@ -33141,6 +33945,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33161,7 +33966,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Charleston",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "rhythm joint newmarket": {
@@ -33178,9 +33988,30 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Charleston",
           "Lindy"
+        ]
+      },
+      "risby christmas party": {
+        "organizer": null,
+        "city": "Suffolk",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Charleston",
+          "Lindy",
+          "SoloJazz"
         ]
       }
     }
@@ -33219,6 +34050,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33259,6 +34091,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Shag"
         ]
@@ -33296,6 +34129,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues",
           "SoloJazz"
@@ -33337,6 +34171,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33398,6 +34233,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Blues",
@@ -33442,6 +34278,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33479,6 +34316,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33519,6 +34357,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33556,6 +34395,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33596,6 +34436,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33651,6 +34492,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33688,6 +34530,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues"
         ]
@@ -33725,6 +34568,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33762,6 +34606,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33799,6 +34644,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33836,6 +34682,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33876,6 +34723,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33913,6 +34761,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33953,6 +34802,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -33994,6 +34844,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues",
           "Lindy"
@@ -34039,6 +34890,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Balboa",
           "Blues",
@@ -34098,6 +34950,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Blues"
         ]
@@ -34135,6 +34988,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Lindy"
         ]
@@ -34163,15 +35017,15 @@
         "city": "District Zurich",
         "country": "Switzerland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Bananenreiferei",
+        "address": "Pfingstweidstrasse 101",
+        "lat": 47.3902416,
+        "lng": 8.5090106,
+        "geocodedAddress": "Pfingstweidstrasse 101",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Bananenreiferei, Pfingstweidstrasse 101, 8005 Zürich, Switzerland.»; fonte: https://www.facebook.com/TeaTimeSwingZuerich",
         "stili": [
           "Lindy"
         ]
@@ -34212,6 +35066,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34249,6 +35104,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy",
@@ -34288,6 +35144,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -34316,15 +35173,15 @@
         "city": "Wellington City",
         "country": "New Zealand",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Thistle Hall Community Venue",
+        "address": "Cuba Street 293",
+        "lat": -41.2973612,
+        "lng": 174.7736646,
+        "geocodedAddress": "Cuba Street 293",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 locale 'Thistle Hall' trovato sulla mappa; il testo dice: «Venue: - Thistle Hall Community Venue»; fonte: https://www.sugarfootstomp.co.nz/events",
         "stili": [
           "Lindy"
         ]
@@ -34362,6 +35219,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34402,6 +35260,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34442,6 +35301,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34479,6 +35339,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34516,6 +35377,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34556,6 +35418,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -34593,6 +35456,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Charleston",
@@ -34633,6 +35497,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34670,6 +35535,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34707,6 +35573,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -34744,6 +35611,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34781,6 +35649,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -34818,6 +35687,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34855,6 +35725,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -34892,6 +35763,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34929,6 +35801,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -34969,6 +35842,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35024,6 +35898,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Shag"
@@ -35065,6 +35940,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35183,6 +36059,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35238,6 +36115,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
         ]
@@ -35275,6 +36153,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35392,6 +36271,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35429,6 +36309,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35469,6 +36350,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35506,6 +36388,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35546,6 +36429,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35586,6 +36470,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -35626,6 +36511,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35667,6 +36553,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Lindy"
@@ -35708,6 +36595,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -35748,6 +36636,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35776,15 +36665,15 @@
         "city": "San Francisco",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Mabuhay Gardens",
+        "address": "435 Broadway Street",
+        "lat": 37.7978517,
+        "lng": -122.4044991,
+        "geocodedAddress": "435 Broadway Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-03 via confermata dalla mappa; il testo dice: «Location On Broadway at Mabuhay Gardens.435 Broadway Street, SF (near Columbus)»; fonte: http://www.CatsCornerSF.com",
         "stili": [
           "Lindy"
         ]
@@ -35822,6 +36711,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35859,6 +36749,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35896,6 +36787,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35933,6 +36825,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -35977,6 +36870,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa",
           "Blues",
@@ -36018,6 +36912,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -36055,6 +36950,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -36092,6 +36988,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues"
         ]
@@ -36120,15 +37017,15 @@
         "city": "Buncombe County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Haw Creek Commons",
+        "address": "315 Old Haw Creek Rd",
+        "lat": 35.6045144,
+        "lng": -82.50499,
+        "geocodedAddress": "315 Old Haw Creek Rd",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Haw Creek Commons (d, wood floor) 315 Old Haw Creek Rd Asheville Christmas Sock Hop (by Asheville Swing Night) 8 – 10:30 PM Saturday December 12»; fonte: https://swingdanceavl.com",
         "stili": [
           "Lindy"
         ]
@@ -36166,6 +37063,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -36203,6 +37101,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -36223,7 +37122,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "live band dance a rockabilly christmas with nic roulette and the ricochets": {
@@ -36240,6 +37142,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -36277,6 +37180,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -36317,6 +37221,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -36372,6 +37277,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -36412,6 +37318,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -36467,6 +37374,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -37586,15 +38494,15 @@
         "city": "Canton Luxembourg",
         "country": "Luxembourg",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Come à la maison",
+        "address": "Rue Nicolas van Werveke",
+        "lat": 49.6017474,
+        "lng": 6.1198081,
+        "geocodedAddress": "Rue Nicolas van Werveke",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-02 locale 'Come à la maison' scritto nel titolo, trovato sulla mappa come 'Come à la maison'; fonte: titolo dell'evento + mappa",
         "stili": [
           "Lindy"
         ]
@@ -39227,7 +40135,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Blues"
+      ]
     },
     "events": {
       "monthly blues meetup at the raven lounge": {
@@ -39245,7 +40157,7 @@
         "verifiedOn": null,
         "notes": null,
         "stili": [
-          "Lindy"
+          "Blues"
         ]
       }
     }
@@ -39442,12 +40354,12 @@
       "country": "Canada",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Rue Saint-François Est 132",
+      "lat": 46.81303024291992,
+      "lng": -71.22959899902344,
+      "geocodedAddress": "Rue Saint-François Est 132",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null,
       "stili": [
@@ -39462,11 +40374,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 46.81303024291992,
+        "lng": -71.22959899902344,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -39703,6 +40615,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -40085,6 +40998,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "SoloJazz"
         ]
@@ -40360,6 +41274,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Lindy"
@@ -40435,6 +41350,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-02",
         "stili": [
           "Boogie Woogie"
         ]
@@ -40472,6 +41388,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Balboa"
         ]
@@ -40509,6 +41426,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Lindy"
         ]
@@ -40546,6 +41464,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Boogie Woogie"
         ]
@@ -40574,15 +41493,15 @@
         "city": "Monongalia County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Andrew White Guitars",
+        "address": "198 Foundry St",
+        "lat": 39.6277545,
+        "lng": -79.9581438,
+        "geocodedAddress": "198 Foundry St",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Andrew White Guitars: 198 Foundry St, Morgantown WV»; fonte: https://events.ticketleap.com/tickets/allthingsswingwv/december-shake-off-the-cold-with-swing-dance-lessons-in-morgantown",
         "stili": [
           "Lindy"
         ]
@@ -40620,6 +41539,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Blues",
@@ -40938,7 +41858,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Shag"
+      ]
     },
     "events": {
       "alpine jitterbugs shag n bal": {
@@ -40976,7 +41900,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "dixie swing festival weiz": {
@@ -40993,10 +41921,3140 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
         ]
+      }
+    }
+  },
+  "brian pletcher|middlesex county": {
+    "default": {
+      "organizer": "Brian Pletcher",
+      "city": "Middlesex County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "free wednesday swing": {
+        "organizer": null,
+        "city": "Middlesex County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02"
+      }
+    }
+  },
+  "jump n jive athens swing team|regional unit of central athens": {
+    "default": {
+      "organizer": "Jump n Jive Athens Swing Team",
+      "city": "Regional Unit of Central Athens",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing social dance night dj elena dj vanellope": {
+        "organizer": null,
+        "city": "Regional Unit of Central Athens",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "big band alumni|los angeles county": {
+    "default": {
+      "organizer": "Big Band Alumni",
+      "city": "Los Angeles County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm": {
+        "organizer": null,
+        "city": "Los Angeles County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "nathan deland e dallas bluesdance network|dallas county": {
+    "default": {
+      "organizer": "Nathan DeLand e Dallas BluesDance Network",
+      "city": "Dallas County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues dancing at the goat": {
+        "organizer": null,
+        "city": "Dallas County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "the cadillac e gabriele orioli|ravenna": {
+    "default": {
+      "organizer": "The Cadillac e Gabriele Orioli",
+      "city": "Ravenna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "thecadillac passogatto2027": {
+        "organizer": null,
+        "city": "Ravenna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the comet club|west yorkshire": {
+    "default": {
+      "organizer": "The Comet Club",
+      "city": "West Yorkshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "comet club christmas party": {
+        "organizer": null,
+        "city": "West Yorkshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "boogiesti anonimi|novara": {
+    "default": {
+      "organizer": "Boogiesti Anonimi",
+      "city": "Novara",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas party dicembre royal dancing club": {
+        "organizer": null,
+        "city": "Novara",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "matteo cominetti|verona": {
+    "default": {
+      "organizer": "Matteo Cominetti",
+      "city": "Verona",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "ghost wally": {
+        "organizer": null,
+        "city": "Verona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cats corner e oresund swing blues dance calendar|skane county": {
+    "default": {
+      "organizer": "Cats' Corner e Öresund Swing & Blues Dance Calendar",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy",
+        "Shag"
+      ]
+    },
+    "events": {
+      "wednesday night hop lindy blues social dance micro blues dance taster": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "arci baccano|la spezia": {
+    "default": {
+      "organizer": "Arci Baccano",
+      "city": "La Spezia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "repeal day roaring twenties swing night": {
+        "organizer": null,
+        "city": "La Spezia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "comune di castellaneta|taranto": {
+    "default": {
+      "organizer": "Comune di Castellaneta",
+      "city": "Taranto",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "valentino christmas castellaneta in swing winter": {
+        "organizer": null,
+        "city": "Taranto",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "hops bari|bari": {
+    "default": {
+      "organizer": "HOPS Bari",
+      "city": "Bari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing night social dance secret santa recycle": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "marina badteacher martinelli|bergamo": {
+    "default": {
+      "organizer": "Marina BadTeacher Martinelli",
+      "city": "Bergamo",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "speakeasy swing night al backdoor secret bar": {
+        "organizer": null,
+        "city": "Bergamo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "studio53 rovato scuola di danza e sala da ballo|brescia": {
+    "default": {
+      "organizer": "Studio53 Rovato - scuola di danza e sala da ballo",
+      "city": "Brescia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing night at studio": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Charleston",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "heptown e oresund swing blues dance calendar|skane county": {
+    "default": {
+      "organizer": "HepTown e Öresund Swing & Blues Dance Calendar",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "monday night swing lindy hop social dance": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cats corner moriska paviljongen e oresund swing blues dance calendar|skane county": {
+    "default": {
+      "organizer": "Cats' Corner, Moriska Paviljongen e Öresund Swing & Blues Dance Calendar",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "wednesday night hop social dance": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "west coast jitterbugs e rabbani bagaskara|vastra gotaland county": {
+    "default": {
+      "organizer": "West Coast Jitterbugs e Rabbani Bagaskara",
+      "city": "Västra Götaland County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues monday live music with martin": {
+        "organizer": null,
+        "city": "Västra Götaland County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "aarhus lindy hoppers e fairbar|central denmark region": {
+    "default": {
+      "organizer": "Aarhus Lindy Hoppers e Fairbar",
+      "city": "Central Denmark Region",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues dance at fairbar live music": {
+        "organizer": null,
+        "city": "Central Denmark Region",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "daina sidaras aarhus lindy hoppers e aarhus blues dancers|central denmark region": {
+    "default": {
+      "organizer": "Daina Sidaras, Aarhus Lindy Hoppers e Aarhus Blues dancers",
+      "city": "Central Denmark Region",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
+    },
+    "events": {
+      "mini blues festival": {
+        "organizer": null,
+        "city": "Central Denmark Region",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "heptown|skane county": {
+    "default": {
+      "organizer": "HepTown",
+      "city": "Skåne County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
+    },
+    "events": {
+      "the blues malmo": {
+        "organizer": null,
+        "city": "Skåne County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "swing maniacs|barcelona": {
+    "default": {
+      "organizer": "Swing Maniacs",
+      "city": "Barcelona",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "fast jam a sm": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "friday jam a sm": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "festa de nadal amb la swing shot band": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "blues jam a sm": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      },
+      "especial blues jam amb chino swingslide": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      },
+      "swing jam al passeig de sant joan": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "general dancing|bologna": {
+    "default": {
+      "organizer": "General Dancing",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas party": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "calabria swing e the swing era|cosenza": {
+    "default": {
+      "organizer": "Calabria Swing e The Swing Era",
+      "city": "Cosenza",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the swing era vintage dance party": {
+        "organizer": null,
+        "city": "Cosenza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "perth city swing|western australia": {
+    "default": {
+      "organizer": "Perth City Swing",
+      "city": "Western Australia",
+      "country": "Australia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing soiree a festive party": {
+        "organizer": null,
+        "city": "Western Australia",
+        "country": "Australia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-02"
+      }
+    }
+  },
+  "boogie feet festival e boogie invitational weekend biw|oslo": {
+    "default": {
+      "organizer": "Boogie Feet Festival e Boogie Invitational Weekend - BIW",
+      "city": "Oslo",
+      "country": "Norway",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Nordahl Bruns gate 22c",
+      "lat": 59.918418884277344,
+      "lng": 10.73840045928955,
+      "geocodedAddress": "Nordahl Bruns gate 22c",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie invitational weekend": {
+        "organizer": null,
+        "city": "Oslo",
+        "country": "Norway",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 59.918418884277344,
+        "lng": 10.73840045928955,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "barry press|greater london": {
+    "default": {
+      "organizer": "Barry Press",
+      "city": "Greater London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Southbank Centre Square",
+      "lat": 51.505760192871094,
+      "lng": -0.11670999974012375,
+      "geocodedAddress": "Southbank Centre Square",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "five go jiving rfh": {
+        "organizer": null,
+        "city": "Greater London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 51.505760192871094,
+        "lng": -0.11670999974012375,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "juanjo lindy hop pacheco|community of madrid": {
+    "default": {
+      "organizer": "Juanjo Lindy Hop Pacheco",
+      "city": "Community of Madrid",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jueves en farandula swing club baile social swing rock roll y blues": {
+        "organizer": null,
+        "city": "Community of Madrid",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "brooklyn swings e jennifer sowden|kings county": {
+    "default": {
+      "organizer": "Brooklyn Swings e Jennifer Sowden",
+      "city": "Kings County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jazz roof social greenpoint with rafael and the rhythm ruckus": {
+        "organizer": null,
+        "city": "Kings County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "christine lebel e the lindy league of western massachusetts swing dancing|hampshire county": {
+    "default": {
+      "organizer": "Christine LeBel e The Lindy League of Western Massachusetts (Swing Dancing)",
+      "city": "Hampshire County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "first sunday swing dance lesson w butterfly swing at marigold": {
+        "organizer": null,
+        "city": "Hampshire County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the blues joint|north holland": {
+    "default": {
+      "organizer": "The Blues Joint",
+      "city": "North Holland",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "backroom blues live with theo sieben": {
+        "organizer": null,
+        "city": "North Holland",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "treviblues|treviso": {
+    "default": {
+      "organizer": "TreviBlues",
+      "city": "Treviso",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "treviblues christmas special n": {
+        "organizer": null,
+        "city": "Treviso",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "cornebarrieu danse e swing pres de toulouse|occitania": {
+    "default": {
+      "organizer": "Cornebarrieu Danse e Swing près de Toulouse",
+      "city": "Occitania",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "soiree dansante rock swing avec orchestres good evening mr jack miss brenda et djs": {
+        "organizer": null,
+        "city": "Occitania",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "soiree dansante rock swing avec orchestres flap pockets miss brenda et djs": {
+        "organizer": null,
+        "city": "Occitania",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "some blues thing sara hughes e candra marr|metro vancouver regional district": {
+    "default": {
+      "organizer": "Some Blues Thing, Sara Hughes e Candra Marr",
+      "city": "Metro Vancouver Regional District",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dec blues thing": {
+        "organizer": null,
+        "city": "Metro Vancouver Regional District",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "dusseldorfer boogie mafia|kreis mettmann": {
+    "default": {
+      "organizer": "Düsseldorfer Boogie Mafia",
+      "city": "Kreis Mettmann",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "come together tanztee boogie woogie": {
+        "organizer": null,
+        "city": "Kreis Mettmann",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
+      }
+    }
+  },
+  "centrale swing|latina": {
+    "default": {
+      "organizer": "Centrale Swing",
+      "city": "Latina",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Blues"
+      ]
+    },
+    "events": {
+      "beyond the beat weekend con eloisa montevecchi aka dj big mama": {
+        "organizer": null,
+        "city": "Latina",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy",
+          "Blues"
+        ]
+      }
+    }
+  },
+  "roberto zanda|cagliari": {
+    "default": {
+      "organizer": "Roberto Zanda",
+      "city": "Cagliari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas is coming musica e ballo": {
+        "organizer": null,
+        "city": "Cagliari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "boogie moon orchestra|venezia": {
+    "default": {
+      "organizer": "Boogie Moon Orchestra",
+      "city": "Venezia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie moon orchestra dancing california": {
+        "organizer": null,
+        "city": "Venezia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
+      }
+    }
+  },
+  "sarah lynn mullin|rockingham county": {
+    "default": {
+      "organizer": "Sarah Lynn Mullin",
+      "city": "Rockingham County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing junction": {
+        "organizer": null,
+        "city": "Rockingham County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "bruce mcbruce e kingston swing|hull and east yorkshire": {
+    "default": {
+      "organizer": "Bruce McBruce e Kingston Swing",
+      "city": "Hull and East Yorkshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "kingston swing s christmas party": {
+        "organizer": null,
+        "city": "Hull and East Yorkshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
+      }
+    }
+  },
+  "swing uo|eastern ontario": {
+    "default": {
+      "organizer": "Swing UO",
+      "city": "Eastern Ontario",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swinguo sessions": {
+        "organizer": null,
+        "city": "Eastern Ontario",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "diversiform dance project|oakland county": {
+    "default": {
+      "organizer": "Diversiform Dance Project",
+      "city": "Oakland County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "holiday dance party fundraiser": {
+        "organizer": null,
+        "city": "Oakland County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "annie corpe e brighthelm swing tea dance classes balboa lindyhop shag brighton|brighton and hove": {
+    "default": {
+      "organizer": "Annie Corpe e Brighthelm Swing | Tea dance | Classes: Balboa, LindyHop, Shag | Brighton",
+      "city": "Brighton and Hove",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "brighthelm swing festive tea dance": {
+        "organizer": null,
+        "city": "Brighton and Hove",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "swing nights e mercury cafe denver|denver": {
+    "default": {
+      "organizer": "Swing Nights e Mercury Cafe Denver",
+      "city": "Denver",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing nights lindy jam at cervantes ballroom with dj stefan": {
+        "organizer": null,
+        "city": "Denver",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "tuesday swing dance|capital region of denmark": {
+    "default": {
+      "organizer": "Tuesday Swing Dance",
+      "city": "Capital Region of Denmark",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "tuesday swing dance": {
+        "organizer": null,
+        "city": "Capital Region of Denmark",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "gds clara|pordenone": {
+    "default": {
+      "organizer": "GDS CLARA",
+      "city": "Pordenone",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
+    },
+    "events": {}
+  },
+  "swing and soda|roma": {
+    "default": {
+      "organizer": "Swing And Soda",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing night": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-03"
+      }
+    }
+  },
+  "ekarolas com e rake salo|pirkanmaa": {
+    "default": {
+      "organizer": "Ekarolas.com e Rake Salo",
+      "city": "Pirkanmaa",
+      "country": "Finland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "fin4swing2026": {
+        "organizer": null,
+        "city": "Pirkanmaa",
+        "country": "Finland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "carolina swing dance|greenville county": {
+    "default": {
+      "organizer": "Carolina Swing Dance",
+      "city": "Greenville County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sleighbals ring": {
+        "organizer": null,
+        "city": "Greenville County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing sheffield swing lindy hop and collegiate shag|south yorkshire": {
+    "default": {
+      "organizer": "Swing Sheffield Swing - Lindy Hop and Collegiate Shag",
+      "city": "South Yorkshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Shag"
+      ]
+    },
+    "events": {
+      "swing sheffield swing festive social shag class": {
+        "organizer": null,
+        "city": "South Yorkshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "geneva swing|geneva": {
+    "default": {
+      "organizer": "Geneva Swing",
+      "city": "Geneva",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "initiation au swing et fete de noel": {
+        "organizer": null,
+        "city": "Geneva",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "carla larue heiney e the rhythm lounge home of lindy central|dauphin county": {
+    "default": {
+      "organizer": "Carla LaRue Heiney e The Rhythm Lounge - home of Lindy Central",
+      "city": "Dauphin County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "holiday latin and swing dance party wed dec harrisburg": {
+        "organizer": null,
+        "city": "Dauphin County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "southern tier swing dance society|broome county": {
+    "default": {
+      "organizer": "Southern Tier Swing Dance Society",
+      "city": "Broome County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Prospect Street 347",
+      "lat": 42.116539001464844,
+      "lng": -75.94274139404297,
+      "geocodedAddress": "Prospect Street 347",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "stsds swing tuesday": {
+        "organizer": null,
+        "city": "Broome County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "Polish Community Center",
+        "address": "347 Prospect St",
+        "lat": 42.1164669,
+        "lng": -75.9427606,
+        "geocodedAddress": "347 Prospect St",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Polish Community Center 347 Prospect St Binghamton, NY 13905»; fonte: https://www.stnyswingdance.info",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "lancaster swing dance|lancaster county": {
+    "default": {
+      "organizer": "Lancaster Swing Dance",
+      "city": "Lancaster County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "North Duke Street 323",
+      "lat": 40.04364013671875,
+      "lng": -76.30416107177734,
+      "geocodedAddress": "North Duke Street 323",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "year anniversary holiday party feat the tim christopher quintet": {
+        "organizer": null,
+        "city": "Lancaster County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 40.04364013671875,
+        "lng": -76.30416107177734,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "monteveglio country|bologna": {
+    "default": {
+      "organizer": "Monteveglio Country",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Via Bruno Tosarelli 4",
+      "lat": 44.48455047607422,
+      "lng": 11.24297046661377,
+      "geocodedAddress": "Via Bruno Tosarelli 4",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "centro sociale falcone di riale bo": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 44.48455047607422,
+        "lng": 11.24297046661377,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "swing dance bristol e david zilkha|west of england": {
+    "default": {
+      "organizer": "Swing Dance Bristol e David Zilkha",
+      "city": "West of England",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "new year swing celebration": {
+        "organizer": null,
+        "city": "West of England",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "couleurs swing|ile de france": {
+    "default": {
+      "organizer": "Couleurs Swing",
+      "city": "Ile-de-France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
+    },
+    "events": {
+      "paris spring balboa": {
+        "organizer": null,
+        "city": "Ile-de-France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
+  },
+  "annette achhammer|vicenza": {
+    "default": {
+      "organizer": "Annette Achhammer",
+      "city": "Vicenza",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "king swing": {
+        "organizer": null,
+        "city": "Vicenza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "rhinestone dance co kiere joi dance instructor e altri 2|greenville county": {
+    "default": {
+      "organizer": "Rhinestone Dance Co., Kière Joi, Dance Instructor e altri 2",
+      "city": "Greenville County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rhinestone dance fest": {
+        "organizer": null,
+        "city": "Greenville County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "swob dance rivedoux plage ile de re|nouvelle aquitaine": {
+    "default": {
+      "organizer": "SWOB DANCE - Rivedoux Plage - Ile de Ré",
+      "city": "Nouvelle-Aquitaine",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swob dance university swobisyou": {
+        "organizer": null,
+        "city": "Nouvelle-Aquitaine",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "the jump the blues room|valencia": {
+    "default": {
+      "organizer": "The Jump.\nThe Blues Room",
+      "city": "Valencia",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the jump": {
+        "organizer": null,
+        "city": "Valencia",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "musee d art moderne et contemporain saint etienne metropole|metropolitan france": {
+    "default": {
+      "organizer": "Musée d'art moderne et contemporain Saint-Etienne Métropole",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "week end magnetique surfin usa": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "studio75|perugia": {
+    "default": {
+      "organizer": "Studio75",
+      "city": "Perugia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "serata rockabilly rhythm blues e jump blues": {
+        "organizer": null,
+        "city": "Perugia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "west in tours w i t alexandra fcr e nicolas eichenberger|metropolitan france": {
+    "default": {
+      "organizer": "West In Tours W.I.T, Alexandra Fcr e Nicolas Eichenberger",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "winter wit et decembre": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "il grillo bianco|rimini": {
+    "default": {
+      "organizer": "Il Grillo Bianco",
+      "city": "Rimini",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie al grillo bianco sala con ajdj": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "the crazybop boogie rhythm n blues|bologna": {
+    "default": {
+      "organizer": "The CrazyBop Boogie Rhythm'n' Blues",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the crazybop live rock n roll boogie al circolo l airone": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "bal love|obvod praha 1": {
+    "default": {
+      "organizer": "Bal-Love",
+      "city": "obvod Praha 1",
+      "country": "Czechia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bal love weekend": {
+        "organizer": null,
+        "city": "obvod Praha 1",
+        "country": "Czechia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "sunny side swing e darmstadt swing friends|darmstadt": {
+    "default": {
+      "organizer": "Sunny Side Swing e Darmstadt Swing & friends",
+      "city": "Darmstadt",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "da blues wknd": {
+        "organizer": null,
+        "city": "Darmstadt",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "sac di milano e swinging around collective sac|milano": {
+    "default": {
+      "organizer": "Sac Di Milano e Swinging Around Collective (SAC)",
+      "city": "Milano",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sac immacolata swinging": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "alexandre mccormack|etterbeek": {
+    "default": {
+      "organizer": "Alexandre McCormack",
+      "city": "Etterbeek",
+      "country": "Belgium",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jazzerz nights in albert hall big band cheval marin": {
+        "organizer": null,
+        "city": "Etterbeek",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "la plagne swing loisirs et nature|savoie": {
+    "default": {
+      "organizer": "La Plagne Swing / Loisirs et Nature",
+      "city": "Savoie",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "la plagne swing weekend": {
+        "organizer": null,
+        "city": "Savoie",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "tomato eventi e borgo co cibo musica relax|padova": {
+    "default": {
+      "organizer": "Tomato Eventi e BORGO & Co. - Cibo Musica Relax",
+      "city": "Padova",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie shaking": {
+        "organizer": null,
+        "city": "Padova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "landle hop|vorarlberg": {
+    "default": {
+      "organizer": "Ländle Hop",
+      "city": "Vorarlberg",
+      "country": "Austria",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dornbirn summer swivel": {
+        "organizer": null,
+        "city": "Vorarlberg",
+        "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "swing dance wroclaw e bart omiej sztul|wroc aw": {
+    "default": {
+      "organizer": "Swing Dance Wroclaw e Bartłomiej Sztul",
+      "city": "Wrocław",
+      "country": "Poland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "summer hop weekend": {
+        "organizer": null,
+        "city": "Wrocław",
+        "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "swingradec|velenje": {
+    "default": {
+      "organizer": "SwinGradec",
+      "city": "Velenje",
+      "country": "Slovenia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingradec boutique swing festival": {
+        "organizer": null,
+        "city": "Velenje",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "lindy hop saarbrucken|saarland": {
+    "default": {
+      "organizer": "Lindy Hop Saarbrücken",
+      "city": "Saarland",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "velo swing festival": {
+        "organizer": null,
+        "city": "Saarland",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "swing in luzern balboa in the barn team|luzern": {
+    "default": {
+      "organizer": "Swing In Luzern / Balboa in the Barn Team",
+      "city": "Luzern",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "balboa in the barn": {
+        "organizer": null,
+        "city": "Luzern",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "lecce swing festival|provincia di lecce": {
+    "default": {
+      "organizer": "Lecce Swing Festival",
+      "city": "Provincia di Lecce",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lecce swing festival": {
+        "organizer": null,
+        "city": "Provincia di Lecce",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "jazz like that swing studio|zywiec county": {
+    "default": {
+      "organizer": "Jazz Like That - Swing Studio",
+      "city": "Żywiec County",
+      "country": "Poland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sowka swingowy oboz wypoczynkowy i artystyczny": {
+        "organizer": null,
+        "city": "Żywiec County",
+        "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "balboario|brescia": {
+    "default": {
+      "organizer": "Balboario",
+      "city": "Brescia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "balboario summer camp": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "michelle welter e tamara martinho|wahlkreis toggenburg": {
+    "default": {
+      "organizer": "Michelle Welter e Tamara Martinho",
+      "city": "Wahlkreis Toggenburg",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "hike dance sold out": {
+        "organizer": null,
+        "city": "Wahlkreis Toggenburg",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "swing together|grand est": {
+    "default": {
+      "organizer": "Swing Together",
+      "city": "Grand Est",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bretzel swing": {
+        "organizer": null,
+        "city": "Grand Est",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   }
