@@ -1825,6 +1825,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -29752,7 +29753,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "let s swing nel foyer del teatro bellini": {
@@ -29772,6 +29777,25 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "cotton swing social dance al cafe cabeceo": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -41750,6 +41774,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -43826,15 +43851,15 @@
         "city": "Broome County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 42.116539001464844,
-        "lng": -75.94274139404297,
-        "geocodedAddress": null,
+        "venueName": "Polish Community Center",
+        "address": "347 Prospect St",
+        "lat": 42.1164669,
+        "lng": -75.9427606,
+        "geocodedAddress": "347 Prospect St",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Polish Community Center 347 Prospect St Binghamton, NY 13905»; fonte: https://www.stnyswingdance.info",
         "stili": [
           "Lindy"
         ]
@@ -44238,6 +44263,41 @@
         "organizer": null,
         "city": "Metropolitan France",
         "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "il grillo bianco|rimini": {
+    "default": {
+      "organizer": "Il Grillo Bianco",
+      "city": "Rimini",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie al grillo bianco sala con ajdj": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
         "eventCount": null,
         "venueName": null,
         "address": null,
