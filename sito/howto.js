@@ -1,22 +1,10 @@
-// Apre i video da "Come funziona" e dai pulsanti della guida con data-howto.
-// I video si rifanno con sito/video/copioni.py.
+// pulsante "▶ Come funziona" comune: apre il video how-to della pagina (sito/video/howto-<pagina>.mp4).
+// I video si rifanno con sito/video/copioni.py; una pagina senza video in VIDEO non mostra il pulsante.
 (function () {
   var VIDEO = ["home", "storia", "rubriche", "scuole", "musica", "2026", "app", "bacheca", "community", "novita"];
-  var pagina = location.pathname.replace(/\/$/, "").replace(/^.*\//, "").replace(/\.html$/, "") || "home";
+  var pagina = location.pathname.replace(/^.*\//, "").replace(/\.html$/, "") || "home";
   if (pagina === "index") pagina = "home";
-  var pulsanti = Array.from(document.querySelectorAll("button[data-howto]")).filter(function (btn) {
-    return VIDEO.indexOf(btn.dataset.howto) >= 0;
-  });
-  if (VIDEO.indexOf(pagina) >= 0) {
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.id = "hwBtn";
-    btn.dataset.howto = pagina;
-    btn.innerHTML = "&#9654; Come funziona";
-    document.body.appendChild(btn);
-    pulsanti.push(btn);
-  }
-  if (!pulsanti.length) return;
+  if (VIDEO.indexOf(pagina) < 0) return;
 
   var st = document.createElement("style");
   st.textContent =
@@ -30,40 +18,33 @@
     "background:rgba(0,0,0,.6);color:#fff;font-size:20px;line-height:36px;cursor:pointer}";
   document.head.appendChild(st);
 
+  var btn = document.createElement("button");
+  btn.type = "button";
+  btn.id = "hwBtn";
+  btn.innerHTML = "&#9654; Come funziona";
   var dlg = document.createElement("dialog");
   dlg.id = "hwDlg";
+  dlg.setAttribute("aria-label", "Video: come funziona questa pagina");
   dlg.innerHTML = '<button type="button" class="chiudi-hw" aria-label="Chiudi">&times;</button>' +
-    '<video controls playsinline muted preload="none"></video>';
+    '<video src="video/howto-' + pagina + '.mp4" poster="video/howto-' + pagina + '.jpg" controls playsinline muted preload="none"></video>';
+  document.body.appendChild(btn);
   document.body.appendChild(dlg);
 
   // statistiche (tabella "Come funziona" in /statistiche): aperture del video e visioni fino in fondo.
   // window.siballaConta esiste solo dove conta.js conta (non su anteprima né con ?noconta).
-  var videoAttivo;
-  function conta(cosa) { if (window.siballaConta) window.siballaConta({ t: "howto", pagina: videoAttivo, cosa: cosa }); }
+  function conta(cosa) { if (window.siballaConta) window.siballaConta({ t: "howto", pagina: pagina, cosa: cosa }); }
   var finito = false;
 
   var v = dlg.querySelector("video");
-  pulsanti.forEach(function (btn) {
-    btn.setAttribute("aria-haspopup", "dialog");
-    btn.addEventListener("click", function () {
-      var nome = btn.dataset.howto;
-      if (nome !== videoAttivo) {
-        videoAttivo = nome;
-        var cartella = location.protocol === "file:" ? "video/" : "/video/";
-        v.src = cartella + "howto-" + nome + ".mp4?v=3";
-        v.poster = cartella + "howto-" + nome + ".jpg?v=3";
-      } else {
-        v.currentTime = 0;
-      }
-      finito = false;
-      dlg.setAttribute("aria-label", btn.getAttribute("aria-label") || "Video: come funziona questa pagina");
-      dlg.showModal();
-      v.play().catch(function () {});
-      conta("aperto");
-    });
+  btn.addEventListener("click", function () {
+    dlg.showModal();
+    v.currentTime = 0;
+    v.play().catch(function () {});
+    finito = false;
+    conta("aperto");
   });
   v.addEventListener("ended", function () { if (!finito) { finito = true; conta("finito"); } });
   dlg.querySelector(".chiudi-hw").addEventListener("click", function () { dlg.close(); });
   dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
-  dlg.addEventListener("close", function () { if (!dlg.open) v.pause(); });
+  dlg.addEventListener("close", function () { v.pause(); });
 })();

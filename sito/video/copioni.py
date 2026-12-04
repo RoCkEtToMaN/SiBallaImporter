@@ -14,33 +14,10 @@ from howto import registra, LOCALE
 
 
 def home(r):
-    r.cap("Trova una serata o un workshop", "Dal menu, apri Eventi", 2.8)
-    r.dito(".menu-btn")
-    r.via()
-    r.dito('#pannello a[href="/"]')
-    r.via()
-    if r.pg.locator("#navPerTe").is_visible():
-        url_eventi = r.pg.url
-        r.cap("Apri Per te per personalizzare i consigli")
-        r.dito("#navPerTe", clic=False)
-        r.pg.locator("#navPerTe").click()
-        r.pg.wait_for_selector("#vistaPerTe:visible")
-        r.overlay()
-        r.dito("[data-apri-preferenze]:visible")
-        r.via()
-        r.cap("Scegli città, stili e scuole da seguire", "", 2.4, su=True)
-        stile = r.pg.locator('form[data-segui="stile"]')
-        if stile.count():
-            stile.locator("select").select_option(index=1)
-            r.dito(stile.get_by_role("button", name="Segui"))
-            r.via()
-        r.cap("Usa il codice per ritrovarle su un altro dispositivo", "", 2.4, su=True)
-        r.dito("#codicePreferenze", clic=False)
-        r.via()
-        r.dito("#chiudiPreferenze")
-        r.pg.goto(url_eventi, wait_until="networkidle")
-        r.pg.wait_for_selector("#lista > *")
-        r.overlay()
+    r.cap("Dove si balla stasera?", "Tutte le serate swing in Italia, in un posto solo", 3.2)
+    r.scorri(320, 1.6)
+    r.cap("Ogni evento ha data, luogo e stili", "Lindy Hop, Balboa, Shag, Blues…", 3)
+    r.scorri(0, 1.2)
     r.cap("Cerca una città o un locale")
     r.dito("#q")
     r.digita("#q", "Milano")
@@ -49,16 +26,6 @@ def home(r):
     r.cap("La lista si filtra mentre scrivi", "", 2.4)
     r.svuota("#q")
     r.attendi(0.6)
-    filtri = [("#regione", "Tutte le regioni"), ("#scuola", "Tutte le scuole")]
-    for selettore, etichetta in filtri:
-        filtro = r.pg.locator(selettore)
-        if filtro.is_visible():
-            r.cap(etichetta, "Scegli una voce per restringere i risultati")
-            r.dito(selettore, clic=False)
-            filtro.select_option(index=1)
-            r.attendi(1.4)
-            r.via()
-            filtro.select_option(index=0)
     if r.c_e("#stili button[data-stile]:not(.tutti)"):
         r.cap("Scegli solo gli stili che balli")
         r.dito("#stili button[data-stile]:not(.tutti)")
@@ -80,10 +47,7 @@ def home(r):
     r.via()
     r.attendi(1.2)
     r.scorri_a("#mappaBox", 20, 1)
-    if r.pg.locator(".leaflet-marker-icon").count():
-        r.cap("Tocca un segnaposto per vedere la serata", "", 2.2, su=True)
-        r.dito(".leaflet-marker-icon", dopo=0.8)
-        r.via()
+    r.cap("Tocca un segnaposto per vedere la serata", "", 3)
     r.scorri(0, 1)
     r.dito("#btnMappa")
     r.via()
@@ -92,15 +56,10 @@ def home(r):
         r.dito("#lista .calendario", clic=False, dopo=0.7)
         r.dito("#lista .condividi", clic=False, dopo=0.7)
         r.via()
-    for scheda in ("Workshop", "Clandestini"):
-        tab = r.pg.get_by_role("tab", name=scheda)
-        if tab.count():
-            r.cap("Passa a " + scheda)
-            r.dito(tab)
-            r.via()
-    if r.pg.locator("#apriModulo").is_visible():
-        r.cap("Vuoi organizzare un clandestino?", "Tocca Aggiungi clandestino per proporlo.")
-        r.dito("#apriModulo", clic=False)
+    if r.pg.locator("#tabs button").count() > 1:
+        r.cap("In alto trovi anche Workshop e Clandestini")
+        r.dito("#tabs button[data-i='1']")
+        r.attendi(1.5)
         r.via()
     r.finale()
 
@@ -235,9 +194,6 @@ def bacheca(r):
     r.cap("Bacheca", "Passaggi, partner di ballo, alloggio e mercatino", 3)
     r.cap("Filtra per tipo di annuncio")
     r.dito(r.pg.locator("#categorie button", has_text="Passaggi"), dopo=0.8)
-    r.dito(r.pg.locator("#categorie button", has_text="Mercatino"), dopo=0.8)
-    r.via()
-    r.cap("Nel Mercatino trovi anche appuntamenti vintage")
     r.dito(r.pg.locator("#categorie button", has_text="Tutti"), dopo=0.3)
     r.via()
     r.cap("…o cerca per città, evento o stile")
@@ -246,7 +202,7 @@ def bacheca(r):
     r.attendi(1)
     r.svuota("#filtro")
     r.via()
-    r.cap("Tocca Scrivi un annuncio", "Puoi cercare oppure offrire un passaggio, un partner o un alloggio.")
+    r.cap("Vuoi pubblicarne uno?")
     r.dito("#apri", dopo=0.8)
     r.cap("Scegli cosa cerchi o offri", "", 2)
     r.dito(r.pg.locator("#sCategoria button", has_text="Passaggio"), dopo=0.3)
@@ -259,7 +215,7 @@ def bacheca(r):
     r.dito("#fTesto", dopo=0.2)
     r.digita("#fTesto", "3 posti in auto, partenza venerdì")
     r.via()
-    r.cap("L'annuncio viene controllato prima di comparire", "Chi è interessato ti risponde sotto l'annuncio", 3.2)
+    r.cap("Lo controlliamo e in poche ore è online", "Chi è interessato ti risponde sotto l'annuncio", 3.2)
     r.dito("#annulla", dopo=0.8)
     r.via()
     r.finale()
@@ -273,10 +229,9 @@ def community(r):
     r.digita("#filtro", "Genova")
     r.attendi(1.2)
     r.via()
-    azione = r.pg.locator(".cm-entra").first
-    if azione.is_visible():
-        r.cap("Apri WhatsApp dalla scheda", "Puoi seguire un canale, entrare in un gruppo o chiedere di entrare.", 3, su=True)
-        r.dito(azione, clic=False, dopo=0.6)
+    r.cap("Tocca \"Chiedi di entrare\"", "Un amministratore approva chi entra", 3)
+    if r.c_e("a:has-text('Chiedi di entrare')"):
+        r.dito("a:has-text('Chiedi di entrare')", clic=False, dopo=0.6)
         r.via()
     r.svuota("#filtro")
     r.attendi(0.6)
