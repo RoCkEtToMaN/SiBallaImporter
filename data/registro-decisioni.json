@@ -5197,7 +5197,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing quando è l'unico stile non è ammesso dal calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: L'evento è interamente dedicato al West Coast Swing come unico stile, quindi non è ammesso dal calendario..",
     "quando": "2026-12-04"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -7183,7 +7183,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento di solo West Coast Swing, escluso dalle regole del curatore..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento interamente dedicato al West Coast Swing, escluso dalle regole del curatore..",
     "quando": "2026-12-04"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
@@ -8586,14 +8586,15 @@
   },
   "2027-04-30|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-04-30",
+    "scheda": "Serate",
     "titolo": "Friday Rock and Roll!",
     "organizzatore": "Swing Maniacs",
     "citta": "Barcelona",
     "link": "https://www.facebook.com/SwingManiacsBarcelona",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Il titolo cita solo rock and roll senza menzionare stili swing.",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Le altre date della stessa serie sono state scartate come 'no' (serata solo rock and roll senza stili swing)..",
+    "quando": "2026-12-04"
   },
   "2027-05-02|ashley seaton tk swing all stars|drew laiche e swing things pdx|multnomah county": {
     "data": "2027-05-02",
