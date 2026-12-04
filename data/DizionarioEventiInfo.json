@@ -36533,6 +36533,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -36570,6 +36571,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues"
         ]
@@ -36598,15 +36600,15 @@
         "city": "Buncombe County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Haw Creek Commons",
+        "address": "315 Old Haw Creek Rd",
+        "lat": 35.6045144,
+        "lng": -82.50499,
+        "geocodedAddress": "315 Old Haw Creek Rd",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Haw Creek Commons (d, wood floor) 315 Old Haw Creek Rd Asheville Christmas Sock Hop (by Asheville Swing Night) 8 – 10:30 PM Saturday December 12»; fonte: https://swingdanceavl.com",
         "stili": [
           "Lindy"
         ]
@@ -36644,6 +36646,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -36681,6 +36684,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
