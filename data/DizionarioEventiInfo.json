@@ -5720,6 +5720,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -25069,6 +25070,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues"
         ]
@@ -25344,6 +25346,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -25717,6 +25720,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -44122,6 +44126,41 @@
         "organizer": null,
         "city": "Valencia",
         "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "musee d art moderne et contemporain saint etienne metropole|metropolitan france": {
+    "default": {
+      "organizer": "Musée d'art moderne et contemporain Saint-Etienne Métropole",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "week end magnetique surfin usa": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,

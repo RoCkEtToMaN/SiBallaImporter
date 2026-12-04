@@ -3062,6 +3062,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-06|oh my potato crea la tua carta da regalo laboratorio creativo a ritmo di swing|swing al teatro|cosenza": {
+    "data": "2026-12-06",
+    "scheda": "Serate",
+    "titolo": "Oh my Potato! Crea la tua carta da regalo - Laboratorio creativo a ritmo di swing",
+    "organizzatore": "Swing al Teatro",
+    "citta": "Cosenza",
+    "link": "https://www.facebook.com/swingalteatro",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Si tratta di un laboratorio creativo (crea la tua carta da regalo), non di un evento di ballo swing. Va scartato.. Fonti: https://www.facebook.com/swingalteatro",
+    "quando": "2026-12-04"
+  },
   "2026-12-06|savoy swingtime ball sunday|circle 05|rimini": {
     "data": "2026-12-06",
     "titolo": "SAVOY SWINGTIME BALL • SUNDAY EDITION",
@@ -3268,6 +3280,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-07|serata rockabilly rhythm blues e jump blues|studio75|perugia": {
+    "data": "2026-12-07",
+    "titolo": "Serata Rockabilly, Rhythm & Blues e Jump Blues",
+    "organizzatore": "Studio75",
+    "citta": "Perugia",
+    "link": "https://www.facebook.com/studio75bastia",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
   },
   "2026-12-07|social dance with taster class rotondes|swing dance luxembourg asbl e rotondes|canton luxembourg": {
     "data": "2026-12-07",
@@ -7025,6 +7047,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-22|swing social dance jam session|swing al teatro|": {
+    "data": "2026-12-22",
+    "titolo": "Swing Social Dance & Jam Session!",
+    "organizzatore": "Swing al Teatro",
+    "citta": "",
+    "link": "https://www.facebook.com/swingalteatro",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
+  },
   "2026-12-22|swingin solid west coast swing|heirloom dance studio|ada county": {
     "data": "2026-12-22",
     "titolo": "Swingin' @ Solid: West Coast Swing",
@@ -7859,7 +7891,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Evento di West Coast Swing unico stile, non incluso nel calendario.",
+    "motivo": "Gemini: Stage solo West Coast Swing",
     "quando": "2026-12-04"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
