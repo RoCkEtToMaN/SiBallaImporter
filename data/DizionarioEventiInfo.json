@@ -11955,6 +11955,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -16587,6 +16588,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -17857,8 +17859,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Balboa",
-        "Lindy"
+        "Lindy",
+        "Balboa"
       ]
     },
     "events": {
@@ -21644,8 +21646,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Blues",
-        "Lindy"
+        "Lindy",
+        "Blues"
       ]
     },
     "events": {
@@ -25702,9 +25704,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
+        "Lindy",
         "Balboa",
-        "Shag",
-        "Lindy"
+        "Shag"
       ]
     },
     "events": {
@@ -40015,12 +40017,12 @@
       "country": "Canada",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Rue Saint-François Est 132",
+      "lat": 46.81303024291992,
+      "lng": -71.22959899902344,
+      "geocodedAddress": "Rue Saint-François Est 132",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null,
       "stili": [
@@ -40035,11 +40037,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 46.81303024291992,
+        "lng": -71.22959899902344,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -40276,6 +40278,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -40658,6 +40661,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "SoloJazz"
         ]
@@ -40933,6 +40937,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Lindy"
@@ -43621,6 +43626,114 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "southern tier swing dance society|broome county": {
+    "default": {
+      "organizer": "Southern Tier Swing Dance Society",
+      "city": "Broome County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Prospect Street 347",
+      "lat": 42.116539001464844,
+      "lng": -75.94274139404297,
+      "geocodedAddress": "Prospect Street 347",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "stsds swing tuesday": {
+        "organizer": null,
+        "city": "Broome County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 42.116539001464844,
+        "lng": -75.94274139404297,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "lancaster swing dance|lancaster county": {
+    "default": {
+      "organizer": "Lancaster Swing Dance",
+      "city": "Lancaster County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "North Duke Street 323",
+      "lat": 40.04364013671875,
+      "lng": -76.30416107177734,
+      "geocodedAddress": "North Duke Street 323",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "year anniversary holiday party feat the tim christopher quintet": {
+        "organizer": null,
+        "city": "Lancaster County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 40.04364013671875,
+        "lng": -76.30416107177734,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "monteveglio country|bologna": {
+    "default": {
+      "organizer": "Monteveglio Country",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Via Bruno Tosarelli 4",
+      "lat": 44.48455047607422,
+      "lng": 11.24297046661377,
+      "geocodedAddress": "Via Bruno Tosarelli 4",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "centro sociale falcone di riale bo": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 44.48455047607422,
+        "lng": 11.24297046661377,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
       }
     }
   }

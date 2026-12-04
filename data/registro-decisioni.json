@@ -1632,6 +1632,17 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Corso di ballo per principianti.",
     "quando": "2026-12-02"
   },
+  "2026-12-04|brescia balboa series 4th december|brescia balboa series|brescia": {
+    "data": "2026-12-04",
+    "titolo": "Brescia Balboa Series 4TH Edition December",
+    "organizzatore": "Brescia Balboa Series",
+    "citta": "Brescia",
+    "link": "https://www.facebook.com/profile.php?id=61588689733980",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (3 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2026-12-04|christmas dance with jon clare the fabulous dough boys|just jive lindy hop|gloucestershire": {
     "data": "2026-12-04",
     "titolo": "Christmas Dance with Jon Clare & The Fabulous Dough Boys",
@@ -1664,6 +1675,17 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 02/12/2026: Il titolo e l'organizzatore indicano un evento di country line dance, escluso dalle regole del curatore..",
     "quando": "2026-12-02"
   },
+  "2026-12-04|european balboa festival|european balboa festival|occitania": {
+    "data": "2026-12-04",
+    "titolo": "European Balboa Festival 2026",
+    "organizzatore": "European Balboa Festival",
+    "citta": "Occitania",
+    "link": "https://www.studiohop.com/festivals/european-balboa-festival/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Balboa con workshop e serate.",
+    "quando": "2026-12-04"
+  },
   "2026-12-04|fast feet freies training|some like it hot|vienna": {
     "data": "2026-12-04",
     "titolo": "Fast Feet Freies Training",
@@ -1674,6 +1696,40 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Sessione di allenamento libero e pratica.",
     "quando": "2026-12-02"
+  },
+  "2026-12-04|festival|cretan swing shots|crete": {
+    "data": "2026-12-04",
+    "titolo": "Festivalάτσι",
+    "organizzatore": "Cretan Swing Shots",
+    "citta": "Crete",
+    "link": "https://www.cretanswingshots.diy/festivalaki",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con corsi e feste di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-04|festive folkestone jive no|holiday rock rocknroll|kent": {
+    "data": "2026-12-04",
+    "scheda": "Workshop",
+    "titolo": "Festive Folkestone Jive No.10",
+    "organizzatore": "Holiday Rock RocknRoll",
+    "citta": "Kent",
+    "link": "https://www.facebook.com/holiday.rockrocknroll",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento di jive dell'organizzatore Holiday Rock RocknRoll, confermato come 'no' dalla decisione sulla serie..",
+    "quando": "2026-12-04"
+  },
+  "2026-12-04|ffervescence azz oel les ateliers|la swing ambassade|capitale nationale": {
+    "data": "2026-12-04",
+    "titolo": "\uD835\uDC04\uD835\uDC1F\uD835\uDC1F\uD835\uDC1E\uD835\uDC2B\uD835\uDC2F\uD835\uDC1E\uD835\uDC2C\uD835\uDC1C\uD835\uDC1E\uD835\uDC27\uD835\uDC1C\uD835\uDC1E \uD835\uDC71\uD835\uDC82\uD835\uDC9B\uD835\uDC9B · \uD835\uDC41\uD835\uDC5C\uD835\uDC52̈\uD835\uDC59 2026 · Les Ateliers",
+    "organizzatore": "La Swing Ambassade",
+    "citta": "Capitale-Nationale",
+    "link": "http://laswingambassade.com/ateliers/atelier-greg-et-olga-automne-2026",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Atelier didattico di Lindy Hop senza serate indicate.",
+    "quando": "2026-12-04"
   },
   "2026-12-04|friday country night|silvero ferraro|milano": {
     "data": "2026-12-04",
@@ -1758,6 +1814,38 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-04|kaohsiung lindy exchange klx|swing formosa|kaohsiung": {
+    "data": "2026-12-04",
+    "titolo": "Kaohsiung Lindy Exchange｜KLX 2026",
+    "organizzatore": "Swing Formosa",
+    "citta": "Kaohsiung",
+    "link": "https://www.facebook.com/swingformosa2020",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lindy exchange con workshop e serate di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-04|karlskrona december swing||karlskrona": {
+    "data": "2026-12-04",
+    "titolo": "Karlskrona December Swing",
+    "citta": "Karlskrona",
+    "link": "https://dans.se/tdc/shop/new?event=294746&info=1&layout=2007&cat=LINDY",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop con workshop e serate con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-04|karlskrona december swing|karlskrona december swing oresund swing blues dance calendar e altri 3|blekinge county": {
+    "data": "2026-12-04",
+    "titolo": "Karlskrona December Swing 2026",
+    "organizzatore": "Karlskrona December Swing, Öresund Swing & Blues Dance Calendar e altri 3",
+    "citta": "Blekinge County",
+    "link": "https://dans.se/tdc/shop/new?event=294746&info=1&layout=2007&cat=LINDY",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend swing con workshop e social dance.",
+    "quando": "2026-12-04"
+  },
   "2026-12-04|le cupole discoteca venerdi cupole con joe dibrutto live band venerdi dicembre|le cupole discoteca|ravenna": {
     "data": "2026-12-04",
     "titolo": "LE CUPOLE DISCOTECA - VENERDÌ CUPOLE! CON JOE DIBRUTTO LIVE BAND! VENERDÌ 4 DICEMBRE 2026",
@@ -1789,6 +1877,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-04|lindy hop week end 30th birthday|swing cat dance school|occitania": {
+    "data": "2026-12-04",
+    "titolo": "Lindy hop Week-end 30th Birthday",
+    "organizzatore": "Swing Cat Dance School",
+    "citta": "Occitania",
+    "link": "http://www.swingcat.fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di compleanno con lezioni e ballo swing.",
+    "quando": "2026-12-04"
   },
   "2026-12-04|lindy in the park dancing under the stars|roger schmidlin natsuki okuno e swing dance kobe japan|hyogo prefecture": {
     "data": "2026-12-04",
@@ -1847,9 +1946,9 @@
     "citta": "Fermo",
     "link": "https://www.facebook.com/stilemillelire",
     "valore": "mercatino",
-    "chi": "gemini",
-    "motivo": "Gemini: mercatino, va in Bacheca. Negozio temporaneo di abbigliamento e vintage Millelire.",
-    "quando": "2026-11-25"
+    "chi": "memoria",
+    "motivo": "Memoria: mercatino come le altre date (1 segnate da te), va in Bacheca",
+    "quando": "2026-12-04"
   },
   "2026-12-04|perry boogie meets sery lee bowling seventies venerdi dicembre|perry boogie|rimini": {
     "data": "2026-12-04",
@@ -1916,6 +2015,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-04|seabeck dance camp|nw dance|kitsap county": {
+    "data": "2026-12-04",
+    "titolo": "Seabeck Dance Camp 2026",
+    "organizzatore": "NW Dance",
+    "citta": "Kitsap County",
+    "link": "https://www.facebook.com/nwdance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Dance camp con lezioni e social dance.",
+    "quando": "2026-12-04"
+  },
   "2026-12-04|shag practice|some like it hot e niklas rohde|vienna": {
     "data": "2026-12-04",
     "titolo": "Shag Practice",
@@ -1968,6 +2078,27 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-04|strasbourg christmas swing||strasbourg": {
+    "data": "2026-12-04",
+    "titolo": "Strasbourg Christmas Swing",
+    "citta": "Strasbourg",
+    "link": "https://christmasswing.fr/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival natalizio con lezioni di Lindy Hop e Solo Jazz e feste.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-04|strasbourg christmas swing|lindy spot|basso reno": {
+    "data": "2026-12-04",
+    "titolo": "Strasbourg Christmas Swing 2026",
+    "organizzatore": "Lindy Spot",
+    "citta": "Basso-Reno",
+    "link": "https://christmasswing.fr/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Christmas swing festival con workshop e serate danzanti.",
+    "quando": "2026-12-04"
+  },
   "2026-12-04|swing den at bishopsgate institute december|swing patrol london swing patrol shadwell e altri 8|greater london": {
     "data": "2026-12-04",
     "titolo": "Swing Den at Bishopsgate Institute: December 2026 edition!",
@@ -2019,6 +2150,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Pratica swing di social dance didattica, come da storia organizzatore.",
     "quando": "2026-12-02"
+  },
+  "2026-12-04|tap a west coast swing experience|the after party a west coast swing experience|orange county": {
+    "data": "2026-12-04",
+    "titolo": "TAP 2026 - A West Coast Swing Experience",
+    "organizzatore": "The After Party - A West Coast Swing Experience",
+    "citta": "Orange County",
+    "link": "http://www.tapwcs.com",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento 100% West Coast Swing, escluso dalle regole.",
+    "quando": "2026-12-04"
   },
   "2026-12-04|thursday night stomp w annie the fur trappers come swing dance|gillian davis e jennifer kain|cumberland county": {
     "data": "2026-12-04",
@@ -2085,6 +2227,38 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
+  },
+  "2026-12-04|winter swingtime||lausanne": {
+    "data": "2026-12-04",
+    "titolo": "Winter Swingtime",
+    "citta": "Lausanne",
+    "link": "http://www.winterswingtime.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con classi di Lindy Hop e Solo Jazz e attività di comunità.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-04|winter swingtime|winter swingtime|district de lausanne": {
+    "data": "2026-12-04",
+    "titolo": "Winter Swingtime 2026",
+    "organizzatore": "Winter Swingtime",
+    "citta": "District de Lausanne",
+    "link": "https://www.winterswingtime.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-04|zjazd ii shag n bal college|shag n bal college|gdansk": {
+    "data": "2026-12-04",
+    "titolo": "Zjazd II - Shag'n'Bal College 26/27",
+    "organizzatore": "Shag'n'Bal College",
+    "citta": "Gdańsk",
+    "link": "https://movepass.co/forms/01a15e78dc1a770b870148e1ff007b20",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. College e weekend di formazione con social dance.",
+    "quando": "2026-12-04"
   },
   "2026-12-05|atelier balboa pure bal close to home|cat s corner e campus balboa|montreal administrative region": {
     "data": "2026-12-05",
@@ -2594,6 +2768,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-06|addicted to blues|swing studio 22 asd|firenze": {
+    "data": "2026-12-06",
+    "scheda": "Serate",
+    "titolo": "ADDICTED to BLUES",
+    "organizzatore": "Swing Studio 22 asd",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/SwingStudio22",
+    "valore": "workshop",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2026-12-06|all west coast swing party|dana graziano|somerset county": {
     "data": "2026-12-06",
     "titolo": "ALL West Coast Swing Party!",
@@ -2644,8 +2830,8 @@
     "citta": "Padova",
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
-    "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con lezioni e serate danzanti.",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
   },
   "2026-12-06|balswingswing teadance theme silver|regina mader e heidel bal|heidelberg": {
@@ -2751,6 +2937,17 @@
     "motivo": "Gemini: serata e anche workshop. Serata di social dance swing che include una lezione.",
     "quando": "2026-12-03"
   },
+  "2026-12-06|follower style|circle 05|rimini": {
+    "data": "2026-12-06",
+    "titolo": "FOLLOWER STYLE",
+    "organizzatore": "Circle 05",
+    "citta": "Rimini",
+    "link": "https://www.facebook.com/profile.php?id=61580649443553",
+    "valore": "workshop",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2026-12-06|fourth annual vintage prom fundraiser|annual vintage prom fundraiser susan porter e altri 3|multnomah county": {
     "data": "2026-12-06",
     "titolo": "Fourth Annual Vintage Prom Fundraiser",
@@ -2808,8 +3005,8 @@
     "citta": "Padova",
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
-    "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival swing di più giorni con workshop e social dance.",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
   },
   "2026-12-06|king swing in padua italien|annette achhammer e mobile tanzschule house of music annette wolf|padova": {
@@ -2825,15 +3022,25 @@
   },
   "2026-12-06|king swing in padua|annette achhammer e lindy hop deutschland|padova": {
     "data": "2026-12-06",
-    "scheda": "Workshop",
     "titolo": "King Swing in Padua",
     "organizzatore": "Annette Achhammer e Lindy Hop Deutschland",
     "citta": "Padova",
     "link": "https://xswingcongress.wixsite.com/king",
-    "valore": "serata+workshop",
-    "chi": "agente",
-    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 25/11/2026: Weekend swing con workshop e serate di Lindy Hop, Balboa, Solo Jazz e Boogie presso l'Hotel Alexander Palace ad Abano Terme..",
-    "quando": "2026-11-25"
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Swing congress internazionale con lezioni e feste.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-06|king swing|annette achhammer|vicenza": {
+    "data": "2026-12-06",
+    "titolo": "\uD83D\uDC51 King Swing \uD83D\uDC51",
+    "organizzatore": "Annette Achhammer",
+    "citta": "Vicenza",
+    "link": "https://www.facebook.com/annette.achhammer",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Congressi e workshop swing con serate.",
+    "quando": "2026-12-04"
   },
   "2026-12-06|la soiree crazy birds|le club crazy birds e hagop demirdjian|ile de france": {
     "data": "2026-12-06",
@@ -3528,6 +3735,38 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-10|berlin swing revolution|berlin swing revolution|berlin": {
+    "data": "2026-12-10",
+    "titolo": "Berlin Swing Revolution 2026",
+    "organizzatore": "Berlin Swing Revolution",
+    "citta": "Berlin",
+    "link": "https://www.facebook.com/BerlinSwingRevolution",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
+  "2026-12-10|blues fever festival||wien": {
+    "data": "2026-12-10",
+    "titolo": "Blues Fever Festival",
+    "citta": "Wien",
+    "link": "http://www.bluesfever.eu",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Blues dance con classi, serate e band dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-10|blues fever festival|blues fever festival e hamed jenabi|vienna": {
+    "data": "2026-12-10",
+    "titolo": "Blues Fever Festival 2026",
+    "organizzatore": "Blues Fever Festival e Hamed Jenabi",
+    "citta": "Vienna",
+    "link": "https://www.bluesfever.eu/",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2026-12-10|couve swing dance every wednesday|couve swing|clark county": {
     "data": "2026-12-10",
     "titolo": "Couve Swing dance every Wednesday!",
@@ -3589,17 +3828,26 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-10|santa swing wsdc event sold out|santa swing e marcin skalski|krakow": {
+    "data": "2026-12-10",
+    "titolo": "Santa Swing 2026 - WSDC event - SOLD OUT",
+    "organizzatore": "Santa Swing  e Marcin Skalski",
+    "citta": "Krakow",
+    "link": "https://forms.iwencik.pl/SkalskiDanceStudio/SantaSwing2026/en",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «wsdc» nel titolo, 13 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-04"
+  },
   "2026-12-10|shanghai lindy festival 10th anniversary||shanghai": {
     "data": "2026-12-10",
-    "scheda": "Workshop",
     "titolo": "Shanghai Lindy Festival (10th Anniversary)",
-    "organizzatore": "",
     "citta": "Shanghai",
     "link": "https://www.shanghailindyfestival.com/",
-    "valore": "serata+workshop",
-    "chi": "agente",
-    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 25/11/2026: Festival internazionale di Lindy Hop e Balboa con workshop e serate danzanti..",
-    "quando": "2026-11-25"
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Grande festival internazionale di Lindy Hop e Solo Jazz con feste e workshop.",
+    "quando": "2026-12-04"
   },
   "2026-12-10|shanghai lindy festival|downtown swing|shanghai": {
     "data": "2026-12-10",
@@ -3608,8 +3856,8 @@
     "citta": "Shanghai",
     "link": "https://shanghailindyfestival.com/",
     "valore": "nuovo",
-    "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di lindy hop con workshop e feste.",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
   },
   "2026-12-10|swing w piwnicy kany w grudniu|lindy hop szczecin e piwnica kany|szczecin": {
@@ -3651,6 +3899,28 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-10|wwf|wild west festival gr|peloponnese": {
+    "data": "2026-12-10",
+    "titolo": "WWF 2026",
+    "organizzatore": "Wild West Festival GR",
+    "citta": "Peloponnese",
+    "link": "https://wildwestfestival.gr",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
+  "2026-12-11|augsburg xmaswing|hep cat club|augsburg": {
+    "data": "2026-12-11",
+    "titolo": "Augsburg XmaSwing 2026",
+    "organizzatore": "Hep Cat Club",
+    "citta": "Augsburg",
+    "link": "http://xmaswing.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Natale swing con workshop e social dance.",
+    "quando": "2026-12-04"
   },
   "2026-12-11|balboa bay share your swing side event|the great coconut club|udine": {
     "data": "2026-12-11",
@@ -3709,19 +3979,20 @@
     "link": "https://boogiefeetfestival.com/biw",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekend di boogie woogie con classi e serate di social dance.",
+    "motivo": "Gemini: serata e anche workshop. Festival di Boogie Woogie con lezioni e serate social.",
     "quando": "2026-12-04"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival e boogie invitational weekend biw|oslo": {
     "data": "2026-12-11",
+    "scheda": "Workshop",
     "titolo": "Boogie Invitational Weekend 2026",
     "organizzatore": "Boogie Feet Festival e Boogie Invitational Weekend - BIW",
     "citta": "Oslo",
     "link": "https://boogiefeetfestival.com/biw",
-    "valore": "nuovo",
-    "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e social dance.",
-    "quando": "2026-12-02"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 04/12/2026: Festival di Boogie Woogie con lezioni e serate social, coerente con le altre date della stessa serie già impostate come serata+workshop..",
+    "quando": "2026-12-04"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival|oslo": {
     "data": "2026-12-11",
@@ -3755,6 +4026,27 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Workshop intensivo di Balboa con insegnanti.",
     "quando": "2026-12-02"
   },
+  "2026-12-11|dresden winter balboa||dresden": {
+    "data": "2026-12-11",
+    "titolo": "Dresden Winter Balboa",
+    "citta": "Dresden",
+    "link": "https://dresden-hepcats.de/workshops-de/all-workshops-de/ws-dwb-2026-12-11",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend intensivo di Balboa con lezioni e social dancing.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-11|dresden winter balboa|dresden hepcats|saxony": {
+    "data": "2026-12-11",
+    "titolo": "Dresden Winter Balboa",
+    "organizzatore": "Dresden Hepcats",
+    "citta": "Saxony",
+    "link": "https://dresden-hepcats.de/workshops-de/all-workshops-de/ws-dwb-2026-12-11",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2026-12-11|festa de nadal amb la swing shot band|swing maniacs|barcelona": {
     "data": "2026-12-11",
     "titolo": "Festa de Nadal amb la Swing Shot Band!",
@@ -3764,6 +4056,28 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-11|fin4swing2026|ekarolas com e rake salo|pirkanmaa": {
+    "data": "2026-12-11",
+    "titolo": "Fin4Swing2026",
+    "organizzatore": "Ekarolas.com e Rake Salo",
+    "citta": "Pirkanmaa",
+    "link": "https://www.facebook.com/people/Ekarolascom/100071829045209/",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Nessuno stile swing citato e informazioni non chiare.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-11|foshan balboa bliss|swingfoshan|nanhai": {
+    "data": "2026-12-11",
+    "titolo": "Foshan Balboa Bliss",
+    "organizzatore": "佛山摇摆SwingFoshan",
+    "citta": "Nanhai",
+    "link": "https://www.facebook.com/swingfoshan",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival Balboa di più giorni con eventi di ballo.",
+    "quando": "2026-12-04"
   },
   "2026-12-11|friday night shuffle december|swedish swing society e bengt edewald|stockholm county": {
     "data": "2026-12-11",
@@ -3807,6 +4121,17 @@
     "motivo": "Gemini: Festival psychobilly e rockabilly senza social dance swing esplicita.",
     "quando": "2026-12-02"
   },
+  "2026-12-11|hop swing hop festival pose ton manteau prends le tempo|hop swing hop|deux sevres": {
+    "data": "2026-12-11",
+    "titolo": "Hop Swing Hop Festival#3•Pose ton manteau, prends le tempo",
+    "organizzatore": "Hop Swing Hop",
+    "citta": "Deux-Sèvres",
+    "link": "https://hopswinghop.wixsite.com/hopswinghop/hshs-festival-3-2026",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2026-12-11|initiation au swing et fete de noel|geneva swing|geneva": {
     "data": "2026-12-11",
     "titolo": "Initiation au Swing et Fête de Noël",
@@ -3816,6 +4141,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Serata con festa di Natale che include un'iniziazione al ballo swing.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-11|jingle land|west coast swing noord nederland|frisia": {
+    "data": "2026-12-11",
+    "titolo": "Jingle Land 2026",
+    "organizzatore": "West Coast Swing Noord-Nederland",
+    "citta": "Frisia",
+    "link": "https://www.westcoastswingnoordnederland.nl/dans-evenementen/jingle-land-2026/",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento West Coast Swing come unico stile.",
     "quando": "2026-12-04"
   },
   "2026-12-11|jitterbugs night out|omaha jitterbugs|douglas county": {
@@ -3870,6 +4206,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-11|mond on swing festival swing du lindy au wcs a mondonville|cornebarrieu danse bryan krdc e altri 3|occitania": {
+    "data": "2026-12-11",
+    "titolo": "Mond'On Swing : Festival Swing  du Lindy au WCS à Mondonville",
+    "organizzatore": "Cornebarrieu Danse, Bryan Krdc e altri 3",
+    "citta": "Occitania",
+    "link": "https://festival-mondonswing.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con corsi e serate danzanti.",
+    "quando": "2026-12-04"
+  },
   "2026-12-11|moonlight swing|follow my lead dance studio|kootenai county": {
     "data": "2026-12-11",
     "titolo": "Moonlight Swing",
@@ -3879,6 +4226,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-11|nils bianca weekend in leuven december apollo swing|apollo swing|flemish brabant": {
+    "data": "2026-12-11",
+    "titolo": "Nils & Bianca weekend in Leuven 11 - 13 December 2026 - Apollo Swing",
+    "organizzatore": "Apollo Swing",
+    "citta": "Flemish Brabant",
+    "link": "https://www.apolloswing.be/en/workshop/nils-bianca-weekend",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di workshop internazionale con social dance.",
+    "quando": "2026-12-04"
   },
   "2026-12-11|odessa rose at western wonderland|swingin denver e odessa rose west|denver": {
     "data": "2026-12-11",
@@ -3922,6 +4280,27 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-11|propulse balboa decollage et mise en orbite|mecanika swing e aude pom|metropolitan france": {
+    "data": "2026-12-11",
+    "titolo": "Propulse Balboa - Décollage et mise en orbite",
+    "organizzatore": "Mécanika'Swing e Aude & Pom",
+    "citta": "Metropolitan France",
+    "link": "https://mecanikaswing.fr/evenements/propulse-balboa-2026/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend intensivo di Balboa con pratica e serate.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-11|propulse balboa||grenoble": {
+    "data": "2026-12-11",
+    "titolo": "Propulse Balboa",
+    "citta": "Grenoble",
+    "link": "https://mecanikaswing.fr/evenements/propulse-balboa-2026/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento di Balboa con corsi intensivi su più livelli e feste danzanti.",
+    "quando": "2026-12-04"
   },
   "2026-12-11|rendez vous balboa a bordeaux|philippe pigeard|metropolitan france": {
     "data": "2026-12-11",
@@ -4029,6 +4408,28 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-11|swing grand gala|turin cats|torino": {
+    "data": "2026-12-11",
+    "titolo": "Swing Grand Gala",
+    "organizzatore": "Turin Cats",
+    "citta": "Torino",
+    "link": "https://www.swinggrandgala.com",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
+  "2026-12-11|swingin castle shag|sunny side swing e darmstadt swing friends|landkreis fulda": {
+    "data": "2026-12-11",
+    "titolo": "Swingin´ Castle - Shag Edition",
+    "organizzatore": "Sunny Side Swing e Darmstadt Swing & friends",
+    "citta": "Landkreis Fulda",
+    "link": "https://www.burg-fuersteneck.de/kursprogramm/tanz_bewegung_koerperarbeit/shag_weekend_26_11301",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Shag edition weekend con lezioni e social dance.",
+    "quando": "2026-12-04"
+  },
   "2026-12-11|swinging christmas compasballroom stompers|jazz events amsterdam swing philosophy e kz kompaszaal|north holland": {
     "data": "2026-12-11",
     "titolo": "Swinging Christmas - Compasballroom Stompers",
@@ -4060,6 +4461,17 @@
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
     "quando": "2026-11-24"
   },
+  "2026-12-11|west coast swing blues experience|emiliemichel|metropolitan france": {
+    "data": "2026-12-11",
+    "titolo": "West Coast Swing & Blues Experience",
+    "organizzatore": "EmilieMICHEL",
+    "citta": "Metropolitan France",
+    "link": "https://www.emmispheres.fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Experience di ballo con workshop e serate di social.",
+    "quando": "2026-12-04"
+  },
   "2026-12-11|winter crazy swing west coast swing|virginie escaravage|ile de france": {
     "data": "2026-12-11",
     "titolo": "WINTER CRAZY SWING 15 - 100% WEST COAST SWING",
@@ -4069,7 +4481,17 @@
     "valore": "no",
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
-    "quando": "2026-11-28"
+    "quando": "2026-12-04"
+  },
+  "2026-12-11|xmaswing||augsburg": {
+    "data": "2026-12-11",
+    "titolo": "XmaSwing",
+    "citta": "Augsburg",
+    "link": "https://www.xmaswing.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop e Solo Jazz con workshop e atmosfera natalizia.",
+    "quando": "2026-12-04"
   },
   "2026-12-11|yrs party w soul peanuts live||regional unit of central athens": {
     "data": "2026-12-11",
@@ -4739,7 +5161,7 @@
     "link": "https://www.facebook.com/roffafastfeet",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-04"
   },
   "2026-12-13|santa l oca social fast feet|boogie killers|parma": {
     "data": "2026-12-13",
@@ -5247,7 +5669,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Evento basato unicamente su West Coast Swing.",
+    "motivo": "Gemini: Party basato unicamente sullo stile West Coast Swing.",
     "quando": "2026-12-04"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -5472,6 +5894,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-17|millelire a milano|millelire|milano": {
+    "data": "2026-12-17",
+    "titolo": "Millelire a Milano",
+    "organizzatore": "MilleLire",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/stilemillelire",
+    "valore": "mercatino",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date segnate mercatino da te (va in Bacheca), nessuna confermata",
+    "quando": "2026-12-04"
+  },
   "2026-12-17|osaka swingin night every thursday 5th week is off|osaka swing|osaka prefecture": {
     "data": "2026-12-17",
     "titolo": "Osaka Swingin' Night☆Every Thursday☆5th week is OFF",
@@ -5491,6 +5924,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-17|scarpe swing millelire a milano|millelire|milano": {
+    "data": "2026-12-17",
+    "titolo": "Scarpe Swing Millelire a Milano",
+    "organizzatore": "MilleLire",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/stilemillelire",
+    "valore": "mercatino",
+    "chi": "memoria",
+    "motivo": "Memoria: mercatino come le altre date (1 segnate da te), va in Bacheca",
+    "quando": "2026-12-04"
   },
   "2026-12-17|swingowa paszcza|shag n bal college e paszcza lwa|gdansk": {
     "data": "2026-12-17",
@@ -5542,6 +5986,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-18|belindy zena weekend xmas|the zenaswingers swing a genova|genova": {
+    "data": "2026-12-18",
+    "titolo": "BeLindy Zena Weekend Xmas Edition",
+    "organizzatore": "The Zenaswingers - Swing a Genova",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/zenaswingersofficialpage",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend swing natalizio con lezioni e social dance.",
+    "quando": "2026-12-04"
+  },
   "2026-12-18|christmas blues burner gumbo the monk|jazz events amsterdam kz kompaszaal e swing philosophy|north holland": {
     "data": "2026-12-18",
     "titolo": "Christmas Blues Burner - Gumbo & The Monk",
@@ -5563,6 +6018,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: L'organizzatore Blue Energy Rock a Verona è escluso dal calendario (regola specifica: SWING MASTER SERIES e feste collegate sono 'no')..",
     "quando": "2026-11-29"
+  },
+  "2026-12-18|cozyswing|hep cat club|augsburg": {
+    "data": "2026-12-18",
+    "titolo": "✮ CozySwing 2026✮",
+    "organizzatore": "Hep Cat Club",
+    "citta": "Augsburg",
+    "link": "https://www.facebook.com/deinhepcatclub",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento non chiaramente identificato come social dance swing.",
+    "quando": "2026-12-04"
   },
   "2026-12-18|friday jam a sm|swing maniacs|barcelona": {
     "data": "2026-12-18",
@@ -5719,6 +6185,17 @@
     "motivo": "Gemini: serata e anche workshop. Festa da ballo swing che include una lezione di iniziazione.",
     "quando": "2026-12-02"
   },
+  "2026-12-18|swiss open wcs|swiss open west coast swing alexandre peducasse e ludovic pelegrin pardou|geneva": {
+    "data": "2026-12-18",
+    "titolo": "Swiss Open WCS 2026",
+    "organizzatore": "Swiss Open - West Coast Swing, Alexandre Peducasse e Ludovic Pelegrin Pardou",
+    "citta": "Geneva",
+    "link": "https://www.swissopenwcs.ch",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-04"
+  },
   "2026-12-18|the friday night swing thing december|dj swing out mister|brighton and hove": {
     "data": "2026-12-18",
     "titolo": "The Friday Night Swing Thing -  18 December",
@@ -5729,16 +6206,27 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-18|toulon westie camp|toulon westie camp sergio ramirez e ramirez danse|metropolitan france": {
+    "data": "2026-12-18",
+    "titolo": "Toulon Westie Camp 2026",
+    "organizzatore": "Toulon Westie Camp, Sergio Ramirez e Ramirez Danse",
+    "citta": "Metropolitan France",
+    "link": "http://www.toulon-westie-camp.com",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «westie» nel titolo, 18 eventi così scartati da te (9 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-04"
+  },
   "2026-12-18|winter wit et decembre|west in tours w i t alexandra fcr e nicolas eichenberger|metropolitan france": {
     "data": "2026-12-18",
     "titolo": "WINTER WIT - 18 et 19 décembre 2026",
     "organizzatore": "West In Tours W.I.T, Alexandra Fcr e Nicolas Eichenberger",
     "citta": "Metropolitan France",
     "link": "https://viensonswing.fr",
-    "valore": "nuovo",
+    "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekend di ballo di più giorni con attività e serate swing.",
-    "quando": "2026-12-02"
+    "motivo": "Gemini: Evento basato principalmente su West Coast Swing.",
+    "quando": "2026-12-04"
   },
   "2026-12-19|all togheter best xmas wishes|all together country dance school|verona": {
     "data": "2026-12-19",
@@ -6772,6 +7260,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-26|lindy focus||asheville nc 28806": {
+    "data": "2026-12-26",
+    "titolo": "Lindy Focus",
+    "citta": "Asheville, NC 28806",
+    "link": "https://www.lindyfocus.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale di una settimana con lezioni e social dance.",
+    "quando": "2026-12-04"
+  },
   "2026-12-26|monthly blues meetup at the raven lounge|lindy hop detroit|wayne county": {
     "data": "2026-12-26",
     "titolo": "Monthly Blues Meetup at the Raven Lounge!",
@@ -6791,6 +7289,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2026-12-26|the snowball|helena|stockholm county": {
+    "data": "2026-12-26",
+    "titolo": "The Snowball",
+    "organizzatore": "Helena",
+    "citta": "Stockholm County",
+    "link": "https://www.thesnowball.se/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Celebre camp invernale con workshop e feste swing.",
+    "quando": "2026-12-04"
   },
   "2026-12-27|brighthelm swing festive tea dance|annie corpe e brighthelm swing tea dance classes balboa lindyhop shag brighton|brighton and hove": {
     "data": "2026-12-27",
@@ -6906,6 +7415,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-29|new year s jam|new year s jam festival|krakow": {
+    "data": "2026-12-29",
+    "titolo": "New Year's Jam 2026/2027",
+    "organizzatore": "New Year's Jam festival",
+    "citta": "Krakow",
+    "link": "https://newyearsjam.pl",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2026-12-29|swing dance social celebrate swing|celebrate swing lake geneva|walworth county": {
     "data": "2026-12-29",
     "titolo": "Swing Dance Social @ Celebrate Swing",
@@ -6947,6 +7467,27 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-30|new year swing celebration||bristol": {
+    "data": "2026-12-30",
+    "titolo": "New Year Swing Celebration!",
+    "citta": "Bristol",
+    "link": "http://www.swingdancebristol.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di capodanno con social dance, musica dal vivo e tracce di lezioni.",
+    "quando": "2026-12-04"
+  },
+  "2026-12-30|new year swing celebration|swing dance bristol e david zilkha|west of england": {
+    "data": "2026-12-30",
+    "titolo": "New Year Swing Celebration!",
+    "organizzatore": "Swing Dance Bristol e David Zilkha",
+    "citta": "West of England",
+    "link": "https://www.ticketsource.com/swing-dance-bristol/swing-dance-bristol-nye-party/2026-12-31/19:30/t-kdzdgne",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festa di Capodanno con social dance swing.",
+    "quando": "2026-12-04"
+  },
   "2026-12-30|rockabilly boogie woogie gli anni scendono in piazza per natale|ciroealessia kickin swing|vibo valentia": {
     "data": "2026-12-30",
     "titolo": "Rockabilly & Boogie Woogie - Gli anni '50 scendono in piazza per Natale",
@@ -6957,6 +7498,17 @@
     "chi": "gemini",
     "motivo": "Gemini: Evento rockabilly in piazza senza social dance swing.",
     "quando": "2026-11-28"
+  },
+  "2026-12-30|spotlight new year s celebration|jason annmarie marker|middle tennessee": {
+    "data": "2026-12-30",
+    "titolo": "Spotlight New Year's Celebration 2026/2027",
+    "organizzatore": "Jason Annmarie Marker",
+    "citta": "Middle Tennessee",
+    "link": "https://www.SpotlightNewYears.com",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
   },
   "2026-12-30|swing dance every wednesday|couve swing|clark county": {
     "data": "2026-12-30",
@@ -7038,6 +7590,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-31|newtimeball||busan": {
+    "data": "2026-12-31",
+    "titolo": "NewTimeBall",
+    "citta": "Busan",
+    "link": "https://www.swingxswing.net/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Grande festa di fine anno di stampo swing con musica dal vivo e ballo.",
+    "quando": "2026-12-04"
+  },
   "2026-12-31|reveillon de la saint sylvestre|grimaldi danse club|metropolitan france": {
     "data": "2026-12-31",
     "titolo": "Réveillon de la Saint Sylvestre",
@@ -7077,6 +7639,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-31|stormy weather jazz dance festival||everett washington": {
+    "data": "2026-12-31",
+    "titolo": "Stormy Weather Jazz Dance Festival",
+    "citta": "Everett, Washington",
+    "link": "http://www.stormyweatherjazzfest.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di capodanno con lezioni di Lindy Hop, Balboa e Solo Jazz.",
+    "quando": "2026-12-04"
   },
   "2026-12-31|swinging in the street|swing alcala|community of madrid": {
     "data": "2026-12-31",
@@ -7284,7 +7856,27 @@
     "link": "http://www.moveandswing.com",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Stage dedicato esclusivamente a West Coast Swing.",
+    "motivo": "Gemini: Stage dedicato esclusivamente al West Coast Swing.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-08|cheek to cheek swing festival||taipei": {
+    "data": "2027-01-08",
+    "titolo": "Cheek to Cheek Swing Festival",
+    "citta": "Taipei",
+    "link": "https://c2cswing.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing di tre giorni con focus su feste e musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-08|crazy blues 8th||montecatini terme": {
+    "data": "2027-01-08",
+    "titolo": "Crazy Blues - 8th Edition",
+    "citta": "Montecatini Terme",
+    "link": "http://www.crazyblues.it",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend immersivo dedicato alla blues dance con lezioni e party.",
     "quando": "2026-12-04"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
@@ -7296,6 +7888,27 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-01-08|jitterbugs delight||basel": {
+    "data": "2027-01-08",
+    "titolo": "Jitterbugs Delight",
+    "citta": "Basel",
+    "link": "http://www.jitterbugsdelight.ch",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend swing celebrativo con lezioni, masterclass e feste.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-08|micro festival swing 5eme samedi janvier|rocking hop lauris laeti e altri 2|metropolitan france": {
+    "data": "2027-01-08",
+    "titolo": "Micro Festival Swing 5ème édition samedi 9 janvier 2027 !",
+    "organizzatore": "Rocking'hop, Lauris & Laeti e altri 2",
+    "citta": "Metropolitan France",
+    "link": "https://www.helloasso.com/associations/rocking-hop/evenements/le-micro-festival-swing-inscription-stages-et-concert-1",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con stage didattici e concerti.",
+    "quando": "2026-12-04"
   },
   "2027-01-08|practice your moves|practice your moves e de gentse hoppers|east flanders": {
     "data": "2027-01-08",
@@ -7330,6 +7943,36 @@
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2027-01-08|solodown blues festival||montreuil paris": {
+    "data": "2027-01-08",
+    "titolo": "Solodown Blues Festival",
+    "citta": "Montreuil/Paris",
+    "link": "https://groovit-dancestudio.com/index.php/solo-down-blues-festival/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di blues dance di più giorni con lezioni e feste.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-08|the battle||toulouse": {
+    "data": "2027-01-08",
+    "titolo": "The Battle",
+    "citta": "Toulouse",
+    "link": "http://www.studiohop.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale con lezioni, competizioni e serate con band dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-08|the mess around||the hague": {
+    "data": "2027-01-08",
+    "titolo": "The Mess Around",
+    "citta": "The Hague",
+    "link": "https://hofstadhop.com/events/category/mess-around/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con lezioni internazionali e serate con band dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-01-08|whisper not time to celebrate|karl brochard|ile de france": {
     "data": "2027-01-08",
     "titolo": "WHISPER NOT, TIME TO CELEBRATE! ( Edition 2)",
@@ -7348,7 +7991,8 @@
     "citta": "Capitale-Nationale",
     "link": "https://www.facebook.com/laswingambassade",
     "valore": "nuovo",
-    "chi": "gemini",
+    "chi": "memoria",
+    "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
     "quando": "2026-12-04"
   },
   "2027-01-09|modena country polisportiva san faustino modena|wild angels country dance|modena": {
@@ -7393,6 +8037,27 @@
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2027-01-14|blue monday festival||porto": {
+    "data": "2027-01-14",
+    "titolo": "Blue Monday Festival",
+    "citta": "Porto",
+    "link": "https://bluemondayfestival.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Quattro notti di feste di swing e blues dance con musica live.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-14|monterey swing fest|tara trafzer|monterey county": {
+    "data": "2027-01-14",
+    "titolo": "Monterey Swing Fest 2027!",
+    "organizzatore": "Tara Trafzer",
+    "citta": "Monterey County",
+    "link": "http://www.montereyswing.com",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento WSDC basato su West Coast Swing.",
+    "quando": "2026-12-04"
+  },
   "2027-01-15|dance foe dementia|ray austin e lindyhop uk advertiser|hampshire": {
     "data": "2027-01-15",
     "titolo": "Dance Foe Dementia",
@@ -7434,6 +8099,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni di Lindy Hop con serate e workshop.",
     "quando": "2026-12-02"
   },
+  "2027-01-15|mblx miami beach lindy xchange||south beach miami beach": {
+    "data": "2027-01-15",
+    "titolo": "MBLX: Miami Beach Lindy Xchange",
+    "citta": "South Beach, Miami Beach",
+    "link": "http://www.iswing.dance/mblx",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Full weekend swing dance festival con lezioni, feste e band live.",
+    "quando": "2026-12-04"
+  },
   "2027-01-15|mblx miami beach lindy xchange|all swing with yuval hod e juls slavikas|miami dade county": {
     "data": "2027-01-15",
     "scheda": "Serate",
@@ -7445,6 +8120,26 @@
     "chi": "agente",
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Festival di Lindy Hop di più giorni con classi e serate (MBLX 2027) all'interno dell'Art Deco Weekend a Miami Beach..",
     "quando": "2026-11-29"
+  },
+  "2027-01-15|save the fast dance||cambridge": {
+    "data": "2027-01-15",
+    "titolo": "Save the Fast Dance",
+    "citta": "Cambridge",
+    "link": "https://www.cambridgeswingdance.com/events/stfd",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Balboa e Shag con lezioni e serate sociali.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-15|viii costa del swing||benalmadena": {
+    "data": "2027-01-15",
+    "titolo": "VIII Costa Del Swing",
+    "citta": "Benalmádena",
+    "link": "https://costadelswingfestival.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend swing sul mare con lezioni di Lindy e Balboa e serate danzanti.",
+    "quando": "2026-12-04"
   },
   "2027-01-16|anni di carusi|tony mezzacarrica|torino": {
     "data": "2027-01-16",
@@ -7550,6 +8245,36 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-21|mainhatten blues frankfurt blues weekend||frankfurt main": {
+    "data": "2027-01-21",
+    "titolo": "Mainhatten Blues - Frankfurt Blues Weekend",
+    "citta": "Frankfurt/Main",
+    "link": "https://blues.rmswing.de/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Frankfurt Blues Weekend con insegnanti, band e serate.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-21|swing it berlin years swing base||berlin": {
+    "data": "2027-01-21",
+    "titolo": "Swing It Berlin! - 10 YEARS Swing Base",
+    "citta": "Berlin",
+    "link": "https://swingitberlin.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di anniversario con workshop, competizioni e social dancing con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-22|balboa bite||warsaw": {
+    "data": "2027-01-22",
+    "titolo": "Balboa Bite 9",
+    "citta": "Warsaw",
+    "link": "https://balboa-bite.pl",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend invernale di Balboa con lezioni tematiche e feste.",
+    "quando": "2026-12-04"
+  },
   "2027-01-22|crowdfunding live albums hot swing sextet the big five ft nicolle rochelle|swing base|berlin": {
     "data": "2027-01-22",
     "titolo": "CROWDFUNDING – 2 LIVE ALBUMS | Hot Swing Sextet & The Big Five ft. Nicolle Rochelle",
@@ -7572,6 +8297,16 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-11-25"
+  },
+  "2027-01-22|hbx hanoi blues experience||hanoi": {
+    "data": "2027-01-22",
+    "titolo": "HBX - Hanoi Blues Experience",
+    "citta": "Hanoi",
+    "link": "https://www.instagram.com/hanoibluesexperience/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Blues Dance Weekend Workshop con ore di lezione e feste serali.",
+    "quando": "2026-12-04"
   },
   "2027-01-22|lindy hop decouverte soiree swing danse swing wave surf cafe|asso tap swing e bernard cluzel|metropolitan france": {
     "data": "2027-01-22",
@@ -7605,6 +8340,26 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-01-22|swing me to the moon||aix en provence": {
+    "data": "2027-01-22",
+    "titolo": "Swing me to the Moon",
+    "citta": "Aix-en-Provence",
+    "link": "https://www.swing-me-to-the-moon.fr/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop con insegnanti internazionali e tre serate di ballo.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-22|the adelaide lindy exchange||adelaide south australia": {
+    "data": "2027-01-22",
+    "titolo": "The Adelaide Lindy Exchange",
+    "citta": "Adelaide, South Australia",
+    "link": "https://www.swingthatthing.com.au",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lindy exchange annuale con quattro notti di musica, ballo e social.",
+    "quando": "2026-12-04"
   },
   "2027-01-23|blues social dance all night long specops|shoeshine swing salon|munster": {
     "data": "2027-01-23",
@@ -7659,6 +8414,26 @@
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-03"
   },
+  "2027-01-29|bal for two milano balboa weekend||milan": {
+    "data": "2027-01-29",
+    "titolo": "Bal For Two - Milano Balboa Weekend",
+    "citta": "Milan",
+    "link": "http://www.lostintheshuffle.it",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Balboa weekend milanese con lezioni e tre serate di musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-29|balbao in newcastle||newcastle upon tyne": {
+    "data": "2027-01-29",
+    "titolo": "Balbao in Newcastle",
+    "citta": "Newcastle upon Tyne",
+    "link": "https://swingtyne.dancecloud.com/dance/events/balboa-january-workshop-202701291930",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Eventi di Balboa con workshop, band dal vivo e DJ set.",
+    "quando": "2026-12-04"
+  },
   "2027-01-29|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-01-29",
     "scheda": "Serate",
@@ -7682,6 +8457,26 @@
     "motivo": "Gemini: serata e anche workshop. Intensivo di lindy hop combinato con festa.",
     "quando": "2026-12-02"
   },
+  "2027-01-29|january jamboree||morgantown west virginia": {
+    "data": "2027-01-29",
+    "titolo": "January Jamboree",
+    "citta": "Morgantown, West Virginia",
+    "link": "http://www.morgantownswing.com/jam",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con musica dal vivo e ballo.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-29|mini blues festival||aarhus c": {
+    "data": "2027-01-29",
+    "titolo": "Mini Blues festival",
+    "citta": "Aarhus C",
+    "link": "https://aarhuslindyhoppers.dk/mini-blues-festival",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Tre giorni di festival di blues dance e buona musica.",
+    "quando": "2026-12-04"
+  },
   "2027-01-29|mini blues festival|daina sidaras aarhus lindy hoppers e aarhus blues dancers|central denmark region": {
     "data": "2027-01-29",
     "titolo": "Mini Blues Festival 2027",
@@ -7692,6 +8487,36 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e social dance swing.",
     "quando": "2026-12-02"
+  },
+  "2027-01-29|swing in roma||rome": {
+    "data": "2027-01-29",
+    "titolo": "Swing In Roma",
+    "citta": "Rome",
+    "link": "https://www.swinginroma.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend romano dedicato al lindy hop, alla musica e al ballo.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-29|switch man tau||bremen": {
+    "data": "2027-01-29",
+    "titolo": "Switch Man Tau",
+    "citta": "Bremen",
+    "link": "https://swingmantau.de/switch-man-tau",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Swing weekend con lezioni e serate danzanti.",
+    "quando": "2026-12-04"
+  },
+  "2027-01-29|swop old school jazz meets old school hip hop dance||mainz": {
+    "data": "2027-01-29",
+    "titolo": "SWOP - Old School Jazz meets Old School Hip Hop Dance",
+    "citta": "Mainz",
+    "link": "http://www.swinginwiesbaden.de/swingmeetshiphop/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival che unisce street jazz dances e hip hop con workshop e feste.",
+    "quando": "2026-12-04"
   },
   "2027-01-30|blues night live with little boogie boy january|swing in utrecht|utrecht": {
     "data": "2027-01-30",
@@ -7776,6 +8601,26 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Lezione di prova seguita da social dance.",
     "quando": "2026-12-02"
+  },
+  "2027-02-04|17th scandinavian shuffle||umea": {
+    "data": "2027-02-04",
+    "titolo": "17th Scandinavian Shuffle",
+    "citta": "Umeå",
+    "link": "https://www.scandinavianshuffle.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Balboa exchange con serate di ballo e musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-04|20th rock that swing festival||munich": {
+    "data": "2027-02-04",
+    "titolo": "20th Rock That Swing Festival",
+    "citta": "Munich",
+    "link": "http://www.rockthatswing.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e serate danzanti.",
+    "quando": "2026-12-04"
   },
   "2027-02-04|fuse the blues|fuse the blues|district zurich": {
     "data": "2027-02-04",
@@ -7866,6 +8711,16 @@
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Weekend intensivo di Lindy Hop con lezioni e serate (festival/camp). Corretto a serata+workshop.. Fonti: https://www.thelindyclub.co.uk/back_on_the-floor",
     "quando": "2026-11-29"
   },
+  "2027-02-06|breezy balboa camp week||thailand": {
+    "data": "2027-02-06",
+    "titolo": "Breezy Balboa Camp Week 1",
+    "citta": "Thailand",
+    "link": "https://breezythailand.com/balboa",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Camp balboa con lezioni giornaliere e practice session.",
+    "quando": "2026-12-04"
+  },
   "2027-02-06|west coast swing blues night februar|gergely szabo|budapest": {
     "data": "2027-02-06",
     "titolo": "West Coast Swing - Blues Night - február",
@@ -7929,6 +8784,56 @@
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-11-28"
   },
+  "2027-02-11|nubalboa||madrid": {
+    "data": "2027-02-11",
+    "titolo": "Nubalboa",
+    "citta": "Madrid",
+    "link": "https://bigmamaswing.com/nubalboa",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Balboa blast con social dance in sala da ballo.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-12|amsterdam lindy exchange||amsterdam": {
+    "data": "2027-02-12",
+    "titolo": "Amsterdam Lindy Exchange",
+    "citta": "Amsterdam",
+    "link": "http://www.jazzeventsamsterdam.com/amsterdam-lindy-exchange/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lindy exchange incentrato su social dancing e feste.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-12|breezy balboa weekend||hua hin": {
+    "data": "2027-02-12",
+    "titolo": "Breezy Balboa Weekend",
+    "citta": "Hua Hin",
+    "link": "https://breezythailand.com/balboa",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend con lezioni e serate di social dance con band.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-12|hot rhythm holiday||austin texas": {
+    "data": "2027-02-12",
+    "titolo": "Hot Rhythm Holiday",
+    "citta": "Austin, Texas",
+    "link": "https://www.hotrhythmholiday.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Workshop weekend con lezioni e serate con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-12|jazzberry festival||brno": {
+    "data": "2027-02-12",
+    "titolo": "Jazzberry Festival",
+    "citta": "Brno",
+    "link": "https://jazzberry.swingwings.cz/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival con workshop diurni e feste con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-02-12|love swing|love swing e dance in west|metropolitan france": {
     "data": "2027-02-12",
     "titolo": "Love & Swing 2027",
@@ -7939,6 +8844,27 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend o evento swing di più giorni con social.",
     "quando": "2026-11-28"
+  },
+  "2027-02-12|mid winter blues||winnipeg": {
+    "data": "2027-02-12",
+    "titolo": "Mid Winter Blues",
+    "citta": "Winnipeg",
+    "link": "http://www.rivercityswing.ca/mid-winter-blues-workshop-2027",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di blues con lezioni e musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-12|rhinestone dance fest|rhinestone dance co kiere joi dance instructor e altri 2|greenville county": {
+    "data": "2027-02-12",
+    "titolo": "Rhinestone Dance Fest 2027",
+    "organizzatore": "Rhinestone Dance Co., Kière Joi, Dance Instructor e altri 2",
+    "citta": "Greenville County",
+    "link": "https://www.facebook.com/profile.php?id=61587147553779",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Dance festival incentrato sullo stile Blues.",
+    "quando": "2026-12-04"
   },
   "2027-02-12|west caen swing 3eme|danse avec moi west caen swing e sylvain vimond|normandy": {
     "data": "2027-02-12",
@@ -8005,6 +8931,16 @@
     "motivo": "Memoria: regola imparata: «westie» nel titolo, 18 eventi così scartati da te (9 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2027-02-15|breezy balboa camp week||hua hin": {
+    "data": "2027-02-15",
+    "titolo": "Breezy Balboa Camp Week 2",
+    "citta": "Hua Hin",
+    "link": "https://breezythailand.com/balboa",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Camp balboa con lezioni giornaliere e practice session.",
+    "quando": "2026-12-04"
+  },
   "2027-02-16|pratique swing a jussieu jazzin session|rockin flip|ile de france": {
     "data": "2027-02-16",
     "titolo": "Pratique Swing à Jussieu - Jazzin' Session",
@@ -8047,6 +8983,26 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-02-19|all that blues festival||saarbrucken": {
+    "data": "2027-02-19",
+    "titolo": "All that Blues Festival",
+    "citta": "saarbrücken",
+    "link": "http://www.allthatbluesfestival.de",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival blues con feste e musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-19|mesmeriswing festival||milan": {
+    "data": "2027-02-19",
+    "titolo": "Mesmeriswing Festival",
+    "citta": "Milan",
+    "link": "https://www.instagram.com/p/Dap_XZgKbXP/?igsi=MXhydWdtYnl4NmpscA==",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival con workshop, show e social dance parties.",
+    "quando": "2026-12-04"
+  },
   "2027-02-19|rennes bow swing festival|swingin in the rennes|brittany": {
     "data": "2027-02-19",
     "scheda": "Serate",
@@ -8058,6 +9014,16 @@
     "chi": "agente",
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 30/11/2026: Festival internazionale di più giorni con workshop e serate live (Lindy Hop e Solo Jazz). Essendo un weekend con serate, va inserito come serata+workshop..",
     "quando": "2026-11-30"
+  },
+  "2027-02-19|salt city stomp||salt lake city ut": {
+    "data": "2027-02-19",
+    "titolo": "Salt City Stomp",
+    "citta": "Salt Lake City, UT",
+    "link": "http://www.saltcitystomp.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di lindy hop e jazz con lezioni e social dance.",
+    "quando": "2026-12-04"
   },
   "2027-02-23|mini cours bal swing|swing rhythm|metropolitan france": {
     "data": "2027-02-23",
@@ -8080,6 +9046,36 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-02-25|berlin balboa weekend||berlin": {
+    "data": "2027-02-25",
+    "titolo": "Berlin Balboa Weekend",
+    "citta": "Berlin",
+    "link": "http://www.berlinbalboaweekend.de",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di balboa con lezioni e serate danzanti.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-25|winter jump||oslo": {
+    "data": "2027-02-25",
+    "titolo": "Winter Jump",
+    "citta": "Oslo",
+    "link": "http://www.winterjump.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Eventi di più giorni con lezioni e feste con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-02-26|fidgety feet festival||gdansk": {
+    "data": "2027-02-26",
+    "titolo": "Fidgety Feet Festival",
+    "citta": "Gdańsk",
+    "link": "https://www.facebook.com/FidgetyFeetFestival",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di shag e balboa con lezioni e band dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-02-26|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-02-26",
     "scheda": "Serate",
@@ -8091,6 +9087,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Serata rock and roll senza stili swing citati, coerente con le decisioni sulle altre date della stessa serie..",
     "quando": "2026-12-03"
+  },
+  "2027-02-26|sofia blues festival||sofia": {
+    "data": "2027-02-26",
+    "titolo": "Sofia Blues Festival",
+    "citta": "Sofia",
+    "link": "https://sofiabluesfest.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival blues con musica dal vivo e ballo.",
+    "quando": "2026-12-04"
   },
   "2027-03-02|debut septembre nouvelle saison west coast swing fit n gym danse club|fabrice crozet|metropolitan france": {
     "data": "2027-03-02",
@@ -8155,6 +9161,16 @@
     "motivo": "Gemini: serata e anche workshop. Include lezione drop in e social dance finale.",
     "quando": "2026-12-02"
   },
+  "2027-03-04|bal damn||amsterdam": {
+    "data": "2027-03-04",
+    "titolo": "Bal’Damn",
+    "citta": "Amsterdam",
+    "link": "https://jazzeventsamsterdam.com/baldamn/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di balboa con feste e lezioni internazionali.",
+    "quando": "2026-12-04"
+  },
   "2027-03-04|balboa crash course|swing philosophy kz kompaszaal e jazz events amsterdam|north holland": {
     "data": "2027-03-04",
     "scheda": "Serate",
@@ -8187,6 +9203,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-03-05|lisa ljubljana international swing academy||ljubljana": {
+    "data": "2027-03-05",
+    "titolo": "LISA - Ljubljana International Swing Academy",
+    "citta": "Ljubljana",
+    "link": "http://www.vintage-lisa.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend internazionale di swing con workshop e serate danzanti.",
+    "quando": "2026-12-04"
+  },
   "2027-03-05|petites pratiques balboa lindy|swing on the rock|metropolitan france": {
     "data": "2027-03-05",
     "titolo": "petites pratiques Balboa Lindy",
@@ -8209,6 +9235,27 @@
     "motivo": "Gemini: serata e anche workshop. Sessione regolare di pratica e social per ballerini.",
     "quando": "2026-12-02"
   },
+  "2027-03-05|roffashag||rotterdam": {
+    "data": "2027-03-05",
+    "titolo": "RoffaShag",
+    "citta": "Rotterdam",
+    "link": "https://www.swinginrhythm.nl/roffa-shag-2026",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con classi e feste di Collegiate Shag e Balboa.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-05|swing family festival|swing family festival|gard": {
+    "data": "2027-03-05",
+    "titolo": "Swing Family Festival",
+    "organizzatore": "Swing Family Festival",
+    "citta": "Gard",
+    "link": "https://swingfamilyfestival.fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni dedicato al Lindy Hop.",
+    "quando": "2026-12-04"
+  },
   "2027-03-05|the blues malmo|heptown|skane county": {
     "data": "2027-03-05",
     "titolo": "The Blues  |  Malmö 5-7/3 2027",
@@ -8227,7 +9274,8 @@
     "citta": "Capitale-Nationale",
     "link": "https://www.facebook.com/laswingambassade",
     "valore": "nuovo",
-    "chi": "gemini",
+    "chi": "memoria",
+    "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
     "quando": "2026-12-04"
   },
   "2027-03-06|crazy party west coast swing|crazy arts studios e laurence poillon|geneva": {
@@ -8273,6 +9321,26 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-11|great southwest lindy fest||houston texas": {
+    "data": "2027-03-11",
+    "titolo": "Great Southwest Lindy Fest",
+    "citta": "Houston, Texas",
+    "link": "http://www.lindyfest.org",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend con lezioni di workshop e social dancing di Lindy Hop.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-11|groove the bluesy bay||shenzhen": {
+    "data": "2027-03-11",
+    "titolo": "Groove the Bluesy Bay",
+    "citta": "Shenzhen",
+    "link": "https://www.instagram.com/groovethe.bluesy.bay?xtok=MWVldWg4bGZncXNrbw==",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Quattro giorni di lezioni, social dance e musica dal vivo di Blues.",
+    "quando": "2026-12-04"
+  },
   "2027-03-11|initiation et soiree wcs a nantes|l a west e le bal pop nantes|metropolitan france": {
     "data": "2027-03-11",
     "titolo": "Initiation et soirée WCS à Nantes",
@@ -8284,6 +9352,16 @@
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-11-28"
   },
+  "2027-03-11|leapin lindy||bern": {
+    "data": "2027-03-11",
+    "titolo": "Leapin` Lindy",
+    "citta": "Bern",
+    "link": "http://swingcalendar.com/event/leapinlindy-27-bern-mar-2027/2895a23d-ee97-47c1-8f6c-45789c4336fd",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento di più giorni con musica dal vivo e ballo swing.",
+    "quando": "2026-12-04"
+  },
   "2027-03-11|retro weekend festival|retro weekend festival|warsaw": {
     "data": "2027-03-11",
     "titolo": "Retro Weekend Festival 2027",
@@ -8294,6 +9372,56 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di piu giorni con attivita di ballo e serate.",
     "quando": "2026-12-02"
+  },
+  "2027-03-12|b t switch||darmstadt": {
+    "data": "2027-03-12",
+    "titolo": "B.T. Switch",
+    "citta": "Darmstadt",
+    "link": "http://www.btswing.dance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di switch dancing con workshop e ispirazione da diversi stili.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-12|bal spring break at the marsham court||bournemouth": {
+    "data": "2027-03-12",
+    "titolo": "Bal Spring Break at the Marsham Court",
+    "citta": "Bournemouth",
+    "link": "https://spring.balbreak.co.uk",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend residenziale di Balboa con lezioni e momenti sociali.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-12|ljubljana bunny hop||ljubljana": {
+    "data": "2027-03-12",
+    "titolo": "Ljubljana Bunny Hop",
+    "citta": "Ljubljana",
+    "link": "https://bunnyhopljubljana.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Collegiate Shag con lezioni e feste con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-12|steel city blues||pittsburgh": {
+    "data": "2027-03-12",
+    "titolo": "Steel City Blues",
+    "citta": "Pittsburgh",
+    "link": "https://steelcityblues.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival annuale di blues con istruzione e musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-12|university of swing||edinburgh": {
+    "data": "2027-03-12",
+    "titolo": "University of Swing",
+    "citta": "Edinburgh",
+    "link": "https://www.instagram.com/ediuniswing/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend con lezioni internazionali e social dance con musica dal vivo.",
+    "quando": "2026-12-04"
   },
   "2027-03-13|ausgebucht rocklights boogie night|oliver neuhaus rocklights solingen e rock n roll boogie und swing veranstaltungen zwischen rhein und ruhr|leverkusen": {
     "data": "2027-03-13",
@@ -8335,6 +9463,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-18|boston tea party||boston": {
+    "data": "2027-03-18",
+    "titolo": "Boston Tea Party",
+    "citta": "Boston",
+    "link": "https://teapartyswings.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Crossover swing event con competizioni e workshop in vari stili.",
+    "quando": "2026-12-04"
+  },
   "2027-03-18|la jam swing du cafe ginette|toulouse hot club e cafe ginette|occitania": {
     "data": "2027-03-18",
     "titolo": "La Jam Swing du Café Ginette - 2026 / 2027 !",
@@ -8367,6 +9505,37 @@
     "motivo": "Gemini: serata e anche workshop. Festival swing con serate e workshop.",
     "quando": "2026-12-02"
   },
+  "2027-03-19|r b mania torino marzo|torino r b club dj houserockin chris e altri 3|torino": {
+    "data": "2027-03-19",
+    "titolo": "R&B Mania #07 ✦ TORINO 19-20 marzo 2027",
+    "organizzatore": "Torino R&B Club, DJ Houserockin' Chris e altri 3",
+    "citta": "Torino",
+    "link": "https://bit.ly/Torino-RnB-whatsapp-channel",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Raduno Rhythm and Blues senza social dance swing esplicita.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-19|river city mess around||st louis": {
+    "data": "2027-03-19",
+    "titolo": "River City Mess Around",
+    "citta": "St. Louis",
+    "link": "https://www.rivercityswingout.com/rcma",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di ballo e social dance swing.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-19|smooth lindy weekend zurich||zurich": {
+    "data": "2027-03-19",
+    "titolo": "Smooth Lindy Weekend Zurich",
+    "citta": "Zurich",
+    "link": "http://www.smoothlindy.ch",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Workshop di LA Smooth style e social dance dedicate.",
+    "quando": "2026-12-04"
+  },
   "2027-03-19|solo swing soiree swing bordeaux wave surf cafe|asso tap swing e bernard cluzel|metropolitan france": {
     "data": "2027-03-19",
     "titolo": "Solo Swing + Soirée Swing - Bordeaux - Wave Surf Café",
@@ -8377,6 +9546,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Lezione di solo jazz seguita da serata swing.",
     "quando": "2026-11-28"
+  },
+  "2027-03-19|swing sanctuary||cambridge": {
+    "data": "2027-03-19",
+    "titolo": "Swing Sanctuary",
+    "citta": "Cambridge",
+    "link": "https://www.cambridgeswingdance.com/events/swing-sanctuary",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di lezioni e ballo con band dal vivo.",
+    "quando": "2026-12-04"
   },
   "2027-03-20|jumpin up live rock around the clock|jumpin up|north northamptonshire": {
     "data": "2027-03-20",
@@ -8410,6 +9589,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-24|barswingona||barcelona": {
+    "data": "2027-03-24",
+    "titolo": "Barswingona",
+    "citta": "Barcelona",
+    "link": "http://www.barswingona.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing di Barcellona con musica dal vivo e ballo.",
+    "quando": "2026-12-04"
+  },
   "2027-03-25|atelier soiree wcs|nantes west|metropolitan france": {
     "data": "2027-03-25",
     "titolo": "Atelier + Soirée WCS",
@@ -8421,6 +9610,26 @@
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2027-03-25|bosphorus swing festival||istanbul": {
+    "data": "2027-03-25",
+    "titolo": "Bosphorus Swing Festival",
+    "citta": "Istanbul",
+    "link": "http://www.bosphorusswingfest.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con classi, band dal vivo e serate.",
+    "quando": "2026-12-04"
+  },
+  "2027-03-26|istherehop||zurich": {
+    "data": "2027-03-26",
+    "titolo": "IsThereHop?",
+    "citta": "Zurich",
+    "link": "http://www.istherehop.ch",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di danza swing con lezioni e serate.",
+    "quando": "2026-12-04"
+  },
   "2027-03-30|tuesday swing dance|tuesday swing dance|capital region of denmark": {
     "data": "2027-03-30",
     "titolo": "Tuesday Swing Dance",
@@ -8431,6 +9640,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-31|patagonia swing fest||san carlos de bariloche": {
+    "data": "2027-03-31",
+    "titolo": "Patagonia Swing Fest",
+    "citta": "San Carlos de Bariloche",
+    "link": "www.patagoniaswingfest.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di cinque giorni in Patagonia con insegnanti internazionali e ballo.",
+    "quando": "2026-12-04"
+  },
   "2027-04-01|alpine jitterbugs shag n bal|alpine jitterbugs innsbruck|innsbruck": {
     "data": "2027-04-01",
     "titolo": "Alpine Jitterbugs - Shag 'n' Bal 2027",
@@ -8438,9 +9657,9 @@
     "citta": "Innsbruck",
     "link": "http://alpinejitterbugs.com",
     "valore": "nuovo",
-    "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekend festival di Shag e Balboa con serate.",
-    "quando": "2026-12-02"
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
   },
   "2027-04-01|fuse the blues|fuse the blues|district zurich": {
     "data": "2027-04-01",
@@ -8453,6 +9672,16 @@
     "motivo": "Gemini: serata e anche workshop. Weekend dedicato al blues dancing con workshop e serate.",
     "quando": "2026-12-02"
   },
+  "2027-04-01|spring lindy weekend||pamplona": {
+    "data": "2027-04-01",
+    "titolo": "Spring Lindy Weekend",
+    "citta": "Pamplona",
+    "link": "http://www.springlindyweekend.es",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival Lindy Hop con lezioni intensive e band dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-04-01|thursday night swing dancing|gainesville swing dancing e gainesville swing dancing|alachua county": {
     "data": "2027-04-01",
     "titolo": "Thursday Night Swing Dancing",
@@ -8462,6 +9691,36 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-04-01|tuscany balboa weekend 10th||montecatini terme": {
+    "data": "2027-04-01",
+    "titolo": "Tuscany Balboa Weekend - 10th Edition",
+    "citta": "Montecatini Terme",
+    "link": "http://www.tuscanybalboaweekend.it",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend festival di più giorni con lezioni, alloggio e serate di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-02|alamo stomp||san antonio": {
+    "data": "2027-04-02",
+    "titolo": "Alamo Stomp",
+    "citta": "San Antonio",
+    "link": "http://www.sasds.org",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Workshop di Lindy Hop con lezioni diurne e due serate di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-02|gentse hoppers exchange||ghent": {
+    "data": "2027-04-02",
+    "titolo": "Gentse Hoppers Exchange",
+    "citta": "Ghent",
+    "link": "https://www.gentsehoppersexchange.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lindy Exchange con un intero fine settimana di feste, musica dal vivo e social.",
+    "quando": "2026-12-04"
   },
   "2027-04-02|jump up north authentic jazz festival|jump up north|hamburg": {
     "data": "2027-04-02",
@@ -8474,6 +9733,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di jazz autentico con lezioni e social.",
     "quando": "2026-12-02"
   },
+  "2027-04-02|lazy blues||stuttgart": {
+    "data": "2027-04-02",
+    "titolo": "Lazy Blues",
+    "citta": "Stuttgart",
+    "link": "http://www.blueskitchenstuttgart.de",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Eventi con workshop didattici e serate con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-04-02|petites pratiques balboa lindy|swing on the rock|metropolitan france": {
     "data": "2027-04-02",
     "titolo": "petites pratiques Balboa Lindy",
@@ -8484,6 +9753,26 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Pratica di ballo, rientra tra le serate con workshop.",
     "quando": "2026-12-02"
+  },
+  "2027-04-02|save the date|the zenaswingers swing a genova|genova": {
+    "data": "2027-04-02",
+    "titolo": "Save the date",
+    "organizzatore": "The Zenaswingers - Swing a Genova",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/zenaswingersofficialpage",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
+  },
+  "2027-04-02|the blues malmo||malmo": {
+    "data": "2027-04-02",
+    "titolo": "The Blues Malmö",
+    "citta": "Malmö",
+    "link": "https://www.heptown.com/calendar/the-blues-malmo-28-29-3-2026/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di blues con tracce di workshop diurni e serate di social dance.",
+    "quando": "2026-12-04"
   },
   "2027-04-04|ashley seaton tk swing all stars|drew laiche tracy kim e swing things pdx|multnomah county": {
     "data": "2027-04-04",
@@ -8558,6 +9847,37 @@
     "motivo": "Gemini: serata e anche workshop. Evento di blues dance con serate e didattica.",
     "quando": "2026-12-02"
   },
+  "2027-04-09|esbf spring|espanish blues festival|community of madrid": {
+    "data": "2027-04-09",
+    "titolo": "ESBF Spring 27",
+    "organizzatore": "ESpanish Blues Festival",
+    "citta": "Community of Madrid",
+    "link": "https://www.espanishblues.com/",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
+  "2027-04-09|espanish blues festival spring||madrid": {
+    "data": "2027-04-09",
+    "titolo": "ESpanish Blues Festival Spring edition",
+    "citta": "Madrid",
+    "link": "https://www.espanishblues.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Blues dance di più giorni con apprendimento e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-09|for dancers only||sydney": {
+    "data": "2027-04-09",
+    "titolo": "For Dancers Only",
+    "citta": "Sydney",
+    "link": "http://www.fordancersonly.com.au",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival con workshop diurni e serate danzanti con band dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-04-09|for dancers only|for dancers only|new south wales": {
     "data": "2027-04-09",
     "titolo": "For Dancers Only 2027",
@@ -8568,6 +9888,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Evento di social dance e workshop.",
     "quando": "2026-12-02"
+  },
+  "2027-04-09|kind of a big deal weekend||boston ma": {
+    "data": "2027-04-09",
+    "titolo": "Kind of a Big Deal Weekend",
+    "citta": "Boston, MA",
+    "link": "http://www.kindofabigdealweekend.blogspot.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di workshop e competizioni con insegnanti e feste.",
+    "quando": "2026-12-04"
   },
   "2027-04-09|o slow|o slow e bardar swing club|oslo": {
     "data": "2027-04-09",
@@ -8591,6 +9921,26 @@
     "motivo": "Gemini: serata e anche workshop. Serata di pratica per ballerini swing.",
     "quando": "2026-12-02"
   },
+  "2027-04-09|prague spring swing festival pssf||prague": {
+    "data": "2027-04-09",
+    "titolo": "Prague Spring Swing Festival (PSSF)",
+    "citta": "Prague",
+    "link": "www.pragueswingfestivals.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale di primavera con workshop di livello e serate di festa.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-09|swingage festival palermo||cefalu": {
+    "data": "2027-04-09",
+    "titolo": "SwingAge Festival Palermo",
+    "citta": "Cefalù",
+    "link": "https://www.sicilianswingagefestival.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con lezioni, insegnanti e serate con band dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-04-10|grand bal swing|swingydibop|ile de france": {
     "data": "2027-04-10",
     "titolo": "Grand Bal Swing",
@@ -8611,6 +9961,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-15|bal wave|bal wave e andrea garro|catania": {
+    "data": "2027-04-15",
+    "titolo": "Bal-Wave 2027",
+    "organizzatore": "bal-wave e Andrea Garro",
+    "citta": "Catania",
+    "link": "http://www.bal-wave.com",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2027-04-15|la jam swing du cafe ginette|toulouse hot club e cafe ginette|occitania": {
     "data": "2027-04-15",
     "titolo": "La Jam Swing du Café Ginette - 2026 / 2027 !",
@@ -8620,6 +9981,76 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-04-16|blue forest||freiburg im breisgau": {
+    "data": "2027-04-16",
+    "titolo": "Blue Forest",
+    "citta": "Freiburg im Breisgau",
+    "link": "http://www.blackforesthop.com/blueforest2027/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di blues con lezioni internazionali, tracce soliste e partner e band dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-16|dclx||washington dc": {
+    "data": "2027-04-16",
+    "titolo": "DCLX",
+    "citta": "Washington, DC",
+    "link": "https://dclx.org/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento di più giorni con musica dal vivo swing e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-16|krak the shag hola balboa||krakow": {
+    "data": "2027-04-16",
+    "titolo": "Krak The Shag ¡Hola Balboa!",
+    "citta": "Kraków",
+    "link": "https://kraktheshag.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Balboa e Shag con workshop, competizioni e tre serate di festa.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-16|spread the shag||konstanz": {
+    "data": "2027-04-16",
+    "titolo": "Spread the Shag",
+    "citta": "Konstanz",
+    "link": "http://www.swinginkonstanz.de",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival Shag di più giorni con insegnanti e momenti di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-16|swing im apollo||konstanz": {
+    "data": "2027-04-16",
+    "titolo": "Swing im Apollo",
+    "citta": "Konstanz",
+    "link": "https://www.swinginkonstanz.de/?page_id=7702",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Shag con lezioni diurne e feste nel fine settimana.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-16|swing train festival||turin": {
+    "data": "2027-04-16",
+    "titolo": "Swing Train Festival",
+    "citta": "Turin",
+    "link": "https://www.dustyjazz.it/it/eventi/swing-train-festival-202704162100",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival con workshop di Lindy Hop e feste notturne con band dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-16|swinging weekender schwerin||schwerin": {
+    "data": "2027-04-16",
+    "titolo": "Swinging Weekender Schwerin",
+    "citta": "Schwerin",
+    "link": "http://www.swinging-weekender.de",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Raduno di più giorni con workshop, musica dal vivo e parata swing.",
+    "quando": "2026-12-04"
   },
   "2027-04-20|mini cours bal swing|swing rhythm|metropolitan france": {
     "data": "2027-04-20",
@@ -8653,6 +10084,48 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-22|detonation wsdc registry event|detonation dance eastonswing e lee easton|greater manchester": {
+    "data": "2027-04-22",
+    "titolo": "Detonation 2027 | WSDC Registry Event",
+    "organizzatore": "Detonation Dance, EastonSwing e Lee Easton",
+    "citta": "Greater Manchester",
+    "link": "https://www.facebook.com/DetonationDance",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «wsdc» nel titolo, 13 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-04"
+  },
+  "2027-04-22|sitges balboa beach||sitges": {
+    "data": "2027-04-22",
+    "titolo": "Sitges Balboa Beach",
+    "citta": "Sitges",
+    "link": "http://www.sitgesbalboabeach.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lungo weekend di Balboa con lezioni, musica dal vivo e sale da ballo.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-22|swing in bloom|swing in bloom|eastern ontario": {
+    "data": "2027-04-22",
+    "titolo": "Swing in Bloom 2027",
+    "organizzatore": "Swing in Bloom",
+    "citta": "Eastern Ontario",
+    "link": "https://www.facebook.com/swinginbloom",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
+  "2027-04-23|camp balboa spring retreat||berlin": {
+    "data": "2027-04-23",
+    "titolo": "Camp Balboa Spring Retreat",
+    "citta": "Berlin",
+    "link": "https://forms.gle/KiCd34UouVHNwioo6",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Festival di più giorni focalizzato su lezioni intensive e pratica privata, senza serate aperte pubbliche.",
+    "quando": "2026-12-04"
+  },
   "2027-04-23|ceroc perth fresh weekender|ceroc scotland|perth and kinross": {
     "data": "2027-04-23",
     "scheda": "Serate",
@@ -8664,6 +10137,47 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il Ceroc non è uno stile del calendario swing (è una forma di Modern Jive, affine al WCS/partner dance moderna), quindi l'evento va scartato..",
     "quando": "2026-12-03"
+  },
+  "2027-04-23|fast feet charlie||karlsruhe": {
+    "data": "2027-04-23",
+    "titolo": "Fast Feet Charlie",
+    "citta": "Karlsruhe",
+    "link": "",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend con classi di Balboa e Shag, feste con musica dal vivo e tè danzante.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-23|rockin resort|rockin resort|north brabant": {
+    "data": "2027-04-23",
+    "titolo": "Rockin' Resort #6",
+    "organizzatore": "Rockin' Resort",
+    "citta": "North Brabant",
+    "link": "https://www.facebook.com/RockinResortPage",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Festival rockabilly senza menzione di social dance swing.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-23|shag in the air||linkoping": {
+    "data": "2027-04-23",
+    "titolo": "Shag in the Air",
+    "citta": "Linköping",
+    "link": "https://www.airswing.se/shag-in-the-air-2027-23-25-april/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di Collegiate Shag con workshop e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-23|stadtl shuffle||brno": {
+    "data": "2027-04-23",
+    "titolo": "Stadtl Shuffle",
+    "citta": "Brno",
+    "link": "https://www.swingwings.cz/akce/stadtl-shuffle",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend con corsi di Balboa, attività comunitarie e tre serate danzanti.",
+    "quando": "2026-12-04"
   },
   "2027-04-25|swing jam al passeig de sant joan|swing maniacs|barcelona": {
     "data": "2027-04-25",
@@ -8685,6 +10199,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-30|downtown jazz jam||london": {
+    "data": "2027-04-30",
+    "titolo": "Downtown Jazz Jam",
+    "citta": "London",
+    "link": "https://downtownjazzjam.uk/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lungo weekend con lezioni e serate danzanti con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-04-30|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-04-30",
     "scheda": "Serate",
@@ -8695,6 +10219,68 @@
     "valore": "no",
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Le altre date della stessa serie sono state scartate come 'no' (serata solo rock and roll senza stili swing)..",
+    "quando": "2026-12-04"
+  },
+  "2027-04-30|great lakes shag escape||chicago": {
+    "data": "2027-04-30",
+    "titolo": "Great Lakes Shag Escape",
+    "citta": "Chicago",
+    "link": "http://www.greatlakesshagescape.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Collegiate Shag con lezioni e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-30|hot rock n boogie|hot rock n boogie|greater lincolnshire": {
+    "data": "2027-04-30",
+    "titolo": "Hot Rock n Boogie #8",
+    "organizzatore": "Hot Rock n Boogie",
+    "citta": "Greater Lincolnshire",
+    "link": "https://www.facebook.com/HotRocknBoogie",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Concerto o festival rockabilly e rock'n'roll senza social dance swing esplicita.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-30|london blues experience||london": {
+    "data": "2027-04-30",
+    "titolo": "London Blues Experience",
+    "citta": "London",
+    "link": "https://forms.gle/eSGrt1asAKHjaMx48",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend primaverile di Blues con workshop e serate danzanti.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-30|minor swing||gothenburg": {
+    "data": "2027-04-30",
+    "titolo": "Minor Swing",
+    "citta": "Gothenburg",
+    "link": "https://www.minorswing.se/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend con lezioni e feste dedicate al Balboa.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-30|paris spring balboa||paris": {
+    "data": "2027-04-30",
+    "titolo": "Paris Spring Balboa",
+    "citta": "Paris",
+    "link": "http://www.parisbalboa.fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con workshop diurni e serate di social dance con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-04-30|paris spring balboa|couleurs swing|ile de france": {
+    "data": "2027-04-30",
+    "titolo": "PARIS SPRING BALBOA",
+    "organizzatore": "Couleurs Swing",
+    "citta": "Ile-de-France",
+    "link": "http://parisbalboa.fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di Balboa con lezioni e social dance.",
     "quando": "2026-12-04"
   },
   "2027-05-02|ashley seaton tk swing all stars|drew laiche e swing things pdx|multnomah county": {
@@ -8781,6 +10367,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-05-07|maytime mess around||titchfield fareham": {
+    "data": "2027-05-07",
+    "titolo": "Maytime Mess Around",
+    "citta": "Titchfield, Fareham",
+    "link": "https://www.thelindyclub.co.uk/maytime-mess-around",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop con tre livelli di classi e serate di social dance.",
+    "quando": "2026-12-04"
+  },
   "2027-05-07|practice your moves|practice your moves e de gentse hoppers|east flanders": {
     "data": "2027-05-07",
     "titolo": "Practice Your Moves",
@@ -8792,6 +10388,37 @@
     "motivo": "Gemini: serata e anche workshop. Le serate di pratica rientrano tra la social dance e la didattica.",
     "quando": "2026-12-02"
   },
+  "2027-05-07|smokey feet||amsterdam": {
+    "data": "2027-05-07",
+    "titolo": "Smokey Feet",
+    "citta": "Amsterdam",
+    "link": "https://www.smokeyfeet.nl/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di tre giorni con workshop e serate di social dance per vari stili.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-07|uptown rhythm||vilnius": {
+    "data": "2027-05-07",
+    "titolo": "Uptown Rhythm",
+    "citta": "Vilnius",
+    "link": "https://uptownrhythm.lt/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop con lezioni di alto livello e social dance serali.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-07|westie weekend|dance jam productions|montgomery county": {
+    "data": "2027-05-07",
+    "titolo": "Westie Weekend 2027",
+    "organizzatore": "Dance Jam Productions",
+    "citta": "Montgomery County",
+    "link": "http://www.dancejamproductions.com/westieweekend",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
+    "quando": "2026-12-04"
+  },
   "2027-05-08|a l rquemuse|la swing ambassade e arquemuse ecole de musique|capitale nationale": {
     "data": "2027-05-08",
     "titolo": "\uD835\uDC12\uD835\uDC0E\uD835\uDC08\uD835\uDC11\uD835\uDC04́\uD835\uDC04 \uD835\uDC03\uD835\uDC00\uD835\uDC0D\uD835\uDC12\uD835\uDC00\uD835\uDC0D\uD835\uDC13\uD835\uDC04 \uD835\uDC01\uD835\uDC00\uD835\uDC0D\uD835\uDC03 \uD835\uDC0B\uD835\uDC08\uD835\uDC15\uD835\uDC04     \uD835\uDC4È \uD835\uDC59'\uD835\uDC34\uD835\uDC5F\uD835\uDC5E\uD835\uDC62\uD835\uDC52\uD835\uDC5A\uD835\uDC62\uD835\uDC60\uD835\uDC52",
@@ -8799,7 +10426,8 @@
     "citta": "Capitale-Nationale",
     "link": "https://www.facebook.com/laswingambassade",
     "valore": "nuovo",
-    "chi": "gemini",
+    "chi": "memoria",
+    "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
     "quando": "2026-12-04"
   },
   "2027-05-11|tuesday swing dance|tuesday swing dance|capital region of denmark": {
@@ -8811,6 +10439,36 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-05-14|all slow bal at the livermead cliff||torquay": {
+    "data": "2027-05-14",
+    "titolo": "All Slow Bal at the Livermead Cliff",
+    "citta": "Torquay",
+    "link": "https://www.slowbal.co.uk",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend residenziale di Slow Bal con lezioni e serate danzanti.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-14|garage hoppers festival||genova": {
+    "data": "2027-05-14",
+    "titolo": "Garage Hoppers Festival",
+    "citta": "Genova",
+    "link": "https://www.garagehoppers.it/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di tre giorni con tracce di Lindy Hop e Solo Jazz, concerti live e feste.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-14|paris midnight blues||montreuil paris": {
+    "data": "2027-05-14",
+    "titolo": "Paris Midnight Blues",
+    "citta": "Montreuil/Paris",
+    "link": "https://parismidnightblues.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale di Blues con condivisione di stili e social dance.",
+    "quando": "2026-12-04"
   },
   "2027-05-15|happy birthday to us drugie urodziny shim sham trojmiasto|shimsham trojmiasto|gdansk": {
     "data": "2027-05-15",
@@ -8832,6 +10490,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-05-20|ix madrid swing exchange||madrid": {
+    "data": "2027-05-20",
+    "titolo": "IX Madrid Swing Exchange",
+    "citta": "Madrid",
+    "link": "https://www.madforswing.es/ix-madrid-swing-exchange-2027/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Swing exchange di quattro giorni con musica dal vivo e ballo non-stop.",
+    "quando": "2026-12-04"
+  },
   "2027-05-20|la jam swing du cafe ginette|toulouse hot club e cafe ginette|occitania": {
     "data": "2027-05-20",
     "titolo": "La Jam Swing du Café Ginette - 2026 / 2027 !",
@@ -8841,6 +10509,36 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-05-20|sofia swing dance festival||sofia": {
+    "data": "2027-05-20",
+    "titolo": "Sofia Swing Dance Festival",
+    "citta": "Sofia",
+    "link": "https://sofiaswing.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di danza swing dedicato al Lindy Hop con eventi sociali e workshop.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-21|balboa in bergen||bergen": {
+    "data": "2027-05-21",
+    "titolo": "Balboa In Bergen",
+    "citta": "Bergen",
+    "link": "http://www.balboainbergen.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend dedicato al Balboa con lezioni e momenti di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-21|decadance swingdance festival||wiesbaden": {
+    "data": "2027-05-21",
+    "titolo": "decaDance Swingdance Festival",
+    "citta": "Wiesbaden",
+    "link": "http://www.deca-dance.net",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e feste calde in location suggestive.",
+    "quando": "2026-12-04"
   },
   "2027-05-21|jumpin up live wiener metropol|jumpin up|vienna": {
     "data": "2027-05-21",
@@ -8853,6 +10551,16 @@
     "motivo": "Memoria: organizzatore con 3 date scartate da te, nessuna confermata",
     "quando": "2026-12-03"
   },
+  "2027-05-21|oxford balboa bonanza||oxford": {
+    "data": "2027-05-21",
+    "titolo": "Oxford Balboa Bonanza",
+    "citta": "Oxford",
+    "link": "http://www.oxfordbalboa.co.uk",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con classi e tre serate sociali con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-05-21|soiree west coast swing vendredi mai|rocking hop|metropolitan france": {
     "data": "2027-05-21",
     "titolo": "Soirée West Coast Swing vendredi 21 mai",
@@ -8863,6 +10571,16 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-11-28"
+  },
+  "2027-05-21|spring jam||minneapolis": {
+    "data": "2027-05-21",
+    "titolo": "Spring Jam",
+    "citta": "Minneapolis",
+    "link": "http://www.springjammpls.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend workshop di Lindy Hop e Solo Jazz con band dal vivo nelle serate.",
+    "quando": "2026-12-04"
   },
   "2027-05-22|grand bal swing|swingydibop|ile de france": {
     "data": "2027-05-22",
@@ -8905,6 +10623,36 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-05-27|iv canarias balboa exchange||puerto de la cruz tenerife canary islands": {
+    "data": "2027-05-27",
+    "titolo": "IV Canarias Balboa Exchange",
+    "citta": "Puerto de la Cruz, Tenerife, Canary Islands",
+    "link": "https://www.instagram.com/balboatenerife?igsi=YW5xYmVjeHE0bXAz",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Exchange di più giorni con feste, musica dal vivo e ballo.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-27|lakedance||konstanz": {
+    "data": "2027-05-27",
+    "titolo": "Lakedance",
+    "citta": "Konstanz",
+    "link": "https://www.swing-ex-konstanz.de/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento di più giorni con condivisione di abilità e social dance swing.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-27|yodelhop||ginzling": {
+    "data": "2027-05-27",
+    "titolo": "yodelhop",
+    "citta": "Ginzling",
+    "link": "http://www.yodelhop.at",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e social dance swing.",
+    "quando": "2026-12-04"
+  },
   "2027-05-28|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-05-28",
     "scheda": "Serate",
@@ -8925,8 +10673,28 @@
     "link": "https://www.facebook.com/jennytaps",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Evento didattico con insegnanti di tap e ballo swing senza serate citate.",
-    "quando": "2026-12-02"
+    "motivo": "Gemini: serata e anche workshop. Weekend swing di più giorni con workshop e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-28|sunny slide||silvi marina te": {
+    "data": "2027-05-28",
+    "titolo": "Sunny Slide",
+    "citta": "Silvi Marina (TE)",
+    "link": "https://www.sunnyslideswingfest.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Dance camp di più giorni con attività e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-05-28|swing exchange regensburg||regensburg": {
+    "data": "2027-05-28",
+    "titolo": "Swing Exchange Regensburg",
+    "citta": "Regensburg",
+    "link": "https://swing-in-regensburg.de/veranstaltungen/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Swing exchange di più giorni con attività e social dance.",
+    "quando": "2026-12-04"
   },
   "2027-06-01|debut septembre nouvelle saison west coast swing fit n gym danse club|fabrice crozet|metropolitan france": {
     "data": "2027-06-01",
@@ -8960,6 +10728,17 @@
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2027-06-02|cross flow festival|cross flow festival|berlin": {
+    "data": "2027-06-02",
+    "titolo": "Cross Flow Festival 2027",
+    "organizzatore": "Cross Flow Festival",
+    "citta": "Berlin",
+    "link": "https://www.facebook.com/profile.php?id=61578997524818",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
   "2027-06-02|swing island 1st wednesdays mid week swing fix forest city brewery|swing island e cleveland swings|cuyahoga county": {
     "data": "2027-06-02",
     "titolo": "Swing Island 1st Wednesdays Mid-Week Swing Fix @Forest City Brewery",
@@ -8980,6 +10759,46 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-06-03|the slow down||brno": {
+    "data": "2027-06-03",
+    "titolo": "The Slow Down",
+    "citta": "Brno",
+    "link": "https://www.facebook.com/slowdownbrno",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di blues dance con serate ed eventi dedicati.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-03|vln shg||vilnius": {
+    "data": "2027-06-03",
+    "titolo": "Vln Shg",
+    "citta": "Vilnius",
+    "link": "https://whatashag.lt/vilnius-shag-festival/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival dedicato agli shag con giornate di workshop e feste.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-04|back home again||indianapolis": {
+    "data": "2027-06-04",
+    "titolo": "Back Home Again",
+    "citta": "Indianapolis",
+    "link": "http://www.backhomeagain.dance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend comunitario di Lindy Hop con workshop e serate.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-04|malaga balboa weekend||malaga": {
+    "data": "2027-06-04",
+    "titolo": "Málaga Balboa Weekend",
+    "citta": "Málaga",
+    "link": "http://www.malagabalboaweekend.es",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Balboa con lezioni e serate con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-06-04|practice your moves|practice your moves e de gentse hoppers|east flanders": {
     "data": "2027-06-04",
     "titolo": "Practice Your Moves",
@@ -8991,6 +10810,16 @@
     "motivo": "Gemini: serata e anche workshop. Pratica di ballo swing aperta ai ballerini.",
     "quando": "2026-12-02"
   },
+  "2027-06-04|spirit of swing festival||aix en provence": {
+    "data": "2027-06-04",
+    "titolo": "Spirit of Swing Festival",
+    "citta": "Aix En Provence",
+    "link": "http://www.spiritofswing.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale di danza swing con lezioni e ballo all'aperto.",
+    "quando": "2026-12-04"
+  },
   "2027-06-06|ashley seaton tk swing all stars|drew laiche e swing things pdx|multnomah county": {
     "data": "2027-06-06",
     "titolo": "Ashley Seaton & TK Swing All Stars",
@@ -9001,6 +10830,26 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-06-07|swingin the bay||thessaloniki chalkidiki": {
+    "data": "2027-06-07",
+    "titolo": "Swingin the Bay",
+    "citta": "Thessaloniki, Chalkidiki",
+    "link": "http://www.swinginthebay.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di swing completo con workshop e feste.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-11|balorado a community oriented balboa festival||denver co": {
+    "data": "2027-06-11",
+    "titolo": "Balorado | A community-oriented Balboa festival",
+    "citta": "Denver, CO",
+    "link": "http://www.balorado.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend exchange di Balboa con workshop e social dance.",
+    "quando": "2026-12-04"
+  },
   "2027-06-11|newcastle lindy festival||newcastle upon tyne": {
     "data": "2027-06-11",
     "titolo": "Newcastle Lindy Festival",
@@ -9008,7 +10857,17 @@
     "link": "https://swingtyne.com/newcastle-lindy-festival",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di lindy hop di più giorni con lezioni e serate.",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop con insegnanti e tre serate di social dancing.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-11|swing tyne presents newcastle lindy festival||newcastle upon tyne": {
+    "data": "2027-06-11",
+    "titolo": "Swing Tyne presents: Newcastle Lindy Festival",
+    "citta": "Newcastle-upon-Tyne",
+    "link": "https://swingtyne.com/newcastle-lindy-festival",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop con insegnanti e tre serate di social dancing.",
     "quando": "2026-12-04"
   },
   "2027-06-12|soiree rock boogie lindy samedi juin|lauris laeti rocking hop e altri 2|metropolitan france": {
@@ -9031,6 +10890,46 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-06-18|family hop swingdance for the whole family||steyerberg": {
+    "data": "2027-06-18",
+    "titolo": "Family Hop - Swingdance for the whole family",
+    "citta": "Steyerberg",
+    "link": "https://familyhop.de/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop per famiglie con tracce principianti e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-18|liesel hop gottingen lindy exchange||gottingen": {
+    "data": "2027-06-18",
+    "titolo": "Liesel Hop - Göttingen Lindy Exchange",
+    "citta": "Göttingen",
+    "link": "https://www.liesel-hop.de",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lindy Exchange di più giorni con feste serali e band dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-18|mtl bal jam||montreal": {
+    "data": "2027-06-18",
+    "titolo": "MTL Bal Jam",
+    "citta": "Montreal",
+    "link": "https://mtlbaljam.org/en",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento di Balboa con workshop formativi e grandi feste.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-18|wgc swing festival||welwyn garden city": {
+    "data": "2027-06-18",
+    "titolo": "WGC Swing Festival",
+    "citta": "Welwyn Garden City",
+    "link": "https://jiveswing.com/wgcvintagefest/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival con workshop diurni e tre serate con musica dal vivo e DJ.",
+    "quando": "2026-12-04"
+  },
   "2027-06-19|slow bal weekender frankfurt||frankfurt am main": {
     "data": "2027-06-19",
     "titolo": "Slow Bal Weekender | Frankfurt",
@@ -9038,8 +10937,8 @@
     "link": "https://swingjetsworkshops.carrd.co/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekender di Slow Bal con lezioni e festa con band dal vivo.",
-    "quando": "2026-11-25"
+    "motivo": "Gemini: serata e anche workshop. Weekender di Slow Bal con ore di lezione e feste con musica dal vivo.",
+    "quando": "2026-12-04"
   },
   "2027-06-24|neverlandswing dutch swing championships wsdc registry event|neverlandswing gordon mac donald e aymery saint loup|north holland": {
     "data": "2027-06-24",
@@ -9051,6 +10950,56 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «wsdc» nel titolo, 13 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
+  },
+  "2027-06-24|retro festival||terracina": {
+    "data": "2027-06-24",
+    "titolo": "Retro Festival",
+    "citta": "Terracina",
+    "link": "https://www.retrofestival.it/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival comunitario estivo con attività culturali, lezioni e ballo swing.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-25|balboa delight||basel": {
+    "data": "2027-06-25",
+    "titolo": "Balboa Delight",
+    "citta": "Basel",
+    "link": "http://www.jitterbugsdelight.ch",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend estivo di Balboa con workshop, feste e tour in barca.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-25|fast foot jam||sydney": {
+    "data": "2027-06-25",
+    "titolo": "Fast Foot Jam",
+    "citta": "Sydney",
+    "link": "https://www.fastfootjam.org/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di ballo con serate di festa e workshop di Shag e Balboa.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-25|prairie lindy exchange plex||calgary": {
+    "data": "2027-06-25",
+    "titolo": "Prairie Lindy Exchange (PLEX)",
+    "citta": "Calgary",
+    "link": "http://www.plexology.org",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lindy exchange con serate di musica dal vivo e attività diurne.",
+    "quando": "2026-12-04"
+  },
+  "2027-06-25|summer ambi swing showdown||detroit": {
+    "data": "2027-06-25",
+    "titolo": "Summer Ambi Swing Showdown",
+    "citta": "Detroit",
+    "link": "https://motorcityswing.com/sass/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e serate di social dance swing.",
+    "quando": "2026-12-04"
   },
   "2027-06-26|le gala de l ecole swingydibop|swingydibop|ile de france": {
     "data": "2027-06-26",
@@ -9084,6 +11033,37 @@
     "motivo": "Gemini: serata e anche workshop. Festival estivo di più giorni con social dance e workshop",
     "quando": "2026-12-02"
   },
+  "2027-07-09|midsummer swing||riga": {
+    "data": "2027-07-09",
+    "titolo": "Midsummer Swing",
+    "citta": "Riga",
+    "link": "https://www.midsummerswing.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend swing internazionale con lezioni e serate danzanti con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-07-14|rhythm riviera||iz": {
+    "data": "2027-07-14",
+    "titolo": "Rhythm Riviera",
+    "citta": "Iž",
+    "link": "http://www.rhythmriviera.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Vacanza studio e festival di ballo con lezioni e serate social.",
+    "quando": "2026-12-04"
+  },
+  "2027-07-15|midwest westie fest wsdc|midwest westie fest e cari chestnut|johnson county": {
+    "data": "2027-07-15",
+    "titolo": "Midwest Westie Fest 2027 (WSDC)",
+    "organizzatore": "Midwest Westie Fest e Cari Chestnut",
+    "citta": "Johnson County",
+    "link": "http://www.midwestwestiefest.com",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «westie» nel titolo, 18 eventi così scartati da te (9 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-04"
+  },
   "2027-07-15|swinglab berlin wsdc trial event|swinglab berlin|undefined": {
     "data": "2027-07-15",
     "scheda": "Serate",
@@ -9096,6 +11076,26 @@
     "motivo": "Memoria: regola imparata: «wsdc» nel titolo, 13 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-11-25"
   },
+  "2027-07-16|fine city swing||norwich": {
+    "data": "2027-07-16",
+    "titolo": "Fine City Swing",
+    "citta": "Norwich",
+    "link": "http://www.finecityswing.co.uk",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento swing cittadino con serate danzanti e programma didattico.",
+    "quando": "2026-12-04"
+  },
+  "2027-07-22|boogie feet festival||oslo": {
+    "data": "2027-07-22",
+    "titolo": "Boogie Feet Festival",
+    "citta": "Oslo",
+    "link": "https://boogiefeetfestival.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni dedicato interamente al Boogie Woogie.",
+    "quando": "2026-12-04"
+  },
   "2027-07-23|save the date keep bal weird pdx|fast feet friday pdx|multnomah county": {
     "data": "2027-07-23",
     "titolo": "SAVE THE DATE - KEEP BAL WEIRD PDX 2027",
@@ -9107,16 +11107,66 @@
     "motivo": "Gemini: serata e anche workshop. Weekend dedicato interamente al Balboa.",
     "quando": "2026-11-25"
   },
+  "2027-07-26|camp balboa bern pure bal week||bern": {
+    "data": "2027-07-26",
+    "titolo": "Camp Balboa Bern - Pure Bal Week",
+    "citta": "Bern",
+    "link": "http://www.campbalboa.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Camp intensivo estivo focalizzato sullo stile Balboa.",
+    "quando": "2026-12-04"
+  },
+  "2027-07-29|infinite swing wsdc registry event|vanessa bachmann|landkreis munchen": {
+    "data": "2027-07-29",
+    "titolo": "Infinite Swing 2027 - WSDC Registry Event",
+    "organizzatore": "Vanessa Bachmann",
+    "citta": "Landkreis München",
+    "link": "http://www.infinite-swing.com",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «wsdc» nel titolo, 13 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-04"
+  },
+  "2027-07-30|camp balboa bern||bern": {
+    "data": "2027-07-30",
+    "titolo": "Camp Balboa Bern",
+    "citta": "Bern",
+    "link": "http://www.campbalboa.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Camp di allenamento e social dance dedicato al Balboa.",
+    "quando": "2026-12-04"
+  },
+  "2027-07-30|legs misbehave||bristol": {
+    "data": "2027-07-30",
+    "titolo": "Legs Misbehave",
+    "citta": "Bristol",
+    "link": "https://sugarfootswing.com/legs-misbehave/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Swing exchange focalizzato su Shag, Balboa e balli veloci.",
+    "quando": "2026-12-04"
+  },
+  "2027-08-05|swing by the sea||santa susanna barcelona": {
+    "data": "2027-08-05",
+    "titolo": "Swing by the Sea",
+    "citta": "Santa Susanna, Barcelona",
+    "link": "https://hotel-donangel.com/swingbythesea/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento residenziale di Lindy Hop con workshop, band dal vivo e pool parties.",
+    "quando": "2026-12-04"
+  },
   "2027-08-06|rockabilly roundup 19e editie|rockabilly rockabilly roundup|north brabant": {
     "data": "2027-08-06",
-    "scheda": "Workshop",
     "titolo": "Rockabilly Roundup 19e Editie",
     "organizzatore": "Rockabilly Rockabilly Roundup",
     "citta": "North Brabant",
     "link": "https://www.facebook.com/rockabilly.roundup.7",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Festival rockabilly senza menzione di social dance swing, da scartare secondo le regole del curatore..",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Raduno rockabilly senza menzione di social dance swing.",
     "quando": "2026-12-04"
   },
   "2027-08-13|dixie swing festival weiz|dixie swingfestival weiz aut|bezirk weiz": {
@@ -9127,20 +11177,59 @@
     "link": "https://www.facebook.com/dixiefestival/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival swing plurigiornaliero con serate e workshop",
-    "quando": "2026-12-02"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con musica swing e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-08-19|cairns swing dance festival||cairns": {
+    "data": "2027-08-19",
+    "titolo": "Cairns Swing Dance Festival",
+    "citta": "Cairns",
+    "link": "http://www.facebook.com/events/1547829317118202",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di danza con workshop e serate di social dancing.",
+    "quando": "2026-12-04"
+  },
+  "2027-08-26|velo swing festival||saarbruecken": {
+    "data": "2027-08-26",
+    "titolo": "Velo Swing Festival",
+    "citta": "Saarbruecken",
+    "link": "https://www.veloswingfestival.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con band dal vivo, workshop internazionali e serate.",
+    "quando": "2026-12-04"
+  },
+  "2027-09-02|camp hollywood||los angeles": {
+    "data": "2027-09-02",
+    "titolo": "Camp Hollywood",
+    "citta": "Los Angeles",
+    "link": "https://camphollywood.net/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Storico camp estivo con corsi di livello, musica dal vivo e competizioni.",
+    "quando": "2026-12-04"
   },
   "2027-09-02|choreo camp europe|vanessa bachmann|augsburg": {
     "data": "2027-09-02",
-    "scheda": "Workshop",
     "titolo": "Choreo Camp Europe 2027",
     "organizzatore": "Vanessa Bachmann",
     "citta": "Augsburg",
     "link": "https://www.choreocamp.eu",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 30/11/2026: È un camp di coreografia di West Coast Swing (esclusivamente WCS), quindi da regola del curatore va scartato (no).. Fonti: https://www.choreocamp.eu",
-    "quando": "2026-11-30"
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Camp coreografico intensivo, simile a eventi scartati dal curatore.",
+    "quando": "2026-12-04"
+  },
+  "2027-09-03|balboa on the river||gananoque ontario": {
+    "data": "2027-09-03",
+    "titolo": "Balboa On The River",
+    "citta": "Gananoque, Ontario",
+    "link": "http://www.balboaontheriver.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend immersivo di Balboa con lezioni, serate e cruise dance.",
+    "quando": "2026-12-04"
   },
   "2027-09-04|streetjazzweekend|jesus bayarri castell e swing barcelona lindy hop balboa shag blues dance community|castello castellon": {
     "data": "2027-09-04",
@@ -9164,6 +11253,36 @@
     "motivo": "Gemini: Evento incentrato sul West Coast Swing come unico stile",
     "quando": "2026-12-02"
   },
+  "2027-09-10|shag delight||basel": {
+    "data": "2027-09-10",
+    "titolo": "Shag Delight",
+    "citta": "Basel",
+    "link": "http://www.jitterbugsdelight.ch",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend estivo di Shag con insegnanti internazionali e serate danzanti.",
+    "quando": "2026-12-04"
+  },
+  "2027-09-17|belta blues and fusion||newcastle upon tyne": {
+    "data": "2027-09-17",
+    "titolo": "Belta blues and fusion",
+    "citta": "Newcastle upon Tyne",
+    "link": "http://www.hoodooblues.dance/belta-weekender",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di blues e fusion con workshop pomeridiani e serate con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
+  "2027-09-23|calpe swing fiesta||calpe": {
+    "data": "2027-09-23",
+    "titolo": "Calpe Swing Fiesta",
+    "citta": "Calpe",
+    "link": "http://www.calpeswingfiesta.co.uk",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale di Lindy Hop con classi diurne e feste serali con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-09-24|dancemode method retreat|dancemode berlin|berlin": {
     "data": "2027-09-24",
     "titolo": "DanceMode Method Retreat",
@@ -9175,6 +11294,16 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Retreat intensivo di studio della danza blues",
     "quando": "2026-12-02"
   },
+  "2027-09-24|rhythm jam festival||heilbronn": {
+    "data": "2027-09-24",
+    "titolo": "Rhythm Jam Festival",
+    "citta": "Heilbronn",
+    "link": "http://www.rhythmjamfestival.de",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop con workshop di jazz e serate con musica dal vivo.",
+    "quando": "2026-12-04"
+  },
   "2027-10-02|all in one ball|tanzschule conny dado|graz": {
     "data": "2027-10-02",
     "titolo": "All in One Ball 2027",
@@ -9184,6 +11313,46 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-10-08|cleveland swing thing||cleveland": {
+    "data": "2027-10-08",
+    "titolo": "Cleveland Swing Thing",
+    "citta": "Cleveland",
+    "link": "https://clevelandbalboaclub.com/cleveland-swing-thing/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend festival di più giorni con lezioni e social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-10-08|oslo balboa weekend||oslo": {
+    "data": "2027-10-08",
+    "titolo": "Oslo Balboa Weekend",
+    "citta": "Oslo",
+    "link": "https://oslobalboaweekend.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa e Slow Bal con lezioni diurne e serate di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-10-15|blues muse||philadelphia": {
+    "data": "2027-10-15",
+    "titolo": "Blues Muse",
+    "citta": "Philadelphia",
+    "link": "https://www.bluesmuse.dance/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e serate di social dance.",
+    "quando": "2026-12-04"
+  },
+  "2027-10-15|open the arts festival||saarlouis": {
+    "data": "2027-10-15",
+    "titolo": "Open the Arts Festival",
+    "citta": "Saarlouis",
+    "link": "https://www.openthearts.de/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival multidisciplinare con workshop e feste di Lindy Hop.",
+    "quando": "2026-12-04"
   },
   "2027-10-15|west auvergn swing|west auvergn swing|metropolitan france": {
     "data": "2027-10-15",
@@ -9196,6 +11365,37 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-11-25"
+  },
+  "2027-10-21|swing city chicago|swing city chicago|cook county": {
+    "data": "2027-10-21",
+    "titolo": "Swing City Chicago 2027",
+    "organizzatore": "Swing City Chicago",
+    "citta": "Cook County",
+    "link": "https://www.facebook.com/swingcitychicago",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-04"
+  },
+  "2027-10-22|swing aus||lancaster pa": {
+    "data": "2027-10-22",
+    "titolo": "Swing Aus",
+    "citta": "Lancaster, PA",
+    "link": "https://www.swing-aus.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Edizione annuale di un evento swing con feste e ballo.",
+    "quando": "2026-12-04"
+  },
+  "2027-11-12|absolutely shag||brno": {
+    "data": "2027-11-12",
+    "titolo": "Absolutely Shag",
+    "citta": "Brno",
+    "link": "https://absolutelyshag.cz/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale di Collegiate Shag con workshop e serate.",
+    "quando": "2026-12-04"
   },
   "2027-11-27|jumpin up don t knock the rock|jumpin up|norfolk": {
     "data": "2027-11-27",
