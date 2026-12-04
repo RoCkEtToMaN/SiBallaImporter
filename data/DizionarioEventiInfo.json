@@ -3811,6 +3811,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "swing movie nights dal grande schermo alla pista da ballo": {
+        "organizer": null,
+        "city": "Torino",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -44919,6 +44935,111 @@
         "organizer": null,
         "city": "Żywiec County",
         "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "balboario|brescia": {
+    "default": {
+      "organizer": "Balboario",
+      "city": "Brescia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "balboario summer camp": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "michelle welter e tamara martinho|wahlkreis toggenburg": {
+    "default": {
+      "organizer": "Michelle Welter e Tamara Martinho",
+      "city": "Wahlkreis Toggenburg",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "hike dance sold out": {
+        "organizer": null,
+        "city": "Wahlkreis Toggenburg",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "swing together|grand est": {
+    "default": {
+      "organizer": "Swing Together",
+      "city": "Grand Est",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bretzel swing": {
+        "organizer": null,
+        "city": "Grand Est",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
