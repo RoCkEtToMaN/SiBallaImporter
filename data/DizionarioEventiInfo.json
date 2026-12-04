@@ -24750,7 +24750,8 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-11"
+        "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -42483,6 +42484,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues",
           "Lindy"
@@ -44025,6 +44027,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Lindy",
@@ -44158,6 +44161,80 @@
     },
     "events": {
       "week end magnetique surfin usa": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "studio75|perugia": {
+    "default": {
+      "organizer": "Studio75",
+      "city": "Perugia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "serata rockabilly rhythm blues e jump blues": {
+        "organizer": null,
+        "city": "Perugia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "west in tours w i t alexandra fcr e nicolas eichenberger|metropolitan france": {
+    "default": {
+      "organizer": "West In Tours W.I.T, Alexandra Fcr e Nicolas Eichenberger",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "winter wit et decembre": {
         "organizer": null,
         "city": "Metropolitan France",
         "country": "France",

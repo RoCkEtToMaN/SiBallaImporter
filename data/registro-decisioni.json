@@ -2844,6 +2844,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-06|boogie al grillo bianco sala con ajdj|il grillo bianco|rimini": {
+    "data": "2026-12-06",
+    "titolo": "Boogie al Grillo Bianco - Sala 2 con AJDJ",
+    "organizzatore": "Il Grillo Bianco",
+    "citta": "Rimini",
+    "link": "https://www.facebook.com/ilgrillobianco",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
+  },
   "2026-12-06|coffee swing mit live band verlosung|dini hope wagner|bielefeld": {
     "data": "2026-12-06",
     "titolo": "Coffee & Swing -> mit Live-Band & Verlosung",
@@ -2863,6 +2873,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-06|cotton swing social dance al cafe cabeceo|cotton swing|napoli": {
+    "data": "2026-12-06",
+    "titolo": "Cotton Swing Social Dance al Cafè Cabeceo",
+    "organizzatore": "Cotton Swing",
+    "citta": "Napoli",
+    "link": "https://www.facebook.com/CottonSwing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
   },
   "2026-12-06|dance night with the swang society|the swing freaks|ancarano": {
     "data": "2026-12-06",
@@ -3095,6 +3115,17 @@
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
     "quando": "2026-11-24"
   },
+  "2026-12-06|social lunch second hand upcycling e dance|danz swingofficina|catania": {
+    "data": "2026-12-06",
+    "titolo": "Social: Lunch, Second-Hand, Upcycling e Dance",
+    "organizzatore": "Danz SwingOfficina",
+    "citta": "Catania",
+    "link": "https://www.facebook.com/DanzSwingOfficina",
+    "valore": "mercatino",
+    "chi": "gemini",
+    "motivo": "Gemini: mercatino, va in Bacheca. Evento incentrato su second-hand, upcycling e pranzo con social dance.",
+    "quando": "2026-12-04"
+  },
   "2026-12-06|sonata westie|sonata room laura powell e brandon kwae|los angeles county": {
     "data": "2026-12-06",
     "titolo": "SONATA WESTIE",
@@ -3197,6 +3228,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-06|the velvet swing castelnuovo citta della castagna|the velvet swing|lucca": {
+    "data": "2026-12-06",
+    "titolo": "The Velvet Swing - Castelnuovo Città della Castagna",
+    "organizzatore": "The Velvet Swing",
+    "citta": "Lucca",
+    "link": "https://www.facebook.com/profile.php?id=61576128000381",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento non chiaramente legato al ballo swing.",
+    "quando": "2026-12-04"
   },
   "2026-12-06|westie cafe|studio sonya dance|montreal administrative region": {
     "data": "2026-12-06",
@@ -7891,7 +7933,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Stage solo West Coast Swing",
+    "motivo": "Gemini: Stage di West Coast Swing, escluso dal calendario.",
     "quando": "2026-12-04"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
