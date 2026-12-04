@@ -8210,13 +8210,14 @@
   },
   "2027-01-14|monterey swing fest|tara trafzer|monterey county": {
     "data": "2027-01-14",
+    "scheda": "Workshop",
     "titolo": "Monterey Swing Fest 2027!",
     "organizzatore": "Tara Trafzer",
     "citta": "Monterey County",
     "link": "http://www.montereyswing.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento WSDC basato su West Coast Swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: L'evento è interamente basato sul West Coast Swing (convention WSDC), che da regole del curatore è 'no'.. Fonti: http://www.montereyswing.com",
     "quando": "2026-12-04"
   },
   "2027-01-15|dance foe dementia|ray austin e lindyhop uk advertiser|hampshire": {
@@ -10311,13 +10312,14 @@
   },
   "2027-04-23|rockin resort|rockin resort|north brabant": {
     "data": "2027-04-23",
+    "scheda": "Workshop",
     "titolo": "Rockin' Resort #6",
     "organizzatore": "Rockin' Resort",
     "citta": "North Brabant",
     "link": "https://www.facebook.com/RockinResortPage",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival rockabilly senza menzione di social dance swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Festival rockabilly e rock'n'roll senza menzione di social dance swing; da regole del curatore è no.. Fonti: https://www.facebook.com/RockinResortPage",
     "quando": "2026-12-04"
   },
   "2027-04-23|shag in the air||linkoping": {
