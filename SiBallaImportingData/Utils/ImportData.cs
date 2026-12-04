@@ -658,6 +658,59 @@ namespace SiBallaImportingData.Utils
             Console.WriteLine($"[sheet] stili dell'agente: {righe.Count(x => x.NuovoValore is null)} confermati, {righe.Count(x => x.NuovoValore is not null)} corretti");
         }
 
+        private const int ColonnaLuogo = 5;   // F: "Paese, Città, Via(lat;lng)"
+
+        /// <summary>
+        /// Città corrette dall'agente (CorreggiCitta, di notte): nuovo valore della colonna F e nota "Agente: …" aggiunta in fondo
+        /// a quella che c'è già (le note del curatore restano)
+        /// </summary>
+        public static async Task ScriviCittaAgenteAsync(List<(Event Evento, string NuovoValore, string Nota)> modifiche)
+        {
+            var righe = modifiche.Where(x => x.Evento.SheetName is not null && x.Evento.SheetRow is not null).ToList();
+            if (righe.Count == 0) return;
+            const string spreadsheetId = "1USp-VdikKPfroZWQ3-f5B7tOb5PcoOb4iJTfx2WOQOo";
+            var service = ServizioSheet();
+
+            // note già presenti nella colonna F delle schede toccate
+            var schede = righe.Select(x => x.Evento.SheetName!).Distinct().ToList();
+            var lettura = service.Spreadsheets.Get(spreadsheetId);
+            lettura.Ranges = schede.Select(s => $"'{s}'!F1:F").ToList();
+            lettura.Fields = "sheets(properties(title,sheetId),data(startRow,rowData(values(note))))";
+            var letto = await lettura.ExecuteAsync();
+            var sheetIds = letto.Sheets.ToDictionary(s => s.Properties.Title, s => s.Properties.SheetId);
+            var note = new Dictionary<(string, int), string>();
+            foreach (var s in letto.Sheets)
+                foreach (var d in s.Data ?? new List<GridData>())
+                {
+                    int inizio = d.StartRow ?? 0;
+                    for (int i = 0; i < (d.RowData?.Count ?? 0); i++)
+                    {
+                        var n = d.RowData![i].Values?.FirstOrDefault()?.Note;
+                        if (!string.IsNullOrWhiteSpace(n)) note[(s.Properties.Title, inizio + i + 1)] = n;
+                    }
+                }
+
+            var requests = righe.Where(x => sheetIds.ContainsKey(x.Evento.SheetName!)).Select(x =>
+            {
+                var vecchia = note.GetValueOrDefault((x.Evento.SheetName!, x.Evento.SheetRow!.Value));
+                return new Request
+                {
+                    UpdateCells = new UpdateCellsRequest
+                    {
+                        Start = new GridCoordinate { SheetId = sheetIds[x.Evento.SheetName!], RowIndex = x.Evento.SheetRow!.Value - 1, ColumnIndex = ColonnaLuogo },
+                        Rows = new List<RowData> { new() { Values = new List<CellData> { new()
+                        {
+                            UserEnteredValue = new ExtendedValue { StringValue = x.NuovoValore },
+                            Note = string.IsNullOrWhiteSpace(vecchia) ? x.Nota : vecchia.TrimEnd() + "\n" + x.Nota
+                        } } } },
+                        Fields = "userEnteredValue,note"
+                    }
+                };
+            }).ToList();
+            await service.Spreadsheets.BatchUpdate(new BatchUpdateSpreadsheetRequest { Requests = requests }, spreadsheetId).ExecuteAsync();
+            Console.WriteLine($"[sheet] città corrette dall'agente: {requests.Count} celle della colonna F");
+        }
+
         private static bool IsColore(Color? c, Color atteso) =>
             c is not null
             && Math.Abs((c.Red ?? 0) - atteso.Red!.Value) < 0.01

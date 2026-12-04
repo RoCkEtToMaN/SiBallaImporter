@@ -104,6 +104,10 @@ Cronologia, decisioni recenti e lavori aperti (passaggio tra postazioni, da aggi
 - Controllo qualità (`Application/ControlloQualita.cs`, `--agente-qualita`, workflow "Agente verifica" modo qualita, ogni notte alle 3:30
   da solo): doppioni nella stessa scheda (anche lettere "decorate"), date sospette, serie contraddittorie, dati mancanti.
   Festival e weekend CON serate stanno su entrambi i fogli (decisione del curatore): non sono doppioni, e per l'agente sono serata+workshop.
+  Per primo (`Application/CorreggiCitta.cs`, 02/12/2026) corregge nella colonna F le città che sono province/regioni/contee
+  ("Metropolitan France", "Ile-de-France", "Monza e Brianza") con la città dalle coordinate (`OfflineGeocoder.CittaDaCorreggere`:
+  GeoNames sopra 15.000 abitanti, niente quartieri PPLX; resta ogni località dell'elenco dei CAP e in Italia ogni città italiana),
+  nota "Agente: città corretta da …" in F; in Italia solo entro 5 km, il resto sono righe "🏙️ da vedere" nell'email. Righe future e passate.
   Solo controlli nel codice, niente Gemini. Di notte CANCELLA i doppioni sicuri (stessa scheda, giorno, città e titolo uguale, o
   titolo simile con stesso link/organizzatore; tiene la riga decisa dal curatore o con più dati); il resto sono proposte per email.
   Note "Agente: …" = del programma, la memoria delle serie le ignora. Lo Sheet non ha una colonna per l'orario.

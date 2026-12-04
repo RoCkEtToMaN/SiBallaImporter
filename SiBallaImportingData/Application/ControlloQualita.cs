@@ -26,6 +26,10 @@ internal static class ControlloQualita
 
     public static async Task EseguiAsync(List<Event> sheetEvents, bool scrivi)
     {
+        // città che sono province o regioni -> città vera (scrive la colonna F): prima dei doppioni, che cancellano righe
+        // e confrontano anche la città
+        await CorreggiCitta.EseguiAsync(sheetEvents, scrivi);
+
         var oggi = DateTime.Today;
         var future = sheetEvents.Where(e => (e.DateFinish ?? e.DateStart).Date >= oggi && !string.IsNullOrWhiteSpace(e.PartyName)).ToList();
         var pubblicate = future.Where(Pubblicata).ToList();

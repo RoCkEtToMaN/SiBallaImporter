@@ -305,8 +305,14 @@ internal static class ImportRunner
 
         // online e non nello Sheet
         var fuoriSheet = eventiOnline.Where(NelPeriodo).Where(x => !NelloSheet(eventiSheet, x)).ToList();
-        // senza città non so se sono vicini: niente filtro sul raggio, sezione a parte invece del bollettino per città
-        var luogoSconosciuto = fuoriSheet.Where(x => x.LuogoSconosciuto).ToList();
+        // senza città non so se sono vicini: niente filtro sul raggio, sezione a parte invece del bollettino per città.
+        // Quelli senza nessun dato di luogo (città "undefined" e coordinate 0,0: quasi sempre esteri, es. Seoul, Halifax)
+        // restano fuori dall'email (decisione del 02/12/2026): li scrivo solo nel log
+        var senzaNessunLuogo = fuoriSheet.Where(x => x.LuogoSconosciuto && !EventFilter.HasCity(x.City)).ToList();
+        if (senzaNessunLuogo.Count > 0)
+            Console.WriteLine($"[email] {senzaNessunLuogo.Count} eventi online senza luogo (né città né coordinate) esclusi dall'email: " +
+                string.Join("; ", senzaNessunLuogo.Select(x => $"{x.DateStart:dd/MM} {x.PartyName?.Trim()} ({x.EventDetail?.WebSite})")));
+        var luogoSconosciuto = fuoriSheet.Where(x => x.LuogoSconosciuto && EventFilter.HasCity(x.City)).ToList();
         var altriOnline = fuoriSheet
             .Where(x => !x.LuogoSconosciuto)
             .Where(x => EventFilter.IsWithinEmailRadius(x, radiusEmail))
