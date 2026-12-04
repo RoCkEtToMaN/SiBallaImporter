@@ -12960,6 +12960,22 @@
         "stili": [
           "Shag"
         ]
+      },
+      "swingin castle balboa": {
+        "organizer": null,
+        "city": "Hesse",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -42551,6 +42567,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Blues"
         ]
@@ -44298,6 +44315,111 @@
         "organizer": null,
         "city": "Rimini",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "the crazybop boogie rhythm n blues|bologna": {
+    "default": {
+      "organizer": "The CrazyBop Boogie Rhythm'n' Blues",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the crazybop live rock n roll boogie al circolo l airone": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "bal love|obvod praha 1": {
+    "default": {
+      "organizer": "Bal-Love",
+      "city": "obvod Praha 1",
+      "country": "Czechia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bal love weekend": {
+        "organizer": null,
+        "city": "obvod Praha 1",
+        "country": "Czechia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "sunny side swing e darmstadt swing friends|darmstadt": {
+    "default": {
+      "organizer": "Sunny Side Swing e Darmstadt Swing & friends",
+      "city": "Darmstadt",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "da blues wknd": {
+        "organizer": null,
+        "city": "Darmstadt",
+        "country": "Germany",
         "eventCount": null,
         "venueName": null,
         "address": null,

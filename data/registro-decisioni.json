@@ -1929,6 +1929,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-04|mr dollaro country night|country events milano|milano": {
+    "data": "2026-12-04",
+    "scheda": "Serate",
+    "titolo": "Mr. Dollaro Country Night",
+    "organizzatore": "Country Events Milano",
+    "citta": "Milano",
+    "link": "",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento di country dance, escluso esplicitamente dalle regole del curatore..",
+    "quando": "2026-12-04"
+  },
   "2026-12-04|mustang bar matt cahill combo last show|the matt cahill combo|western australia": {
     "data": "2026-12-04",
     "titolo": "Mustang Bar - Matt Cahill Combo - Last show 2026",
@@ -3544,6 +3556,16 @@
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2026-12-08|sac immacolata swinging|sac di milano e swinging around collective sac|milano": {
+    "data": "2026-12-08",
+    "titolo": "SAC #230 - Immacolata swinging",
+    "organizzatore": "Sac Di Milano e Swinging Around Collective (SAC)",
+    "citta": "Milano",
+    "link": "https://tinyurl.com/bdzjuxd2",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
+  },
   "2026-12-08|social im tempel|the sophisticated orchestra|karlsruhe": {
     "data": "2026-12-08",
     "titolo": "Social im Tempel",
@@ -3891,6 +3913,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-10|pratica|swing studio 22 asd|firenze": {
+    "data": "2026-12-10",
+    "titolo": "Pratica",
+    "organizzatore": "Swing Studio 22 asd",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/SwingStudio22",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Le pratiche e practice night sono classificate come serata e workshop.",
+    "quando": "2026-12-04"
   },
   "2026-12-10|red rhythm swing dance night|swing patrol berlin savoy satellites e marco dietz|berlin": {
     "data": "2026-12-10",
@@ -4758,6 +4791,16 @@
     "motivo": "Gemini: serata e anche workshop. Sessione di pratica di lindy hop.",
     "quando": "2026-12-02"
   },
+  "2026-12-12|holy swing night milanoans dalila del giudice|spirit de milan|milano": {
+    "data": "2026-12-12",
+    "titolo": "Holy swing night – Milanoans & Dalila Del Giudice",
+    "organizzatore": "Spirit de Milan",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/spiritdemilan",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
+  },
   "2026-12-12|let s swingout|swing tonic napoli|napoli": {
     "data": "2026-12-12",
     "titolo": "Let's Swingout",
@@ -5271,6 +5314,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-13|slide pistons|spirit de milan|milano": {
+    "data": "2026-12-13",
+    "titolo": "Slide Pistons",
+    "organizzatore": "Spirit de Milan",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/spiritdemilan",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
+  },
   "2026-12-13|social pomeridiana della domenica e swing showcase competition|tuballoswing|firenze": {
     "data": "2026-12-13",
     "titolo": "Social pomeridiana della Domenica e Swing Showcase Competition",
@@ -5746,7 +5799,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario (regola del curatore)..",
     "quando": "2026-12-04"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -6781,6 +6834,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-20|christmas hop|swing studio 22 asd|firenze": {
+    "data": "2026-12-20",
+    "titolo": "Christmas Hop",
+    "organizzatore": "Swing Studio 22 asd",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/SwingStudio22",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
+  },
   "2026-12-20|christmas special lindy hop crash course|swing philosophy teodora kasabova e altri 2|north holland": {
     "data": "2026-12-20",
     "titolo": "Christmas Special Lindy Hop Crash Course!",
@@ -7397,6 +7460,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2026-12-27|c era una volta a calenzano serata swing del proibizionismo|scuola di ballo swing hopp florence e claudio brinati|firenze": {
+    "data": "2026-12-27",
+    "titolo": "C'ERA UNA VOLTA A CALENZANO  SERATA  SWING DEL PROIBIZIONISMO",
+    "organizzatore": "Scuola Di Ballo Swing hopp Florence e Claudio Brinati",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/comparinimauro",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-04"
   },
   "2026-12-27|christmas social|ams2dance|north holland": {
     "data": "2026-12-27",
