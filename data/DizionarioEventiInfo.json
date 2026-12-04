@@ -21652,6 +21652,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -27240,15 +27241,15 @@
         "city": "Bologna",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Villa Torchi",
+        "address": "Via Colombarola, 40",
+        "lat": 44.5442948,
+        "lng": 11.3589,
+        "geocodedAddress": "Via Colombarola, 40",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «Villa Torchi Via Colombarola 40 – Bologna»; fonte: https://allevents.in/bologna/serata-boogie-woogie-and-rock-n-roll-villa-torchi/200031135706203",
         "stili": [
           "Lindy"
         ]
@@ -29239,6 +29240,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -29276,6 +29278,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -36492,6 +36495,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
