@@ -419,9 +419,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Shag"
+        "Lindy"
       ]
     },
     "events": {
@@ -7318,10 +7316,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Charleston",
-        "Shag"
+        "Lindy"
       ]
     },
     "events": {
@@ -14723,6 +14718,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -16334,7 +16330,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie"
+      ]
     },
     "events": {
       "boogie back": {
@@ -19357,6 +19356,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Lindy",
@@ -23923,6 +23923,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa"
         ]
@@ -43149,6 +43150,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -43362,6 +43364,41 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-03"
+      }
+    }
+  },
+  "ekarolas com e rake salo|pirkanmaa": {
+    "default": {
+      "organizer": "Ekarolas.com e Rake Salo",
+      "city": "Pirkanmaa",
+      "country": "Finland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "fin4swing2026": {
+        "organizer": null,
+        "city": "Pirkanmaa",
+        "country": "Finland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   }

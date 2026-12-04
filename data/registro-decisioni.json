@@ -2626,6 +2626,17 @@
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-11-28"
   },
+  "2026-12-06|ausgebucht king swing in padua italien|annette achhammer e mobile tanzschule house of music annette wolf|padova": {
+    "data": "2026-12-06",
+    "titolo": "AUSGEBUCHT      King Swing in Padua, Italien",
+    "organizzatore": "Annette Achhammer e mobile Tanzschule House of Music\n\uD83D\uDC83 Annette & Wolf\uD83D\uDD7A\uD83C\uDFFB",
+    "citta": "Padova",
+    "link": "https://xswingcongress.wixsite.com/king",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con lezioni e serate danzanti.",
+    "quando": "2026-12-04"
+  },
   "2026-12-06|balswingswing teadance theme silver|regina mader e heidel bal|heidelberg": {
     "data": "2026-12-06",
     "titolo": "*BalSwingSwing* TeaDance: Theme: silver",
@@ -2787,8 +2798,8 @@
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Congress internazionale di più giorni con workshop e serate.",
-    "quando": "2026-12-02"
+    "motivo": "Gemini: serata e anche workshop. Festival swing di più giorni con workshop e social dance.",
+    "quando": "2026-12-04"
   },
   "2026-12-06|king swing in padua italien|annette achhammer e mobile tanzschule house of music annette wolf|padova": {
     "data": "2026-12-06",
@@ -3577,8 +3588,8 @@
     "link": "https://shanghailindyfestival.com/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival internazionale di più giorni con workshop e social dance.",
-    "quando": "2026-12-02"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di lindy hop con workshop e feste.",
+    "quando": "2026-12-04"
   },
   "2026-12-10|swing w piwnicy kany w grudniu|lindy hop szczecin e piwnica kany|szczecin": {
     "data": "2026-12-10",
@@ -3672,15 +3683,13 @@
   },
   "2026-12-11|boogie invitational weekend||oslo": {
     "data": "2026-12-11",
-    "scheda": "Workshop",
     "titolo": "Boogie Invitational Weekend",
-    "organizzatore": "",
     "citta": "Oslo",
     "link": "https://boogiefeetfestival.com/biw",
-    "valore": "serata+workshop",
-    "chi": "agente",
-    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 25/11/2026: Festival di Boogie Woogie a Oslo con workshop e 3 serate danzanti (social dance); da inserire come serata+workshop. Indirizzo non specificato sul sito.. Fonti: https://boogiefeetfestival.com/biw",
-    "quando": "2026-11-25"
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di boogie woogie con classi e serate di social dance.",
+    "quando": "2026-12-04"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival e boogie invitational weekend biw|oslo": {
     "data": "2026-12-11",
@@ -4623,7 +4632,7 @@
     "link": "https://www.facebook.com/loswingdelprincipemilano",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-04"
   },
   "2026-12-13|mama shakers f live at sgt pepper s jazz club|sam verbeek|north holland": {
     "data": "2026-12-13",
@@ -5197,7 +5206,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: L'evento è interamente dedicato al West Coast Swing (unico stile), che non è ammesso dal calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing quando è l'unico stile è 'no' secondo le regole del curatore..",
     "quando": "2026-12-04"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -8907,8 +8916,8 @@
     "link": "https://swingtyne.com/newcastle-lindy-festival",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekend festival di Lindy Hop con lezioni e serate di social dance.",
-    "quando": "2026-12-02"
+    "motivo": "Gemini: serata e anche workshop. Festival di lindy hop di più giorni con lezioni e serate.",
+    "quando": "2026-12-04"
   },
   "2027-06-12|soiree rock boogie lindy samedi juin|lauris laeti rocking hop e altri 2|metropolitan france": {
     "data": "2027-06-12",
