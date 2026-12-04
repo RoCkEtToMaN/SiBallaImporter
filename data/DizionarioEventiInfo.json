@@ -2098,6 +2098,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "gemma club burnin moon night live geno his rockin dudes dj giusy wild": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   },
@@ -15239,6 +15255,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -20804,6 +20821,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Charleston",
@@ -45142,6 +45160,41 @@
         "organizer": null,
         "city": "Metropolitan France",
         "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "antisalotto culturale firenze|firenze": {
+    "default": {
+      "organizer": "Antisalotto Culturale - Firenze",
+      "city": "Firenze",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingin christmas": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
         "eventCount": null,
         "venueName": null,
         "address": null,
