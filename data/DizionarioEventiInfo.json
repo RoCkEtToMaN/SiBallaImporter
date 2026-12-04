@@ -10006,7 +10006,9 @@
       "notes": null,
       "stili": [
         "Lindy",
-        "Blues"
+        "Blues",
+        "Balboa",
+        "SoloJazz"
       ]
     },
     "events": {
@@ -10067,6 +10069,48 @@
         "agenteNonTrovato": "2026-12-03",
         "stili": [
           "Blues"
+        ]
+      },
+      "pratica": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "christmas hop": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy"
         ]
       }
     }
@@ -13443,7 +13487,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Balboa"
+      ]
     },
     "events": {
       "new lindy top terza hornsgatan ramblers": {
@@ -13461,6 +13509,45 @@
         "verifiedOn": null,
         "notes": null,
         "stili": [
+          "Lindy"
+        ]
+      },
+      "holy swing night milanoans dalila del giudice": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "slide pistons": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
           "Lindy"
         ]
       }
@@ -19687,7 +19774,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Balboa",
+        "Shag"
+      ]
     },
     "events": {
       "giovedi social swinghopp club": {
@@ -19706,6 +19798,25 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "c era una volta a calenzano serata swing del proibizionismo": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Shag"
         ]
       }
     }
@@ -44420,6 +44531,114 @@
         "organizer": null,
         "city": "Darmstadt",
         "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "sac di milano e swinging around collective sac|milano": {
+    "default": {
+      "organizer": "Sac Di Milano e Swinging Around Collective (SAC)",
+      "city": "Milano",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sac immacolata swinging": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "alexandre mccormack|etterbeek": {
+    "default": {
+      "organizer": "Alexandre McCormack",
+      "city": "Etterbeek",
+      "country": "Belgium",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jazzerz nights in albert hall big band cheval marin": {
+        "organizer": null,
+        "city": "Etterbeek",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "la plagne swing loisirs et nature|savoie": {
+    "default": {
+      "organizer": "La Plagne Swing / Loisirs et Nature",
+      "city": "Savoie",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "la plagne swing weekend": {
+        "organizer": null,
+        "city": "Savoie",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
