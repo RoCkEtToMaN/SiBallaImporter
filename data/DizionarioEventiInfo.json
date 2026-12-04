@@ -44652,5 +44652,145 @@
         "agenteNonTrovato": "2026-12-04"
       }
     }
+  },
+  "tomato eventi e borgo co cibo musica relax|padova": {
+    "default": {
+      "organizer": "Tomato Eventi e BORGO & Co. - Cibo Musica Relax",
+      "city": "Padova",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie shaking": {
+        "organizer": null,
+        "city": "Padova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "landle hop|vorarlberg": {
+    "default": {
+      "organizer": "Ländle Hop",
+      "city": "Vorarlberg",
+      "country": "Austria",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dornbirn summer swivel": {
+        "organizer": null,
+        "city": "Vorarlberg",
+        "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "swing dance wroclaw e bart omiej sztul|wroc aw": {
+    "default": {
+      "organizer": "Swing Dance Wroclaw e Bartłomiej Sztul",
+      "city": "Wrocław",
+      "country": "Poland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "summer hop weekend": {
+        "organizer": null,
+        "city": "Wrocław",
+        "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "swingradec|velenje": {
+    "default": {
+      "organizer": "SwinGradec",
+      "city": "Velenje",
+      "country": "Slovenia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingradec boutique swing festival": {
+        "organizer": null,
+        "city": "Velenje",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
   }
 }
