@@ -4059,13 +4059,14 @@
   },
   "2026-12-11|fin4swing2026|ekarolas com e rake salo|pirkanmaa": {
     "data": "2026-12-11",
+    "scheda": "Workshop",
     "titolo": "Fin4Swing2026",
     "organizzatore": "Ekarolas.com e Rake Salo",
     "citta": "Pirkanmaa",
     "link": "https://www.facebook.com/people/Ekarolascom/100071829045209/",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Nessuno stile swing citato e informazioni non chiare.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: L'organizzatore Ekarolas.com si occupa di bugg, fusku e West Coast Swing (stili non presenti nel calendario o specificamente esclusi). Nessuno stile swing valido citato.. Fonti: https://www.facebook.com/people/Ekarolascom/100071829045209/",
     "quando": "2026-12-04"
   },
   "2026-12-11|foshan balboa bliss|swingfoshan|nanhai": {
@@ -4145,13 +4146,14 @@
   },
   "2026-12-11|jingle land|west coast swing noord nederland|frisia": {
     "data": "2026-12-11",
+    "scheda": "Workshop",
     "titolo": "Jingle Land 2026",
     "organizzatore": "West Coast Swing Noord-Nederland",
     "citta": "Frisia",
     "link": "https://www.westcoastswingnoordnederland.nl/dans-evenementen/jingle-land-2026/",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento West Coast Swing come unico stile.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento di West Coast Swing come unico stile organizzato da West Coast Swing Noord-Nederland. Come da regole, il West Coast Swing quando è l'unico stile è no..",
     "quando": "2026-12-04"
   },
   "2026-12-11|jitterbugs night out|omaha jitterbugs|douglas county": {
@@ -5663,13 +5665,14 @@
   },
   "2026-12-16||beyou dance studio|geneva": {
     "data": "2026-12-16",
+    "scheda": "Serate",
     "titolo": "\uD835\uDDD5\uD835\uDDD8\uD835\uDDEC\uD835\uDDE2\uD835\uDDE8 \uD835\uDDE3\uD835\uDDD4\uD835\uDDE5\uD835\uDDE7\uD835\uDDEC ⏐ \uD835\uDDEA\uD835\uDDD8\uD835\uDDE6\uD835\uDDE7 \uD835\uDDD6\uD835\uDDE2\uD835\uDDD4\uD835\uDDE6\uD835\uDDE7 \uD835\uDDE6\uD835\uDDEA\uD835\uDDDC\uD835\uDDE1\uD835\uDDDA ⏐ \uD835\uDDD7\uD835\uDDDD \uD835\uDDE5\uD835\uDDD8\uD835\uDDE6\uD835\uDDE4",
     "organizzatore": "BeYou Dance Studio",
     "citta": "Geneva",
     "link": "https://www.facebook.com/BeYouDanceStudio",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Party basato unicamente sullo stile West Coast Swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing quando è l'unico stile è 'no' secondo le regole del curatore..",
     "quando": "2026-12-04"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -7856,7 +7859,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "da verificare",
     "chi": "gemini",
-    "motivo": "Gemini: Stage dedicato esclusivamente al West Coast Swing.",
+    "motivo": "Gemini: Evento di West Coast Swing unico stile, non incluso nel calendario.",
     "quando": "2026-12-04"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {

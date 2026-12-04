@@ -1938,6 +1938,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "belindy zena weekend xmas": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
       }
     }
   },
@@ -2402,7 +2421,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lindy hop beginner weekend": {
@@ -2482,6 +2504,24 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "augsburg xmaswing": {
+        "organizer": null,
+        "city": "Augsburg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -7319,7 +7359,10 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy"
+        "Lindy",
+        "Balboa",
+        "Charleston",
+        "Shag"
       ]
     },
     "events": {
@@ -8095,6 +8138,25 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      },
+      "nils bianca weekend in leuven december apollo swing": {
+        "organizer": null,
+        "city": "Flemish Brabant",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -13716,7 +13778,10 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lindy hop week end 30th birthday": {
@@ -13755,7 +13820,11 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "winter swingtime": {
@@ -13827,7 +13896,10 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "european balboa festival": {
@@ -13866,7 +13938,12 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Charleston",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "strasbourg christmas swing": {
@@ -14145,7 +14222,12 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "king swing in padua italien": {
@@ -14417,7 +14499,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
     },
     "events": {
       "hop swing hop festival pose ton manteau prends le tempo": {
@@ -14613,7 +14699,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Shag"
+        ]
       }
     }
   },
@@ -14631,7 +14720,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "dresden winter balboa": {
@@ -14668,7 +14760,11 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
     },
     "events": {
       "west coast swing blues experience": {
@@ -17104,7 +17200,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing family festival": {
@@ -17639,7 +17738,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "bal wave": {
@@ -19309,7 +19411,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
     },
     "events": {
       "blues fever festival": {
@@ -19348,7 +19453,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "mond on swing festival swing du lindy au wcs a mondonville": {
@@ -21490,6 +21600,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -22792,6 +22903,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -23306,6 +23418,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -23677,7 +23790,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
     },
     "events": {
       "kaohsiung lindy exchange klx": {
@@ -23716,7 +23833,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
     },
     "events": {
       "seabeck dance camp": {
@@ -23755,7 +23876,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "festival": {
@@ -23879,7 +24004,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "shanghai lindy festival": {
@@ -23920,7 +24050,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "foshan balboa bliss": {
@@ -23958,7 +24091,13 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Balboa",
+        "Blues",
+        "SoloJazz"
+      ]
     },
     "events": {
       "the snowball": {
@@ -23998,7 +24137,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "new year s jam": {
@@ -24037,7 +24180,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "spotlight new year s celebration": {
@@ -24491,7 +24637,6 @@
       "notes": null,
       "stili": [
         "Balboa",
-        "Shag",
         "Lindy"
       ]
     },
@@ -25178,7 +25323,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "karlskrona december swing": {
@@ -25763,7 +25912,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "cross flow festival": {
@@ -28402,7 +28554,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "king swing in padua": {
@@ -28992,7 +29147,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "micro festival swing 5eme samedi janvier": {
@@ -29029,7 +29187,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "king swing in padua abano terme": {
@@ -41521,7 +41682,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Shag"
+      ]
     },
     "events": {
       "alpine jitterbugs shag n bal": {
@@ -41559,7 +41724,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "dixie swing festival weiz": {
@@ -43734,6 +43903,236 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      }
+    }
+  },
+  "swing dance bristol e david zilkha|west of england": {
+    "default": {
+      "organizer": "Swing Dance Bristol e David Zilkha",
+      "city": "West of England",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "new year swing celebration": {
+        "organizer": null,
+        "city": "West of England",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "couleurs swing|ile de france": {
+    "default": {
+      "organizer": "Couleurs Swing",
+      "city": "Ile-de-France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
+    },
+    "events": {
+      "paris spring balboa": {
+        "organizer": null,
+        "city": "Ile-de-France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
+  },
+  "annette achhammer|vicenza": {
+    "default": {
+      "organizer": "Annette Achhammer",
+      "city": "Vicenza",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "king swing": {
+        "organizer": null,
+        "city": "Vicenza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "rhinestone dance co kiere joi dance instructor e altri 2|greenville county": {
+    "default": {
+      "organizer": "Rhinestone Dance Co., Kière Joi, Dance Instructor e altri 2",
+      "city": "Greenville County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rhinestone dance fest": {
+        "organizer": null,
+        "city": "Greenville County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "swob dance rivedoux plage ile de re|nouvelle aquitaine": {
+    "default": {
+      "organizer": "SWOB DANCE - Rivedoux Plage - Ile de Ré",
+      "city": "Nouvelle-Aquitaine",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swob dance university swobisyou": {
+        "organizer": null,
+        "city": "Nouvelle-Aquitaine",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "the jump the blues room|valencia": {
+    "default": {
+      "organizer": "The Jump.\nThe Blues Room",
+      "city": "Valencia",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the jump": {
+        "organizer": null,
+        "city": "Valencia",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04"
       }
     }
   }
