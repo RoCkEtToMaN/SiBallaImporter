@@ -7634,6 +7634,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -20322,6 +20323,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -32753,7 +32755,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
     },
     "events": {
       "tuesday blues poc queer jam feat karen maria capo live blues social": {
@@ -32771,6 +32776,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-02",
+        "stili": [
+          "Blues"
+        ]
+      },
+      "tuesday blues feat ben rice for nyeee live blues social having the blues never felt so good": {
+        "organizer": null,
+        "city": "Multnomah County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Blues"
         ]
@@ -33604,7 +33627,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Charleston",
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "rhythm joint newmarket": {
@@ -33625,6 +33653,26 @@
         "stili": [
           "Charleston",
           "Lindy"
+        ]
+      },
+      "risby christmas party": {
+        "organizer": null,
+        "city": "Suffolk",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Charleston",
+          "Lindy",
+          "SoloJazz"
         ]
       }
     }
@@ -43413,6 +43461,166 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-04"
+      }
+    }
+  },
+  "carolina swing dance|greenville county": {
+    "default": {
+      "organizer": "Carolina Swing Dance",
+      "city": "Greenville County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sleighbals ring": {
+        "organizer": null,
+        "city": "Greenville County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing sheffield swing lindy hop and collegiate shag|south yorkshire": {
+    "default": {
+      "organizer": "Swing Sheffield Swing - Lindy Hop and Collegiate Shag",
+      "city": "South Yorkshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Shag"
+      ]
+    },
+    "events": {
+      "swing sheffield swing festive social shag class": {
+        "organizer": null,
+        "city": "South Yorkshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "geneva swing|geneva": {
+    "default": {
+      "organizer": "Geneva Swing",
+      "city": "Geneva",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "initiation au swing et fete de noel": {
+        "organizer": null,
+        "city": "Geneva",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "carla larue heiney e the rhythm lounge home of lindy central|dauphin county": {
+    "default": {
+      "organizer": "Carla LaRue Heiney e The Rhythm Lounge - home of Lindy Central",
+      "city": "Dauphin County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "holiday latin and swing dance party wed dec harrisburg": {
+        "organizer": null,
+        "city": "Dauphin County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
