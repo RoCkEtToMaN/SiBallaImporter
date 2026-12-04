@@ -8806,14 +8806,15 @@
   },
   "2027-05-28|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-05-28",
+    "scheda": "Serate",
     "titolo": "Friday Rock and Roll!",
     "organizzatore": "Swing Maniacs",
     "citta": "Barcelona",
     "link": "https://www.facebook.com/SwingManiacsBarcelona",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Il titolo cita solo rock and roll senza menzionare stili swing.",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Le altre date della stessa serie sono state scartate come 'no' (serata solo rock and roll senza stili swing)..",
+    "quando": "2026-12-04"
   },
   "2027-05-28|hoppin in the hams with jenny thomas benjie talbott|jenny thomas|devon and torbay": {
     "data": "2027-05-28",
@@ -9007,14 +9008,15 @@
   },
   "2027-08-06|rockabilly roundup 19e editie|rockabilly rockabilly roundup|north brabant": {
     "data": "2027-08-06",
+    "scheda": "Workshop",
     "titolo": "Rockabilly Roundup 19e Editie",
     "organizzatore": "Rockabilly Rockabilly Roundup",
     "citta": "North Brabant",
     "link": "https://www.facebook.com/rockabilly.roundup.7",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival rockabilly senza menzione di social dance swing",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Festival rockabilly senza menzione di social dance swing, da scartare secondo le regole del curatore..",
+    "quando": "2026-12-04"
   },
   "2027-08-13|dixie swing festival weiz|dixie swingfestival weiz aut|bezirk weiz": {
     "data": "2027-08-13",
@@ -9107,13 +9109,14 @@
   },
   "2028-01-22|dancecation at sea|dancecation hugo miguez e altri 2|orange county": {
     "data": "2028-01-22",
+    "scheda": "Serate",
     "titolo": "Dancecation: At Sea 2028",
     "organizzatore": "Dancecation, Hugo Miguez e altri 2",
     "citta": "Orange County",
     "link": "https://www.facebook.com/Dancecation",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Crociera di danza generica senza specificare stili swing validi",
-    "quando": "2026-12-02"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: È una crociera dedicata esclusivamente al West Coast Swing, che non rientra tra gli stili del calendario (regola del curatore)..",
+    "quando": "2026-12-04"
   }
 }

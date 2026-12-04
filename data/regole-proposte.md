@@ -19,6 +19,6 @@ Nessuna tua correzione.
 | Settimana dal | Righe decise dal programma | Tue correzioni | "Da verificare" decise da te |
 |---|---|---|---|
 | 23/11/2026 | 164 | 0 | 1 |
-| 30/11/2026 | 637 | 0 | 0 |
+| 30/11/2026 | 695 | 0 | 0 |
 
 Il registro tiene gli eventi fino a 60 giorni dopo la data: le settimane più vecchie possono contare meno righe.
