@@ -926,6 +926,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -11151,16 +11152,15 @@
         "city": "Dortmund",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 51.52217102050781,
-        "lng": 7.544869899749756,
-        "geocodedAddress": null,
+        "venueName": "Kulturzentrum balou e.V.",
+        "address": "Oberdorfstraße 23",
+        "lat": 51.5221421,
+        "lng": 7.5448488,
+        "geocodedAddress": "Oberdorfstraße 23",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-09",
+        "notes": "2026-12-04 via confermata dalla mappa; il testo dice: «LOCATION: Kulturzentrum balou e.V. | Oberdorfstraße 23, 44309 Dortmund»; fonte: https://www.lindypott.de/events-details/social-dance-a-night-of-swing-im-balou.html",
         "stili": [
           "Lindy"
         ]
@@ -14975,6 +14975,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
@@ -20765,6 +20766,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Balboa",
           "Blues",
@@ -24841,6 +24843,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
         ]
