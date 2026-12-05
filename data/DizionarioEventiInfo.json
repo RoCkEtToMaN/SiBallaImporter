@@ -23550,6 +23550,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -37938,6 +37939,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Balboa",
           "Blues",
@@ -45401,6 +45403,41 @@
         "organizer": null,
         "city": "Barcelona",
         "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "jivin jim dandy|brighton": {
+    "default": {
+      "organizer": "Jivin Jim Dandy",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "choo choo ch boogie christmas hop 13th december": {
+        "organizer": null,
+        "city": "Brighton",
+        "country": "United Kingdom",
         "eventCount": null,
         "venueName": null,
         "address": null,
