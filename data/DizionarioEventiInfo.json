@@ -49587,6 +49587,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Balboa",
           "Blues",
@@ -50855,6 +50856,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -50931,6 +50933,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -56679,15 +56682,15 @@
         "city": "Århus",
         "country": "Denmark",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Huset Klostergade",
+        "address": "Klostergade 37",
+        "lat": 56.158794,
+        "lng": 10.206451,
+        "geocodedAddress": "Klostergade 37",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «PLACE: Huset Klostergade, Klostergade 37, 8000 Aarhus C»; fonte: https://aarhuslindyhoppers.dk/mini-blues-festival",
         "stili": [
           "Blues",
           "Lindy"
@@ -59105,14 +59108,14 @@
         "country": "France",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "address": "4 bis, avenue de Rangueil",
+        "lat": 43.5777696,
+        "lng": 1.4511332,
+        "geocodedAddress": "4 bis, avenue de Rangueil",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «4 bis, avenue de Rangueil, 31400 Toulouse, France»; fonte: https://www.studiohop.com/festivals/european-balboa-festival/",
         "stili": [
           "Balboa"
         ]
