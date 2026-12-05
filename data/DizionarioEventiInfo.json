@@ -46294,6 +46294,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51111,6 +51112,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51176,15 +51178,15 @@
         "city": "Lund",
         "country": "Sweden",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Gasquesalen, Kårhuset",
+        "address": "John Ericssons väg 3",
+        "lat": 55.7122079,
+        "lng": 13.2091573,
+        "geocodedAddress": "John Ericssons väg 3",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «Gasquesalen, Teknologkåren vid LTH, John Ericssons väg 3, Lund»; fonte: https://www.heptown.com/monday-night-swing",
         "stili": [
           "Lindy"
         ]
@@ -51262,6 +51264,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51302,6 +51305,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
