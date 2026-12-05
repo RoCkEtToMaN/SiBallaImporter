@@ -3962,8 +3962,8 @@
     "link": "https://www.shanghailindyfestival.com/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Grande festival internazionale di Lindy Hop e Solo Jazz con feste e workshop.",
-    "quando": "2026-12-04"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e serate di social dance.",
+    "quando": "2026-12-05"
   },
   "2026-12-10|shanghai lindy festival|downtown swing|shanghai": {
     "data": "2026-12-10",
@@ -4095,8 +4095,8 @@
     "link": "https://boogiefeetfestival.com/biw",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di Boogie Woogie con lezioni e serate social.",
-    "quando": "2026-12-04"
+    "motivo": "Gemini: serata e anche workshop. Festival di Boogie Woogie con lezioni e feste serali.",
+    "quando": "2026-12-05"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival e boogie invitational weekend biw|oslo": {
     "data": "2026-12-11",
@@ -4417,8 +4417,8 @@
     "link": "https://mecanikaswing.fr/evenements/propulse-balboa-2026/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Evento di Balboa con corsi intensivi su più livelli e feste danzanti.",
-    "quando": "2026-12-04"
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con corsi e serate danzanti.",
+    "quando": "2026-12-05"
   },
   "2026-12-11|rendez vous balboa a bordeaux|philippe pigeard|metropolitan france": {
     "data": "2026-12-11",
@@ -4707,6 +4707,16 @@
     "chi": "gemini",
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Corso intensivo o booster di balboa.",
     "quando": "2026-12-02"
+  },
+  "2026-12-12|christmas hop||hannover": {
+    "data": "2026-12-12",
+    "titolo": "Christmas Hop",
+    "citta": "Hannover",
+    "link": "https://www.stepbystep-hannover.de/tanzen-sport/workshops/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Workshop di Lindy Hop con lezioni e festa serale inclusa.",
+    "quando": "2026-12-05"
   },
   "2026-12-12|christmas party in villa brigido|trieste swing boat|trieste": {
     "data": "2026-12-12",
@@ -10455,6 +10465,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-29|come around balboa weekend||szekesfehervar": {
+    "data": "2027-04-29",
+    "titolo": "Come Around Balboa Weekend",
+    "citta": "Szekesfehervar",
+    "link": "http://www.comearound-balboaweekend.hu",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale di Balboa con lezioni e social dance.",
+    "quando": "2026-12-05"
+  },
   "2027-04-30|downtown jazz jam||london": {
     "data": "2027-04-30",
     "titolo": "Downtown Jazz Jam",
@@ -11123,8 +11143,8 @@
     "link": "https://swingtyne.com/newcastle-lindy-festival",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop con insegnanti e tre serate di social dancing.",
-    "quando": "2026-12-04"
+    "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop con workshop e tre serate con musica dal vivo.",
+    "quando": "2026-12-05"
   },
   "2027-06-12|soiree rock boogie lindy samedi juin|lauris laeti rocking hop e altri 2|metropolitan france": {
     "data": "2027-06-12",
