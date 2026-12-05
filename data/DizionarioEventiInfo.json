@@ -8931,6 +8931,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Balboa",
           "Blues",
@@ -37754,6 +37755,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -37791,6 +37793,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -45257,6 +45260,41 @@
         "organizer": null,
         "city": "Trieste",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "toronto swing dance society|toronto": {
+    "default": {
+      "organizer": "Toronto Swing Dance Society",
+      "city": "Toronto",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dance party": {
+        "organizer": null,
+        "city": "Toronto",
+        "country": "Canada",
         "eventCount": null,
         "venueName": null,
         "address": null,
