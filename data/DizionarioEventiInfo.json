@@ -51708,6 +51708,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51736,15 +51737,15 @@
         "city": "Columbus",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Olde Oak",
+        "address": "Parsons Avenue 62",
+        "lat": 39.9630321,
+        "lng": -82.9815611,
+        "geocodedAddress": "Parsons Avenue 62",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 locale 'The Olde Oak' trovato sulla mappa; il testo dice: «Join us each month on the second Wednesday at the Olde Oak as we pass on traditional jazz melodies»; fonte: http://cohjs.org",
         "stili": [
           "Lindy"
         ]
@@ -51782,6 +51783,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Blues"
         ]
@@ -51819,6 +51821,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Blues",
           "Lindy",
@@ -60629,6 +60632,41 @@
         "organizer": null,
         "city": "Tours",
         "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "brian pletcher|cambridge": {
+    "default": {
+      "organizer": "Brian Pletcher",
+      "city": "Cambridge",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "free wednesday swing": {
+        "organizer": null,
+        "city": "Cambridge",
+        "country": "United States",
         "eventCount": null,
         "venueName": null,
         "address": null,
