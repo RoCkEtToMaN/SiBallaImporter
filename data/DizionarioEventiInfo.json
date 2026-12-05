@@ -45649,7 +45649,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
       }
     }
   },
@@ -51016,6 +51017,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51071,6 +51073,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Blues"
         ]
@@ -59197,6 +59200,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -60543,6 +60547,41 @@
         "organizer": null,
         "city": "Leverkusen",
         "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "bruce mcbruce e kingston swing|kingston upon hull": {
+    "default": {
+      "organizer": "Bruce McBruce e Kingston Swing",
+      "city": "Kingston upon Hull",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "kingston swing s christmas party": {
+        "organizer": null,
+        "city": "Kingston upon Hull",
+        "country": "United Kingdom",
         "eventCount": null,
         "venueName": null,
         "address": null,
