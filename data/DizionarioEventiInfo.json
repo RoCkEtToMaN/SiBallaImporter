@@ -51346,6 +51346,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51386,6 +51387,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Balboa"
         ]
@@ -51417,15 +51419,15 @@
         "city": "Long Beach",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Queen Mary",
+        "address": "1126 Queens Highway",
+        "lat": 33.7550775,
+        "lng": -118.1982527,
+        "geocodedAddress": "1126 Queens Highway",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «streetAddress\":\"1126 Queens Highway»; fonte: https://queenmary.com/whatsondeck",
         "stili": [
           "Lindy"
         ]
@@ -51466,6 +51468,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Balboa",
           "Blues"
@@ -51586,6 +51589,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Balboa"
         ]
