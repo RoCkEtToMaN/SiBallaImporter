@@ -13592,15 +13592,15 @@
         "city": "Milano",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Spirit de Milan",
+        "address": "Via Bovisasca, 59",
+        "lat": 45.5067143,
+        "lng": 9.1584748,
+        "geocodedAddress": "Via Bovisasca, 59",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «Dove Spirit de Milan Via Bovisasca, 59»; fonte: https://www.milanotoday.it/eventi/holy-swing-night.html",
         "stili": [
           "Balboa",
           "Lindy",
@@ -43339,6 +43339,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -45295,6 +45296,41 @@
         "organizer": null,
         "city": "Toronto",
         "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "nan ma|ljubljana": {
+    "default": {
+      "organizer": "Nan Ma",
+      "city": "Ljubljana",
+      "country": "Slovenia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "camp california weekend2026": {
+        "organizer": null,
+        "city": "Ljubljana",
+        "country": "Slovenia",
         "eventCount": null,
         "venueName": null,
         "address": null,
