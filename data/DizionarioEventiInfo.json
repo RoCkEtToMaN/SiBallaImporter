@@ -1537,6 +1537,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy",
           "Blues"
@@ -10418,6 +10419,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "etoile swing night christmas special": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
       }
     }
   },
@@ -12378,6 +12395,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
