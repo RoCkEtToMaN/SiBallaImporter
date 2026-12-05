@@ -3105,6 +3105,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -50737,6 +50738,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Blues"
         ]
@@ -50774,6 +50776,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -50811,6 +50814,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Blues"
         ]
@@ -60501,6 +60505,41 @@
         "organizer": null,
         "city": "Basel",
         "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "dusseldorfer boogie mafia|leverkusen": {
+    "default": {
+      "organizer": "Düsseldorfer Boogie Mafia",
+      "city": "Leverkusen",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "come together tanztee boogie woogie": {
+        "organizer": null,
+        "city": "Leverkusen",
+        "country": "Germany",
         "eventCount": null,
         "venueName": null,
         "address": null,
