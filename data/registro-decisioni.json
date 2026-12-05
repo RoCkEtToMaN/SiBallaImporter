@@ -2005,7 +2005,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Pratica mista con prevalenza di balli non swing o liscio.",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "curatore": "workshop",
+    "curatoreIl": "2026-12-05",
+    "tipo": "decisione"
   },
   "2026-12-04|repeal day roaring twenties swing night|arci baccano|la spezia": {
     "data": "2026-12-04",
@@ -3125,7 +3128,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-11-24"
+    "quando": "2026-11-24",
+    "curatore": "ok",
+    "curatoreIl": "2026-12-05",
+    "tipo": "decisione"
   },
   "2026-12-06|social lunch second hand upcycling e dance|danz swingofficina|catania": {
     "data": "2026-12-06",
@@ -3395,7 +3401,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Concerto con preferenze ballroom senza social swing specifica.",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "curatore": "no",
+    "curatoreIl": "2026-12-05",
+    "tipo": "decisione"
   },
   "2026-12-07|wrapped il nostro in musica max vigilante trio live|the zenaswingers swing a genova|genova": {
     "data": "2026-12-07",
@@ -4505,7 +4514,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-11-24"
+    "quando": "2026-11-24",
+    "curatore": "workshop",
+    "curatoreIl": "2026-12-05",
+    "tipo": "decisione"
   },
   "2026-12-11|swing baby swing night|petra feuerstein|vienna": {
     "data": "2026-12-11",
@@ -5800,7 +5812,10 @@
     "valore": "no",
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing quando è l'unico stile è 'no' secondo le regole del curatore..",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-05",
+    "tipo": "correzione"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
     "data": "2026-12-16",
@@ -6410,7 +6425,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Evento simile ad altri scartati dal curatore (genere country o liscio).",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-05",
+    "tipo": "decisione"
   },
   "2026-12-19|centro socialo falcone di riale bo|monteveglio country|bologna": {
     "data": "2026-12-19",
@@ -8066,7 +8084,10 @@
     "valore": "no",
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento di solo West Coast Swing, escluso dalle regole del curatore..",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-05",
+    "tipo": "correzione"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
     "data": "2027-01-08",
