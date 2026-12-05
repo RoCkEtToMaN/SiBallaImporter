@@ -105,7 +105,7 @@ namespace SiBallaImportingData.Service
                     p.No++;
                     p.Organizzatori.Add(KnownVenueStore.MakeKey(e.Organizer ?? "", ""));
                     var titolo = e.PartyName.Trim();
-                    if (p.Titoli.Count < MaxTitoliEsempio && !p.Titoli.Contains(titolo)) p.Titoli.Add(titolo.Length > 60 ? titolo[..60] : titolo);
+                    if (p.Titoli.Count < MaxTitoliEsempio && !p.Titoli.Contains(titolo)) p.Titoli.Add(TestoSicuro.Tronca(titolo, 60));
                 }
             }
             foreach (var (w, p) in tutte)
@@ -158,7 +158,7 @@ namespace SiBallaImportingData.Service
                             string.Join("\n", RegoleImparate().Select(r => "- " + r[2..].Trim())) + "\n";
                 if (File.Exists(p) && File.ReadAllText(p) == testo) return;
                 Directory.CreateDirectory(Path.GetDirectoryName(p)!);
-                File.WriteAllText(p, testo);
+                File.WriteAllText(p, TestoSicuro.Pulisci(testo), TestoSicuro.Utf8);
             }
             catch (Exception ex)
             {
@@ -227,6 +227,9 @@ namespace SiBallaImportingData.Service
                 case ImportData.VerifiedStorico:
                     return Voto.Nessuno;
                 default:
+                    // l'agente aveva scartato la riga ("Agente: scartata …", H = no) e tu hai svuotato la cella: è una tua conferma
+                    if (nota.StartsWith(PrefissoAgente, StringComparison.OrdinalIgnoreCase) && nota.Contains("scartata", StringComparison.OrdinalIgnoreCase))
+                        return Voto.SiTuo;
                     // valore scritto dall'agente (nota "Agente: …"): pubblicato ma non controllato da te, come "nuovo"
                     if (nota.StartsWith(PrefissoAgente, StringComparison.OrdinalIgnoreCase))
                         return e.DateStart.Date < DateTime.Today ? Voto.SiTacito : Voto.Nessuno;
@@ -265,7 +268,7 @@ namespace SiBallaImportingData.Service
                 org.Mercatini += perOrganizzatore.Mercatini;
                 org.Workshop += perOrganizzatore.Workshop;
                 var titolo = primo.PartyName?.Trim() ?? "";
-                if (titolo.Length > 60) titolo = titolo[..60];
+                titolo = TestoSicuro.Tronca(titolo, 60);
                 var titoli = perOrganizzatore.No > 0 && perOrganizzatore.Si == 0 ? org.TitoliNo
                            : perOrganizzatore.Si > 0 && perOrganizzatore.No == 0 ? org.TitoliSi : null;
                 if (titoli is not null && titoli.Count < MaxTitoliEsempio && !titoli.Contains(titolo))

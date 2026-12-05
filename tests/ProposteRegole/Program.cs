@@ -60,3 +60,22 @@ var settimane = ProposteRegole.LavoroPerSettimana(voci, oggi);
 Check(settimane.Count == 2 && settimane[0].Lunedi == new DateTime(2026, 11, 23), "due settimane, dal lunedì 23/11");
 Check(settimane[0].DeciseDalProgramma == 2 && settimane[1].DeciseDalProgramma == 1, "righe decise dal programma per settimana");
 Check(settimane[1].Correzioni == 1 && settimane[1].DeciseDaTe == 1, "correzione e decisione del curatore nella settimana giusta");
+
+// 05/12/2026: titoli in grassetto Unicode e truncatura che non spezza le coppie surrogate
+var grassetto = new string('a', 59) + "𝗪𝗘";
+Check(TestoSicuro.Tronca(grassetto, 60).Length == 59 && !char.IsHighSurrogate(TestoSicuro.Tronca(grassetto, 60)[^1]), "troncatura senza surrogati isolati");
+Check(TestoSicuro.Pulisci("ab\uD835x").Contains('�'), "surrogato isolato sostituito prima di scrivere");
+
+// la conferma di una riga che l'agente aveva scartato (cella svuotata) vale come tua: "west" non diventa "no"
+Event Scarto(string titolo, string org, string nota = "", string luogo = "") => new()
+{
+    PartyName = titolo, Organizer = org, City = "Genova", SheetName = "Serate",
+    DateStart = oggi.AddDays(20), LuogoVerificato = luogo, NotaVerifica = nota,
+};
+var memoriaWest = new List<Event>();
+foreach (var org in new[] { "A", "B", "C", "D", "E", "F" })
+    memoriaWest.Add(Scarto($"West Coast Swing party {org}", org, "", "no"));
+memoriaWest.Add(Scarto("𝗪𝗘𝗦𝗧 𝗖𝗢𝗔𝗦𝗧 𝗦𝗪𝗜𝗡𝗚 ⏐ 𝗣𝗔𝗥𝗧𝗬", "F", "Agente: scartata (no, sicurezza alta) il 04/12/2026: solo WCS.", ""));
+memoriaWest.Add(Scarto("West Coast Swing social", "G", "Agente: scartata (no, sicurezza alta) il 04/12/2026: solo WCS.", ""));
+var imparateWest = MemoriaSerie.Da(memoriaWest).ParoleImparate;
+Check(!imparateWest.Contains("west"), "conferme su righe scartate dall'agente: 'west' non diventa no");
