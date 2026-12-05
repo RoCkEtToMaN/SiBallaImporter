@@ -21126,15 +21126,15 @@
         "city": "Montreal",
         "country": "Canada",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Cat's Corner",
+        "address": "1956 Rue Frontenac",
+        "lat": 45.5326046,
+        "lng": -73.5522635,
+        "geocodedAddress": "1956 Rue Frontenac",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «Cat’s Corner 1956 Rue Frontenac, Montréal, QC H2K 2Z1»; fonte: https://ckut.ca/music/where-its-at-montreal-edition-april-12",
         "stili": [
           "Blues"
         ]
@@ -22838,16 +22838,15 @@
         "city": "Hamburg",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "New Swing Studio / Moritzhof",
+        "address": "Boschstraße 15",
+        "lat": 53.5670267,
+        "lng": 9.9162058,
+        "geocodedAddress": "Boschstraße 15",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-11",
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «New Swing Studio / Boschstraße 15, D, Moritzhof/ 22761 Hamburg»; fonte: https://www.newswinggeneration.de/savoy-in-hamburg-edition-3-13-15-november-mit-barbara-sonny-sugar-usa",
         "stili": [
           "Lindy"
         ]
@@ -45331,6 +45330,41 @@
         "organizer": null,
         "city": "Ljubljana",
         "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "bcn shag festival|barcelona": {
+    "default": {
+      "organizer": "BCN SHAG Festival",
+      "city": "Barcelona",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bcn shag festival 12th": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
         "eventCount": null,
         "venueName": null,
         "address": null,
