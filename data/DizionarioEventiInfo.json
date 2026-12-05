@@ -48145,6 +48145,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -48203,6 +48204,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51630,6 +51632,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
@@ -51667,6 +51670,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Blues"
         ]
@@ -60590,6 +60594,41 @@
         "organizer": null,
         "city": "Kingston upon Hull",
         "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
+      }
+    }
+  },
+  "west in tours w i t alexandra fcr e nicolas eichenberger|tours": {
+    "default": {
+      "organizer": "West In Tours W.I.T, Alexandra Fcr e Nicolas Eichenberger",
+      "city": "Tours",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "winter wit et decembre": {
+        "organizer": null,
+        "city": "Tours",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
