@@ -11566,6 +11566,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "christmas swingtime party": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-05"
       }
     }
   },
@@ -37530,15 +37546,15 @@
         "city": "Celje",
         "country": "Slovenia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Mcc Celjski Mladinski Center",
+        "address": "Mariborska cesta 2",
+        "lat": 46.2320462,
+        "lng": 15.2665403,
+        "geocodedAddress": "Mariborska cesta 2",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «SWING PLESNI VEČER V MCC KAVARNI Mcc Celjski Mladinski Center Mariborska cesta 2, Celje»; fonte: https://mynight.aktualno.si/events/2023-01-21",
         "stili": [
           "Lindy"
         ]
@@ -37570,15 +37586,15 @@
         "city": "Greater London",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Main Hall, Latymer Upper",
+        "address": "King Street",
+        "lat": 51.5267653,
+        "lng": -0.1242849,
+        "geocodedAddress": "King Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «The Main Hall, Latymer Upper, King Street, Hammersmith, London W6 9LR»; fonte: https://www.swingland.com/winter-swing-ball?hash=sidebar",
         "stili": [
           "Lindy"
         ]
@@ -37616,6 +37632,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
         ]
