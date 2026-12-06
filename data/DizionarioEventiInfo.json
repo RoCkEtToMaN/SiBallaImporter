@@ -1960,6 +1960,42 @@
           "Balboa",
           "Lindy"
         ]
+      },
+      "save the date serata con ospiti speciali": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "marathon series season premiere": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -4681,7 +4717,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -7421,7 +7460,10 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy"
+        "Lindy",
+        "Balboa",
+        "Charleston",
+        "Shag"
       ]
     },
     "events": {
@@ -16343,7 +16385,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "the mess around the hague s international festival by hofstad hop": {
@@ -16365,6 +16410,24 @@
           "Charleston",
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "fast feet fever winter": {
+        "organizer": null,
+        "city": "South Holland",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -18623,7 +18686,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "bellmer balboa w the roaring cats live": {
@@ -18638,6 +18704,24 @@
         "geocodedAddress": null,
         "verified": false,
         "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      },
+      "bellmer balboa jam cats session live": {
+        "organizer": null,
+        "city": "Berlin",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -18821,7 +18905,10 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -19900,9 +19987,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Shag"
+        "Balboa"
       ]
     },
     "events": {
@@ -19941,6 +20026,24 @@
         "stili": [
           "Balboa",
           "Shag"
+        ]
+      },
+      "la febbre del giovedi swinghopp al club calenzano": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
         ]
       }
     }
@@ -36794,7 +36897,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "rob dehlinger s alpha rhythm kings live swing music lindy hop": {
@@ -42164,7 +42270,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm": {
@@ -47666,10 +47775,31 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "jive swing lindy rock n roll strolls james bond dance party night": {
+        "organizer": null,
+        "city": "Preston",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "jive swing rock n roll dance party at st teresa s penwortham preston": {
         "organizer": null,
         "city": "Preston",
         "country": "United Kingdom",
@@ -48546,6 +48676,24 @@
         ]
       },
       "tuesday blues feat ben rice for nyeee live blues social having the blues never felt so good": {
+        "organizer": null,
+        "city": "Portland",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      },
+      "tuesday blues ft karen maria capo jonah live blues social having the blues never felt so good": {
         "organizer": null,
         "city": "Portland",
         "country": "United States",
@@ -54128,10 +54276,31 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
     },
     "events": {
       "soiree swing": {
+        "organizer": null,
+        "city": "Saint-Paul",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      },
+      "soiree swing initiation dj set": {
         "organizer": null,
         "city": "Saint-Paul",
         "country": "France",
@@ -60942,6 +61111,814 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-06"
+      }
+    }
+  },
+  "grrc gavle rockin rollin club|gavle": {
+    "default": {
+      "organizer": "GRRC - Gävle Rockin' & Rollin' Club",
+      "city": "Gävle",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "socialdans bugg fox lindy hop och boogie woogie": {
+        "organizer": null,
+        "city": "Gävle",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the heaven live music|hanoi": {
+    "default": {
+      "organizer": "The Heaven LIVE MUSIC",
+      "city": "Hanoi",
+      "country": "Việt Nam",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "heaven s jazz club": {
+        "organizer": null,
+        "city": "Hanoi",
+        "country": "Việt Nam",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06",
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "ponente in swing easy step asd|imperia": {
+    "default": {
+      "organizer": "Ponente in SWING – Easy Step ASD",
+      "city": "Imperia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lo swing al mercatino degli scambi": {
+        "organizer": null,
+        "city": "Imperia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "juliet frew|yavapai county": {
+    "default": {
+      "organizer": "Juliet Frew",
+      "city": "Yavapai County",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing dance": {
+        "organizer": null,
+        "city": "Yavapai County",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "santa fe swing e elli hindmarch|santa fe": {
+    "default": {
+      "organizer": "Santa Fe Swing e Elli Hindmarch",
+      "city": "Santa Fe",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "monday night swing": {
+        "organizer": null,
+        "city": "Santa Fe",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "Odd Fellows Hall",
+        "address": "Cerrillos Road 1125",
+        "lat": 35.6739115,
+        "lng": -105.9604187,
+        "geocodedAddress": "Cerrillos Road 1125",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-06 locale 'Odd Fellows Hall' trovato sulla mappa; il testo dice: «Mondays at Odd Fellows Hall»; fonte: https://www.facebook.com/santafeswing",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the wham re bop boop bam|brescia": {
+    "default": {
+      "organizer": "The Wham! Re-Bop-Boop-Bam",
+      "city": "Brescia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing christmas tree": {
+        "organizer": null,
+        "city": "Brescia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Balboa",
+          "Blues",
+          "Shag",
+          "SoloJazz",
+          "Charleston"
+        ]
+      }
+    }
+  },
+  "portland blues jazz dance society pb j ds robert umali evans e pb j dance events tuesday blues barefoot fusion|portland": {
+    "default": {
+      "organizer": "Portland Blues & Jazz Dance Society (PB&J DS), Robert Umali Evans e PB&J Dance Events Tuesday Blues Barefoot Fusion",
+      "city": "Portland",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "tuesday blues ft doug schafer shoehorn live blues social having the blues never felt so good": {
+        "organizer": null,
+        "city": "Portland",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "dansklubben altira e sara westin|sundsvall": {
+    "default": {
+      "organizer": "Dansklubben Altira e Sara Westin",
+      "city": "Sundsvall",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingfriday socialdans lindy hop": {
+        "organizer": null,
+        "city": "Sundsvall",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "bottoms up e zavod 2 5 1 jazz|lubiana": {
+    "default": {
+      "organizer": "Bottoms Up e Zavod 2-5-1 JAZZ",
+      "city": "Lubiana",
+      "country": "Slovenia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "all genre swing icy isabella jazz collective swing plesni vecer v kazini": {
+        "organizer": null,
+        "city": "Lubiana",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "the swing beat|wesley chapel": {
+    "default": {
+      "organizer": "The Swing Beat",
+      "city": "Wesley Chapel",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "monthly swing dance at the historic fed": {
+        "organizer": null,
+        "city": "Wesley Chapel",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "athens swing central|athens": {
+    "default": {
+      "organizer": "Athens Swing Central",
+      "city": "Athens",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "any swing goes holiday dance": {
+        "organizer": null,
+        "city": "Athens",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "foreverdance parma|parma": {
+    "default": {
+      "organizer": "Foreverdance Parma",
+      "city": "Parma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingin in the night con la musica dal vivo di the hot rods": {
+        "organizer": null,
+        "city": "Parma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "atomic ballroom nikki klaus pedroza e mikey klaus pedroza|santa ana": {
+    "default": {
+      "organizer": "Atomic Ballroom, Nikki Klaus-Pedroza e Mikey Klaus-Pedroza",
+      "city": "Santa Ana",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy christmas swing dance with the campus five at atomic ballroom": {
+        "organizer": null,
+        "city": "Santa Ana",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "omaha jitterbugs|omaha": {
+    "default": {
+      "organizer": "Omaha Jitterbugs",
+      "city": "Omaha",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jitterbugs night out": {
+        "organizer": null,
+        "city": "Omaha",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "britt victoria audra mastertolz e altri 3|chicago": {
+    "default": {
+      "organizer": "Britt Victoria, Audra Mastertolz e altri 3",
+      "city": "Chicago",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
+    },
+    "events": {
+      "bluetopia december": {
+        "organizer": null,
+        "city": "Chicago",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "shake that thing|venlo": {
+    "default": {
+      "organizer": "Shake That Thing",
+      "city": "Venlo",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "shake that thing sylvesterparty": {
+        "organizer": null,
+        "city": "Venlo",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "jiveswing com|watford": {
+    "default": {
+      "organizer": "JiveSwing.Com",
+      "city": "Watford",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "christmas in harlem": {
+        "organizer": null,
+        "city": "Watford",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "big apple dance|carate brianza": {
+    "default": {
+      "organizer": "Big Apple dance",
+      "city": "Carate Brianza",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing big apple polaris": {
+        "organizer": null,
+        "city": "Carate Brianza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swingmaneje|archena": {
+    "default": {
+      "organizer": "Swingmaneje",
+      "city": "Archena",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Shag"
+      ]
+    },
+    "events": {
+      "swing maneje relax festival by tejemaneje": {
+        "organizer": null,
+        "city": "Archena",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "la nuit swing|aubervilliers": {
+    "default": {
+      "organizer": "La Nuit Swing",
+      "city": "Aubervilliers",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "la folie swing": {
+        "organizer": null,
+        "city": "Aubervilliers",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "in the mood to dance kat marion moody e david moody|raleigh": {
+    "default": {
+      "organizer": "In the Mood to Dance, Kat Marion Moody e David Moody",
+      "city": "Raleigh",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the last intensive performance": {
+        "organizer": null,
+        "city": "Raleigh",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }

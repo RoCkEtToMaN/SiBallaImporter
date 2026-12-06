@@ -3085,7 +3085,7 @@
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di Lindy Hop",
+    "motivo": "Gemini: serata e anche workshop. Congresso di più giorni con workshop e feste di social dance.",
     "quando": "2026-12-06"
   },
   "2026-12-06|king swing|annette achhammer|vicenza": {
@@ -4105,8 +4105,8 @@
     "link": "https://www.shanghailindyfestival.com/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e serate di social dance.",
-    "quando": "2026-12-05"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e feste.",
+    "quando": "2026-12-06"
   },
   "2026-12-10|shanghai lindy festival|downtown swing|shanghai": {
     "data": "2026-12-10",
@@ -4238,8 +4238,8 @@
     "link": "https://boogiefeetfestival.com/biw",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di Boogie Woogie con lezioni e feste serali.",
-    "quando": "2026-12-05"
+    "motivo": "Gemini: serata e anche workshop. Festival di Boogie Woogie con lezioni e feste.",
+    "quando": "2026-12-06"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival e boogie invitational weekend biw|oslo": {
     "data": "2026-12-11",
@@ -4570,8 +4570,8 @@
     "link": "https://mecanikaswing.fr/evenements/propulse-balboa-2026/",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con corsi e serate danzanti.",
-    "quando": "2026-12-05"
+    "motivo": "Gemini: serata e anche workshop. Weekend intensivo di Balboa con lezioni e feste.",
+    "quando": "2026-12-06"
   },
   "2026-12-11|rchestra bballak n tabile|instabile culture in movimento|firenze": {
     "data": "2026-12-11",
@@ -6049,13 +6049,14 @@
   },
   "2026-12-16||beyou dance studio|geneva": {
     "data": "2026-12-16",
+    "scheda": "Serate",
     "titolo": "\uD835\uDDD5\uD835\uDDD8\uD835\uDDEC\uD835\uDDE2\uD835\uDDE8 \uD835\uDDE3\uD835\uDDD4\uD835\uDDE5\uD835\uDDE7\uD835\uDDEC ⏐ \uD835\uDDEA\uD835\uDDD8\uD835\uDDE6\uD835\uDDE7 \uD835\uDDD6\uD835\uDDE2\uD835\uDDD4\uD835\uDDE6\uD835\uDDE7 \uD835\uDDE6\uD835\uDDEA\uD835\uDDDC\uD835\uDDE1\uD835\uDDDA ⏐ \uD835\uDDD7\uD835\uDDDD \uD835\uDDE5\uD835\uDDD8\uD835\uDDE6\uD835\uDDE4",
     "organizzatore": "BeYou Dance Studio",
     "citta": "Geneva",
     "link": "https://www.facebook.com/BeYouDanceStudio",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento esclusivamente West Coast Swing, escluso dalle regole.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole del curatore..",
     "quando": "2026-12-06"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -8480,13 +8481,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
+    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di solo West Coast Swing, escluso dalle regole del calendario.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: L'evento è uno stage di solo West Coast Swing, che per le regole del curatore è 'no'..",
     "quando": "2026-12-06"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -8561,6 +8563,16 @@
     "chi": "gemini",
     "motivo": "Gemini: Evento country, escluso dalle regole del curatore.",
     "quando": "2026-12-02"
+  },
+  "2027-01-08|rogalindy a balboa and lindy hop workshop in rogaland||stavanger": {
+    "data": "2027-01-08",
+    "titolo": "RogaLindy: a Balboa and Lindy Hop Workshop in Rogaland",
+    "citta": "Stavanger",
+    "link": "https://www.swingcats.no/rogalindy",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Workshop di più giorni con lezioni e serate danzanti.",
+    "quando": "2026-12-06"
   },
   "2027-01-08|soiree modern swing avec initiation gratuite au west coast swing|modern swing vibes ju lie e paulin truche|metropolitan france": {
     "data": "2027-01-08",
@@ -9232,6 +9244,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival che unisce street jazz dances e hip hop con workshop e feste.",
     "quando": "2026-12-04"
   },
+  "2027-01-29|toronto bal weekend||toronto": {
+    "data": "2027-01-29",
+    "titolo": "Toronto Bal Weekend",
+    "citta": "Toronto",
+    "link": "https://www.torontobalweekend.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con workshop e social dances.",
+    "quando": "2026-12-06"
+  },
   "2027-01-30|blues night live with little boogie boy january|swing in utrecht|utrecht": {
     "data": "2027-01-30",
     "titolo": "Blues night live with Little Boogie Boy (30 January)",
@@ -9853,6 +9875,16 @@
     "motivo": "Gemini: serata e anche workshop. Eventi di più giorni con lezioni e feste con musica dal vivo.",
     "quando": "2026-12-04"
   },
+  "2027-02-26|dayton swing smackdown||dayton": {
+    "data": "2027-02-26",
+    "titolo": "Dayton Swing Smackdown",
+    "citta": "Dayton",
+    "link": "https://daytonswingsmackdown.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento annuale con competizioni, lezioni e social dance.",
+    "quando": "2026-12-06"
+  },
   "2027-02-26|fidgety feet festival||gdansk": {
     "data": "2027-02-26",
     "titolo": "Fidgety Feet Festival",
@@ -9884,6 +9916,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival blues con musica dal vivo e ballo.",
     "quando": "2026-12-04"
+  },
+  "2027-02-27|parkside weekend||eltham victoria": {
+    "data": "2027-02-27",
+    "titolo": "Parkside Weekend",
+    "citta": "Eltham, Victoria",
+    "link": "https://www.facebook.com/parksideweekend",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend festival con workshop di jazz e serate swing.",
+    "quando": "2026-12-06"
   },
   "2027-03-02|debut septembre nouvelle saison west coast swing fit n gym danse club|fabrice crozet|metropolitan france": {
     "data": "2027-03-02",
@@ -11900,8 +11942,8 @@
     "link": "https://swingtyne.com/newcastle-lindy-festival",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop con workshop e tre serate con musica dal vivo.",
-    "quando": "2026-12-05"
+    "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop con lezioni e serate con musica dal vivo.",
+    "quando": "2026-12-06"
   },
   "2027-06-12|soiree rock boogie lindy samedi juin|lauris laeti rocking hop e altri 2|metropolitan france": {
     "data": "2027-06-12",
@@ -11932,6 +11974,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-06-18|balington||wellington": {
+    "data": "2027-06-18",
+    "titolo": "Balington",
+    "citta": "Wellington",
+    "link": "https://www.facebook.com/share/18dup9jpMX/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con lezioni e serate di social dance.",
+    "quando": "2026-12-06"
   },
   "2027-06-18|family hop swingdance for the whole family||steyerberg": {
     "data": "2027-06-18",
