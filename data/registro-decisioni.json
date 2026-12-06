@@ -3719,6 +3719,16 @@
     "motivo": "Gemini: serata e anche workshop. Combina nozioni di base e social dance.",
     "quando": "2026-12-02"
   },
+  "2026-12-08|swing city christmas special ralli hall|swing city|brighton": {
+    "data": "2026-12-08",
+    "titolo": "Swing City Christmas Special @ RALLI HALL",
+    "organizzatore": "Swing City",
+    "citta": "Brighton",
+    "link": "https://www.facebook.com/swingcitybrighton",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-08|swing dance social celebrate swing|celebrate swing lake geneva|walworth county": {
     "data": "2026-12-08",
     "titolo": "Swing Dance Social @ Celebrate Swing",
@@ -4921,6 +4931,16 @@
     "chi": "gemini",
     "quando": "2026-11-25"
   },
+  "2026-12-12|christmas swingalong|pavilion big band norwich e lingwood village hall|norfolk": {
+    "data": "2026-12-12",
+    "titolo": "Christmas Swingalong",
+    "organizzatore": "Pavilion Big Band Norwich e Lingwood Village Hall",
+    "citta": "Norfolk",
+    "link": "https://www.facebook.com/PavilionBigBand",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-12|christmas swingtime party|swingtime bordeaux|metropolitan france": {
     "data": "2026-12-12",
     "titolo": "Christmas Swingtime Party",
@@ -5236,6 +5256,16 @@
     "motivo": "Gemini: serata e anche workshop. Evento di tipo festival o social con workshop e ballo.",
     "quando": "2026-12-02"
   },
+  "2026-12-12|the last chance play the merry dance swing dance mk|the last chance ragtime band lindy hop jazz|milton keynes": {
+    "data": "2026-12-12",
+    "titolo": "The Last Chance play the 'Merry Dance' (Swing Dance MK)",
+    "organizzatore": "The Last Chance Ragtime Band - Lindy Hop Jazz",
+    "citta": "Milton Keynes",
+    "link": "https://www.facebook.com/jazzrag",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-12|the soul masons live at strange brew|the soul masons|western australia": {
     "data": "2026-12-12",
     "titolo": "The Soul Masons Live at Strange Brew",
@@ -5400,6 +5430,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Pratica di ballo veloce basata sulla regola delle practice night.",
     "quando": "2026-12-02"
+  },
+  "2026-12-13|fcs christmas dance with harry evans his flying squirrels|fine city swing|norfolk": {
+    "data": "2026-12-13",
+    "titolo": "FCS Christmas Dance with Harry Evans & His Flying Squirrels!",
+    "organizzatore": "Fine City Swing",
+    "citta": "Norfolk",
+    "link": "http://www.finecityswing.co.uk",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-13|jubilaumsparty jahre fifties record hop|vintage club e barbl kaufer|munich": {
     "data": "2026-12-13",
@@ -6066,7 +6106,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole del curatore (stato 'no')..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è 'no' come da regole del curatore..",
     "quando": "2026-12-06"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -6078,6 +6118,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-16|christmas social|chichester lindy hoppers|chichester": {
+    "data": "2026-12-16",
+    "titolo": "Christmas Social",
+    "organizzatore": "Chichester Lindy Hoppers",
+    "citta": "Chichester",
+    "link": "https://www.facebook.com/ChichesterLindyHoppers",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-16|fast jam a sm|swing maniacs|barcelona": {
     "data": "2026-12-16",
@@ -7041,6 +7091,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-19|swingtime|graham welton e mark andrew bale|norfolk": {
+    "data": "2026-12-19",
+    "titolo": "Swingtime",
+    "organizzatore": "Graham Welton e Mark Andrew Bale",
+    "citta": "Norfolk",
+    "link": "https://www.facebook.com/g.jwelton",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-19|taster von lindy hop|oksana swing dance studio in munich|munich": {
     "data": "2026-12-19",
     "titolo": "Taster von LINDY-HOP",
@@ -7176,6 +7236,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend ed event camp di più giorni dedicato alla blues dance.",
+    "quando": "2026-12-06"
+  },
+  "2026-12-20|bop a lenas christmas ball|ian strop|london": {
+    "data": "2026-12-20",
+    "titolo": "Bop-A-Lenas Christmas Ball 2026",
+    "organizzatore": "Ian Strop",
+    "citta": "London",
+    "link": "https://www.facebook.com/IanStrop",
+    "valore": "nuovo",
+    "chi": "gemini",
     "quando": "2026-12-06"
   },
   "2026-12-20|bridging the lindy hop gap|samantha pincus e aaron jones|new york county": {
@@ -7618,6 +7688,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-22|the swingymabob christmas party|swingymabob dance e hannah colby|norfolk": {
+    "data": "2026-12-22",
+    "titolo": "The Swingymabob Christmas Party!",
+    "organizzatore": "Swingymabob Dance e Hannah Colby",
+    "citta": "Norfolk",
+    "link": "https://www.facebook.com/profile.php?id=61567212299275",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-23|fast jam a sm|swing maniacs|barcelona": {
     "data": "2026-12-23",
     "titolo": "Fast Jam a SM!",
@@ -7898,6 +7978,16 @@
     "motivo": "Gemini: serata e anche workshop. Celebre camp invernale con workshop e feste swing.",
     "quando": "2026-12-04"
   },
+  "2026-12-27|betwixtmas dance|sarah jordan|suffolk": {
+    "data": "2026-12-27",
+    "titolo": "Betwixtmas Dance",
+    "organizzatore": "Sarah Jordan",
+    "citta": "Suffolk",
+    "link": "https://www.facebook.com/sarah.jordan.7906",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-27|brighthelm swing festive tea dance|annie corpe e brighthelm swing tea dance classes balboa lindyhop shag brighton|brighton and hove": {
     "data": "2026-12-27",
     "titolo": "Brighthelm Swing festive tea dance 2026",
@@ -8052,6 +8142,18 @@
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
+  },
+  "2026-12-29|suzie q s inbetweeny party|jive n boogie|hampshire": {
+    "data": "2026-12-29",
+    "scheda": "Serate",
+    "titolo": "Suzie Q's Inbetweeny Party 2026",
+    "organizzatore": "Jive 'n' Boogie",
+    "citta": "Hampshire",
+    "link": "https://www.facebook.com/jivenboogie",
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 06/12/2026: Serata swing/boogie woogie con musica dal vivo organizzata da Jive 'n' Boogie presso Havant ESM Club.. Fonti: https://www.jiveboogie.co.uk/event-details/suzie-qs-inbetweeny-party-2026",
+    "quando": "2026-12-06"
   },
   "2026-12-29|swing dance social celebrate swing|celebrate swing lake geneva|walworth county": {
     "data": "2026-12-29",
@@ -8229,6 +8331,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-31|new years eve vintage dance|andy garner terry benjafield e altri 2|suffolk": {
+    "data": "2026-12-31",
+    "titolo": "New Years Eve Vintage Dance",
+    "organizzatore": "Andy Garner, Terry Benjafield e altri 2",
+    "citta": "Suffolk",
+    "link": "https://www.facebook.com/andy.garner.587",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-31|new years groovers|jazz events amsterdam swing philosophy e kz kompaszaal|north holland": {
     "data": "2026-12-31",
     "titolo": "New Years Groovers",
@@ -8248,6 +8360,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Grande festa di fine anno di stampo swing con musica dal vivo e ballo.",
     "quando": "2026-12-04"
+  },
+  "2026-12-31|nouvel an blues fusion|zak bel|metropolitan france": {
+    "data": "2026-12-31",
+    "titolo": "Nouvel an blues & fusion",
+    "organizzatore": "Zak Bel",
+    "citta": "Metropolitan France",
+    "link": "https://nouvelanbluesfusion20262027.vercel.app/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Capodanno di Blues e fusion con workshop e serate.",
+    "quando": "2026-12-06"
   },
   "2026-12-31|reveillon de la saint sylvestre|grimaldi danse club|metropolitan france": {
     "data": "2026-12-31",
@@ -8548,7 +8671,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: L'evento è uno stage di solo West Coast Swing, stile escluso dal calendario per regola specifica..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: L'evento è uno stage di solo West Coast Swing, escluso dal calendario per regola specifica..",
     "quando": "2026-12-06"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -8885,6 +9008,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di Balboa e Shag con lezioni e serate sociali.",
     "quando": "2026-12-04"
   },
+  "2027-01-15|swingtime|graham welton|norfolk": {
+    "data": "2027-01-15",
+    "titolo": "Swingtime",
+    "organizzatore": "Graham Welton",
+    "citta": "Norfolk",
+    "link": "https://www.facebook.com/g.jwelton",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-01-15|viii costa del swing||benalmadena": {
     "data": "2027-01-15",
     "titolo": "VIII Costa Del Swing",
@@ -8967,6 +9100,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-01-18|another night somewhere venue pending|another night e ania apollo|london": {
+    "data": "2027-01-18",
+    "titolo": "Another Night Somewhere - venue pending",
+    "organizzatore": "Another Night e Ania Apollo",
+    "citta": "London",
+    "link": "https://www.facebook.com/profile.php?id=61578761353154",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-01-19|pratique swing a jussieu jazzin session|rockin flip|ile de france": {
     "data": "2027-01-19",
@@ -9996,6 +10139,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Serata rock and roll senza stili swing citati, coerente con le decisioni sulle altre date della stessa serie..",
     "quando": "2026-12-03"
+  },
+  "2027-02-26|parkside weekend w peter elze|parkside weekend jazz picnic e altri 2|victoria": {
+    "data": "2027-02-26",
+    "titolo": "Parkside Weekend 2027 w/ Peter + Elze",
+    "organizzatore": "Parkside Weekend, Jazz Picnic e altri 2",
+    "citta": "Victoria",
+    "link": "https://www.trybooking.com/DRNCV",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di più giorni con workshop e social dance.",
+    "quando": "2026-12-06"
   },
   "2027-02-26|sofia blues festival||sofia": {
     "data": "2027-02-26",

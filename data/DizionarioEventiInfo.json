@@ -20210,7 +20210,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "back to the roots swing night party": {
@@ -20228,6 +20231,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-11-28",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "rock your christmas swing party by swing smile": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -28324,7 +28345,14 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Shag",
+        "Balboa",
+        "Blues",
+        "SoloJazz"
+      ]
     },
     "events": {
       "lost in the fifties roberto s birthday swing rock n roll con dj luca valentino": {
@@ -28347,6 +28375,25 @@
           "Lindy",
           "Shag",
           "SoloJazz"
+        ]
+      },
+      "rockin christmas is coming to town swing rock n roll party dj cecile": {
+        "organizer": null,
+        "city": "Torino",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Shag"
         ]
       }
     }
@@ -38685,6 +38732,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -50596,6 +50644,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -53914,6 +53963,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -62019,6 +62069,117 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-06"
+      }
+    }
+  },
+  "simone brown|hampshire": {
+    "default": {
+      "organizer": "Simone Brown",
+      "city": "Hampshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas sugarpush": {
+        "organizer": null,
+        "city": "Hampshire",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "anjali khanna|london": {
+    "default": {
+      "organizer": "Anjali Khanna",
+      "city": "London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "get down at the phoenix the december christmas party feat djs jay cee voodoo doll": {
+        "organizer": null,
+        "city": "London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the firebirds|london": {
+    "default": {
+      "organizer": "The Firebirds",
+      "city": "London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "doo wop explosion saturday night at the club": {
+        "organizer": null,
+        "city": "London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
