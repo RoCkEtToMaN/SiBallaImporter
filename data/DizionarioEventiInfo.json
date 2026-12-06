@@ -53788,15 +53788,15 @@
         "city": "Dallas",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Rhythm Room",
+        "address": "2714 1/2 Greenville Ave",
+        "lat": 32.822565,
+        "lng": -96.7698865,
+        "geocodedAddress": "2714 1/2 Greenville Ave",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Location: The Rhythm Room 2714 1/2 Greenville Ave Dallas, Tx 75206»; fonte: https://therhythmroomdancestudio.com/calendar/wednesday-beginner-swing-lindy-hop/2026-06-10",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -53835,6 +53835,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -53872,6 +53873,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
