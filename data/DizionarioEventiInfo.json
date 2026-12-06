@@ -49410,15 +49410,15 @@
         "city": "Québec",
         "country": "Canada",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Les Salons d'Edgar",
+        "address": "263 rue Saint-Vallier Est",
+        "lat": 46.811799994736845,
+        "lng": -71.22584836842105,
+        "geocodedAddress": "263 rue Saint-Vallier Est",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Salons d’Edgar (Les), 263 rue Saint-Vallier Est»; fonte: https://monsaintroch.com/activites-evenements/salons-edgar/les-jeudis-swing-aux-salons-dedgar",
         "stili": [
           "Lindy"
         ]
@@ -49676,6 +49676,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -52201,15 +52202,15 @@
         "city": "Stockholm",
         "country": "Sweden",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Bagarmossens Folkets Hus",
+        "address": "Lillåvagen 44",
+        "lat": 59.2768735,
+        "lng": 18.1326665,
+        "geocodedAddress": "Lillåvagen 44",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «at Bagarmossens Folkets Hus, Lillåvagen 44, SE-128 45 Stockholm, Sverige, Stockholm, Sweden»; fonte: https://allevents.in/stockholm/rhythm-a-night-music-and-dance-party/200030834279947",
         "stili": [
           "Lindy"
         ]
@@ -52241,15 +52242,15 @@
         "city": "Nashville",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Global Education Center",
+        "address": "4822 Charlotte Ave",
+        "lat": 36.1602069,
+        "lng": -86.7956298,
+        "geocodedAddress": "4822 Charlotte Ave",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Location: The Global Education Center 4822 Charlotte Ave. #3»; fonte: https://swingdancenashville.com",
         "stili": [
           "Lindy"
         ]
@@ -52281,15 +52282,15 @@
         "city": "Amsterdam",
         "country": "Netherlands",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Kompaszaal",
+        "address": "KNSM-Laan 311",
+        "lat": 52.3772998,
+        "lng": 4.9397769,
+        "geocodedAddress": "KNSM-Laan 311",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «WHERE: Kompaszaal, KNSM-Laan 311, Amsterdam»; fonte: https://e-swing.it/events/swinging-christmas-compasballroom-stompers/140755",
         "stili": [
           "Lindy"
         ]
