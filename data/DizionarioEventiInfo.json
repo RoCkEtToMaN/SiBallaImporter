@@ -51986,6 +51986,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -52014,15 +52015,15 @@
         "city": "Helsinki",
         "country": "Finland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Jazz Factory",
+        "address": "Suvilahdenkatu 10",
+        "lat": 60.188197,
+        "lng": 24.9688343,
+        "geocodedAddress": "Suvilahdenkatu 10",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «LOCATION Jazz Factory, Suvilahdenkatu 10, Helsinki»; fonte: https://thedanceatlas.com/events/balboa-fridays/135241",
         "stili": [
           "Balboa"
         ]
@@ -52060,6 +52061,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa"
         ]
@@ -52088,15 +52090,15 @@
         "city": "Gothenburg",
         "country": "Sweden",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Forum",
+        "address": "Doktor Fries torg 7",
+        "lat": 57.6838035,
+        "lng": 11.9716835,
+        "geocodedAddress": "Doktor Fries torg 7",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «BAW - Blues After Work, Doktor Fries torg 7, Göteborg, Gothenburg»; fonte: https://allevents.in/gothenburg/baw-blues-after-work/200030773677652",
         "stili": [
           "Blues"
         ]
@@ -52162,15 +52164,15 @@
         "city": "Stockholm",
         "country": "Sweden",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Swedish Swing Society",
+        "address": "Odengatan 89",
+        "lat": 59.3416337,
+        "lng": 18.0465203,
+        "geocodedAddress": "Odengatan 89",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Swedish Swing Society, Odengatan 89 (T-Odenplan) Stockholm, Sweden»; fonte: https://swingout.app/sv/event/friday-night-shuffle-december-2026-284",
         "stili": [
           "Balboa"
         ]
