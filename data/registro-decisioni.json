@@ -2847,7 +2847,7 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
-    "quando": "2026-12-04"
+    "quando": "2026-12-06"
   },
   "2026-12-06|balswingswing teadance theme silver|regina mader e heidel bal|heidelberg": {
     "data": "2026-12-06",
@@ -3023,6 +3023,28 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-06|heaven s jazz club|the heaven live music|hanoi": {
+    "data": "2026-12-06",
+    "titolo": "HEAVEN'S JAZZ CLUB",
+    "organizzatore": "The Heaven LIVE MUSIC",
+    "citta": "Hanoi",
+    "link": "https://www.facebook.com/profile.php?id=61592921885128",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
+  "2026-12-06|il branzo della domenica pranzo e ballo|la balera dell ortica|milano": {
+    "data": "2026-12-06",
+    "scheda": "Serate",
+    "titolo": "Il “Branzo” della domenica – pranzo e ballo",
+    "organizzatore": "La Balera Dell'Ortica",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/baleradellortica",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: La Balera Dell'Ortica propone pranzi e balli generici non specificamente swing (come confermato da edizioni precedenti simili giudicate no).. Fonti: https://www.facebook.com/baleradellortica",
+    "quando": "2026-12-06"
+  },
   "2026-12-06|jingle bell jive at the national army museum|swingdanceuk|greater london": {
     "data": "2026-12-06",
     "titolo": "Jingle Bell Jive at the National Army Museum",
@@ -3063,8 +3085,8 @@
     "link": "https://xswingcongress.wixsite.com/king",
     "valore": "nuovo",
     "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Swing congress internazionale con lezioni e feste.",
-    "quando": "2026-12-04"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di Lindy Hop",
+    "quando": "2026-12-06"
   },
   "2026-12-06|king swing|annette achhammer|vicenza": {
     "data": "2026-12-06",
@@ -3097,6 +3119,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-06|lo swing al mercatino degli scambi|ponente in swing easy step asd|imperia": {
+    "data": "2026-12-06",
+    "titolo": "Lo Swing al Mercatino degli Scambi",
+    "organizzatore": "Ponente in SWING – Easy Step ASD",
+    "citta": "Imperia",
+    "link": "https://www.facebook.com/ponenteinswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-06|oh my potato crea la tua carta da regalo laboratorio creativo a ritmo di swing|swing al teatro|cosenza": {
     "data": "2026-12-06",
     "scheda": "Serate",
@@ -3108,6 +3140,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Si tratta di un laboratorio creativo (crea la tua carta da regalo), non di un evento di ballo swing. Va scartato.. Fonti: https://www.facebook.com/swingalteatro",
     "quando": "2026-12-04"
+  },
+  "2026-12-06|postponed till four seasons sunday social|swingsters melanie lipman e mike amin|bedford": {
+    "data": "2026-12-06",
+    "titolo": "POSTPONED till 2027 - Four Seasons Sunday Social",
+    "organizzatore": "Swingsters, Melanie Lipman e Mike Amin",
+    "citta": "Bedford",
+    "link": "https://www.facebook.com/dance.swingsters",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento posticipato al 2027, non attivo",
+    "quando": "2026-12-06"
   },
   "2026-12-06|savoy swingtime ball sunday|circle 05|rimini": {
     "data": "2026-12-06",
@@ -3143,6 +3186,16 @@
     "chi": "gemini",
     "motivo": "Gemini: mercatino, va in Bacheca. Evento incentrato su second-hand, upcycling e pranzo con social dance.",
     "quando": "2026-12-04"
+  },
+  "2026-12-06|socialdans bugg fox lindy hop och boogie woogie|grrc gavle rockin rollin club|gavle": {
+    "data": "2026-12-06",
+    "titolo": "Socialdans bugg, fox, lindy hop och boogie woogie",
+    "organizzatore": "GRRC - Gävle Rockin' & Rollin' Club",
+    "citta": "Gävle",
+    "link": "https://www.facebook.com/grrcnu",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-06|sonata westie|sonata room laura powell e brandon kwae|los angeles county": {
     "data": "2026-12-06",
@@ -3227,6 +3280,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-06|swing dance|juliet frew|yavapai county": {
+    "data": "2026-12-06",
+    "titolo": "Swing Dance!",
+    "organizzatore": "Juliet Frew",
+    "citta": "Yavapai County",
+    "link": "https://www.facebook.com/juliet.etcetera",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-06|swing konzert miss betty plays swing|florentine swingt|linz": {
     "data": "2026-12-06",
     "titolo": "Swing Konzert: MISS BETTY PLAYS SWING!",
@@ -3299,6 +3362,26 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-07|california boogie doo wop club|doo wop boogiedancers|venezia": {
+    "data": "2026-12-07",
+    "titolo": "California Boogie | Doo-Wop Club",
+    "organizzatore": "Doo-Wop Boogiedancers",
+    "citta": "Venezia",
+    "link": "https://www.facebook.com/doowopboogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
+  "2026-12-07|crossroads swing boogie boogie e rock n roll dal vivo|crossroads 50|ancona": {
+    "data": "2026-12-07",
+    "titolo": "Crossroads'50 - Swing, Boogie, Boogie e Rock'n'Roll dal vivo",
+    "organizzatore": "Crossroads'50",
+    "citta": "Ancona",
+    "link": "https://www.facebook.com/profile.php?id=61577434143987",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-07|fizz swing dance|fizz swing dance|cook county": {
     "data": "2026-12-07",
     "titolo": "Fizz Swing Dance",
@@ -3351,6 +3434,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-07|monday night swing|santa fe swing e elli hindmarch|santa fe": {
+    "data": "2026-12-07",
+    "titolo": "Monday Night Swing!",
+    "organizzatore": "Santa Fe Swing e Elli Hindmarch",
+    "citta": "Santa Fe",
+    "link": "https://www.facebook.com/santafeswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-07|serata rockabilly rhythm blues e jump blues|studio75|perugia": {
     "data": "2026-12-07",
     "titolo": "Serata Rockabilly, Rhythm & Blues e Jump Blues",
@@ -3381,6 +3474,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-07|swing christmas tree|the wham re bop boop bam|brescia": {
+    "data": "2026-12-07",
+    "titolo": "Swing Christmas Tree",
+    "organizzatore": "The Wham! Re-Bop-Boop-Bam",
+    "citta": "Brescia",
+    "link": "https://thewham.it/eventi/wham-social-swing-night-26",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-07|swing de luxe hosten|vaxjo lindy circle|kronoberg county": {
     "data": "2026-12-07",
@@ -3479,6 +3582,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-08|bellmer balboa jam cats session live|bellmer balboa|berlin": {
+    "data": "2026-12-08",
+    "titolo": "Bellmer Balboa: Jam Cats Session - LIVE ! ! !",
+    "organizzatore": "Bellmer Balboa",
+    "citta": "Berlin",
+    "link": "https://www.facebook.com/bellmerbalboa",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-08|big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm|big band alumni|los angeles county": {
     "data": "2026-12-08",
     "titolo": "Big Band Alumni Tuesday Morning Rehearsal and Dance - Canoga Park Elks Lodge, 11am-1pm",
@@ -3510,6 +3623,16 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
+  },
+  "2026-12-08|fizz swing dance|fizz swing dance|evanston": {
+    "data": "2026-12-08",
+    "titolo": "Fizz Swing Dance",
+    "organizzatore": "Fizz Swing Dance",
+    "citta": "Evanston",
+    "link": "https://www.facebook.com/FizzSwingDance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-08|lindy hop night|ooh poo pah doo|metropolitan france": {
     "data": "2026-12-08",
@@ -3800,6 +3923,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-09|tuesday blues ft doug schafer shoehorn live blues social having the blues never felt so good|portland blues jazz dance society pb j ds robert umali evans e pb j dance events tuesday blues barefoot fusion|portland": {
+    "data": "2026-12-09",
+    "titolo": "Tuesday Blues ft. Doug Schafer & Shoehorn - Live Blues Social - Having the blues never felt so good",
+    "organizzatore": "Portland Blues & Jazz Dance Society (PB&J DS), Robert Umali Evans e PB&J Dance Events Tuesday Blues Barefoot Fusion",
+    "citta": "Portland",
+    "link": "https://www.facebook.com/PBJDS",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-09|wednesday night hop social dance|cats corner moriska paviljongen e oresund swing blues dance calendar|skane county": {
     "data": "2026-12-09",
     "titolo": "Wednesday Night Hop | Social dance | 9/12",
@@ -3943,6 +4076,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-10|rob dehlinger s alpha rhythm kings live swing music lindy hop|cat s corner rob dehlinger music e rob dehlinger and his alpha rhythm kings|san francisco": {
+    "data": "2026-12-10",
+    "titolo": "Rob Dehlinger's Alpha Rhythm Kings - Live Swing Music & Lindy Hop",
+    "organizzatore": "Cat's Corner, Rob Dehlinger Music e Rob Dehlinger and His Alpha Rhythm Kings",
+    "citta": "San Francisco",
+    "link": "http://www.CatsCornerSF.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-10|santa swing wsdc event sold out|santa swing e marcin skalski|krakow": {
     "data": "2026-12-10",
@@ -4282,6 +4425,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-11|jive swing rock n roll dance party at st teresa s penwortham preston|anthony david padgett|preston": {
+    "data": "2026-12-11",
+    "titolo": "Jive Swing Rock n Roll Dance Party at St Teresa's Penwortham, Preston",
+    "organizzatore": "Anthony David Padgett",
+    "citta": "Preston",
+    "link": "https://www.facebook.com/lindy.jive",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-11|learn to swing dance level up hour lesson social with ottawa swing dance society|ottawa swing dance society osds|ontario": {
     "data": "2026-12-11",
     "titolo": "✨Learn to Swing Dance + Level Up Hour ✨Lesson + Social with Ottawa Swing Dance Society",
@@ -4420,6 +4573,16 @@
     "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con corsi e serate danzanti.",
     "quando": "2026-12-05"
   },
+  "2026-12-11|rchestra bballak n tabile|instabile culture in movimento|firenze": {
+    "data": "2026-12-11",
+    "titolo": "\uD835\uDDE2\uD835\uDDFF\uD835\uDDF0\uD835\uDDF5\uD835\uDDF2\uD835\uDE00\uD835\uDE01\uD835\uDDFF\uD835\uDDEE \uD835\uDDD4\uD835\uDDEF\uD835\uDDEF\uD835\uDDEE\uD835\uDDF9\uD835\uDDF9\uD835\uDDEE\uD835\uDDF8 @\uD835\uDDDC\uD835\uDDFB\uD835\uDDE6\uD835\uDE01\uD835\uDDEE\uD835\uDDEF\uD835\uDDF6\uD835\uDDF9\uD835\uDDF2",
+    "organizzatore": "InStabile - Culture in movimento",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/InStabileFirenze",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-11|rendez vous balboa a bordeaux|philippe pigeard|metropolitan france": {
     "data": "2026-12-11",
     "titolo": "Rendez-Vous BALBOA à BORDEAUX",
@@ -4540,6 +4703,16 @@
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
   },
+  "2026-12-11|swingfriday socialdans lindy hop|dansklubben altira e sara westin|sundsvall": {
+    "data": "2026-12-11",
+    "titolo": "SwingFriday - Socialdans Lindy hop",
+    "organizzatore": "Dansklubben Altira e Sara Westin",
+    "citta": "Sundsvall",
+    "link": "https://www.facebook.com/dansklubbenaltira",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-11|swingin castle shag|sunny side swing e darmstadt swing friends|landkreis fulda": {
     "data": "2026-12-11",
     "titolo": "Swingin´ Castle - Shag Edition",
@@ -4632,7 +4805,7 @@
     "link": "https://www.facebook.com/Gdsclarascuoladiballo",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-04"
+    "quando": "2026-12-06"
   },
   "2026-12-12|2eme booster balboa danse swing bordeaux atelier sante|asso tap swing bernard cluzel e audrey caudan|metropolitan france": {
     "data": "2026-12-12",
@@ -4645,6 +4818,16 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Atelier intensivo di balboa.",
     "quando": "2026-12-02"
   },
+  "2026-12-12|all genre swing icy isabella jazz collective swing plesni vecer v kazini|bottoms up e zavod 2 5 1 jazz|lubiana": {
+    "data": "2026-12-12",
+    "titolo": "All-genre swing - Icy Isabella Jazz Collective & swing plesni večer V KAZINI",
+    "organizzatore": "Bottoms Up e Zavod 2-5-1 JAZZ",
+    "citta": "Lubiana",
+    "link": "https://linktr.ee/BottomsupLjubljana",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-12|all genre swing jam session swing plesni vecer v kazini|bottoms up|lubiana": {
     "data": "2026-12-12",
     "titolo": "All-genre swing - JAM SESSION & swing plesni večer V KAZINI",
@@ -4654,6 +4837,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-12|any swing goes holiday dance|athens swing central|athens": {
+    "data": "2026-12-12",
+    "titolo": "Any Swing Goes Holiday Dance",
+    "organizzatore": "Athens Swing Central",
+    "citta": "Athens",
+    "link": "https://www.facebook.com/AthensSwingCentral",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-12|atelier blues let s stretch|cat s corner|montreal administrative region": {
     "data": "2026-12-12",
@@ -4863,6 +5056,16 @@
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
     "quando": "2026-11-24"
+  },
+  "2026-12-12|monthly swing dance at the historic fed|the swing beat|wesley chapel": {
+    "data": "2026-12-12",
+    "titolo": "Monthly Swing Dance at the historic Fed!",
+    "organizzatore": "The Swing Beat",
+    "citta": "Wesley Chapel",
+    "link": "https://www.facebook.com/profile.php?id=61582901685113",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-12|mtl holiday x change wknd|studio 88 swing|montreal administrative region": {
     "data": "2026-12-12",
@@ -5227,7 +5430,7 @@
     "link": "https://www.facebook.com/loswingdelprincipemilano",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-04"
+    "quando": "2026-12-06"
   },
   "2026-12-13|mama shakers f live at sgt pepper s jazz club|sam verbeek|north holland": {
     "data": "2026-12-13",
@@ -5261,6 +5464,17 @@
     "chi": "gemini",
     "motivo": "Gemini: Evento country, escluso dalle regole e dalla storia organizzatore.",
     "quando": "2026-12-02"
+  },
+  "2026-12-13|mompiano fiera di natale|the wham re bop boop bam|brescia": {
+    "data": "2026-12-13",
+    "titolo": "Mompiano Fiera di Natale",
+    "organizzatore": "The Wham! Re-Bop-Boop-Bam",
+    "citta": "Brescia",
+    "link": "https://www.facebook.com/whamswingbrescia",
+    "valore": "mercatino",
+    "chi": "gemini",
+    "motivo": "Gemini: mercatino, va in Bacheca. Mercatino di Natale con eventi correlati ma non è una serata di ballo.",
+    "quando": "2026-12-06"
   },
   "2026-12-13|mystery tea dance with mama tokus the official one plus bring and buy|south west lindy hoppers|devon and torbay": {
     "data": "2026-12-13",
@@ -5302,7 +5516,8 @@
     "link": "https://www.facebook.com/roffafastfeet",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-04"
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e social dance confermati.",
+    "quando": "2026-12-06"
   },
   "2026-12-13|santa l oca social fast feet|boogie killers|parma": {
     "data": "2026-12-13",
@@ -5407,6 +5622,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-13|sunday swing vibes the jiminy|the jiminy|verona": {
+    "data": "2026-12-13",
+    "titolo": "SUNDAY SWING VIBES     @ The Jiminy",
+    "organizzatore": "The Jiminy",
+    "citta": "Verona",
+    "link": "https://www.facebook.com/thejiminy.vr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-13|swing dance with john wriggle s little slam|gottaswing|montgomery county": {
     "data": "2026-12-13",
@@ -5601,6 +5826,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-14|monday night swing|santa fe swing e elli hindmarch|santa fe": {
+    "data": "2026-12-14",
+    "titolo": "Monday Night Swing!",
+    "organizzatore": "Santa Fe Swing e Elli Hindmarch",
+    "citta": "Santa Fe",
+    "link": "https://www.facebook.com/santafeswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-14|special social dance with taster talk and live band pol belardi friends come a la maison|swing dance luxembourg asbl|canton luxembourg": {
     "data": "2026-12-14",
@@ -5814,18 +6049,14 @@
   },
   "2026-12-16||beyou dance studio|geneva": {
     "data": "2026-12-16",
-    "scheda": "Serate",
     "titolo": "\uD835\uDDD5\uD835\uDDD8\uD835\uDDEC\uD835\uDDE2\uD835\uDDE8 \uD835\uDDE3\uD835\uDDD4\uD835\uDDE5\uD835\uDDE7\uD835\uDDEC ⏐ \uD835\uDDEA\uD835\uDDD8\uD835\uDDE6\uD835\uDDE7 \uD835\uDDD6\uD835\uDDE2\uD835\uDDD4\uD835\uDDE6\uD835\uDDE7 \uD835\uDDE6\uD835\uDDEA\uD835\uDDDC\uD835\uDDE1\uD835\uDDDA ⏐ \uD835\uDDD7\uD835\uDDDD \uD835\uDDE5\uD835\uDDD8\uD835\uDDE6\uD835\uDDE4",
     "organizzatore": "BeYou Dance Studio",
     "citta": "Geneva",
     "link": "https://www.facebook.com/BeYouDanceStudio",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Il West Coast Swing quando è l'unico stile è 'no' secondo le regole del curatore..",
-    "quando": "2026-12-04",
-    "curatore": "(vuoto = confermata)",
-    "curatoreIl": "2026-12-05",
-    "tipo": "correzione"
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento esclusivamente West Coast Swing, escluso dalle regole.",
+    "quando": "2026-12-06"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
     "data": "2026-12-16",
@@ -5877,6 +6108,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-16|open day|texans country dance sardegna|cagliari": {
+    "data": "2026-12-16",
+    "titolo": "Open day",
+    "organizzatore": "Texans Country Dance Sardegna",
+    "citta": "Cagliari",
+    "link": "https://www.facebook.com/share/1F34sLtN8Y/",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: L'organizzatore è di country dance, escluso dalle regole.",
+    "quando": "2026-12-06"
+  },
   "2026-12-16|shuffle cafe christmas session live hot club du nax at|balboa baby vienna e sandra hartbach|vienna": {
     "data": "2026-12-16",
     "titolo": "Shuffle Café Christmas Session - Live: Hot Club Du Nax (AT)",
@@ -5886,6 +6128,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-16|soiree swing initiation dj set|jazz cocoon|saint paul": {
+    "data": "2026-12-16",
+    "titolo": "Soirée Swing Initiation | Dj Set",
+    "organizzatore": "Jazz Cocoon",
+    "citta": "Saint-Paul",
+    "link": "https://www.facebook.com/JazzCocoon",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Serata con lezione di iniziazione (initiation) inclusa.",
+    "quando": "2026-12-06"
   },
   "2026-12-16|soiree swing|jazz cocoon|reunion": {
     "data": "2026-12-16",
@@ -5926,6 +6179,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-16|tuesday blues ft karen maria capo jonah live blues social having the blues never felt so good|portland blues jazz dance society pb j ds e pb j dance events tuesday blues barefoot fusion|portland": {
+    "data": "2026-12-16",
+    "titolo": "Tuesday Blues ft. Karen Maria Capo & Jonah - Live Blues Social - Having the blues never felt so good",
+    "organizzatore": "Portland Blues & Jazz Dance Society (PB&J DS) e PB&J Dance Events Tuesday Blues Barefoot Fusion",
+    "citta": "Portland",
+    "link": "https://www.facebook.com/PBJDS",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-16|wednesday hop at cafe sport|bauke van der heijden e de leuvense hoppers|flemish brabant": {
     "data": "2026-12-16",
@@ -6040,6 +6303,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-17|la febbre del giovedi swinghopp al club calenzano|scuola di ballo swing hopp florence e claudio brinati|firenze": {
+    "data": "2026-12-17",
+    "titolo": "La Febbre del Giovedì SwingHopp  al Club 85 Calenzano",
+    "organizzatore": "Scuola Di Ballo Swing hopp Florence e Claudio Brinati",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/comparinimauro",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-17|la jam swing du cafe ginette|toulouse hot club e cafe ginette|occitania": {
     "data": "2026-12-17",
@@ -6352,6 +6625,16 @@
     "motivo": "Gemini: serata e anche workshop. Festa da ballo swing che include una lezione di iniziazione.",
     "quando": "2026-12-02"
   },
+  "2026-12-18|swingin in the night con la musica dal vivo di the hot rods|foreverdance parma|parma": {
+    "data": "2026-12-18",
+    "titolo": "Swingin' in The Night con la musica dal vivo di \" The Hot Rods\"",
+    "organizzatore": "Foreverdance Parma",
+    "citta": "Parma",
+    "link": "https://www.facebook.com/profile.php?id=61594062053551",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-18|swiss open wcs|swiss open west coast swing alexandre peducasse e ludovic pelegrin pardou|geneva": {
     "data": "2026-12-18",
     "titolo": "Swiss Open WCS 2026",
@@ -6544,6 +6827,26 @@
     "motivo": "Gemini: serata e anche workshop. Festival o evento di più giorni con social dance.",
     "quando": "2026-11-28"
   },
+  "2026-12-19|jitterbugs night out|omaha jitterbugs|omaha": {
+    "data": "2026-12-19",
+    "titolo": "Jitterbugs Night Out",
+    "organizzatore": "Omaha Jitterbugs",
+    "citta": "Omaha",
+    "link": "https://jitterbugs.org/events/jitterbugs-night-out",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
+  "2026-12-19|lindy christmas swing dance with the campus five at atomic ballroom|atomic ballroom nikki klaus pedroza e mikey klaus pedroza|santa ana": {
+    "data": "2026-12-19",
+    "titolo": "Lindy Christmas Swing Dance with The Campus Five at ATOMIC Ballroom!",
+    "organizzatore": "Atomic Ballroom, Nikki Klaus-Pedroza e Mikey Klaus-Pedroza",
+    "citta": "Santa Ana",
+    "link": "https://atomicballroom.com/lindychristmas",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-19|lindy hop in one week end|shake that swing|ile de france": {
     "data": "2026-12-19",
     "titolo": "Lindy Hop in One Week-End",
@@ -6664,6 +6967,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-19|soiree de noel boogie woogie lindy hop|only swing e michael marquet|liege": {
+    "data": "2026-12-19",
+    "titolo": "Soirée de Noël – Boogie Woogie & Lindy Hop !",
+    "organizzatore": "Only Swing e Michaël Marquet",
+    "citta": "Liège",
+    "link": "https://www.facebook.com/profile.php?id=61554897958520",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-19|soiree rock boogie lindy samedi decembre|lauris laeti rocking hop e altri 2|metropolitan france": {
     "data": "2026-12-19",
@@ -6842,6 +7155,17 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-02"
+  },
+  "2026-12-20|bluetopia december|britt victoria audra mastertolz e altri 3|chicago": {
+    "data": "2026-12-20",
+    "titolo": "Bluetopia: December 2026",
+    "organizzatore": "Britt Victoria, Audra Mastertolz e altri 3",
+    "citta": "Chicago",
+    "link": "https://www.facebook.com/britt.victoria",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend ed event camp di più giorni dedicato alla blues dance.",
+    "quando": "2026-12-06"
   },
   "2026-12-20|bridging the lindy hop gap|samantha pincus e aaron jones|new york county": {
     "data": "2026-12-20",
@@ -7118,6 +7442,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-21|monday night swing|santa fe swing e elli hindmarch|santa fe": {
+    "data": "2026-12-21",
+    "titolo": "Monday Night Swing!",
+    "organizzatore": "Santa Fe Swing e Elli Hindmarch",
+    "citta": "Santa Fe",
+    "link": "https://www.facebook.com/santafeswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-21|monday swing party with the swingin hermlins ballhaus berlin|swing base|berlin": {
     "data": "2026-12-21",
     "titolo": "Monday Swing - Party with the Swingin' Hermlins @Ballhaus Berlin",
@@ -7137,6 +7471,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-22|big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm|big band alumni|los angeles county": {
+    "data": "2026-12-22",
+    "titolo": "Big Band Alumni Tuesday Morning Rehearsal and Dance - Canoga Park Elks Lodge, 11am-1pm",
+    "organizzatore": "Big Band Alumni",
+    "citta": "Los Angeles County",
+    "link": "http://www.BigBandAlumni.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2026-12-22|christmas party the west connection|l a west|metropolitan france": {
     "data": "2026-12-22",
@@ -7596,6 +7940,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-28|monday night swing|santa fe swing e elli hindmarch|santa fe": {
+    "data": "2026-12-28",
+    "titolo": "Monday Night Swing!",
+    "organizzatore": "Santa Fe Swing e Elli Hindmarch",
+    "citta": "Santa Fe",
+    "link": "https://www.facebook.com/santafeswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-29|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|los angeles county": {
     "data": "2026-12-29",
     "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
@@ -7742,6 +8096,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2026-12-30|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2026-12-30",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-30|tuesday blues feat ben rice for nyeee live blues social having the blues never felt so good|portland blues jazz dance society pb j ds e pb j dance events tuesday blues barefoot fusion|multnomah county": {
     "data": "2026-12-30",
     "titolo": "Tuesday Blues feat. Ben Rice for NYEEE - Live Blues Social - Having the blues never felt so good",
@@ -7834,6 +8198,16 @@
     "chi": "gemini",
     "quando": "2026-11-25"
   },
+  "2026-12-31|shake that thing sylvesterparty|shake that thing|venlo": {
+    "data": "2026-12-31",
+    "titolo": "Shake That Thing Sylvesterparty",
+    "organizzatore": "Shake That Thing",
+    "citta": "Venlo",
+    "link": "https://www.facebook.com/shakethatthingvenlo",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2026-12-31|shuffle cafe silvester|balboa baby vienna e sandra hartbach|vienna": {
     "data": "2026-12-31",
     "titolo": "Shuffle Café Silvester Edition",
@@ -7924,6 +8298,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Evento di Capodanno con lezioni e feste di ballo.",
     "quando": "2026-11-25"
+  },
+  "2027-01-02|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-01-02",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-01-02|serata danzante|country heels|bolzano": {
     "data": "2027-01-02",
@@ -8030,6 +8414,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-06|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-01-06",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-01-06|wednesday night hop swing dance drop in class social|the swing project e jessie brooks|cf": {
     "data": "2027-01-06",
     "titolo": "Wednesday Night Hop - Swing Dance Drop In Class & Social",
@@ -8086,18 +8480,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
-    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Evento di solo West Coast Swing, escluso dalle regole del curatore..",
-    "quando": "2026-12-04",
-    "curatore": "(vuoto = confermata)",
-    "curatoreIl": "2026-12-05",
-    "tipo": "correzione"
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento di solo West Coast Swing, escluso dalle regole del calendario.",
+    "quando": "2026-12-06"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
     "data": "2027-01-08",
@@ -8193,6 +8583,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di blues dance di più giorni con lezioni e feste.",
     "quando": "2026-12-04"
   },
+  "2027-01-08|swing big apple polaris|big apple dance|carate brianza": {
+    "data": "2027-01-08",
+    "titolo": "SWING Big Apple - POLARIS",
+    "organizzatore": "Big Apple dance",
+    "citta": "Carate Brianza",
+    "link": "https://www.facebook.com/bigappledance.novamilanese",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-01-08|the battle||toulouse": {
     "data": "2027-01-08",
     "titolo": "The Battle",
@@ -8235,6 +8635,17 @@
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
     "quando": "2026-12-04"
   },
+  "2027-01-09|a l rquemuse|la swing ambassade e arquemuse ecole de musique|quebec": {
+    "data": "2027-01-09",
+    "titolo": "\uD835\uDC12\uD835\uDC0E\uD835\uDC08\uD835\uDC11\uD835\uDC04́\uD835\uDC04 \uD835\uDC03\uD835\uDC00\uD835\uDC0D\uD835\uDC12\uD835\uDC00\uD835\uDC0D\uD835\uDC13\uD835\uDC04 \uD835\uDC01\uD835\uDC00\uD835\uDC0D\uD835\uDC03 \uD835\uDC0B\uD835\uDC08\uD835\uDC15\uD835\uDC04     \uD835\uDC4È \uD835\uDC59'\uD835\uDC34\uD835\uDC5F\uD835\uDC5E\uD835\uDC62\uD835\uDC52\uD835\uDC5A\uD835\uDC62\uD835\uDC60\uD835\uDC52",
+    "organizzatore": "La Swing Ambassade e Arquemuse, école de musique",
+    "citta": "Québec",
+    "link": "https://www.facebook.com/laswingambassade",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
+    "quando": "2026-12-06"
+  },
   "2027-01-09|modena country polisportiva san faustino modena|wild angels country dance|modena": {
     "data": "2027-01-09",
     "titolo": "Modena Country, Polisportiva San Faustino Modena",
@@ -8245,6 +8656,16 @@
     "chi": "gemini",
     "motivo": "Gemini: Evento di country dance, escluso dalle regole.",
     "quando": "2026-12-02"
+  },
+  "2027-01-10|save the date serata con ospiti speciali|the zenaswingers swing a genova|genova": {
+    "data": "2027-01-10",
+    "titolo": "SAVE THE DATE - SERATA CON OSPITI SPECIALI",
+    "organizzatore": "The Zenaswingers - Swing a Genova",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/zenaswingersofficialpage",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-01-11|pepita party|pepita|budapest": {
     "data": "2027-01-11",
@@ -8265,6 +8686,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-01-13|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-01-13",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-01-14|atelier soiree wcs|nantes west|metropolitan france": {
     "data": "2027-01-14",
@@ -8476,6 +8907,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-01-20|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-01-20",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-01-21|la jam swing du cafe ginette|toulouse hot club e cafe ginette|occitania": {
     "data": "2027-01-21",
     "titolo": "La Jam Swing du Café Ginette - 2026 / 2027 !",
@@ -8560,6 +9001,17 @@
     "motivo": "Gemini: serata e anche workshop. Lezione di prova iniziale seguita da serata swing.",
     "quando": "2026-11-28"
   },
+  "2027-01-22|marathon series season premiere|the zenaswingers swing a genova|genova": {
+    "data": "2027-01-22",
+    "titolo": "MARATHON SERIES - SEASON PREMIERE",
+    "organizzatore": "The Zenaswingers - Swing a Genova",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/zenaswingersofficialpage",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Edizione speciale di marathon con social dance ed eventi di più giorni.",
+    "quando": "2026-12-06"
+  },
   "2027-01-22|rip it up live rock n roll|the lawns taunton|somerset": {
     "data": "2027-01-22",
     "scheda": "Serate",
@@ -8623,6 +9075,17 @@
     "motivo": "Gemini: Evento boogie senza menzione esplicita di social dance swing.",
     "quando": "2026-12-02"
   },
+  "2027-01-23|fast feet fever winter|hofstad hop|south holland": {
+    "data": "2027-01-23",
+    "titolo": "Fast Feet Fever - Winter edition",
+    "organizzatore": "Hofstad Hop",
+    "citta": "South Holland",
+    "link": "https://www.facebook.com/HofstadHop",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival invernale di più giorni con social dance e workshop.",
+    "quando": "2026-12-06"
+  },
   "2027-01-23|lindy hop tune up sugar pushes|the swing dance collective|hamilton": {
     "data": "2027-01-23",
     "titolo": "Lindy Hop: Tune Up & Sugar Pushes",
@@ -8643,6 +9106,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-01-27|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-01-27",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-01-29|are you ready for swing and boogie woogie|new dance dance|modena": {
     "data": "2027-01-29",
@@ -8832,6 +9305,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-02-03|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-02-03",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-02-03|wednesday night hop swing dance drop in class social|the swing project e jessie brooks|cf": {
     "data": "2027-02-03",
     "titolo": "Wednesday Night Hop - Swing Dance Drop In Class & Social",
@@ -8974,6 +9457,16 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Camp balboa con lezioni giornaliere e practice session.",
     "quando": "2026-12-04"
   },
+  "2027-02-06|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-02-06",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-02-06|west coast swing blues night februar|gergely szabo|budapest": {
     "data": "2027-02-06",
     "titolo": "West Coast Swing - Blues Night - február",
@@ -9015,6 +9508,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-02-10|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-02-10",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-02-11|bbm warm up party|budapest balboa meeting simplyswing studio e boglarka bulyaki|budapest": {
     "data": "2027-02-11",
@@ -9215,6 +9718,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-02-17|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-02-17",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-02-18|atelier soiree wcs|nantes west|metropolitan france": {
     "data": "2027-02-18",
     "titolo": "Atelier + Soirée WCS",
@@ -9278,6 +9791,17 @@
     "motivo": "Gemini: serata e anche workshop. Weekend di lindy hop e jazz con lezioni e social dance.",
     "quando": "2026-12-04"
   },
+  "2027-02-19|swing maneje relax festival by tejemaneje|swingmaneje|archena": {
+    "data": "2027-02-19",
+    "titolo": "Swing Maneje Relax Festival by Tejemaneje",
+    "organizzatore": "Swingmaneje",
+    "citta": "Archena",
+    "link": "https://swingmaneje.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing di più giorni con workshop e social dance.",
+    "quando": "2026-12-06"
+  },
   "2027-02-23|mini cours bal swing|swing rhythm|metropolitan france": {
     "data": "2027-02-23",
     "titolo": "Mini-Cours + Bal Swing",
@@ -9298,6 +9822,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-02-24|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-02-24",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-02-25|berlin balboa weekend||berlin": {
     "data": "2027-02-25",
@@ -9402,6 +9936,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-03-03|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-03-03",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-03-03|wednesday night hop swing dance drop in class social|the swing project e jessie brooks|cf": {
     "data": "2027-03-03",
@@ -9543,6 +10087,27 @@
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
     "quando": "2026-12-04"
   },
+  "2027-03-06|a l rquemuse|la swing ambassade e arquemuse ecole de musique|quebec": {
+    "data": "2027-03-06",
+    "titolo": "\uD835\uDC12\uD835\uDC0E\uD835\uDC08\uD835\uDC11\uD835\uDC04́\uD835\uDC04 \uD835\uDC03\uD835\uDC00\uD835\uDC0D\uD835\uDC12\uD835\uDC00\uD835\uDC0D\uD835\uDC13\uD835\uDC04 \uD835\uDC01\uD835\uDC00\uD835\uDC0D\uD835\uDC03 \uD835\uDC0B\uD835\uDC08\uD835\uDC15\uD835\uDC04     \uD835\uDC4È \uD835\uDC59'\uD835\uDC34\uD835\uDC5F\uD835\uDC5E\uD835\uDC62\uD835\uDC52\uD835\uDC5A\uD835\uDC62\uD835\uDC60\uD835\uDC52",
+    "organizzatore": "La Swing Ambassade e Arquemuse, école de musique",
+    "citta": "Québec",
+    "link": "https://www.facebook.com/laswingambassade",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
+    "quando": "2026-12-06"
+  },
+  "2027-03-06|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-03-06",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-03-06|crazy party west coast swing|crazy arts studios e laurence poillon|geneva": {
     "data": "2027-03-06",
     "titolo": "CRAZY PARTY 100% WEST COAST SWING",
@@ -9585,6 +10150,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-03-10|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-03-10",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-03-11|great southwest lindy fest||houston texas": {
     "data": "2027-03-11",
@@ -9728,6 +10303,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-17|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-03-17",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-03-18|boston tea party||boston": {
     "data": "2027-03-18",
     "titolo": "Boston Tea Party",
@@ -9864,6 +10449,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival swing di Barcellona con musica dal vivo e ballo.",
     "quando": "2026-12-04"
   },
+  "2027-03-24|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-03-24",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-03-25|atelier soiree wcs|nantes west|metropolitan france": {
     "data": "2027-03-25",
     "titolo": "Atelier + Soirée WCS",
@@ -9914,6 +10509,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di cinque giorni in Patagonia con insegnanti internazionali e ballo.",
     "quando": "2026-12-04"
+  },
+  "2027-03-31|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-03-31",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-04-01|alpine jitterbugs shag n bal|alpine jitterbugs innsbruck|innsbruck": {
     "data": "2027-04-01",
@@ -10039,6 +10644,16 @@
     "motivo": "Gemini: serata e anche workshop. Weekend di blues con tracce di workshop diurni e serate di social dance.",
     "quando": "2026-12-04"
   },
+  "2027-04-03|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-04-03",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-04-04|ashley seaton tk swing all stars|drew laiche tracy kim e swing things pdx|multnomah county": {
     "data": "2027-04-04",
     "titolo": "Ashley Seaton & TK Swing All Stars",
@@ -10100,6 +10715,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-04-07|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-04-07",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-04-09|blues corner|dance addict|brittany": {
     "data": "2027-04-09",
@@ -10226,6 +10851,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-14|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-04-14",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-04-15|bal wave|bal wave e andrea garro|catania": {
     "data": "2027-04-15",
     "titolo": "Bal-Wave 2027",
@@ -10317,6 +10952,17 @@
     "motivo": "Gemini: serata e anche workshop. Raduno di più giorni con workshop, musica dal vivo e parata swing.",
     "quando": "2026-12-04"
   },
+  "2027-04-17|the last intensive performance|in the mood to dance kat marion moody e david moody|raleigh": {
+    "data": "2027-04-17",
+    "titolo": "The Last Intensive - Performance",
+    "organizzatore": "In the Mood to Dance, Kat Marion Moody e David Moody",
+    "citta": "Raleigh",
+    "link": "https://www.facebook.com/ItMtD",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Intensivo didattico di Lindy Hop per performance.",
+    "quando": "2026-12-06"
+  },
   "2027-04-20|mini cours bal swing|swing rhythm|metropolitan france": {
     "data": "2027-04-20",
     "titolo": "Mini-Cours + Bal Swing",
@@ -10348,6 +10994,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-04-21|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-04-21",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-04-22|detonation wsdc registry event|detonation dance eastonswing e lee easton|greater manchester": {
     "data": "2027-04-22",
@@ -10465,6 +11121,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-28|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-04-28",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-04-29|come around balboa weekend||szekesfehervar": {
     "data": "2027-04-29",
     "titolo": "Come Around Balboa Weekend",
@@ -10559,6 +11225,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni di Balboa con lezioni e social dance.",
     "quando": "2026-12-04"
   },
+  "2027-05-01|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-05-01",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-05-02|ashley seaton tk swing all stars|drew laiche e swing things pdx|multnomah county": {
     "data": "2027-05-02",
     "titolo": "Ashley Seaton & TK Swing All Stars",
@@ -10620,6 +11296,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-05-05|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-05-05",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-05-06|albany westies hosting back champion john lindo|albany westies|albany county": {
     "data": "2027-05-06",
@@ -10706,6 +11392,17 @@
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
     "quando": "2026-12-04"
   },
+  "2027-05-08|a l rquemuse|la swing ambassade e arquemuse ecole de musique|quebec": {
+    "data": "2027-05-08",
+    "titolo": "\uD835\uDC12\uD835\uDC0E\uD835\uDC08\uD835\uDC11\uD835\uDC04́\uD835\uDC04 \uD835\uDC03\uD835\uDC00\uD835\uDC0D\uD835\uDC12\uD835\uDC00\uD835\uDC0D\uD835\uDC13\uD835\uDC04 \uD835\uDC01\uD835\uDC00\uD835\uDC0D\uD835\uDC03 \uD835\uDC0B\uD835\uDC08\uD835\uDC15\uD835\uDC04     \uD835\uDC4È \uD835\uDC59'\uD835\uDC34\uD835\uDC5F\uD835\uDC5E\uD835\uDC62\uD835\uDC52\uD835\uDC5A\uD835\uDC62\uD835\uDC60\uD835\uDC52",
+    "organizzatore": "La Swing Ambassade e Arquemuse, école de musique",
+    "citta": "Québec",
+    "link": "https://www.facebook.com/laswingambassade",
+    "valore": "nuovo",
+    "chi": "memoria",
+    "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
+    "quando": "2026-12-06"
+  },
   "2027-05-11|tuesday swing dance|tuesday swing dance|capital region of denmark": {
     "data": "2027-05-11",
     "titolo": "Tuesday Swing Dance",
@@ -10715,6 +11412,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-05-12|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-05-12",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-05-14|all slow bal at the livermead cliff||torquay": {
     "data": "2027-05-14",
@@ -10765,6 +11472,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-05-19|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-05-19",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-05-20|ix madrid swing exchange||madrid": {
     "data": "2027-05-20",
@@ -10899,6 +11616,16 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-05-26|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-05-26",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-05-27|iv canarias balboa exchange||puerto de la cruz tenerife canary islands": {
     "data": "2027-05-27",
     "titolo": "IV Canarias Balboa Exchange",
@@ -11025,6 +11752,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-06-02|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-06-02",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-06-03|fuse the blues|fuse the blues|district zurich": {
     "data": "2027-06-03",
     "titolo": "Fuse the Blues",
@@ -11096,6 +11833,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival internazionale di danza swing con lezioni e ballo all'aperto.",
     "quando": "2026-12-04"
   },
+  "2027-06-05|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-06-05",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-06-06|ashley seaton tk swing all stars|drew laiche e swing things pdx|multnomah county": {
     "data": "2027-06-06",
     "titolo": "Ashley Seaton & TK Swing All Stars",
@@ -11115,6 +11862,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di swing completo con workshop e feste.",
     "quando": "2026-12-04"
+  },
+  "2027-06-09|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-06-09",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-06-11|balorado a community oriented balboa festival||denver co": {
     "data": "2027-06-11",
@@ -11155,6 +11912,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-06-16|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-06-16",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-06-17|la jam swing du cafe ginette|toulouse hot club e cafe ginette|occitania": {
     "data": "2027-06-17",
@@ -11215,6 +11982,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekender di Slow Bal con ore di lezione e feste con musica dal vivo.",
     "quando": "2026-12-04"
+  },
+  "2027-06-23|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-06-23",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-06-24|neverlandswing dutch swing championships wsdc registry event|neverlandswing gordon mac donald e aymery saint loup|north holland": {
     "data": "2027-06-24",
@@ -11298,6 +12075,37 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-06-30|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-06-30",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
+  "2027-07-03|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-07-03",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento festivo di più giorni con Lindy Hop.",
+    "quando": "2026-12-06"
+  },
+  "2027-07-07|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-07-07",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-07-08|carolina summer swing|rick dauss kathy kroll romana e elisabeth cashion|mecklenburg county": {
     "data": "2027-07-08",
     "titolo": "Carolina Summer Swing 2027",
@@ -11308,6 +12116,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival estivo di più giorni con social dance e workshop",
     "quando": "2026-12-02"
+  },
+  "2027-07-09|harlem rhythm cats|vintage for victory vintage festival wales e valley jive|cardiff": {
+    "data": "2027-07-09",
+    "titolo": "Harlem Rhythm Cats",
+    "organizzatore": "Vintage For Victory - Vintage Festival Wales e Valley Jive",
+    "citta": "Cardiff",
+    "link": "http://www.vintageforvictory.co.uk",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-07-09|midsummer swing||riga": {
     "data": "2027-07-09",
@@ -11328,6 +12146,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Vacanza studio e festival di ballo con lezioni e serate social.",
     "quando": "2026-12-04"
+  },
+  "2027-07-14|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-07-14",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-07-15|midwest westie fest wsdc|midwest westie fest e cari chestnut|johnson county": {
     "data": "2027-07-15",
@@ -11362,6 +12190,16 @@
     "motivo": "Gemini: serata e anche workshop. Evento swing cittadino con serate danzanti e programma didattico.",
     "quando": "2026-12-04"
   },
+  "2027-07-21|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-07-21",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-07-22|boogie feet festival||oslo": {
     "data": "2027-07-22",
     "titolo": "Boogie Feet Festival",
@@ -11392,6 +12230,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Camp intensivo estivo focalizzato sullo stile Balboa.",
     "quando": "2026-12-04"
+  },
+  "2027-07-28|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-07-28",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-07-29|infinite swing wsdc registry event|vanessa bachmann|landkreis munchen": {
     "data": "2027-07-29",
@@ -11424,6 +12272,16 @@
     "motivo": "Gemini: serata e anche workshop. Swing exchange focalizzato su Shag, Balboa e balli veloci.",
     "quando": "2026-12-04"
   },
+  "2027-08-04|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-08-04",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-08-05|swing by the sea||santa susanna barcelona": {
     "data": "2027-08-05",
     "titolo": "Swing by the Sea",
@@ -11446,6 +12304,16 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Festival rockabilly senza menzione di social dance swing, coerentemente con la decisione già presa dal curatore sulla stessa serie..",
     "quando": "2026-12-04"
   },
+  "2027-08-11|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-08-11",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-08-13|dixie swing festival weiz|dixie swingfestival weiz aut|bezirk weiz": {
     "data": "2027-08-13",
     "titolo": "Dixie & Swing Festival Weiz 2027",
@@ -11457,6 +12325,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con musica swing e social dance.",
     "quando": "2026-12-04"
   },
+  "2027-08-18|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-08-18",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-08-19|cairns swing dance festival||cairns": {
     "data": "2027-08-19",
     "titolo": "Cairns Swing Dance Festival",
@@ -11467,6 +12345,27 @@
     "motivo": "Gemini: serata e anche workshop. Festival di danza con workshop e serate di social dancing.",
     "quando": "2026-12-04"
   },
+  "2027-08-20|la folie swing|la nuit swing|aubervilliers": {
+    "data": "2027-08-20",
+    "titolo": "La Folie Swing 2027",
+    "organizzatore": "La Nuit Swing",
+    "citta": "Aubervilliers",
+    "link": "https://www.facebook.com/lanuitswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con workshop e social dance.",
+    "quando": "2026-12-06"
+  },
+  "2027-08-25|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-08-25",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
+  },
   "2027-08-26|velo swing festival||saarbruecken": {
     "data": "2027-08-26",
     "titolo": "Velo Swing Festival",
@@ -11476,6 +12375,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival swing con band dal vivo, workshop internazionali e serate.",
     "quando": "2026-12-04"
+  },
+  "2027-09-01|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-09-01",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-09-02|camp hollywood||los angeles": {
     "data": "2027-09-02",
@@ -11508,6 +12417,17 @@
     "motivo": "Gemini: serata e anche workshop. Weekend immersivo di Balboa con lezioni, serate e cruise dance.",
     "quando": "2026-12-04"
   },
+  "2027-09-04|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-09-04",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento festivo di più giorni con Lindy Hop.",
+    "quando": "2026-12-06"
+  },
   "2027-09-04|streetjazzweekend|jesus bayarri castell e swing barcelona lindy hop balboa shag blues dance community|castello castellon": {
     "data": "2027-09-04",
     "titolo": "StreetJazzWeekend",
@@ -11518,6 +12438,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend di ballo swing con attività didattiche e serate",
     "quando": "2026-12-02"
+  },
+  "2027-09-08|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-09-08",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-09-09|trilogy swing|rick dauss|wake county": {
     "data": "2027-09-09",
@@ -11539,6 +12469,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend estivo di Shag con insegnanti internazionali e serate danzanti.",
     "quando": "2026-12-04"
+  },
+  "2027-09-15|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
+    "data": "2027-09-15",
+    "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
+    "organizzatore": "Hula Boogie, Julie Miranda e Miss Aloha",
+    "citta": "London",
+    "link": "https://www.facebook.com/hula.boogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-06"
   },
   "2027-09-17|belta blues and fusion||newcastle upon tyne": {
     "data": "2027-09-17",
@@ -11590,6 +12530,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-10-02|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-10-02",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento festivo di più giorni con Lindy Hop.",
+    "quando": "2026-12-06"
   },
   "2027-10-08|cleveland swing thing||cleveland": {
     "data": "2027-10-08",
@@ -11663,6 +12614,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Edizione annuale di un evento swing con feste e ballo.",
     "quando": "2026-12-04"
+  },
+  "2027-11-06|christmas in harlem|jiveswing com|watford": {
+    "data": "2027-11-06",
+    "titolo": "Christmas in Harlem",
+    "organizzatore": "JiveSwing.Com",
+    "citta": "Watford",
+    "link": "https://www.facebook.com/JiveSwingCom",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento festivo di più giorni con Lindy Hop.",
+    "quando": "2026-12-06"
   },
   "2027-11-12|absolutely shag||brno": {
     "data": "2027-11-12",
