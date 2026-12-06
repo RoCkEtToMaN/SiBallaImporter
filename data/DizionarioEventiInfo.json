@@ -56286,15 +56286,15 @@
         "city": "Leuven",
         "country": "Belgium",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Appeltuin",
+        "address": "Weldadigheidsstraat 74",
+        "lat": 50.8711651,
+        "lng": 4.7041057,
+        "geocodedAddress": "Weldadigheidsstraat 74",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Appeltuin Weldadigheidsstraat 74 3000 Leuven»; fonte: https://www.apolloswing.be/en/workshop/nils-bianca-weekend",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -58563,15 +58563,15 @@
         "city": "Niort",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Théâtre Jean Richard; CSC Les Chemins Blancs; Smart Appart Niort",
+        "address": "202 avenue Saint Jean d’Angély; 189 avenue Saint Jean d’Angély",
+        "lat": 46.3116401,
+        "lng": -0.4655551,
+        "geocodedAddress": "202 avenue Saint Jean d’Angély; 189 avenue Saint Jean d’Angély",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Venues: Théâtre Jean Richard, 202 avenue Saint Jean d’Angély, 79000 Niort; and CSC Les Chemins Blancs, 189 avenue Saint Jean d’Angély, 79000 Niort. Sunday’s far…»; fonte: https://www.socialswing.blog/hop-swing-hop-festival-2026",
         "stili": [
           "Blues",
           "Lindy"
@@ -60001,6 +60001,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa",
           "Blues",
@@ -60772,7 +60773,12 @@
         "verified": false,
         "source": "agente",
         "verifiedOn": null,
-        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Ort: : Saarbrücker Schloss Schlossplatz 66119 Saarbrücken»; fonte: https://www.saarbruecken.de/leben_in_saarbruecken/veranstaltungskalender/veranstaltungs_detailseite/event-6128ae92bbad9/date-812263"
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Ort: : Saarbrücker Schloss Schlossplatz 66119 Saarbrücken»; fonte: https://www.saarbruecken.de/leben_in_saarbruecken/veranstaltungskalender/veranstaltungs_detailseite/event-6128ae92bbad9/date-812263",
+        "stili": [
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -60832,6 +60838,41 @@
         "organizer": null,
         "city": "Żywiec",
         "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06"
+      }
+    }
+  },
+  "swing together|strasbourg": {
+    "default": {
+      "organizer": "Swing Together",
+      "city": "Strasbourg",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bretzel swing": {
+        "organizer": null,
+        "city": "Strasbourg",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
