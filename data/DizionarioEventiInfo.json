@@ -25735,6 +25735,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa",
           "Charleston",
@@ -46854,6 +46855,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "SoloJazz"
         ]
@@ -47361,6 +47363,22 @@
         "stili": [
           "Balboa"
         ]
+      },
+      "christmas party": {
+        "organizer": null,
+        "city": "Zürich",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06"
       }
     }
   },
@@ -52581,6 +52599,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
