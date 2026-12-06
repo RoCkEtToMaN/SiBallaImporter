@@ -419,7 +419,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy"
+        "Lindy",
+        "Balboa",
+        "Shag"
       ]
     },
     "events": {
@@ -18724,6 +18726,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa"
         ]
@@ -18889,7 +18892,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "rchestra bballak n tabile": {
@@ -28421,6 +28427,22 @@
         "stili": [
           "SoloJazz"
         ]
+      },
+      "california boogie doo wop club": {
+        "organizer": null,
+        "city": "Venezia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06"
       }
     }
   },
@@ -39658,6 +39680,24 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "soiree de noel boogie woogie lindy hop": {
+        "organizer": null,
+        "city": "Liège",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -61337,6 +61377,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy",
           "Balboa",
@@ -61379,6 +61420,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Blues"
         ]
@@ -61919,6 +61961,41 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "crossroads 50|ancona": {
+    "default": {
+      "organizer": "Crossroads'50",
+      "city": "Ancona",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "crossroads swing boogie boogie e rock n roll dal vivo": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06"
       }
     }
   }

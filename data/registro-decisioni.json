@@ -6056,7 +6056,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole del curatore..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è 'no' come da regole del curatore..",
     "quando": "2026-12-06"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -8488,7 +8488,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: L'evento è uno stage di solo West Coast Swing, che per le regole del curatore è 'no'..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: È uno stage di solo West Coast Swing, che per le regole del curatore è 'no'..",
     "quando": "2026-12-06"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -8741,6 +8741,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: L'evento è interamente basato sul West Coast Swing (convention WSDC), che da regole del curatore è 'no'.. Fonti: http://www.montereyswing.com",
     "quando": "2026-12-04"
+  },
+  "2027-01-15|baltic balboa bootcamp||rostock": {
+    "data": "2027-01-15",
+    "titolo": "BalTic Balboa Bootcamp",
+    "citta": "Rostock",
+    "link": "http://www.swing-connection-rostock.de/bbb27/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Bootcamp intensivo di piu giorni con lezioni e serate.",
+    "quando": "2026-12-06"
   },
   "2027-01-15|dance foe dementia|ray austin e lindyhop uk advertiser|hampshire": {
     "data": "2027-01-15",
@@ -9864,6 +9874,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend di balboa con lezioni e serate danzanti.",
     "quando": "2026-12-04"
+  },
+  "2027-02-25|bluesalive seoul||seoul": {
+    "data": "2027-02-25",
+    "titolo": "BluesAlive @Seoul",
+    "citta": "Seoul",
+    "link": "http://www.bluesalive.net",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di blues dance di piu giorni con band e social.",
+    "quando": "2026-12-06"
   },
   "2027-02-25|winter jump||oslo": {
     "data": "2027-02-25",
@@ -11142,6 +11162,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend con corsi di Balboa, attività comunitarie e tre serate danzanti.",
     "quando": "2026-12-04"
+  },
+  "2027-04-23|sugarville||groningen": {
+    "data": "2027-04-23",
+    "titolo": "Sugarville",
+    "citta": "Groningen",
+    "link": "https://www.sugarvilleswing.nl/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di piu giorni con classi e party di lindy hop.",
+    "quando": "2026-12-06"
   },
   "2027-04-25|swing jam al passeig de sant joan|swing maniacs|barcelona": {
     "data": "2027-04-25",
@@ -12511,6 +12541,16 @@
     "chi": "gemini",
     "motivo": "Gemini: Evento incentrato sul West Coast Swing come unico stile",
     "quando": "2026-12-02"
+  },
+  "2027-09-10|season of the switch||munich": {
+    "data": "2027-09-10",
+    "titolo": "Season of the Switch",
+    "citta": "Munich",
+    "link": "https://www.seasonoftheswitch.com/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di lindy hop di piu giorni con social e attivita.",
+    "quando": "2026-12-06"
   },
   "2027-09-10|shag delight||basel": {
     "data": "2027-09-10",
