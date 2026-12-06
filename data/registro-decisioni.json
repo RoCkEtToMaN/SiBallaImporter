@@ -6056,7 +6056,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario come da regole del curatore..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing come unico stile è escluso dalle regole del curatore..",
     "quando": "2026-12-06"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -8488,7 +8488,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: L'evento è uno stage di solo West Coast Swing, escluso dal calendario per regola specifica..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing come unico stile è escluso dal calendario per regola specifica..",
     "quando": "2026-12-06"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -9895,6 +9895,16 @@
     "motivo": "Gemini: serata e anche workshop. Eventi di più giorni con lezioni e feste con musica dal vivo.",
     "quando": "2026-12-04"
   },
+  "2027-02-26|bluesalive seoul||seoul": {
+    "data": "2027-02-26",
+    "titolo": "BluesAlive @Seoul",
+    "citta": "Seoul",
+    "link": "http://www.bluesalive.net",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di blues dance con lezioni e serate danzanti.",
+    "quando": "2026-12-06"
+  },
   "2027-02-26|dayton swing smackdown||dayton": {
     "data": "2027-02-26",
     "titolo": "Dayton Swing Smackdown",
@@ -10406,6 +10416,16 @@
     "motivo": "Gemini: serata e anche workshop. Evento di più giorni con social dance e didattica.",
     "quando": "2026-12-02"
   },
+  "2027-03-19|cointroswing||angers": {
+    "data": "2027-03-19",
+    "titolo": "CointroSwing",
+    "citta": "Angers",
+    "link": "https://www.viensonswing.fr/fr/event/1866/Cointro+Swing+2027/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing di più giorni con workshop e serate.",
+    "quando": "2026-12-06"
+  },
   "2027-03-19|cointroswing|cointroswing|maine et loire": {
     "data": "2027-03-19",
     "titolo": "Cointroswing 2027",
@@ -10416,6 +10436,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival swing con serate e workshop.",
     "quando": "2026-12-02"
+  },
+  "2027-03-19|hop on mars||marseille": {
+    "data": "2027-03-19",
+    "titolo": "Hop On Mars",
+    "citta": "Marseille",
+    "link": "https://www.swingonmars.com/page/edition/2491021",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni di Lindy Hop e serate con musica dal vivo.",
+    "quando": "2026-12-06"
   },
   "2027-03-19|r b mania torino marzo|torino r b club dj houserockin chris e altri 3|torino": {
     "data": "2027-03-19",
@@ -10850,6 +10880,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend di workshop e competizioni con insegnanti e feste.",
     "quando": "2026-12-04"
+  },
+  "2027-04-09|malaga balboa boutique||malaga": {
+    "data": "2027-04-09",
+    "titolo": "Malaga Balboa Boutique",
+    "citta": "Malaga",
+    "link": "https://forms.gle/AZMrmNDwMqP8VsUK6",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con workshop e social dances.",
+    "quando": "2026-12-06"
   },
   "2027-04-09|o slow|o slow e bardar swing club|oslo": {
     "data": "2027-04-09",
@@ -12312,6 +12352,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni dedicato interamente al Boogie Woogie.",
     "quando": "2026-12-04"
   },
+  "2027-07-23|keep bal weird||portland oregon": {
+    "data": "2027-07-23",
+    "titolo": "Keep Bal Weird",
+    "citta": "Portland, Oregon",
+    "link": "https://www.keepbalweirdpdx.com/home",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Evento solo didattico di Balboa e Slow-Bal senza serate.",
+    "quando": "2026-12-06"
+  },
   "2027-07-23|save the date keep bal weird pdx|fast feet friday pdx|multnomah county": {
     "data": "2027-07-23",
     "titolo": "SAVE THE DATE - KEEP BAL WEIRD PDX 2027",
@@ -12726,6 +12776,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Edizione annuale di un evento swing con feste e ballo.",
     "quando": "2026-12-04"
+  },
+  "2027-10-28|mainhatten shuffle frankfurt balboa weekend||frankfurt main": {
+    "data": "2027-10-28",
+    "titolo": "Mainhatten Shuffle - Frankfurt Balboa Weekend",
+    "citta": "Frankfurt/Main",
+    "link": "https://shuffle.rmswing.de/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di Balboa con live music e social dance.",
+    "quando": "2026-12-06"
   },
   "2027-11-06|christmas in harlem|jiveswing com|watford": {
     "data": "2027-11-06",
