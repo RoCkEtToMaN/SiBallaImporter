@@ -58398,6 +58398,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa"
         ]
@@ -59256,15 +59257,15 @@
         "city": "Grenoble",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Les Jardins d'Otium",
+        "address": "Rue de la Mégisserie (même montée Club Fitness Europole), 3ème étage",
+        "lat": 45.1856836,
+        "lng": 5.7135437,
+        "geocodedAddress": "Rue de la Mégisserie (même montée Club Fitness Europole), 3ème étage",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 locale 'Jardins d'Otium' trovato sulla mappa; il testo dice: «Rue de la Mégisserie (même montée Club Fitness Europole), 3ème étage»; fonte: https://mecanikaswing.fr/evenements/propulse-balboa-2026/",
         "stili": [
           "Balboa"
         ]
@@ -59307,6 +59308,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa",
           "Lindy",
@@ -59346,6 +59348,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Shag"
         ]
