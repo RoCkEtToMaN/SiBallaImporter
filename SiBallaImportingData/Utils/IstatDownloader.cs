@@ -26,14 +26,117 @@ public static class IstatDownloader
     /// </summary>
     public static async Task InitializeAsync()
     {
-        // 1. Se il file TXT decompresso non esiste, procede al download e all'estrazione
-        if (!File.Exists(TxtFileName))
+        // 1. Se il file TXT decompresso non esiste, o è più vecchio di GiorniGeoNames, lo scarica di nuovo.
+        //    Se il nuovo download non riesce e il vecchio file c'è, si tiene il vecchio.
+        bool vecchio = File.Exists(TxtFileName) && (DateTime.Now - File.GetLastWriteTime(TxtFileName)).TotalDays > GiorniGeoNames;
+        if (!File.Exists(TxtFileName) || vecchio)
         {
-            await DownloadAndExtractGeoNamesZipAsync();
+            try
+            {
+                await DownloadAndExtractGeoNamesZipAsync();
+            }
+            catch (Exception ex) when (File.Exists(TxtFileName))
+            {
+                Console.WriteLine($"[GEONAMES] aggiornamento non riuscito, resta il file precedente: {ex.Message}");
+            }
         }
 
-        // 2. Carica i dati in memoria
+        // 2. Carica i dati in memoria, poi la cache dei CAP trovati su zippopotam.us
         await LoadTxtToMemoryAsync();
+        await CaricaCacheCapAsync();
+    }
+
+    // ---- CAP che GeoNames non ha: zippopotam.us, con memoria su zip_cache.json ----
+    private const int GiorniGeoNames = 30;        // il file GeoNames si riscarica dopo 30 giorni
+    private const int GiorniCapTrovato = 180;     // un CAP trovato si ricontrolla dopo 6 mesi
+    private const int GiorniCapNonTrovato = 30;   // un CAP non trovato si richiede di nuovo dopo 30 giorni
+    private static string CacheCapFile => DataPaths.Get("zip_cache.json");
+    private static readonly ConcurrentDictionary<string, VoceCap> _cacheCap = new(StringComparer.OrdinalIgnoreCase);
+    private static readonly HttpClient _httpCap = new() { Timeout = TimeSpan.FromSeconds(10) };
+
+    /// <summary>Un CAP già chiesto: Citta è null se il servizio non lo conosce</summary>
+    public sealed record VoceCap(string? Citta, DateTime Quando);
+
+    private static async Task CaricaCacheCapAsync()
+    {
+        try
+        {
+            if (!File.Exists(CacheCapFile)) return;
+            var letto = JsonSerializer.Deserialize<Dictionary<string, VoceCap>>(await File.ReadAllTextAsync(CacheCapFile));
+            if (letto is null) return;
+            foreach (var kv in letto) _cacheCap[kv.Key] = kv.Value;
+            Console.WriteLine($"[CAP] cache caricata: {_cacheCap.Count} CAP");
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"[CAP] cache non letta, riparte vuota: {ex.Message}");
+        }
+    }
+
+    private static void SalvaCacheCap()
+    {
+        try { File.WriteAllText(CacheCapFile, JsonSerializer.Serialize(_cacheCap)); }
+        catch (Exception ex) { Console.WriteLine($"[CAP] cache non salvata: {ex.Message}"); }
+    }
+
+    /// <summary>Città del CAP solo da GeoNames o dalla cache, senza chiamate di rete</summary>
+    public static string? CittaCapNota(string iso, string cap)
+    {
+        var chiave = $"{iso}:{cap}";
+        if (ZipToCityMap.TryGetValue(chiave, out var citta)) return citta;
+        return _cacheCap.TryGetValue(chiave, out var voce) ? voce.Citta : null;
+    }
+
+    /// <summary>
+    /// Come CittaCapNota, ma se il CAP non è noto lo chiede a zippopotam.us. Un CAP trovato si ricontrolla dopo 180 giorni,
+    /// uno non trovato dopo 30. Se il servizio non risponde, non salva nulla: si riprova al giro successivo.
+    /// </summary>
+    public static async Task<string?> CittaCapAsync(string iso, string cap)
+    {
+        if (string.IsNullOrWhiteSpace(iso) || string.IsNullOrWhiteSpace(cap)) return null;
+        iso = iso.Trim().ToUpperInvariant();
+        cap = cap.Trim();
+
+        var daGeoNames = ZipToCityMap.TryGetValue($"{iso}:{cap}", out var cittaGeoNames) ? cittaGeoNames : null;
+        if (daGeoNames is not null) return daGeoNames;
+
+        var chiave = $"{iso}:{cap}";
+        string? vecchia = null;
+        if (_cacheCap.TryGetValue(chiave, out var voce))
+        {
+            var eta = (DateTime.Now - voce.Quando).TotalDays;
+            if (voce.Citta is null && eta < GiorniCapNonTrovato) return null;
+            if (voce.Citta is not null && eta < GiorniCapTrovato) return voce.Citta;
+            vecchia = voce.Citta;
+        }
+
+        try
+        {
+            using var risposta = await _httpCap.GetAsync($"https://api.zippopotam.us/{iso.ToLowerInvariant()}/{Uri.EscapeDataString(cap)}");
+            if (risposta.StatusCode == System.Net.HttpStatusCode.NotFound)
+            {
+                _cacheCap[chiave] = new VoceCap(null, DateTime.Now);
+                SalvaCacheCap();
+                return null;
+            }
+            if (!risposta.IsSuccessStatusCode) return vecchia;
+
+            using var doc = JsonDocument.Parse(await risposta.Content.ReadAsStringAsync());
+            string? nuova = null;
+            if (doc.RootElement.TryGetProperty("places", out var posti) && posti.ValueKind == JsonValueKind.Array && posti.GetArrayLength() > 0
+                && posti[0].TryGetProperty("place name", out var nome))
+                nuova = nome.GetString();
+
+            _cacheCap[chiave] = new VoceCap(nuova, DateTime.Now);
+            SalvaCacheCap();
+            Console.WriteLine($"[CAP] {chiave} -> {nuova ?? "(nessuna città)"} (da zippopotam.us)");
+            return nuova;
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"[CAP] zippopotam.us non risponde per {chiave}: {ex.Message}");
+            return vecchia;
+        }
     }
 
     /// <summary>

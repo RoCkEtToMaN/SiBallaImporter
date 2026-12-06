@@ -112,7 +112,12 @@ namespace SiBallaImportingData.Utils
                             string? countryVal = innerArray[16].GetString()?.Trim();
                             string? address = string.Empty;
 
-                            (cityVal, stateVal, countryVal) = LocationHelper.NormalizeLocation(cityVal, stateVal, countryVal); //CI SONO ANCHE QUI LE COORDINATE 
+                            // CAP che GeoNames non ha: prima la cache, poi zippopotam.us (una volta sola per CAP, vedi IstatDownloader)
+                            var isoCap = LocationHelper.IsoDelCap(stateVal, countryVal);
+                            foreach (var valoreCap in new[] { cityVal, stateVal, countryVal })
+                                if (LocationHelper.Is4Or5DigitNumber(valoreCap ?? "")) await IstatDownloader.CittaCapAsync(isoCap, valoreCap!);
+
+                            (cityVal, stateVal, countryVal) = LocationHelper.NormalizeLocation(cityVal, stateVal, countryVal); //CI SONO ANCHE QUI LE COORDINATE
 
                             var organizer = innerArray[17].GetString() != null ? innerArray[17].GetString() : null;
 

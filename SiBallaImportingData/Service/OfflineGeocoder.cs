@@ -27,26 +27,37 @@ namespace SiBallaImportingData.Service
         }
         public static async Task EnsureGeoNamesFileExistsAsync()
         {
-            if (File.Exists(TxtFileName)) return;
+            // si riscarica se è più vecchio di 30 giorni; se il download fallisce resta quello vecchio
+            bool vecchio = File.Exists(TxtFileName) && (DateTime.Now - File.GetLastWriteTime(TxtFileName)).TotalDays > 30;
+            if (File.Exists(TxtFileName) && !vecchio) return;
 
-            Console.WriteLine("[GEO] File cities15000.txt non trovato. Download in corso (~2.5 MB)...");
+            Console.WriteLine(vecchio
+                ? "[GEO] File cities15000.txt più vecchio di 30 giorni: aggiorno (~2.5 MB)..."
+                : "[GEO] File cities15000.txt non trovato. Download in corso (~2.5 MB)...");
 
-            using (var client = new HttpClient())
+            try
             {
-                byte[] zipBytes = await client.GetByteArrayAsync(DownloadUrl);
-                await File.WriteAllBytesAsync(ZipFileName, zipBytes);
+                using (var client = new HttpClient())
+                {
+                    byte[] zipBytes = await client.GetByteArrayAsync(DownloadUrl);
+                    await File.WriteAllBytesAsync(ZipFileName, zipBytes);
+                }
+
+                Console.WriteLine("[GEO] Estrazione del file in corso...");
+                using (ZipArchive archive = ZipFile.OpenRead(ZipFileName))
+                {
+                    var entry = archive.GetEntry(TxtEntryName);
+                    entry?.ExtractToFile(TxtFileName, overwrite: true);
+                }
+
+                if (File.Exists(ZipFileName))
+                {
+                    File.Delete(ZipFileName); // Rimuove il file .zip temporaneo
+                }
             }
-
-            Console.WriteLine("[GEO] Estrazione del file in corso...");
-            using (ZipArchive archive = ZipFile.OpenRead(ZipFileName))
+            catch (Exception ex) when (File.Exists(TxtFileName))
             {
-                var entry = archive.GetEntry(TxtEntryName);
-                entry?.ExtractToFile(TxtFileName, overwrite: true);
-            }
-
-            if (File.Exists(ZipFileName))
-            {
-                File.Delete(ZipFileName); // Rimuove il file .zip temporaneo
+                Console.WriteLine($"[GEO] aggiornamento cities15000 non riuscito, resta il file precedente: {ex.Message}");
             }
 
             Console.WriteLine("[GEO] Database cities15000.txt pronto.");
