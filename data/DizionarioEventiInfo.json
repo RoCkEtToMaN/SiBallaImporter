@@ -45890,6 +45890,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -54057,6 +54058,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa",
           "Lindy",
@@ -62711,6 +62713,199 @@
           "Charleston",
           "Lindy",
           "SoloJazz"
+        ]
+      }
+    }
+  },
+  "lynchburg lindy hop|lynchburg": {
+    "default": {
+      "organizer": "Lynchburg Lindy Hop",
+      "city": "Lynchburg",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
+    },
+    "events": {
+      "snowball presented by lynchburg lindy hop featuring ken matthews": {
+        "organizer": null,
+        "city": "Lynchburg",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
+  },
+  "swing it seattle e mark kihara|seattle": {
+    "default": {
+      "organizer": "Swing It Seattle e Mark Kihara",
+      "city": "Seattle",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing it wednesday baseless accusation queer swing seattle performance": {
+        "organizer": null,
+        "city": "Seattle",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing east|paris": {
+    "default": {
+      "organizer": "SWING EAST",
+      "city": "Paris",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "la pratik swing a montreuil": {
+        "organizer": null,
+        "city": "Paris",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "woodchopper s ball|san francisco": {
+    "default": {
+      "organizer": "Woodchopper's Ball",
+      "city": "San Francisco",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lucky at the woodchopper s ball": {
+        "organizer": null,
+        "city": "San Francisco",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the firehouse swing dance|la mesa": {
+    "default": {
+      "organizer": "The Firehouse Swing Dance",
+      "city": "La Mesa",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "firehouse swing dance dj nights december": {
+        "organizer": null,
+        "city": "La Mesa",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
         ]
       }
     }
