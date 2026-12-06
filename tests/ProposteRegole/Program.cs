@@ -79,3 +79,7 @@ memoriaWest.Add(Scarto("𝗪𝗘𝗦𝗧 𝗖𝗢𝗔𝗦𝗧 𝗦𝗪𝗜𝗡�
 memoriaWest.Add(Scarto("West Coast Swing social", "G", "Agente: scartata (no, sicurezza alta) il 04/12/2026: solo WCS.", ""));
 var imparateWest = MemoriaSerie.Da(memoriaWest).ParoleImparate;
 Check(!imparateWest.Contains("west"), "conferme su righe scartate dall'agente: 'west' non diventa no");
+
+// 06/12/2026: un CAP non presente nell'elenco non fa più saltare tutta la fonte e-swing (era KeyNotFoundException 'VN:11110')
+var (cittaCap, _, paeseCap) = SiBallaDataImporting.Utils.LocationHelper.NormalizeLocation("11110", "", "Vietnam");
+Check(cittaCap is null && paeseCap == "Vietnam", "CAP sconosciuto: niente eccezione, la città la trova la geocodifica");

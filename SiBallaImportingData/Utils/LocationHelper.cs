@@ -222,6 +222,10 @@ namespace SiBallaDataImporting.Utils
         public static bool IsRegion(string value) =>
             !string.IsNullOrWhiteSpace(value) && KnownRegions.Contains(value.Trim());
 
+        /// <summary>CAP -> città dall'elenco ISTAT/CAP; null se il CAP non c'è (prima: eccezione e fonte e-swing saltata)</summary>
+        private static string? CercaCap(string paese, string cap) =>
+            IstatDownloader.ZipToCityMap.TryGetValue(paese + ":" + cap, out var citta) ? citta : null;
+
         /// <summary>
         /// Corregge ed eventualmente inverte City, State e Country se l'HTML presenta dati scambiati.
         /// </summary>
@@ -233,12 +237,13 @@ namespace SiBallaDataImporting.Utils
 
             //ToIso2Code
             var valueee = CountryNameToIsoMap.ContainsKey(country) ? CountryNameToIsoMap[country] : state;
+            // un CAP che non è nell'elenco (es. Vietnam 11110) non deve far saltare tutta la fonte: niente città, la trova la geocodifica
             if (Is4Or5DigitNumber(city))
-                city = IstatDownloader.ZipToCityMap[valueee + ":"+ city];
+                city = CercaCap(valueee, city);
             if (Is4Or5DigitNumber(state))
-                state = IstatDownloader.ZipToCityMap[valueee + ":" + state];
+                state = CercaCap(valueee, state);
             if (Is4Or5DigitNumber(country))
-                country = IstatDownloader.ZipToCityMap[valueee + ":" + country];
+                country = CercaCap(valueee, country);
 
             // 1. Se 'City' è in realtà un Paese noto (es. City="Italia", Country="Genova")
             if (IsCountry(city))
