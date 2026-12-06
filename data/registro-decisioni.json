@@ -6056,7 +6056,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è 'no' come da regole del curatore..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario come da regole del curatore..",
     "quando": "2026-12-06"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -8488,7 +8488,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: È uno stage di solo West Coast Swing, che per le regole del curatore è 'no'..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 06/12/2026: Evento di solo West Coast Swing, escluso per regola specifica..",
     "quando": "2026-12-06"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -11718,6 +11718,16 @@
     "motivo": "Gemini: serata e anche workshop. Evento di più giorni con condivisione di abilità e social dance swing.",
     "quando": "2026-12-04"
   },
+  "2027-05-27|plenty hot||dresden": {
+    "data": "2027-05-27",
+    "titolo": "Plenty Hot",
+    "citta": "Dresden",
+    "link": "http://www.plenty-hot.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop di Lindy Hop e serate danzanti.",
+    "quando": "2026-12-06"
+  },
   "2027-05-27|yodelhop||ginzling": {
     "data": "2027-05-27",
     "titolo": "yodelhop",
@@ -11813,6 +11823,16 @@
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
+  },
+  "2027-06-02|salento swing festival||otranto le": {
+    "data": "2027-06-02",
+    "titolo": "Salento Swing Festival",
+    "citta": "Otranto (LE)",
+    "link": "http://www.salentoswingfestival.it",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Camp e festival estivo con workshop di Lindy Hop, Balboa e social dance.",
+    "quando": "2026-12-06"
   },
   "2027-06-02|swing island 1st wednesdays mid week swing fix forest city brewery|swing island e cleveland swings|cuyahoga county": {
     "data": "2027-06-02",
