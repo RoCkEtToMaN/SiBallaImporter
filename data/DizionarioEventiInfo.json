@@ -52337,15 +52337,15 @@
         "city": "Copenhagen",
         "country": "Denmark",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Café Globen",
+        "address": "Turesensgade 2B",
+        "lat": 55.681347,
+        "lng": 12.564217,
+        "geocodedAddress": "Turesensgade 2B",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Join our evenings of Balboa social dancing at the cozy Café Globen, Turesensgade 2B, right in the heart of the city!»; fonte: https://www.balboaswing.dk/balboa-at-globen",
         "stili": [
           "Balboa"
         ]
@@ -52386,6 +52386,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
         ]
@@ -52432,15 +52433,15 @@
         "city": "Ottawa",
         "country": "Canada",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Espace \"Terminus\", Centre universitaire Jock Turcot (UCU) – Niveau 2",
+        "address": "85 University Private",
+        "lat": 45.423518,
+        "lng": -75.6835505,
+        "geocodedAddress": "85 University Private",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Espace \"Terminus\", Centre universitaire Jock Turcot (UCU) – Niveau 2 85 University Private, Ottawa, ON K1N 9A7»; fonte: https://www.instagram.com/swing_uo",
         "stili": [
           "Lindy"
         ]
@@ -59951,6 +59952,21 @@
         "stili": [
           "Blues"
         ]
+      },
+      "soiree dansante rock swing fusion": {
+        "organizer": null,
+        "city": "Toulouse",
+        "country": "France",
+        "eventCount": null,
+        "venueName": "TRAC L'Ecole",
+        "address": "43 rue Alfred Duméril",
+        "lat": 43.5926587,
+        "lng": 1.4480319,
+        "geocodedAddress": "43 rue Alfred Duméril",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Lieu : TRAC L'Ecole 43 rue Alfred Duméril 31400 Toulouse»; fonte: https://www.instagram.com/p/DgYGwyPmalo"
       }
     }
   },
