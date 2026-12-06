@@ -60706,5 +60706,144 @@
         "agenteNonTrovato": "2026-12-05"
       }
     }
+  },
+  "landle hop|dornbirn": {
+    "default": {
+      "organizer": "Ländle Hop",
+      "city": "Dornbirn",
+      "country": "Austria",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dornbirn summer swivel": {
+        "organizer": null,
+        "city": "Dornbirn",
+        "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06"
+      }
+    }
+  },
+  "lindy hop saarbrucken|saarbrucken": {
+    "default": {
+      "organizer": "Lindy Hop Saarbrücken",
+      "city": "Saarbrücken",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "velo swing festival": {
+        "organizer": null,
+        "city": "Saarbrücken",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": "Saarbrücker Schloss",
+        "address": "Schlossplatz",
+        "lat": 49.2303761,
+        "lng": 6.9917946,
+        "geocodedAddress": "Schlossplatz",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-06 via confermata dalla mappa; il testo dice: «Ort: : Saarbrücker Schloss Schlossplatz 66119 Saarbrücken»; fonte: https://www.saarbruecken.de/leben_in_saarbruecken/veranstaltungskalender/veranstaltungs_detailseite/event-6128ae92bbad9/date-812263"
+      }
+    }
+  },
+  "lecce swing festival|lecce": {
+    "default": {
+      "organizer": "Lecce Swing Festival",
+      "city": "Lecce",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lecce swing festival": {
+        "organizer": null,
+        "city": "Lecce",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06"
+      }
+    }
+  },
+  "jazz like that swing studio|zywiec": {
+    "default": {
+      "organizer": "Jazz Like That - Swing Studio",
+      "city": "Żywiec",
+      "country": "Poland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sowka swingowy oboz wypoczynkowy i artystyczny": {
+        "organizer": null,
+        "city": "Żywiec",
+        "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-06"
+      }
+    }
   }
 }
