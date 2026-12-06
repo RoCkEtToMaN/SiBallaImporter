@@ -83,3 +83,12 @@ Check(!imparateWest.Contains("west"), "conferme su righe scartate dall'agente: '
 // 06/12/2026: un CAP non presente nell'elenco non fa più saltare tutta la fonte e-swing (era KeyNotFoundException 'VN:11110')
 var (cittaCap, _, paeseCap) = SiBallaDataImporting.Utils.LocationHelper.NormalizeLocation("11110", "", "Vietnam");
 Check(cittaCap is null && paeseCap == "Vietnam", "CAP sconosciuto: niente eccezione, la città la trova la geocodifica");
+
+// 06/12/2026: CAP non in GeoNames -> zippopotam.us con cache su disco (cartella di prova)
+DataPaths.Initialize(Path.Combine(Path.GetTempPath(), "siballa-cap-test"));
+var cittaIt = await IstatDownloader.CittaCapAsync("IT", "16044");
+Console.WriteLine($"[test] IT 16044 -> {cittaIt ?? "null"}");
+var cittaVn = await IstatDownloader.CittaCapAsync("VN", "11110");
+Console.WriteLine($"[test] VN 11110 -> {cittaVn ?? "null"}");
+Check(File.Exists(Path.Combine(Path.GetTempPath(), "siballa-cap-test", "zip_cache.json")), "cache CAP scritta su disco");
+Check(IstatDownloader.CittaCapNota("VN", "11110") is null, "CAP non trovato: resta vuoto, nessuna eccezione");

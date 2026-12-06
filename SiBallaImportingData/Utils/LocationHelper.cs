@@ -223,8 +223,14 @@ namespace SiBallaDataImporting.Utils
             !string.IsNullOrWhiteSpace(value) && KnownRegions.Contains(value.Trim());
 
         /// <summary>CAP -> città dall'elenco ISTAT/CAP; null se il CAP non c'è (prima: eccezione e fonte e-swing saltata)</summary>
-        private static string? CercaCap(string paese, string cap) =>
-            IstatDownloader.ZipToCityMap.TryGetValue(paese + ":" + cap, out var citta) ? citta : null;
+        private static string? CercaCap(string paese, string cap) => IstatDownloader.CittaCapNota(paese, cap);
+
+        /// <summary>Codice ISO del paese usato per cercare i CAP (stessa regola di NormalizeLocation)</summary>
+        public static string IsoDelCap(string? state, string? country)
+        {
+            var paese = country?.Trim() ?? "";
+            return CountryNameToIsoMap.ContainsKey(paese) ? CountryNameToIsoMap[paese] : state?.Trim() ?? "";
+        }
 
         /// <summary>
         /// Corregge ed eventualmente inverte City, State e Country se l'HTML presenta dati scambiati.
