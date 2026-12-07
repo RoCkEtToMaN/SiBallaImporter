@@ -2151,7 +2151,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-04"
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -3066,6 +3069,21 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "jubilaumsparty jahre fifties record hop": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 48.136810302734375,
+        "lng": 11.563639640808105,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
       }
     }
   },
@@ -26419,14 +26437,18 @@
       "country": "Italia",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Via Giuseppe Candiani 131",
+      "lat": 45.5029182434082,
+      "lng": 9.161820411682129,
+      "geocodedAddress": "Via Giuseppe Candiani 131",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "Boogie Woogie"
+      ]
     },
     "events": {
       "serata swing": {
@@ -26445,6 +26467,24 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "christmas party boogiemilano": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 45.5029182434082,
+        "lng": 9.161820411682129,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
         ]
       }
     }
@@ -43091,12 +43131,12 @@
       "country": "Spain",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Carrer de Roger de Flor 291",
+      "lat": 41.40459060668945,
+      "lng": 2.164789915084839,
+      "geocodedAddress": "Carrer de Roger de Flor 291",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null,
       "stili": [
@@ -43218,6 +43258,21 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "happy christmas rockin new year amb wax boogie": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 41.40459060668945,
+        "lng": 2.164789915084839,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
       }
     }
   },
@@ -63254,6 +63309,122 @@
         "notes": null,
         "stili": [
           "Boogie Woogie"
+        ]
+      }
+    }
+  },
+  "chance to dance tanckurzusok chance to dance courses ozora andras e volner nagy melinda|budapest": {
+    "default": {
+      "organizer": "Chance to Dance Tánckurzusok - Chance to Dance Courses, Ozora András e Volner Nagy Melinda",
+      "city": "Budapest",
+      "country": "Hungary",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Vígszínház utca 1",
+      "lat": 47.51274108886719,
+      "lng": 19.052400588989258,
+      "geocodedAddress": "Vígszínház utca 1",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "live music lindy hop party with hot jazz band": {
+        "organizer": null,
+        "city": "Budapest",
+        "country": "Hungary",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 47.51274108886719,
+        "lng": 19.052400588989258,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "studio 88 swing|montreal": {
+    "default": {
+      "organizer": "Studio 88 Swing",
+      "city": "Montréal",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Rue de la Commune Est",
+      "lat": 45.511600494384766,
+      "lng": -73.54907989501953,
+      "geocodedAddress": "Rue de la Commune Est",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "mtl holiday x change wknd": {
+        "organizer": null,
+        "city": "Montréal",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 45.511600494384766,
+        "lng": -73.54907989501953,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "lindy in the lou|saint louis": {
+    "default": {
+      "organizer": "Lindy in the Lou",
+      "city": "Saint Louis",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Manchester Avenue",
+      "lat": 38.62797164916992,
+      "lng": -90.25126647949219,
+      "geocodedAddress": "Manchester Avenue",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy in the lou": {
+        "organizer": null,
+        "city": "Saint Louis",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 38.62797164916992,
+        "lng": -90.25126647949219,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Charleston",
+          "Lindy",
+          "SlowBal"
         ]
       }
     }

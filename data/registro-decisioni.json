@@ -8772,13 +8772,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
+    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di West Coast Swing come unico stile.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: L'evento è uno stage di West Coast Swing (Nicolas & Magalie), unico stile presente, quindi va escluso (regola del curatore)..",
     "quando": "2026-12-07"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -8950,14 +8951,15 @@
   },
   "2027-01-09|modena country polisportiva san faustino modena|wild angels country dance|modena": {
     "data": "2027-01-09",
+    "scheda": "Serate",
     "titolo": "Modena Country, Polisportiva San Faustino Modena",
     "organizzatore": "Wild Angels country dance",
     "citta": "Modena",
-    "link": "http://www.wildangels.it",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di country dance, escluso dalle regole.",
-    "quando": "2026-12-02"
+    "link": "https://www.facebook.com/WildAngelsCountryDance",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
+    "quando": "2026-12-07"
   },
   "2027-01-10|save the date serata con ospiti speciali|the zenaswingers swing a genova|genova": {
     "data": "2027-01-10",
