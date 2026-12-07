@@ -419,9 +419,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Shag"
+        "Lindy"
       ]
     },
     "events": {
@@ -28515,7 +28513,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-06"
+        "agenteNonTrovato": "2026-12-06",
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -49165,6 +49166,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -54444,6 +54446,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Blues"
         ]
@@ -54499,6 +54502,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Blues",
           "Lindy"
@@ -63211,6 +63215,43 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "boogie imola e vie en rose discoteque|bologna": {
+    "default": {
+      "organizer": "Boogie Imola e Vie•En•Rose discoteque",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the stars boogie sunday": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
         ]
       }
     }

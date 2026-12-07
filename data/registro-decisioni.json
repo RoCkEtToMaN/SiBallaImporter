@@ -4275,13 +4275,15 @@
   },
   "2026-12-11|boogie invitational weekend||oslo": {
     "data": "2026-12-11",
+    "scheda": "Workshop",
     "titolo": "Boogie Invitational Weekend",
+    "organizzatore": "",
     "citta": "Oslo",
     "link": "https://boogiefeetfestival.com/biw",
-    "valore": "nuovo",
-    "chi": "gemini",
-    "motivo": "Gemini: serata e anche workshop. Festival di Boogie Woogie con lezioni e feste.",
-    "quando": "2026-12-06"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 07/12/2026: Festival di Boogie Woogie con lezioni e serate (serata+workshop), come già correttamente inserito in altra riga dello stesso giorno.. Fonti: https://boogiefeetfestival.com/biw",
+    "quando": "2026-12-07"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival e boogie invitational weekend biw|oslo": {
     "data": "2026-12-11",
@@ -6181,11 +6183,8 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario come da regola del curatore..",
-    "quando": "2026-12-07",
-    "curatore": "(vuoto = confermata)",
-    "curatoreIl": "2026-12-07",
-    "tipo": "correzione"
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing è l'unico stile della serata, quindi da regole del curatore è no..",
+    "quando": "2026-12-07"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
     "data": "2026-12-16",
@@ -8773,18 +8772,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
-    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Stage di solo West Coast Swing, escluso per regola specifica del calendario..",
-    "quando": "2026-12-07",
-    "curatore": "(vuoto = confermata)",
-    "curatoreIl": "2026-12-07",
-    "tipo": "correzione"
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il West Coast Swing come unico stile è escluso.",
+    "quando": "2026-12-07"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
     "data": "2027-01-08",
