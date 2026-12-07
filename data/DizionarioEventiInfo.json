@@ -38966,6 +38966,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -54201,6 +54202,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Shag"
         ]
@@ -62934,6 +62936,40 @@
           "Balboa",
           "Lindy"
         ]
+      }
+    }
+  },
+  "swingshoes|copenhagen": {
+    "default": {
+      "organizer": "SwingShoes",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingshoes christmas party": {
+        "organizer": null,
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": "Haveselskabetsvej 3A",
+        "lat": 55.672778,
+        "lng": 12.545563,
+        "geocodedAddress": "Haveselskabetsvej 3A",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-07 via confermata dalla mappa; il testo dice: «Haveselskabetsvej 3A, 1823 Frederiksberg»; fonte: https://swingshoes.dk/events/swingshoes-christmas-party-2026"
       }
     }
   }
