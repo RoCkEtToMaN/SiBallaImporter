@@ -28384,15 +28384,15 @@
         "city": "Torino",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Vinile Restaurant",
+        "address": "corso Belgio 18",
+        "lat": 45.0716027,
+        "lng": 7.7058591,
+        "geocodedAddress": "corso Belgio 18",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-07 via confermata dalla mappa; il testo dice: «LOST IN THE FIFTIESDomenica 13 dicembre 2026Vinile Restaurant , corso Belgio 18, TorinoDalle ore 21Voglia di ballare ne abbiamo? Rockin’ Turin torna con le sera…»; fonte: https://www.rockinturin.org/eventi-e-serate",
         "stili": [
           "Lindy",
           "Shag"
@@ -62332,6 +62332,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -62831,6 +62832,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
