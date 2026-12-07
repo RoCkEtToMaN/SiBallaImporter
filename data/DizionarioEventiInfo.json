@@ -43272,7 +43272,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07"
       }
     }
   },
@@ -63344,6 +63345,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -63381,6 +63383,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Balboa",
           "Lindy"
@@ -63425,6 +63428,77 @@
           "Charleston",
           "Lindy",
           "SlowBal"
+        ]
+      }
+    }
+  },
+  "swingfly dance pala dance e lucio vallisneri|reggio emilia": {
+    "default": {
+      "organizer": "SwingFly Dance, Pala Dance e Lucio Vallisneri",
+      "city": "Reggio Emilia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Via Ernesto Spallanzani 8a",
+      "lat": 44.715911865234375,
+      "lng": 10.598990440368652,
+      "geocodedAddress": "Via Ernesto Spallanzani 8a",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas dressed in rock n roll": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 44.715911865234375,
+        "lng": 10.598990440368652,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "ciroealessia kickin swing|vibo valentia": {
+    "default": {
+      "organizer": "CiroeAlessia Kickin Swing",
+      "city": "Vibo Valentia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Via Gugliemo Marconi",
+      "lat": 38.67266082763672,
+      "lng": 16.104110717773438,
+      "geocodedAddress": "Via Gugliemo Marconi",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rockabilly boogie woogie gli anni scendono in piazza per natale": {
+        "organizer": null,
+        "city": "Vibo Valentia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 38.67266082763672,
+        "lng": 16.104110717773438,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
         ]
       }
     }
