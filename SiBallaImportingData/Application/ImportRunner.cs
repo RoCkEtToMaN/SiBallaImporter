@@ -407,7 +407,9 @@ internal static class ImportRunner
             }
             foreach (var e in confermati)
                 AllineaDettaglio(e);
-            await appWriteService.ReplaceCollectionAsJsonAsync(collectionId, confermati);
+            // una riga per mese di inizio (l'app legge tutte le righe); se non riesce, il documento unico come prima
+            if (!await appWriteService.ReplaceCollectionByMonthAsync(collectionId, confermati, e => e.DateStart, e => e.DateFinish ?? e.DateStart))
+                await appWriteService.ReplaceCollectionAsJsonAsync(collectionId, confermati);
         }
     }
 

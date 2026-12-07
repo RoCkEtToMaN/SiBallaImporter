@@ -213,12 +213,16 @@ public class AppWriteService
     /// <summary>
     /// Elimina tutti i documenti della collezione, tranne keepId se indicato. Restituisce false se qualcosa è andato storto
     /// </summary>
-    public async Task<bool> ClearCollectionAsync(string collectionId, string? keepId = null)
+    public Task<bool> ClearCollectionAsync(string collectionId, string? keepId = null) =>
+        ClearCollectionExceptAsync(collectionId, keepId is null ? new HashSet<string>() : new HashSet<string> { keepId });
+
+    // Elimina tutti i documenti tranne quelli con gli ID in keepIds
+    public async Task<bool> ClearCollectionExceptAsync(string collectionId, HashSet<string> keepIds)
     {
         try
         {
 #pragma warning disable CS0618
-            // ListDocuments restituisce al massimo 25 documenti per volta: ripeto finché resta solo keepId (o niente)
+            // ListDocuments restituisce al massimo 25 documenti per volta: ripeto finché restano solo quelli da tenere
             while (true)
             {
                 // 1. Recupera i documenti presenti nella collezione
@@ -227,7 +231,7 @@ public class AppWriteService
                     collectionId: collectionId
                 );
 
-                var daEliminare = response.Documents.Where(d => d.Id != keepId).ToList();
+                var daEliminare = response.Documents.Where(d => !keepIds.Contains(d.Id)).ToList();
                 if (daEliminare.Count == 0)
                     return true;
 
@@ -248,6 +252,61 @@ public class AppWriteService
             Console.WriteLine($"❌ Errore durante lo svuotamento di '{collectionId}': {ex.Message}");
             return false;
         }
+    }
+
+    // Eventi divisi per mese di inizio: una riga per mese (ID "mese-AAAA-MM", campo "mese", campo "json" con gli eventi di quel mese).
+    // Ogni evento sta in una sola riga: leggendo tutte le righe si ottiene l'elenco completo, senza doppioni.
+    public const string PrefissoMese = "mese-";
+
+    public static string IdMese(DateTime dataInizio) =>
+        PrefissoMese + dataInizio.ToString("yyyy-MM", System.Globalization.CultureInfo.InvariantCulture);
+
+    /// <summary>
+    /// Sostituisce il contenuto della collezione con una riga per mese (il campo "mese" va creato in Appwrite) e toglie
+    /// le righe vecchie, compreso il documento unico. Restituisce false se la scrittura per mese non riesce (es. campo mese
+    /// mancante): il chiamante ripiega sul documento unico, così l'app non resta mai senza dati.
+    /// </summary>
+    public async Task<bool> ReplaceCollectionByMonthAsync<T>(string collectionId, List<T> itemsList, Func<T, DateTime> dataInizio, Func<T, DateTime>? dataFine = null)
+    {
+        // Ogni evento sta in una sola riga (mese di inizio): niente copie nel mese corrente, così non ci sono doppioni.
+        // Le righe dei mesi finiti spariscono da sole: l'importer scrive solo eventi non ancora finiti.
+        var gruppi = itemsList
+            .GroupBy(x => IdMese(dataInizio(x)), x => x)
+            .OrderBy(g => g.Key).ToList();
+        if (gruppi.Count == 0)
+            return false;
+
+        var scritti = new HashSet<string>();
+        try
+        {
+#pragma warning disable CS0618
+            foreach (var gruppo in gruppi)
+            {
+                await Databases.UpsertDocument(
+                    databaseId: DatabaseId,
+                    collectionId: collectionId,
+                    documentId: gruppo.Key,
+                    data: new Dictionary<string, object>
+                    {
+                        { "mese", gruppo.Key[PrefissoMese.Length..] },
+                        { "json", JsonSerializer.Serialize(gruppo.ToList()) }
+                    }
+                );
+                scritti.Add(gruppo.Key);
+            }
+#pragma warning restore CS0618
+        }
+        catch (AppwriteException ex)
+        {
+            Console.WriteLine($"⚠️ '{collectionId}': scrittura per mese non riuscita [{ex.Code}]: {ex.Message} -> uso il documento unico");
+            return false;
+        }
+
+        Console.WriteLine($"✅ '{collectionId}': {gruppi.Count} mesi salvati ({gruppi.Sum(g => g.Count())} righe evento)");
+        // tolgo il documento unico e le righe dei mesi che non ci sono più
+        if (!await ClearCollectionExceptAsync(collectionId, scritti))
+            Environment.ExitCode = 1;
+        return true;
     }
 
     // documento unico di ogni collezione: viene sovrascritto a ogni giro
