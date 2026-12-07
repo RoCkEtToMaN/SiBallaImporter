@@ -6160,7 +6160,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole del calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario (regola del curatore)..",
     "quando": "2026-12-07"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -8756,7 +8756,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Evento di solo West Coast Swing, escluso dalle regole del calendario..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing come unico stile è escluso dal calendario..",
     "quando": "2026-12-07"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -10623,6 +10623,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival annuale di blues con istruzione e musica dal vivo.",
     "quando": "2026-12-04"
+  },
+  "2027-03-12|swing art festival|swing art festival|bordeaux": {
+    "data": "2027-03-12",
+    "titolo": "Swing Art Festival",
+    "organizzatore": "Swing Art Festival",
+    "citta": "Bordeaux",
+    "link": "https://www.facebook.com/swingartfestival",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e serate di social dance.",
+    "quando": "2026-12-07"
   },
   "2027-03-12|university of swing||edinburgh": {
     "data": "2027-03-12",

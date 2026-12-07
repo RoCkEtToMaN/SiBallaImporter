@@ -15577,6 +15577,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Blues"
         ]
@@ -54280,6 +54281,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -62973,6 +62975,41 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-07 via confermata dalla mappa; il testo dice: «Haveselskabetsvej 3A, 1823 Frederiksberg»; fonte: https://swingshoes.dk/events/swingshoes-christmas-party-2026"
+      }
+    }
+  },
+  "ams2dance|amsterdam": {
+    "default": {
+      "organizer": "Ams2dance",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dam good swing": {
+        "organizer": null,
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07"
       }
     }
   }
