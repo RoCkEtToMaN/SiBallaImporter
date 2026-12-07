@@ -6182,7 +6182,10 @@
     "valore": "no",
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario come da regola del curatore..",
-    "quando": "2026-12-07"
+    "quando": "2026-12-07",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-07",
+    "tipo": "correzione"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
     "data": "2026-12-16",
@@ -8778,7 +8781,10 @@
     "valore": "no",
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Stage di solo West Coast Swing, escluso per regola specifica del calendario..",
-    "quando": "2026-12-07"
+    "quando": "2026-12-07",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-07",
+    "tipo": "correzione"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
     "data": "2027-01-08",
