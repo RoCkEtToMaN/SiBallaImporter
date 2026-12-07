@@ -268,18 +268,10 @@ public class AppWriteService
     /// </summary>
     public async Task<bool> ReplaceCollectionByMonthAsync<T>(string collectionId, List<T> itemsList, Func<T, DateTime> dataInizio, Func<T, DateTime>? dataFine = null)
     {
-        // Tutto lo storico va su Appwrite, ma l'app legge solo dal mese precedente in poi.
-        // Un evento iniziato in un mese passato e ancora in corso va anche nel mese corrente, così l'app lo trova
-        var meseCorrente = IdMese(DateTime.Today);
+        // Ogni evento sta in una sola riga (mese di inizio): niente copie nel mese corrente, così non ci sono doppioni.
+        // Le righe dei mesi finiti spariscono da sole: l'importer scrive solo eventi non ancora finiti.
         var gruppi = itemsList
-            .SelectMany(x =>
-            {
-                var chiavi = new List<string> { IdMese(dataInizio(x)) };
-                if (dataFine != null && string.CompareOrdinal(chiavi[0], meseCorrente) < 0 && dataFine(x).Date >= DateTime.Today)
-                    chiavi.Add(meseCorrente);
-                return chiavi.Select(k => (Chiave: k, Evento: x));
-            })
-            .GroupBy(c => c.Chiave, c => c.Evento)
+            .GroupBy(x => IdMese(dataInizio(x)), x => x)
             .OrderBy(g => g.Key).ToList();
         if (gruppi.Count == 0)
             return false;
