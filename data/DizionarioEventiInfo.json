@@ -2580,6 +2580,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "cozyswing": {
+        "organizer": null,
+        "city": "Augsburg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07"
       }
     }
   },
@@ -59766,6 +59782,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Blues"
         ]
@@ -59794,15 +59811,15 @@
         "city": "Sacramento",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Midtown Stomp's Spotlight Ballroom",
+        "address": "Industrial Boulevard 2534",
+        "lat": 38.5661282,
+        "lng": -121.5433547,
+        "geocodedAddress": "Industrial Boulevard 2534",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-07 locale 'Midtown Stomp' trovato sulla mappa; il testo dice: «Social Dance at Midtown Stomp's Spotlight Ballroom with Live Band Death and Taxes»; fonte: https://www.rags2rhythm.com/delta-breeze-overview",
         "stili": [
           "Balboa",
           "Shag"
