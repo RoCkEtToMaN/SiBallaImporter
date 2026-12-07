@@ -23561,6 +23561,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Blues"
         ]
@@ -51807,15 +51808,15 @@
         "city": "Rochester",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Rose Room and Historic German House",
+        "address": "295 Gregory Street and 315 Gregory Street",
+        "lat": 43.1418138,
+        "lng": -77.6038437,
+        "geocodedAddress": "295 Gregory Street and 315 Gregory Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-07 via confermata dalla mappa; il testo dice: «Stompology classes and dances will take place in two locations in the South Wedge neighborhood in Rochester, NY: The Rose Room and Historic German House. - The …»; fonte: https://www.socialswing.blog/stompology-authentic-solo-jazz-dance-weekend-2026",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -59858,6 +59859,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Blues"
         ]
