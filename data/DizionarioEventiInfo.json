@@ -7615,6 +7615,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Balboa"
         ]
@@ -9863,15 +9864,15 @@
         "city": "Padova",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 45.40639877319336,
-        "lng": 11.876799583435059,
-        "geocodedAddress": null,
+        "venueName": "Medialuz",
+        "address": "Via Po, 64",
+        "lat": 45.4400872,
+        "lng": 11.866353,
+        "geocodedAddress": "Via Po, 64",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-07 via confermata dalla mappa; il testo dice: «LINDY OPEN: Surprise Your Partner with Fun Moves \uD83D\uDDD3️ Dom 20 dicembre · 15.45–17.15 \uD83D\uDCCD Medialuz, Via Po 64, Padova»; fonte: https://www.facebook.com/bounceswinglovers",
         "stili": [
           "Lindy"
         ]
@@ -29008,15 +29009,15 @@
         "city": "Verona",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Forte Lugagnano",
+        "address": "Via Cason, 1F",
+        "lat": 45.4331917,
+        "lng": 10.9334977,
+        "geocodedAddress": "Via Cason, 1F",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-07 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Dove: Via Cason, 1F - San Massimo di Verona (c/o Forte Lugagnano)»; fonte: https://allevents.in/verona/tap-dance-master-davide-accossato/200031138730117",
         "stili": [
           "Lindy"
         ]
