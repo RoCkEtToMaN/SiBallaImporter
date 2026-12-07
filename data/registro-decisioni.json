@@ -8775,13 +8775,14 @@
   },
   "2026-12-31|reveillon country et rock n roll|pascal collette|normandy": {
     "data": "2026-12-31",
+    "scheda": "Serate",
     "titolo": "REVEILLON COUNTRY et ROCK'N'ROLL 2026",
     "organizzatore": "Pascal Collette",
     "citta": "Normandy",
     "link": "https://www.facebook.com/pascal.collette.9",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Veglione country e rock'n'roll senza stili swing ammessi.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Veglione country e rock'n'roll senza stili swing, esplicitamente escluso dalle regole del curatore..",
     "quando": "2026-12-07"
   },
   "2026-12-31|reveillon de la saint sylvestre|grimaldi danse club|metropolitan france": {
@@ -9087,13 +9088,14 @@
   },
   "2027-01-08||move swing west coast swing rouen e rive west|normandy": {
     "data": "2027-01-08",
+    "scheda": "Serate",
     "titolo": "\uD835\uDC12\uD835\uDC13\uD835\uDC00\uD835\uDC06\uD835\uDC04 \uD835\uDC16\uD835\uDC04\uD835\uDC12\uD835\uDC13 \uD835\uDC02\uD835\uDC0E\uD835\uDC00\uD835\uDC12\uD835\uDC13 \uD835\uDC12\uD835\uDC16\uD835\uDC08\uD835\uDC0D\uD835\uDC06 – \uD835\uDC0D\uD835\uDC08\uD835\uDC02\uD835\uDC0E\uD835\uDC0B\uD835\uDC00\uD835\uDC12 & \uD835\uDC0C\uD835\uDC00\uD835\uDC06\uD835\uDC00\uD835\uDC0B\uD835\uDC08\uD835\uDC04 – \uD835\uDC11\uD835\uDC0E\uD835\uDC14\uD835\uDC04\uD835\uDC0D",
     "organizzatore": "MOVE & SWING - West Coast Swing ROUEN e Rive West",
     "citta": "Normandy",
     "link": "http://www.moveandswing.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di West Coast Swing",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: L'evento è uno stage di solo West Coast Swing, escluso dalle regole del calendario..",
     "quando": "2026-12-07"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
