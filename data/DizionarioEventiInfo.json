@@ -25872,6 +25872,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -54400,6 +54401,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -63054,6 +63056,41 @@
           "Lindy",
           "SoloJazz"
         ]
+      }
+    }
+  },
+  "swingtown rebels e swingtown rebels news|christchurch": {
+    "default": {
+      "organizer": "Swingtown Rebels e Swingtown Rebels News",
+      "city": "Christchurch",
+      "country": "New Zealand",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingtown xmas party": {
+        "organizer": null,
+        "city": "Christchurch",
+        "country": "New Zealand",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07"
       }
     }
   }

@@ -5267,6 +5267,16 @@
     "motivo": "Memoria: swing come le altre date (0 confermate da te, 4 passate senza obiezioni)",
     "quando": "2026-11-30"
   },
+  "2026-12-12|swingin christmas at fergs|lindy hop auckland|auckland": {
+    "data": "2026-12-12",
+    "titolo": "Swingin' Christmas at Fergs!",
+    "organizzatore": "Lindy Hop Auckland",
+    "citta": "Auckland",
+    "link": "https://www.facebook.com/lindyhopauckland",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-07"
+  },
   "2026-12-12|swingkvall med fika|swingum|vasterbotten county": {
     "data": "2026-12-12",
     "titolo": "Swingkväll med fika",
@@ -5350,6 +5360,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-13|aprem rock swing boogie special noel|king louis club|colomiers": {
+    "data": "2026-12-13",
+    "titolo": "Aprèm Rock Swing Boogie \"Spécial Noël\"",
+    "organizzatore": "KING LOUIS CLUB",
+    "citta": "Colomiers",
+    "link": "https://www.facebook.com/kinglouisclub31",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento incentrato sul rock senza chiara social dance swing.",
+    "quando": "2026-12-07"
   },
   "2026-12-13|balboa shag matinee verlegt auf dezember|vintage club e barbl kaufer|munich": {
     "data": "2026-12-13",
@@ -6160,7 +6181,7 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario come da regola del curatore..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal calendario come da regole del curatore..",
     "quando": "2026-12-07"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
@@ -8756,7 +8777,7 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing come unico stile è escluso dal calendario per regola specifica..",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: L'evento è uno stage di solo West Coast Swing, escluso per regola specifica..",
     "quando": "2026-12-07"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
@@ -10645,6 +10666,17 @@
     "motivo": "Gemini: serata e anche workshop. Weekend con lezioni internazionali e social dance con musica dal vivo.",
     "quando": "2026-12-04"
   },
+  "2027-03-12|university of swing|eusds|city of edinburgh": {
+    "data": "2027-03-12",
+    "titolo": "University of Swing 2027",
+    "organizzatore": "EUSDS",
+    "citta": "City of Edinburgh",
+    "link": "https://eusds.dancecloud.com/dance/events/university-of-swing-2027-202703121930",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival universitario di più giorni con workshop e serate.",
+    "quando": "2026-12-07"
+  },
   "2027-03-13|ausgebucht rocklights boogie night|oliver neuhaus rocklights solingen e rock n roll boogie und swing veranstaltungen zwischen rhein und ruhr|leverkusen": {
     "data": "2027-03-13",
     "titolo": "AUSGEBUCHT 3. Rocklights-Boogie-Night",
@@ -11924,6 +11956,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Swing exchange di quattro giorni con musica dal vivo e ballo non-stop.",
     "quando": "2026-12-04"
+  },
+  "2027-05-20|ix madrid swing exchange|mad for swing e madrid swing exchange|madrid": {
+    "data": "2027-05-20",
+    "titolo": "IX Madrid Swing Exchange 2027",
+    "organizzatore": "MAD for Swing e Madrid Swing Exchange",
+    "citta": "Madrid",
+    "link": "https://www.facebook.com/MADforSwing2013",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Swing exchange internazionale di più giorni con social e workshop.",
+    "quando": "2026-12-07"
   },
   "2027-05-20|la jam swing du cafe ginette|toulouse hot club e cafe ginette|occitania": {
     "data": "2027-05-20",
