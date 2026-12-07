@@ -624,7 +624,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "friday swing party": {
@@ -671,6 +674,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "swing party in the chapel": {
+        "organizer": null,
+        "city": "Catania",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -11066,7 +11088,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "rennes balboa festival": {
@@ -11084,6 +11109,25 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "stili": [
+          "Balboa"
+        ]
+      },
+      "temps convivial de noel au piccadilly": {
+        "organizer": null,
+        "city": "Brittany",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Balboa"
         ]
@@ -46109,8 +46153,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "SoloJazz"
+        "Lindy"
       ]
     },
     "events": {
@@ -46149,6 +46192,24 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "lindy hop switch": {
+        "organizer": null,
+        "city": "Paris",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -46802,7 +46863,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing circle": {
@@ -52733,12 +52797,12 @@
       "country": "France",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Résidence les Taillantières",
+      "lat": 43.66960144042969,
+      "lng": 1.2804299592971802,
+      "geocodedAddress": "Résidence les Taillantières",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null,
       "stili": [
@@ -52783,6 +52847,21 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "mond on swing festival swing du lindy au wcs a mondonville": {
+        "organizer": null,
+        "city": "Colomiers",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 43.66960144042969,
+        "lng": 1.2804299592971802,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
       }
     }
   },
@@ -57740,7 +57819,12 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz",
+        "Blues"
+      ]
     },
     "events": {
       "nice swing festival": {
@@ -57760,6 +57844,25 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      },
+      "soiree jazz swing a la zonme": {
+        "organizer": null,
+        "city": "Nice",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07",
+        "stili": [
+          "Blues"
         ]
       }
     }
@@ -58433,10 +58536,31 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lindy lab": {
+        "organizer": null,
+        "city": "Århus",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "alh christmas party": {
         "organizer": null,
         "city": "Århus",
         "country": "Denmark",
@@ -59390,12 +59514,12 @@
       "country": "France",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Rue Roland Garros 84",
+      "lat": 43.589839935302734,
+      "lng": 3.937040090560913,
+      "geocodedAddress": "Rue Roland Garros 84",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
       "notes": null,
       "stili": [
@@ -59404,6 +59528,42 @@
     },
     "events": {
       "lindy hop week end 30th birthday": {
+        "organizer": null,
+        "city": "Montpellier",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "balboa vibes": {
+        "organizer": null,
+        "city": "Montpellier",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 43.589839935302734,
+        "lng": 3.937040090560913,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      },
+      "apero swing": {
         "organizer": null,
         "city": "Montpellier",
         "country": "France",
@@ -60111,7 +60271,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "feel the blues festival": {
@@ -60130,6 +60293,24 @@
         "notes": null,
         "stili": [
           "Blues"
+        ]
+      },
+      "metz around 5th": {
+        "organizer": null,
+        "city": "Metz",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -61004,6 +61185,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-05"
+      },
+      "friday cats stomp": {
+        "organizer": null,
+        "city": "Basel",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -62951,7 +63150,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
     },
     "events": {
       "lucky at the woodchopper s ball": {
@@ -62970,6 +63173,26 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "the carington swing quintet at the woodchopper s ball": {
+        "organizer": null,
+        "city": "San Francisco",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
         ]
       }
     }
@@ -63499,6 +63722,602 @@
         "notes": null,
         "stili": [
           "Boogie Woogie"
+        ]
+      }
+    }
+  },
+  "cornebarrieu danse e montauban danse|colomiers": {
+    "default": {
+      "organizer": "Cornebarrieu Danse e Montauban danse",
+      "city": "Colomiers",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Résidence les Taillantières",
+      "lat": 43.66960144042969,
+      "lng": 1.2804299592971802,
+      "geocodedAddress": "Résidence les Taillantières",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "festival swing du lindy au wcs a mondonville": {
+        "organizer": null,
+        "city": "Colomiers",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 43.66960144042969,
+        "lng": 1.2804299592971802,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "connect in dance|annecy": {
+    "default": {
+      "organizer": "Connect'in dance",
+      "city": "Annecy",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "soiree rock n swing annecy avec john": {
+        "organizer": null,
+        "city": "Annecy",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "brigitte luciani|viroflay": {
+    "default": {
+      "organizer": "Brigitte Luciani",
+      "city": "Viroflay",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bal swing de viroflay": {
+        "organizer": null,
+        "city": "Viroflay",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "olivier terisse|bourg les valence": {
+    "default": {
+      "organizer": "Olivier Terisse",
+      "city": "Bourg-lès-Valence",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "soiree speciale pere noel": {
+        "organizer": null,
+        "city": "Bourg-lès-Valence",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "soiree west coast swing rock disco fox et lindy hop": {
+        "organizer": null,
+        "city": "Bourg-lès-Valence",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing deluxe e lou pascalou|paris": {
+    "default": {
+      "organizer": "Swing Deluxe e Lou Pascalou",
+      "city": "Paris",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing deluxe septet au lou pascalou": {
+        "organizer": null,
+        "city": "Paris",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "charles despres e cap danse swing|laxou": {
+    "default": {
+      "organizer": "Charles Després e CAP Danse Swing",
+      "city": "Laxou",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Blues",
+        "Lindy",
+        "Shag",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "jitterbug sunday": {
+        "organizer": null,
+        "city": "Laxou",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "cinema lux caen ca swing e universite de caen normandie|normandy": {
+    "default": {
+      "organizer": "Cinéma Lux, Caen Ça Swing e Université de Caen Normandie",
+      "city": "Normandy",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "amphi daure la la land avec l association caen ca swing": {
+        "organizer": null,
+        "city": "Normandy",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "ludo lindy|meylan": {
+    "default": {
+      "organizer": "Ludo Lindy",
+      "city": "Meylan",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "pratique swing avec orchestre": {
+        "organizer": null,
+        "city": "Meylan",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "les tontons binouz|la rochelle": {
+    "default": {
+      "organizer": "Les Tontons Binouz",
+      "city": "La Rochelle",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "soiree swing": {
+        "organizer": null,
+        "city": "La Rochelle",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "gardenswing lindy hop rouen|normandy": {
+    "default": {
+      "organizer": "GardenSwing Lindy Hop Rouen",
+      "city": "Normandy",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "soiree swing au charleston": {
+        "organizer": null,
+        "city": "Normandy",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "ville d angers|angers": {
+    "default": {
+      "organizer": "Ville d'Angers",
+      "city": "Angers",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing corner": {
+        "organizer": null,
+        "city": "Angers",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "jazz train dance community|chania": {
+    "default": {
+      "organizer": "Jazz Train - dance community",
+      "city": "Chaniá",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "jazz train xmas jam swing": {
+        "organizer": null,
+        "city": "Chaniá",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "frank ivan bougard|brittany": {
+    "default": {
+      "organizer": "Frank-Ivan Bougard",
+      "city": "Brittany",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "soiree latino rock et lindy hop chez chope et compagnie le mans sud": {
+        "organizer": null,
+        "city": "Brittany",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "casino swing|occitania": {
+    "default": {
+      "organizer": "Casino Swing",
+      "city": "Occitania",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy"
+      ]
+    },
+    "events": {
+      "winter dance festival": {
+        "organizer": null,
+        "city": "Occitania",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "vb danse|aurillac": {
+    "default": {
+      "organizer": "VB Danse",
+      "city": "Aurillac",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "training lindy hop": {
+        "organizer": null,
+        "city": "Aurillac",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
