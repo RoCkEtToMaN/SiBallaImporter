@@ -29497,6 +29497,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Balboa"
         ]
@@ -50295,6 +50296,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Lindy"
         ]
@@ -63091,6 +63093,125 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-07"
+      }
+    }
+  },
+  "lindy hop auckland|auckland": {
+    "default": {
+      "organizer": "Lindy Hop Auckland",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingin christmas at fergs": {
+        "organizer": null,
+        "city": "Auckland",
+        "country": "New Zealand",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "eusds|city of edinburgh": {
+    "default": {
+      "organizer": "EUSDS",
+      "city": "City of Edinburgh",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "university of swing": {
+        "organizer": null,
+        "city": "City of Edinburgh",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "mad for swing e madrid swing exchange|madrid": {
+    "default": {
+      "organizer": "MAD for Swing e Madrid Swing Exchange",
+      "city": "Madrid",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "ix madrid swing exchange": {
+        "organizer": null,
+        "city": "Madrid",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
