@@ -52861,7 +52861,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07"
       }
     }
   },
@@ -58565,15 +58566,15 @@
         "city": "Århus",
         "country": "Denmark",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Elværket Åbyhøj",
+        "address": "Thorsvej 4",
+        "lat": 56.154551,
+        "lng": 10.165349,
+        "geocodedAddress": "Thorsvej 4",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-07 via confermata dalla mappa; il testo dice: «Venue: Elværket Åbyhøj, Thorsvej 4, 8230 Åbyhøj»; fonte: https://aarhuslindyhoppers.nemtilmeld.dk/203",
         "stili": [
           "Lindy"
         ]
@@ -63756,7 +63757,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-07"
       }
     }
   },
@@ -63791,6 +63793,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Balboa",
           "Lindy"
