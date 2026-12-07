@@ -255,7 +255,7 @@ public class AppWriteService
     }
 
     // Eventi divisi per mese di inizio: una riga per mese (ID "mese-AAAA-MM", campo "mese", campo "json" con gli eventi di quel mese).
-    // Ogni evento sta in una sola riga: leggendo tutte le righe si ottiene l'elenco completo, senza doppioni.
+    // Ogni evento sta nella riga del suo mese di inizio (più, se ancora in corso e iniziato molto prima: vedi sotto).
     public const string PrefissoMese = "mese-";
 
     public static string IdMese(DateTime dataInizio) =>
@@ -268,10 +268,20 @@ public class AppWriteService
     /// </summary>
     public async Task<bool> ReplaceCollectionByMonthAsync<T>(string collectionId, List<T> itemsList, Func<T, DateTime> dataInizio, Func<T, DateTime>? dataFine = null)
     {
-        // Ogni evento sta in una sola riga (mese di inizio): niente copie nel mese corrente, così non ci sono doppioni.
-        // Le righe dei mesi finiti spariscono da sole: l'importer scrive solo eventi non ancora finiti.
+        // Ogni evento sta nella riga del mese di inizio. L'app carica il mese precedente e il corrente: un evento iniziato
+        // prima del mese precedente e ancora in corso viene copiato anche nel mese corrente, altrimenti non lo vedrebbe.
+        // Gli eventi iniziati nel mese precedente restano in una sola riga (sono già nella finestra dell'app): niente doppioni.
+        var mesePrecedente = IdMese(DateTime.Today.AddMonths(-1));
+        var meseCorrente = IdMese(DateTime.Today);
         var gruppi = itemsList
-            .GroupBy(x => IdMese(dataInizio(x)), x => x)
+            .SelectMany(x =>
+            {
+                var chiavi = new List<string> { IdMese(dataInizio(x)) };
+                if (dataFine != null && string.CompareOrdinal(chiavi[0], mesePrecedente) < 0 && dataFine(x).Date >= DateTime.Today)
+                    chiavi.Add(meseCorrente);
+                return chiavi.Select(k => (Chiave: k, Evento: x));
+            })
+            .GroupBy(c => c.Chiave, c => c.Evento)
             .OrderBy(g => g.Key).ToList();
         if (gruppi.Count == 0)
             return false;
