@@ -1,16 +1,4 @@
 {
-  "2026-10-08|wcs insomnia slovenia|wcs insomnia slovenia|ljubljana": {
-    "data": "2026-10-08",
-    "scheda": "Workshop",
-    "titolo": "WCS Insomnia 2026, Slovenia",
-    "organizzatore": "WCS Insomnia Slovenia",
-    "citta": "Ljubljana",
-    "link": "http://www.wcsinsomnia.si",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è un festival dedicato interamente al West Coast Swing (WCS Insomnia), che per le regole del curatore è 'no'.. Fonti: http://www.wcsinsomnia.si",
-    "quando": "2026-12-03"
-  },
   "2026-10-10|rdv wcs|loreto lilou|metropolitan france": {
     "data": "2026-10-10",
     "scheda": "Serate",
@@ -4721,7 +4709,7 @@
     "link": "https://www.facebook.com/InStabileFirenze",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-07"
+    "quando": "2026-12-08"
   },
   "2026-12-11|rendez vous balboa a bordeaux|philippe pigeard|metropolitan france": {
     "data": "2026-12-11",
@@ -4955,7 +4943,7 @@
     "link": "https://www.facebook.com/Gdsclarascuoladiballo",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-07"
+    "quando": "2026-12-08"
   },
   "2026-12-12|2eme booster balboa danse swing bordeaux atelier sante|asso tap swing bernard cluzel e audrey caudan|metropolitan france": {
     "data": "2026-12-12",
@@ -6384,8 +6372,8 @@
     "link": "https://www.facebook.com/BeYouDanceStudio",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: Il West Coast Swing quando è l'unico stile è escluso da regolamento..",
-    "quando": "2026-12-07"
+    "motivo": "Agente: scartata (no, sicurezza alta) il 08/12/2026: Il West Coast Swing quando è l'unico stile è escluso dal regolamento (no)..",
+    "quando": "2026-12-08"
   },
   "2026-12-16|blues dance at fairbar live music|aarhus lindy hoppers e fairbar|central denmark region": {
     "data": "2026-12-16",
@@ -9095,8 +9083,8 @@
     "link": "http://www.moveandswing.com",
     "valore": "no",
     "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 07/12/2026: L'evento è uno stage di West Coast Swing (unico stile), che per le regole del curatore è 'no'.. Fonti: http://www.moveandswing.com",
-    "quando": "2026-12-07"
+    "motivo": "Agente: scartata (no, sicurezza alta) il 08/12/2026: Il West Coast Swing come unico stile è escluso dal calendario secondo le regole del curatore..",
+    "quando": "2026-12-08"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
     "data": "2027-01-08",
@@ -9273,7 +9261,7 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
-    "quando": "2026-12-07"
+    "quando": "2026-12-08"
   },
   "2027-01-09|modena country polisportiva san faustino modena|wild angels country dance|modena": {
     "data": "2027-01-09",
@@ -10860,7 +10848,7 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
-    "quando": "2026-12-07"
+    "quando": "2026-12-08"
   },
   "2027-03-06|christmas in harlem|jiveswing com|watford": {
     "data": "2027-03-06",
@@ -12237,7 +12225,7 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
-    "quando": "2026-12-07"
+    "quando": "2026-12-08"
   },
   "2027-05-11|tuesday swing dance|tuesday swing dance|capital region of denmark": {
     "data": "2027-05-11",
