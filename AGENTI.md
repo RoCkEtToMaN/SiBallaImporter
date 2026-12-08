@@ -11,7 +11,8 @@ Niente è obbligatorio: se non rispondi gli agenti vanno avanti da soli. Per cor
 |---|---|
 | `sì` | va bene così: resta su sito e app |
 | `ok` | come `sì`, e blocca anche l'indirizzo (è quello giusto) |
-| `no` | sparisce da sito e app |
+| `no` | sparisce da sito e app, e l'agente impara che eventi così non vanno bene |
+| `annullato` | sparisce da sito e app senza insegnare niente: l'evento era vero |
 | `mercatino` | va in Bacheca |
 | `workshop` | da Serate passa alla scheda Workshop |
 | `serata+workshop` | resta tra le serate e va anche nella scheda Workshop |
@@ -146,6 +147,8 @@ di classificazione e agente. Valgono più delle regole generali. Il curatore le 
 
 ## Dove si vede tutto
 
+- **Email ⚑ (per ora solo da anteprima):** un visitatore ha premuto "Qualcosa non va?" su un evento. L'evento resta sul sito; l'email dice cosa
+  scrivere nello Sheet, e la correzione insegna come le altre. Tutte insieme: `/segnalazioni-admin?chiave=…` (stessa chiave delle statistiche).
 - **Email notturna:** le sezioni dei controlli (doppioni, stili, città, decisioni, regole imparate, ✍️ decisioni del curatore).
 - **Email del giro orario:** eventi nuovi/confermati e righe "da verificare" diventate no/mercatino/workshop.
 

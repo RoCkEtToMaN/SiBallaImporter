@@ -94,6 +94,10 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
 - Pulizia manuale delle copie nello Sheet e giro completo rilanciato dall'utente: esito da verificare nel prossimo giro.
 - Imparare dagli esempi (`Service/CasiSimili.cs`) e ricontrollo notturno degli eventi già pubblicati: la proposta sta nella nota dello Sheet,
   l'evento resta pubblicato, il curatore risponde nella cella. Documento di tutti gli agenti: `AGENTI.md`.
+- Su `master`: `robots.txt`, pagina 404, stato `annullato` in "Luogo verificato", swingdance.app mai letto dall'importer (`SitiEsclusi`).
+- Su `anteprima` (prima riallineato a `master`): "🆕 nuovi" dalla tua ultima visita e "⚑ Qualcosa non va?" su ogni evento. Provati in Chrome
+  in locale; l'email ⚑ è da provare su anteprima. Test: `node --experimental-sqlite --test sito/tests/*.test.mjs`.
+- Pagine per città: non si fanno, basta il filtro (decisione del curatore).
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
@@ -113,7 +117,7 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
    (righe "🤖 già pubblicata") e la quota (⏸️).
 3. **Scopritore di eventi** (da rivedere insieme): agente che trova fonti nuove.
 4. Notifiche push: nuovo giro di prova.
-5. **Eventi consigliati ("Per te", preferenze, Segui, La mia zona, Primi passi) su `master`**: oggi sono solo su `anteprima`.
+5. **Eventi consigliati ("Per te", preferenze, Segui, La mia zona, Primi passi), "🆕 nuovi" e "⚑ Qualcosa non va?" su `master`**: oggi sono solo su `anteprima`.
    Passi: merge di `anteprima` in `master`; voce `1.4.0.0` in cima a `NOVITA` (`sito/novita.js`); togliere il controllo
    `hostname !== "anteprima.siballa.pages.dev"` in `sito/functions/api/preferenze.js` (altrimenti l'app resta senza sincronizzazione)
    e valutare il nome della tabella `preferenze_anteprima`; scegliere le pagine pubbliche (`pubblica: true` in `sito/menu.js`, via `riservata.js`);
