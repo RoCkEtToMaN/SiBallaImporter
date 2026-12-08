@@ -82,6 +82,7 @@ jobs:
         out/custom_locations.json
         out/ultima-email.json
         out/tavily-uso.json
+        out/zip_cache.json
     steps:
       - uses: actions/checkout@v4
 
@@ -101,14 +102,19 @@ jobs:
       - name: Build
         run: dotnet publish "$PROJECT" -c Release -r linux-x64 --self-contained false -o "$OUT"
 
-      # i file GeoNames (~150 MB) vengono scaricati dall'app solo se mancano
+      # i file GeoNames (~150 MB) vengono scaricati dall'app se mancano o se hanno più di 30 giorni.
+      # La chiave cambia ogni mese, così la cache si rinnova e non resta ferma per sempre (prima era "geonames-v1")
+      - name: Mese per la cache GeoNames
+        run: echo "GEO_MESE=$(date +%Y-%m)" >> "$GITHUB_ENV"
+
       - name: Cache dati GeoNames
         uses: actions/cache@v4
         with:
           path: |
             out/allCountries.txt
             out/cities15000.txt
-          key: geonames-v1
+          key: geonames-${{ env.GEO_MESE }}
+          restore-keys: geonames-
 
       # dizionario dei luoghi: viene aggiornato a ogni giro, quindi una cache nuova per ogni run
       - name: Ripristina dizionario luoghi

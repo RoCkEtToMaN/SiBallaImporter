@@ -392,7 +392,8 @@ namespace SiBallaImportingData.Service
             {
                 using var req = new HttpRequestMessage(HttpMethod.Post, "https://api.tavily.com/search");
                 req.Headers.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", apiKey);
-                req.Content = new StringContent(new JsonObject { ["query"] = query, ["max_results"] = 6, ["search_depth"] = "basic", ["include_answer"] = "basic" }.ToJsonString(),
+                req.Content = new StringContent(new JsonObject { ["query"] = query, ["max_results"] = 6, ["search_depth"] = "basic", ["include_answer"] = "basic",
+                                                                        ["exclude_domains"] = new JsonArray(SitiEsclusi.Domini.Select(d => (JsonNode)d).ToArray()) }.ToJsonString(),
                                                 Encoding.UTF8, "application/json");
                 using var risposta = await _tavily.SendAsync(req);
                 var testo = await risposta.Content.ReadAsStringAsync();
@@ -553,6 +554,15 @@ namespace SiBallaImportingData.Service
             sb.AppendLine(serie.Count == 0 ? "ALTRE DATE DELLA STESSA SERIE: nessuna" : $"ALTRE DATE DELLA STESSA SERIE ({serie.Count} più vicine):");
             foreach (var e in serie) sb.AppendLine("- " + Descrivi(e, conStato: true));
 
+            // decisioni del curatore su eventi simili di altre serie: esempi, non regole
+            if (new CasiSimili(sheet.Where(e => !nascoste.Contains(e))).PerPrompt(riga) is string simili)
+            {
+                sb.AppendLine();
+                sb.AppendLine("CASI SIMILI GIÀ DECISI DAL CURATORE (parole del titolo o organizzatore in comune). Se l'evento è dello stesso genere decidi " +
+                              "come lui; se in comune c'è solo una città, un locale o una parola generica ignorali. Non bastano da soli per la sicurezza 'alta':");
+                sb.AppendLine(simili);
+            }
+
             // stesso giorno, stessa città: doppioni da altre fonti o eventi concorrenti
             var stessoGiorno = sheet
                 .Where(e => !nascoste.Contains(e) && e.DateStart.Date == riga.DateStart.Date
@@ -593,6 +603,7 @@ namespace SiBallaImportingData.Service
         {
             if (!Uri.TryCreate(url, UriKind.Absolute, out var uri) || (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps))
                 return "ERRORE: indirizzo non valido";
+            if (SitiEsclusi.Vietato(url)) return "ERRORE: il sito non vuole essere letto dai programmi";
             try
             {
                 using var risposta = await _web.GetAsync(uri, HttpCompletionOption.ResponseHeadersRead);

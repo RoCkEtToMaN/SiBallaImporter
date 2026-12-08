@@ -1,3 +1,5 @@
+using System.Globalization;
+using System.Text;
 using System.Text.RegularExpressions;
 using SiBallaImportingData.Model;
 
@@ -5,8 +7,16 @@ namespace SiBallaImportingData.Utils;
 
 public static class EventIdentity
 {
-    private static string Normalize(string? value) =>
-        Regex.Replace(System.Net.WebUtility.HtmlDecode(value ?? "").ToLowerInvariant(), @"[^\p{L}\p{N}]+", " ").Trim();
+    // NFKD prima del minuscolo: il grassetto matematico ("𝗢𝗿𝗰𝗵") diventa "orch", gli accenti si staccano dalla lettera.
+    // Senza, "𝗢𝗿𝗰𝗵𝗲𝘀𝘁𝗿𝗮" e "Orchestra" risultavano titoli diversi e lo stesso evento tornava nello Sheet a ogni giro (08/12/2026)
+    private static string Normalize(string? value)
+    {
+        var decomposto = System.Net.WebUtility.HtmlDecode(value ?? "").Normalize(NormalizationForm.FormKD);
+        var senzaSegni = new StringBuilder(decomposto.Length);
+        foreach (var c in decomposto)
+            if (CharUnicodeInfo.GetUnicodeCategory(c) != UnicodeCategory.NonSpacingMark) senzaSegni.Append(c);
+        return Regex.Replace(senzaSegni.ToString().ToLowerInvariant(), @"[^\p{L}\p{N}]+", " ").Trim();
+    }
 
     private static HashSet<string> TitleWords(string? value) =>
         Normalize(value).Split(' ', StringSplitOptions.RemoveEmptyEntries)

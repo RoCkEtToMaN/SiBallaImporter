@@ -36,7 +36,7 @@ namespace SiBallaImportingData.Service
         public sealed record Errore(string Chi, string Da, string A, int Volte, List<string> Esempi);
 
         // stagioni e feste: dicono quando, non che cosa ("Garda Winter Swing" e "Winter Sun Dance Holiday" erano "no" per altri motivi)
-        private static readonly HashSet<string> ParoleDiCalendario = new(StringComparer.OrdinalIgnoreCase)
+        internal static readonly HashSet<string> ParoleDiCalendario = new(StringComparer.OrdinalIgnoreCase)
         {
             "winter", "summer", "spring", "autumn", "fall", "inverno", "estate", "estiva", "primavera", "autunno", "hiver", "ete",
             "printemps", "automne", "christmas", "xmas", "natale", "noel", "new", "year", "years", "capodanno", "halloween",
@@ -171,7 +171,7 @@ namespace SiBallaImportingData.Service
             {
                 var org = KnownVenueStore.MakeKey(e.Organizer ?? "", "");
                 var titolo = e.PartyName!.Trim();
-                if (titolo.Length > 60) titolo = titolo[..60];
+                titolo = TestoSicuro.Tronca(titolo, 60);
                 foreach (var w in MemoriaSerie.ParoleDelTitolo(e.PartyName))
                 {
                     if (!conti.TryGetValue(w, out var c)) conti[w] = c = new Conto();
@@ -212,7 +212,7 @@ namespace SiBallaImportingData.Service
                 .GroupBy(v => (v.Chi, v.Valore, v.Curatore))
                 .OrderByDescending(g => g.Count())
                 .Select(g => new Errore(g.Key.Chi, g.Key.Valore, g.Key.Curatore ?? "", g.Count(),
-                    g.Select(v => v.Titolo.Length > 60 ? v.Titolo[..60] : v.Titolo).Distinct().Take(MaxEsempi).ToList()))
+                    g.Select(v => TestoSicuro.Tronca(v.Titolo, 60)).Distinct().Take(MaxEsempi).ToList()))
                 .ToList();
         }
 
@@ -271,7 +271,7 @@ namespace SiBallaImportingData.Service
                 var testo = sb.ToString();
                 if (File.Exists(path) && File.ReadAllText(path) == testo) return;
                 Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-                File.WriteAllText(path, testo);
+                File.WriteAllText(path, TestoSicuro.Pulisci(testo), TestoSicuro.Utf8);
             }
             catch (Exception ex)
             {

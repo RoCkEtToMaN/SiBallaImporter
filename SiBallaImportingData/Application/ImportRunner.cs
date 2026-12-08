@@ -108,8 +108,12 @@ internal static class ImportRunner
                         await ConfermaStili.EseguiAsync(sheetEvents, settings.Gemini, opzioni.AgenteStiliMax, opzioni.AgenteStiliScrivi);
                 }
                 if (opzioni.AgenteDecide || opzioni.AgenteDecideScrivi)
+                {
                     await ImportCommands.AgenteDecideAsync(settings, sheetEvents, store, resolver, opzioni.AgenteDecideMax, opzioni.AgenteDecideScrivi,
                                                            maxPassate: opzioni.AgenteDecidePassateMax);
+                    // righe "nuovo"/"gemini" già pubblicate: solo una proposta nella nota, lo stato non cambia
+                    await ImportCommands.AgenteRicontrollaAsync(settings, sheetEvents, store, resolver, opzioni.AgenteDecideScrivi);
+                }
                 // di notte: le correzioni e decisioni del curatore rispetto al registro (prima del controllo qualità, che cancella righe)
                 if (opzioni.AgenteQualitaScrivi) StampaCorrezioniCuratore(sheetEvents);
                 // di notte: le regole che la memoria ha imparato dalle parole dei titoli (righe "🧠" nell'email, file data/regole-imparate.md)
@@ -201,9 +205,11 @@ internal static class ImportRunner
         var nuoviEventi = new List<Event>();
 
         // senza città non vanno nello Sheet (la colonna F vuole "Paese, Città"): li vedi nell'email e li aggiungi tu
-        foreach (var eventToCheck in eventiOnline.Where(x => !x.LuogoSconosciuto))
-            if (!NelloSheet(eventiSheet, eventToCheck))
-                nuoviEventi.Add(eventToCheck);
+        // Unique: la stessa serata può arrivare più volte nello stesso giro (stessa fonte o e-swing + SwingPlanit).
+        // NelloSheet guarda solo lo Sheet di partenza, quindi senza questo ogni copia finiva nello Sheet
+        nuoviEventi.AddRange(EventIdentity.Unique(eventiOnline
+            .Where(x => !x.LuogoSconosciuto)
+            .Where(x => !NelloSheet(eventiSheet, x))));
 
         // per il bot Telegram (AgenteRust, comando /importa): il calendario dello Sheet, nello stesso formato
         // che va su Appwrite, più gli eventi trovati online e non ancora nello Sheet. Lo scrivo sempre, anche
@@ -407,7 +413,9 @@ internal static class ImportRunner
             }
             foreach (var e in confermati)
                 AllineaDettaglio(e);
-            await appWriteService.ReplaceCollectionAsJsonAsync(collectionId, confermati);
+            // una riga per mese di inizio (l'app legge tutte le righe); se non riesce, il documento unico come prima
+            if (!await appWriteService.ReplaceCollectionByMonthAsync(collectionId, confermati, e => e.DateStart, e => e.DateFinish ?? e.DateStart))
+                await appWriteService.ReplaceCollectionAsJsonAsync(collectionId, confermati);
         }
     }
 

@@ -73,3 +73,12 @@ Check(aliasScuola.IdScuola == "genova", "Alias confermato anche fuori citta");
 Check(omonima.IdScuola == "savona", "Citta risolve le scuole omonime");
 Check(ambigua.IdScuola is null, "Omonimia ambigua senza associazione");
 Check(variante.IdScuola is null, "Variante non confermata senza associazione");
+
+// 08/12/2026: titolo in grassetto (InStabile) e copie della stessa serata nello stesso giro
+var grassetto = Make("\U0001D5E2\U0001D5FF\U0001D5F0\U0001D5F5\U0001D5F2\U0001D600\U0001D601\U0001D5FF\U0001D5EE \U0001D5D4\U0001D5EF\U0001D5EF\U0001D5EE\U0001D5F9\U0001D5F9\U0001D5EE\U0001D5F8 @\U0001D5DC\U0001D5FB\U0001D5E6\U0001D601\U0001D5EE\U0001D5EF\U0001D5F6\U0001D5F9\U0001D5F2", "InStabile - Culture in movimento", 11);
+var normale = Make("Orchestra Abballak @InStabile", "InStabile - Culture in movimento", 11);
+Check(EventIdentity.Same(grassetto, normale), "Titolo in grassetto uguale a quello normale");
+Check(EventIdentity.Same(Make("Città swing", "X", 19), Make("Citta swing", "X", 19)), "Accenti ignorati");
+var copia = Make(social.PartyName!, social.Organizer!, 19);
+Check(EventIdentity.Unique(new[] { social, copia }).Count == 1, "Copie nello stesso giro: una riga");
+Check(EventIdentity.Unique(new[] { grassetto, normale, social }).Count == 2, "Grassetto e normale: un evento, più quello diverso");

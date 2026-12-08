@@ -2,7 +2,7 @@
 
 Per riprendere il lavoro da un'altra postazione: dopo il `git pull` dire a Claude
 "leggi HANDOFF.md e CLAUDE.md e continuiamo". Le regole stabili del progetto sono in `CLAUDE.md`;
-qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12/2026**.
+qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12/2026**.
 
 ## Dove eravamo rimasti (01/12/2026)
 - Ramo `anteprima`, molti commit in più di `master` (notifiche Firebase, filtro Scuola, Per te, preferenze e sincronizzazione,
@@ -85,6 +85,16 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12
 - Email: gli eventi online senza nessun luogo (città "undefined", coordinate 0,0, quasi sempre esteri) non vanno più nell'email
   (solo nel log); restano quelli con una città non trovata. Email anche per righe "da verificare" diventate no/mercatino/workshop.
 
+### 08/12/2026
+- Copie dello stesso evento nello Sheet (caso InStabile, titolo in grassetto Unicode, 11/12): il giro le riaggiungeva.
+  Causa: `NelloSheet` guardava solo lo Sheet di partenza, quindi le copie dello stesso giro passavano tutte; e
+  `EventIdentity.Normalize` non portava il grassetto ad ASCII.
+- Correzione (commit `2b7a0a3`, su `master`, push fatto dall'utente): `EventIdentity.Normalize` con NFKD;
+  `EventIdentity.Unique` su `nuoviEventi` e in `PrepareToAppendToGoogleSheet`. Test in `tests/EventIdentity` (19/19).
+- Pulizia manuale delle copie nello Sheet e giro completo rilanciato dall'utente: esito da verificare nel prossimo giro.
+- Imparare dagli esempi (`Service/CasiSimili.cs`) e ricontrollo notturno degli eventi già pubblicati: la proposta sta nella nota dello Sheet,
+  l'evento resta pubblicato, il curatore risponde nella cella. Documento di tutti gli agenti: `AGENTI.md`.
+
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
 - **Il curatore controlla solo ogni tanto**: nessun flusso deve aspettare il suo "ok"; l'agente non scrive mai "ok" al posto suo.
@@ -96,20 +106,23 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **02/12
 - Gemini gratuito: niente `AGENTE_MODELLO`, `INDIRIZZI_AGENTE_MAX=5`, ~300-370 richieste/giorno su 500.
 
 ## Da fare / idee aperte
-1. **Email del giro orario rare**: il cron di GitHub parte solo 2-3 volte al giorno (anche al minuto 37: dall'01/12 11:10 UTC
-   più nessun giro per ~20 ore). 02/12/2026: il giro orario lo lancia lo script dello Sheet (trigger `giroOrario` in
-   `sito/apps-script/AggiornaSito.gs`, input `orario: true`), il cron resta di riserva; menu "Cerca eventi nuovi ora".
-   **Da fare dall'utente**: ricopiare lo script in Apps Script e rieseguire `installa`. Attenzione: la voce
-   "Carica immagini e aggiorna excel e sito" è il giro "solo immagini" (niente ricerca, niente email).
-   L'email parte se ci sono eventi nuovi/confermati, o righe "da verificare" diventate no/mercatino/workshop.
-2. Ricontrollare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
-3. **Punto 3** fatto il 02/12/2026 e portato su `master` (indizi imparati, vedi CLAUDE.md). Guardare le prime email (🆕/❌ ogni notte,
-   📋 il lunedì) e, se servono, ritoccare le soglie. Resta: controllo automatico delle righe `nuovo`/`gemini`.
-4. **Scopritore di eventi** (da rivedere insieme): agente che trova fonti nuove.
-5. Notifiche push: nuovo giro di prova.
+1. Ricontrollare le email notturne "Agente verifica (qualita)": doppioni cancellati, stili confermati, righe decise, regole 🧠 imparate.
+2. **Punto 3** fatto il 02/12/2026 e portato su `master` (indizi imparati, vedi CLAUDE.md). Guardare le prime email (🆕/❌ ogni notte,
+   📋 il lunedì) e, se servono, ritoccare le soglie. Controllo automatico delle righe `nuovo`/`gemini`:
+   fatto l'08/12/2026 e portato su `master` (casi simili + ricontrollo notturno, vedi CLAUDE.md e AGENTI.md). Non ancora provato con Gemini: guardare le prime email
+   (righe "🤖 già pubblicata") e la quota (⏸️).
+3. **Scopritore di eventi** (da rivedere insieme): agente che trova fonti nuove.
+4. Notifiche push: nuovo giro di prova.
+5. **Eventi consigliati ("Per te", preferenze, Segui, La mia zona, Primi passi) su `master`**: oggi sono solo su `anteprima`.
+   Passi: merge di `anteprima` in `master`; voce `1.4.0.0` in cima a `NOVITA` (`sito/novita.js`); togliere il controllo
+   `hostname !== "anteprima.siballa.pages.dev"` in `sito/functions/api/preferenze.js` (altrimenti l'app resta senza sincronizzazione)
+   e valutare il nome della tabella `preferenze_anteprima`; scegliere le pagine pubbliche (`pubblica: true` in `sito/menu.js`, via `riservata.js`);
+   riallineare `anteprima` a `master`. Prima verificare che il sito su `anteprima` sia completo (il commit `aae9a42` dice che era stato cancellato per errore da un merge).
+   Il push su `master` solo su richiesta esplicita dell'utente.
 6. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.
 
 ## Note per l'altra postazione
 - Su questo PC (lavoro) mancano le chiavi di Gemini e Appwrite: ci sono sul PC di casa e nei secret di GitHub.
-- Push da Windows: `git -c http.sslBackend=schannel push`.
+- Push da Windows: `git -c http.sslBackend=schannel push`. Se è rifiutato (il giro orario ha già fatto un commit):
+  `git -c http.sslBackend=schannel pull --rebase` e poi di nuovo il push.
 - La memoria locale di Claude non viaggia col repo: le decisioni sopra la sostituiscono.

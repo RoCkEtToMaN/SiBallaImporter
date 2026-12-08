@@ -173,7 +173,7 @@ namespace SiBallaImportingData.Service
         private static async Task<List<(string Url, string Testo)>> LeggiPerIndirizzoAsync(string url, bool seguiContatti = true)
         {
             var fonti = new List<(string, string)>();
-            if (!Uri.TryCreate(url, UriKind.Absolute, out var uri) || (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps)) return fonti;
+            if (!Uri.TryCreate(url, UriKind.Absolute, out var uri) || (uri.Scheme != Uri.UriSchemeHttp && uri.Scheme != Uri.UriSchemeHttps) || SitiEsclusi.Vietato(url)) return fonti;
             try
             {
                 using var risposta = await AgenteVerifica._web.GetAsync(uri);
@@ -222,7 +222,8 @@ namespace SiBallaImportingData.Service
             {
                 using var req = new HttpRequestMessage(HttpMethod.Post, "https://api.tavily.com/search");
                 req.Headers.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", apiKey);
-                req.Content = new StringContent(new JsonObject { ["query"] = query, ["max_results"] = 6, ["search_depth"] = "basic", ["include_answer"] = "basic" }
+                req.Content = new StringContent(new JsonObject { ["query"] = query, ["max_results"] = 6, ["search_depth"] = "basic", ["include_answer"] = "basic",
+                    ["exclude_domains"] = new JsonArray(SitiEsclusi.Domini.Select(d => (JsonNode)d).ToArray()) }
                     .ToJsonString(), Encoding.UTF8, "application/json");
                 using var risposta = await AgenteVerifica._tavily.SendAsync(req);
                 var testo = await risposta.Content.ReadAsStringAsync();
@@ -235,6 +236,7 @@ namespace SiBallaImportingData.Service
                 foreach (var r in json?["results"]?.AsArray() ?? new JsonArray())
                 {
                     var url = r?["url"]?.GetValue<string>() ?? "";
+                    if (SitiEsclusi.Vietato(url)) continue;
                     var t = $"{r?["title"]?.GetValue<string>()} - {r?["content"]?.GetValue<string>()}";
                     fonti.Add((url, AgenteVerifica.Accorcia(AgenteVerifica.Pulisci(t), MaxTestoFonte)));
                 }

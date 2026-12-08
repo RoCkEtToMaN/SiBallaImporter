@@ -5,8 +5,8 @@ Una parola del titolo diventa una regola "no" se compare in almeno 5 eventi scar
 Non vale se il titolo nomina uno stile del calendario (Lindy, Balboa, Blues, Shag, Charleston, Boogie, Solo Jazz, Rhythm 'n' Blues).
 Per togliere una regola basta un tuo "sì" (o "ok") su un evento con quella parola. Per le regole scritte da te: regole-curatore.md.
 
-- «west» nel titolo -> no: 32 eventi scartati da te (22 organizzatori), nessuno tenuto; es. "WESTEMBER | West Coast Swing PARTY | U2Dance", "West 2Move - Soirée 100% West Coast Swing", "WEST COAST SWING BOOTCAMP"
-- «coast» nel titolo -> no: 26 eventi scartati da te (16 organizzatori), nessuno tenuto; es. "WESTEMBER | West Coast Swing PARTY | U2Dance", "West 2Move - Soirée 100% West Coast Swing", "WEST COAST SWING BOOTCAMP"
+- «west» nel titolo -> no: 33 eventi scartati da te (23 organizzatori), nessuno tenuto; es. "WESTEMBER | West Coast Swing PARTY | U2Dance", "West 2Move - Soirée 100% West Coast Swing", "WEST COAST SWING BOOTCAMP"
+- «coast» nel titolo -> no: 27 eventi scartati da te (17 organizzatori), nessuno tenuto; es. "WESTEMBER | West Coast Swing PARTY | U2Dance", "West 2Move - Soirée 100% West Coast Swing", "WEST COAST SWING BOOTCAMP"
 - «wcs» nel titolo -> no: 22 eventi scartati da te (13 organizzatori), nessuno tenuto; es. "SUNDAY SWING - RDV WCS #31", "WCS Party in Silbando with DJ Florence", "Cours + Soirée WCS Olympiades Paris XIII"
 - «westie» nel titolo -> no: 18 eventi scartati da te (9 organizzatori), nessuno tenuto; es. "Soirée Westie du Mardi à l'Espace des Arts - 100% West Coast", "Soirée Westie Swing", "Soirée Westie du Mardi à l'Espace des Arts - 100% West Coast"
 - «wsdc» nel titolo -> no: 13 eventi scartati da te (13 organizzatori), nessuno tenuto; es. "The Swing Collective presents WSDC Champion Tashina Beckmann", "New Year's Swing Fling 2026 | WSDC Registry Event", "SwingVester 2026, WSDC Event & Rising Star Tour"

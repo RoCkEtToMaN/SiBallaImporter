@@ -32,6 +32,7 @@ namespace SiBallaImportingData.Utils
             public string? Curatore { get; set; }        // stato messo dal curatore, se diverso
             public string? CuratoreIl { get; set; }
             public string? Tipo { get; set; }            // correzione (aveva deciso il programma) / decisione (la riga era lasciata a lui)
+            public string? Controllata { get; set; }     // quando l'agente ha ricontrollato la riga già pubblicata
         }
 
         private static Dictionary<string, Voce>? _voci;
@@ -78,6 +79,22 @@ namespace SiBallaImportingData.Utils
             };
         }
 
+        /// <summary>L'agente ha già ricontrollato questa riga pubblicata?</summary>
+        public static bool GiaControllata(Event e) => Voci().TryGetValue(Chiave(e), out var v) && v.Controllata is not null;
+
+        /// <summary>Segna la riga pubblicata come ricontrollata, così la notte dopo tocca ad altre. Quando vuoto: non è una decisione nuova</summary>
+        public static void SegnaControllata(Event e)
+        {
+            if (!Voci().TryGetValue(Chiave(e), out var v))
+                Voci()[Chiave(e)] = v = new Voce
+                {
+                    Data = e.DateStart.ToString("yyyy-MM-dd"), Scheda = e.SheetName, Titolo = e.PartyName?.Trim() ?? "",
+                    Organizzatore = e.Organizer?.Trim(), Citta = e.City?.Trim(), Link = e.EventDetail?.WebSite,
+                    Valore = e.LuogoVerificato ?? "", Chi = "programma",
+                };
+            v.Controllata = DateTime.Today.ToString("yyyy-MM-dd");
+        }
+
         public static void Salva()
         {
             if (_voci is null || Percorso is not { } p) return;
@@ -119,13 +136,12 @@ namespace SiBallaImportingData.Utils
             foreach (var e in sheetEvents)
             {
                 if (string.IsNullOrWhiteSpace(e.PartyName) || !voci.TryGetValue(Chiave(e), out var v) || v.Curatore is not null) continue;
+                // annullato: non è una correzione del giudizio del programma
+                if (e.Annullato) continue;
                 // copie automatiche in Workshop: la decisione è quella della riga di Serate
                 if (ImportData.NotaCopiaDaSerate(e.NotaVerifica)) continue;
                 // stato scritto dal programma (nota Gemini/Memoria/Agente, senza arancione appena tolto): non è del curatore
-                var nota = (e.NotaVerifica ?? "").TrimStart();
-                bool delProgramma = !e.RigaArancione && (nota.StartsWith("Gemini", StringComparison.OrdinalIgnoreCase)
-                    || nota.StartsWith(MemoriaSerie.PrefissoNota, StringComparison.OrdinalIgnoreCase)
-                    || nota.StartsWith(MemoriaSerie.PrefissoAgente, StringComparison.OrdinalIgnoreCase));
+                bool delProgramma = MemoriaSerie.ScrittoDalProgramma(e);
                 var attuale = Esito(e.LuogoVerificato);
                 if (attuale == Esito(v.Valore) || attuale is "storico") continue;
                 if (delProgramma && e.LuogoVerificato is not (ImportData.VerifiedOk or "")) continue;

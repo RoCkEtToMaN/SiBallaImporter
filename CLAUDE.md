@@ -144,6 +144,14 @@ Cronologia, decisioni recenti e lavori aperti (passaggio tra postazioni, da aggi
   ❌ dimenticato, il lunedì il riepilogo 📋. Zittire: parola in `data/proposte-ignorate.txt` o un evento con quella parola confermato.
   Saltati: stagioni/feste, parole già imparate o scritte, i "no" già spiegati da una regola (senza questo uscivano "cours"/"lesson" dalle
   serate West Coast), le conferme della scheda Workshop. Test: `dotnet run --project tests/ProposteRegole`.
+- Casi simili (08/12/2026, `Service/CasiSimili.cs`): le decisioni del curatore più vicine per parole del titolo e organizzatore (coseno con idf,
+  soglia 0,30) vanno come esempi nelle istruzioni di Gemini e dell'agente: impara dal primo caso, senza richieste in più. Non decidono da
+  soli: sulle decisioni passate 91% giusti contro 78% di "pubblica sempre", ma 14 scarti sbagliati su 63. Non insegnano i "no" con uno stile
+  del calendario o con lo stesso titolo pubblicato altrove (doppioni tolti).
+  Ricontrollo notturno (`AgenteRicontrollaAsync`, max 5 righe `nuovo`/`gemini`, prima le sospette): se l'agente non è d'accordo scrive
+  "Agente: proposta …" nella nota; lo stato NON cambia. Il curatore risponde nella cella: `sì` (non `ok`, che blocca anche l'indirizzo) / no / mercatino / workshop.
+  Chi ha scritto il valore lo dice `MemoriaSerie.ScrittoDalProgramma` (confronta il valore con quello nella nota), non l'inizio della nota.
+  Test: `dotnet run --project tests/CasiSimili`. Attenzione: `tests/ProposteRegole` riscrive `data/regole-imparate.md` (ripristinarlo).
 - Regole del curatore: `data/regole-curatore.md` (righe "- " sotto i titoli "## "), lette da `Utils/RegoleCuratore.cs` e aggiunte alle
   istruzioni della classificazione (SwingEventClassifier) e dell'agente; valgono più delle regole generali. Il curatore le modifica da GitHub.
 - Comandi una tantum: `--pulisci-lezioni[-scrivi]`, `--riclassifica-sheet[-scrivi]`, `--riclassifica-storico[-scrivi]`
