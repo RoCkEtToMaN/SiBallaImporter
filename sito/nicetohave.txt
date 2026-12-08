@@ -65,6 +65,8 @@ DA FARE
     - i tocchi su "Come funziona" si contano dal 18/11/2026 (vedi GIA' FATTI, Statistiche).
       Verso il 18/12/2026, con un mese di dati, decidere se tenerlo ovunque o solo su
       Bacheca, Clandestini e Community
+    - rifatti l'08/12/2026 (su anteprima): Eventi, Bacheca, 2026 in numeri; nuovo quello di "Per te"
+    - rifare Novita' quando esce la 1.4.0.0 (oggi si ferma alla 1.1.1.0)
     - rifare i video di Rubriche (oggi testo di prova) e Community (un solo gruppo), fare quello
       di Artisti quando ci sono le prime righe
     - Reel "2026 in numeri" a dicembre, con i numeri veri

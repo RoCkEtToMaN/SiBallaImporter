@@ -98,6 +98,9 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
 - Su `anteprima` (prima riallineato a `master`): "🆕 nuovi" dalla tua ultima visita e "⚑ Qualcosa non va?" su ogni evento. Provati in Chrome
   in locale; l'email ⚑ è da provare su anteprima. Test: `node --experimental-sqlite --test sito/tests/*.test.mjs`.
 - Pagine per città: non si fanno, basta il filtro (decisione del curatore).
+- Su `anteprima`: rifatti i video how-to di eventi, Bacheca e "2026 in numeri" (prima mostrava numeri di esempio), nuovo video `per-te`, guida riscritta
+  (`sito/guida.html`). Corretti "Primi passi" (stile scelto giallo su giallo) e `2026.html` (numeri piccoli nei riquadri, pulsante "Vedi gli eventi").
+  **`2026.html` e `howto-2026` vanno su `master` prima del 10/12**, quando la pagina diventa pubblica: aspetta l'ok dell'utente.
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
