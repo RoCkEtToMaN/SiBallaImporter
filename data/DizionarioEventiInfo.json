@@ -59623,6 +59623,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -64478,6 +64479,76 @@
         "organizer": null,
         "city": "La Seyne-sur-Mer",
         "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
+      }
+    }
+  },
+  "lindy rocket club|pau": {
+    "default": {
+      "organizer": "Lindy Rocket Club",
+      "city": "Pau",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "xmas rocket party au flow soiree boogie rock swing avec le lrc": {
+        "organizer": null,
+        "city": "Pau",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
+      }
+    }
+  },
+  "bottoms up team|cologne": {
+    "default": {
+      "organizer": "Bottoms Up! Team",
+      "city": "Cologne",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bottoms up": {
+        "organizer": null,
+        "city": "Cologne",
+        "country": "Germany",
         "eventCount": null,
         "venueName": null,
         "address": null,
