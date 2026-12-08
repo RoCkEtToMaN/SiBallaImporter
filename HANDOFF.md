@@ -123,5 +123,6 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
 
 ## Note per l'altra postazione
 - Su questo PC (lavoro) mancano le chiavi di Gemini e Appwrite: ci sono sul PC di casa e nei secret di GitHub.
-- Push da Windows: `git -c http.sslBackend=schannel push`.
+- Push da Windows: `git -c http.sslBackend=schannel push`. Se è rifiutato (il giro orario ha già fatto un commit):
+  `git -c http.sslBackend=schannel pull --rebase` e poi di nuovo il push.
 - La memoria locale di Claude non viaggia col repo: le decisioni sopra la sostituiscono.

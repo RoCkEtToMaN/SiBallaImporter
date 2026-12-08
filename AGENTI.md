@@ -148,6 +148,19 @@ di classificazione e agente. Valgono più delle regole generali. Il curatore le 
 
 - **Email notturna:** le sezioni dei controlli (doppioni, stili, città, decisioni, regole imparate, ✍️ decisioni del curatore).
 - **Email del giro orario:** eventi nuovi/confermati e righe "da verificare" diventate no/mercatino/workshop.
+
+Cosa guardare nell'email notturna:
+
+| Riga | Vuol dire | Cosa fare |
+|---|---|---|
+| 🤖 già pubblicata, proposta … | l'agente non è d'accordo su un evento che è sul sito | rispondere nella cella: `sì`, `no`, `mercatino` o `workshop` |
+| 🤖 da decidere tu: proposta … | evento in attesa, non è sul sito | come sopra |
+| 🤖 pubblicata / scartata come … | l'agente ha deciso da solo | solo se ha sbagliato: correggere la cella |
+| ✍️ | una tua decisione che ha imparato | niente |
+| 🧠 🆕 ❌ ho dimenticato 📋 | regole e indizi imparati o tolti | niente, o `data/proposte-ignorate.txt` per zittire una parola |
+| 🏙️ | città corretta o da vedere | correggere la colonna F se è sbagliata |
+| ⏸️ | quota di Gemini finita, il resto alla notte dopo | se succede ogni notte, ridurre i ricontrolli (`MaxRicontrolli`) |
+
 - **Log dei giri:** il commit "Dizionario luoghi: aggiornato dal run #N" è un giro dell'importer.
 
 ## Trigger
