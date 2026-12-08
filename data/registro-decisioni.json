@@ -4484,7 +4484,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Concerto rockabilly senza social dance swing esplicita.",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "curatore": "sì",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-11|hemsby psychobilly weekender|bill guntrip e george guntrip|norfolk": {
     "data": "2026-12-11",
@@ -5224,7 +5227,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-11-24"
+    "quando": "2026-11-24",
+    "curatore": "sì",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-12|monthly swing dance at the historic fed|the swing beat|wesley chapel": {
     "data": "2026-12-12",
@@ -5630,7 +5636,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Spettacolo teatrale o di narrazione sulla storia delle danze jazz.",
-    "quando": "2026-12-07"
+    "quando": "2026-12-07",
+    "curatore": "no",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-13|jitterbug sunday|charles despres e cap danse swing|laxou": {
     "data": "2026-12-13",
@@ -5652,7 +5661,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Party di dischi vintage senza menzione di social dance swing specifiche.",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "curatore": "ok",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-13|la guinguette swing apres midi dansant rock west coast swing lindy hop|virevolte niort|niort": {
     "data": "2026-12-13",
@@ -5663,7 +5675,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Pomeriggio danzante con forte presenza di West Coast Swing, escluso.",
-    "quando": "2026-12-07"
+    "quando": "2026-12-07",
+    "curatore": "no",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-13|la pratik swing a montreuil|swing east|paris": {
     "data": "2026-12-13",
@@ -5727,7 +5742,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Evento country, escluso dalle regole e dalla storia organizzatore.",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "curatore": "no",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-13|mompiano fiera di natale|the wham re bop boop bam|brescia": {
     "data": "2026-12-13",
@@ -6233,7 +6251,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-11-24"
+    "quando": "2026-11-24",
+    "curatore": "sì",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-15|open balboa practice tuesdays 9pm|chicago balboa underground e desiree roffers|cook county": {
     "data": "2026-12-15",
@@ -6277,7 +6298,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Serata mista con salsa e bachata, balli non inclusi nel calendario.",
-    "quando": "2026-12-07"
+    "quando": "2026-12-07",
+    "curatore": "sì",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-15|soiree westie du mardi a l espace des arts west coast swing|westie montreal|montreal": {
     "data": "2026-12-15",
@@ -6454,7 +6478,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: L'organizzatore è di country dance, escluso dalle regole.",
-    "quando": "2026-12-06"
+    "quando": "2026-12-06",
+    "curatore": "no",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-16|shuffle cafe christmas session live hot club du nax at|balboa baby vienna e sandra hartbach|vienna": {
     "data": "2026-12-16",
@@ -8294,7 +8321,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Evento incentrato solo sul rock'n'roll senza stili swing citati.",
-    "quando": "2026-12-03"
+    "quando": "2026-12-03",
+    "curatore": "ok",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-26|comet club christmas party|the comet club|west yorkshire": {
     "data": "2026-12-26",
@@ -8615,7 +8645,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Evento rockabilly in piazza senza social dance swing.",
-    "quando": "2026-11-28"
+    "quando": "2026-11-28",
+    "curatore": "ok",
+    "curatoreIl": "2026-12-08",
+    "tipo": "decisione"
   },
   "2026-12-30|spotlight new year s celebration|jason annmarie marker|middle tennessee": {
     "data": "2026-12-30",
@@ -9084,7 +9117,10 @@
     "valore": "no",
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 08/12/2026: Il West Coast Swing come unico stile è escluso dalle regole del calendario..",
-    "quando": "2026-12-08"
+    "quando": "2026-12-08",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-08",
+    "tipo": "correzione"
   },
   "2027-01-08|cheek to cheek swing festival||taipei": {
     "data": "2027-01-08",
