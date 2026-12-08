@@ -46918,6 +46918,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -64180,6 +64181,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -64452,6 +64454,41 @@
         "stili": [
           "Boogie Woogie"
         ]
+      }
+    }
+  },
+  "rock swing var danse therapie|la seyne sur mer": {
+    "default": {
+      "organizer": "Rock-Swing Var Danse-Thérapie",
+      "city": "La Seyne-sur-Mer",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "noel swing party": {
+        "organizer": null,
+        "city": "La Seyne-sur-Mer",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
       }
     }
   }
