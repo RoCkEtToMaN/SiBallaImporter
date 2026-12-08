@@ -20134,6 +20134,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Balboa"
         ]
@@ -54796,15 +54797,15 @@
         "city": "Harrisburg",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The Appalachian Brewery",
+        "address": "50 N. Cameron St.",
+        "lat": 40.2658608,
+        "lng": -76.875506,
+        "geocodedAddress": "50 N. Cameron St.",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-08 via confermata dalla mappa; il testo dice: «ADDRESS: 50 N. Cameron St. Harrisburg, inside The Appalachian Brewery»; fonte: http://www.TheRhythmLounge.Dance",
         "stili": [
           "Lindy"
         ]
