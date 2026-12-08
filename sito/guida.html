@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Come usare siBalla · Guida rapida e video</title>
-<meta name="description" content="Come trovare serate e workshop swing, usare la Bacheca e unirti alla community WhatsApp della tua città.">
+<meta name="description" content="Come trovare serate e workshop swing, ricevere consigli su misura, usare la Bacheca e unirti alla community WhatsApp della tua città.">
 <meta name="theme-color" content="#0E0E12">
 <link rel="icon" href="/logo-app.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/pagina.css">
@@ -23,8 +23,11 @@
   .azioni-guida .vai { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
   .azioni-guida :is(a, button):hover { border-color: var(--accent); }
   .azioni-guida :is(a, button):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-  .guida ul { margin: 0; padding-left: 20px; color: var(--muted); }
+  .guida ul { margin: 0; padding-left: 20px; color: var(--muted); line-height: 1.5; }
+  .guida p + ul { margin-top: 8px; }
+  .guida li { max-width: 64ch; }
   .guida li + li { margin-top: 7px; }
+  .guida strong { color: var(--text); }
 </style>
 </head>
 <body>
@@ -41,24 +44,60 @@
   <main class="guida">
     <section>
       <h2>Trova una serata o un workshop</h2>
-      <p>Scegli Serate, Workshop o Clandestini. Cerca per nome, città o organizzatore, oppure attiva <strong>Vicino a me</strong> e imposta la distanza. Filtra per stile, regione o scuola e tocca <strong>Mappa</strong> per vederli sulla cartina. Sulla scheda dell’evento trovi le azioni per aggiungerlo al calendario o condividerlo.</p>
-      <p>Quando torni sul sito, <strong>🆕 nuovi</strong> ti mostra solo gli eventi aggiunti dalla tua ultima visita. Se un evento è stato annullato o ha qualcosa di sbagliato, tocca <strong>⚑ Qualcosa non va?</strong> sulla sua scheda: lo controlliamo e lo correggiamo.</p>
+      <ul>
+        <li><strong>Scegli la scheda</strong>: Serate, Workshop (anche festival e corsi) o Clandestini.</li>
+        <li><strong>Cerca</strong> per nome, città o organizzatore, oppure filtra per regione, scuola, città e stile.</li>
+        <li><strong>📍 Vicino a me</strong> mostra gli eventi intorno a te: scegli tu fino a quanti chilometri.</li>
+        <li><strong>🗺️ Mappa</strong> li mette sulla cartina.</li>
+        <li><strong>🆕 nuovi</strong> mostra solo gli eventi aggiunti dalla tua ultima visita. Compare quando torni sul sito e ce n’è almeno uno.</li>
+      </ul>
       <div class="azioni-guida">
         <a class="vai" href="/">Vai agli eventi <span aria-hidden="true">→</span></a>
         <button type="button" data-howto="home" aria-label="Guarda il video sugli eventi"><span aria-hidden="true">▶</span> Guarda il video</button>
       </div>
     </section>
     <section>
-      <h2>Imposta le tue preferenze</h2>
-      <p>Apri <strong>Per te</strong> e poi <strong>Preferenze e sincronizzazione</strong>. Scegli le città, gli stili o le scuole che ti interessano e tocca <strong>Segui</strong>. In <strong>Per te</strong> ritrovi i consigli e gli eventi che hai salvato. Per ritrovare le preferenze su un altro dispositivo, usa il codice di collegamento. Per togliere una sola voce tocca <strong>×</strong> accanto a quella voce. Per ricominciare da zero tocca <strong>Azzera preferenze</strong> in fondo alla finestra: il sito dimentica cosa segui e cosa ha imparato, e ti mostra di nuovo i <strong>Primi passi</strong>.</p>
+      <h2>Cosa puoi fare con un evento</h2>
+      <p>Sotto ogni evento trovi questi pulsanti:</p>
+      <ul>
+        <li><strong>Salva</strong>: lo ritrovi in <a href="/?vista=per-te">Per te</a>.</li>
+        <li><strong>☆ Segui</strong>: ricevi consigli sulla scuola, la serie, la città o lo stile di quell’evento.</li>
+        <li><strong>Info</strong> e <strong>Mappa</strong>: la pagina di chi organizza e come arrivare.</li>
+        <li><strong>📅 Calendario</strong> e <strong>↗ Condividi</strong>: lo aggiungi al tuo calendario o lo mandi agli amici.</li>
+        <li><strong>⚑ Qualcosa non va?</strong>: è annullato, la data o il luogo sono sbagliati, non è swing? Faccelo sapere, senza registrarti. Lo controlliamo e lo correggiamo.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Ricevi consigli su misura</h2>
+      <ul>
+        <li><strong>Comincia dai Primi passi</strong>: nel calendario scegli la tua città e gli stili che balli, poi tocca Salva.</li>
+        <li><strong>🏠 La mia zona</strong> mostra nel calendario solo gli eventi lì intorno. Si accende da sola: toccala per vederli tutti.</li>
+        <li><strong>Per te</strong> raccoglie gli eventi consigliati, con il perché, e quelli che hai salvato.</li>
+        <li><strong>Il sito impara</strong>: se cerchi spesso uno stile, una scuola o una città, ti chiede se vuoi seguirli.</li>
+        <li><strong>⚙️ Preferenze</strong>: qui cambi la zona e togli quello che segui. Con <strong>Azzera preferenze</strong> ricominci da capo.</li>
+        <li><strong>Su un altro dispositivo</strong>: in Preferenze attiva la sincronizzazione e usa lo stesso codice. Se non la attivi, tutto resta nel tuo browser.</li>
+      </ul>
       <div class="azioni-guida">
         <a class="vai" href="/?vista=per-te">Apri Per te <span aria-hidden="true">→</span></a>
-        <button type="button" data-howto="home" aria-label="Guarda come impostare le preferenze"><span aria-hidden="true">▶</span> Guarda il video</button>
+        <button type="button" data-howto="per-te" aria-label="Guarda il video sui consigli su misura"><span aria-hidden="true">▶</span> Guarda il video</button>
       </div>
     </section>
     <section>
+      <h2>Organizza un clandestino</h2>
+      <p>Un clandestino è una ballata improvvisata: in piazza, al parco, sul lungomare.</p>
+      <ul>
+        <li><strong>Per proporlo</strong> apri la scheda Clandestini e tocca <strong>+ Aggiungi clandestino</strong>. Compare dopo un controllo.</li>
+        <li><strong>È saltato?</strong> Tocca <strong>⚑ Chiedi di toglierlo</strong> sotto l’evento.</li>
+      </ul>
+    </section>
+    <section>
       <h2>Cerca o scrivi un annuncio in Bacheca</h2>
-      <p>Filtra per categoria o cerca per città, evento o stile. Per offrire un passaggio o cercare un partner di ballo, tocca <strong>Scrivi un annuncio</strong>, scegli la categoria e indica se cerchi o offri. L’annuncio compare dopo un controllo.</p>
+      <ul>
+        <li><strong>Trova</strong> un passaggio, un partner di ballo, un alloggio o un mercatino vintage. Puoi cercare per città, evento o stile.</li>
+        <li><strong>Scrivi un annuncio</strong>: scegli la categoria e indica se cerchi o offri. Compare dopo un controllo.</li>
+        <li><strong>Rispondi</strong> nella discussione sotto l’annuncio, o mandalo a un amico con <strong>↗ Condividi</strong>.</li>
+        <li><strong>Non serve più?</strong> Tocca <strong>Togli il mio annuncio</strong>, dallo stesso browser con cui l’hai scritto.</li>
+      </ul>
       <div class="azioni-guida">
         <a class="vai" href="/bacheca">Apri la Bacheca <span aria-hidden="true">→</span></a>
         <button type="button" data-howto="bacheca" aria-label="Guarda il video sulla Bacheca"><span aria-hidden="true">▶</span> Guarda il video</button>
@@ -66,7 +105,10 @@
     </section>
     <section>
       <h2>Trova la community della tua città</h2>
-      <p>Cerca la tua città o uno stile. Sulla scheda del gruppo trovi il pulsante per accedere o chiedere di entrare su WhatsApp. Se conosci un gruppo che manca, puoi segnalarlo dalla stessa pagina.</p>
+      <ul>
+        <li><strong>Cerca</strong> la tua città o uno stile: sulla scheda del gruppo trovi il pulsante per entrare su WhatsApp.</li>
+        <li><strong>Manca un gruppo?</strong> Segnalalo dalla stessa pagina.</li>
+      </ul>
       <div class="azioni-guida">
         <a class="vai" href="/community">Cerca una community <span aria-hidden="true">→</span></a>
         <button type="button" data-howto="community" aria-label="Guarda il video sulle community WhatsApp"><span aria-hidden="true">▶</span> Guarda il video</button>
@@ -78,13 +120,16 @@
         <li><a href="/scuole">Trova una scuola</a> per regione, città o nome.</li>
         <li><a href="/musica">Ascolta la musica</a> scegliendo una selezione o un singolo brano.</li>
         <li><a href="/artisti">Cerca un artista</a> tra insegnanti, band e DJ.</li>
+        <li><a href="/storia">Leggi la storia dello swing</a>, con il glossario degli stili.</li>
+        <li><a href="/2026">Guarda il 2026 in numeri</a>: la città più ballerina, il mese più ballato, gli stili più amati.</li>
+        <li><a href="/novita">Scopri le novità</a> del sito.</li>
       </ul>
     </section>
   </main>
 </div>
 <script src="/menu.js"></script>
 <script src="/piede.js"></script>
-<script src="/howto.js?v=3"></script>
+<script src="/howto.js?v=4"></script>
 <script src="/conta.js"></script>
 </body>
 </html>

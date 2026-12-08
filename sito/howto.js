@@ -1,9 +1,10 @@
 // Apre i video da "Come funziona" e dai pulsanti della guida con data-howto.
 // I video si rifanno con sito/video/copioni.py.
 (function () {
-  var VIDEO = ["home", "storia", "rubriche", "scuole", "musica", "2026", "app", "bacheca", "community", "novita"];
+  var VIDEO = ["home", "per-te", "storia", "rubriche", "scuole", "musica", "2026", "app", "bacheca", "community", "novita"];
   var pagina = location.pathname.replace(/\/$/, "").replace(/^.*\//, "").replace(/\.html$/, "") || "home";
   if (pagina === "index") pagina = "home";
+  if (pagina === "home" && new URLSearchParams(location.search).get("vista") === "per-te") pagina = "per-te";
   var pulsanti = Array.from(document.querySelectorAll("button[data-howto]")).filter(function (btn) {
     return VIDEO.indexOf(btn.dataset.howto) >= 0;
   });
@@ -50,8 +51,8 @@
       if (nome !== videoAttivo) {
         videoAttivo = nome;
         var cartella = location.protocol === "file:" ? "video/" : "/video/";
-        v.src = cartella + "howto-" + nome + ".mp4?v=3";
-        v.poster = cartella + "howto-" + nome + ".jpg?v=3";
+        v.src = cartella + "howto-" + nome + ".mp4?v=4";
+        v.poster = cartella + "howto-" + nome + ".jpg?v=4";
       } else {
         v.currentTime = 0;
       }

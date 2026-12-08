@@ -6,102 +6,148 @@ poi: python -m playwright install chromium):
      python sito/esporta_sheet.py <cartella>/eventi.json  (con GOOGLE_SERVICE_ACCOUNT_JSON e GITHUB_REF_NAME=anteprima,
      così escono anche scuole/musica/contenuti.json delle pagine non ancora pubbliche)
   2. python -m http.server 8765 --bind 127.0.0.1 --directory <cartella>
-  3. cd sito/video && python copioni.py . [pagina ...]   (senza pagine: tutte)
-Le chiamate /api in lettura vanno al sito pubblico, gli invii dei moduli sono bloccati (nessun dato vero).
+  3. cd sito/video && python copioni.py . [pagina ...]   (senza pagine: tutte; con HOWTO_CHANNEL=chrome usa il Chrome del PC)
+  (2026: prima anche python sito/numeri_anno.py <cartella>/numeri-2026.json 2026, altrimenti escono i numeri di esempio)
+Annunci e clandestini sono inventati (ESEMPI in howto.py), le altre letture /api vanno al sito pubblico, gli invii non partono.
+Rifatto un video, alzare il "?v=" in sito/howto.js (e in guida.html): altrimenti chi l'ha già visto rivede quello vecchio.
 """
 import sys
 from howto import registra, LOCALE
 
 
+def visita_di_3_giorni_fa(pg):
+    """Per "🆕 nuovi": il browser è già stato qui 3 giorni fa, e da allora è arrivato qualche evento. Primi passi già chiusi."""
+    pg.evaluate("""() => {
+        const s = JSON.parse(localStorage.getItem('siballa-nuovi'));
+        s.visti = s.visti.filter((k, i) => i % 40 !== 5);
+        s.ultima -= 3 * 86400000;
+        localStorage.setItem('siballa-nuovi', JSON.stringify(s));
+        localStorage.setItem('siballa-preferenze-primi-passi-chiuso', '1');
+    }""")
+
+
 def home(r):
-    r.cap("Trova una serata o un workshop", "Dal menu, apri Eventi", 2.8)
-    r.dito(".menu-btn")
-    r.via()
-    r.dito('#pannello a[href="/"]')
-    r.via()
-    if r.pg.locator("#navPerTe").is_visible():
-        url_eventi = r.pg.url
-        r.cap("Apri Per te per personalizzare i consigli")
-        r.dito("#navPerTe", clic=False)
-        r.pg.locator("#navPerTe").click()
-        r.pg.wait_for_selector("#vistaPerTe:visible")
-        r.overlay()
-        r.dito("[data-apri-preferenze]:visible")
-        r.via()
-        r.cap("Scegli città, stili e scuole da seguire", "", 2.4, su=True)
-        stile = r.pg.locator('form[data-segui="stile"]')
-        if stile.count():
-            stile.locator("select").select_option(index=1)
-            r.dito(stile.get_by_role("button", name="Segui"))
-            r.via()
-        r.cap("Usa il codice per ritrovarle su un altro dispositivo", "", 2.4, su=True)
-        r.dito("#codicePreferenze", clic=False)
-        r.via()
-        r.dito("#chiudiPreferenze")
-        r.pg.goto(url_eventi, wait_until="networkidle")
-        r.pg.wait_for_selector("#lista > *")
-        r.overlay()
-    r.cap("Cerca una città o un locale")
-    r.dito("#q")
+    r.cap("Dove si balla stasera?", "Tutte le serate e i workshop swing in una pagina", 2.4)
+    r.cap("Cerca una città o un locale", "La lista si filtra mentre scrivi", 1)
+    r.dito("#q", dopo=0.2)
     r.digita("#q", "Milano")
-    r.attendi(1.5)
     r.via()
-    r.cap("La lista si filtra mentre scrivi", "", 2.4)
-    r.svuota("#q")
-    r.attendi(0.6)
-    filtri = [("#regione", "Tutte le regioni"), ("#scuola", "Tutte le scuole")]
-    for selettore, etichetta in filtri:
-        filtro = r.pg.locator(selettore)
-        if filtro.is_visible():
-            r.cap(etichetta, "Scegli una voce per restringere i risultati")
-            r.dito(selettore, clic=False)
-            filtro.select_option(index=1)
-            r.attendi(1.4)
-            r.via()
-            filtro.select_option(index=0)
-    if r.c_e("#stili button[data-stile]:not(.tutti)"):
-        r.cap("Scegli solo gli stili che balli")
-        r.dito("#stili button[data-stile]:not(.tutti)")
-        r.attendi(1.2)
-        r.via()
-        r.cap("Tocca di nuovo per toglierlo", "", 2)
-        r.dito("#stili button[aria-pressed=true]")
-        r.via()
-    r.cap("📍 Vicino a me", "Mostra le serate più vicine a te")
-    r.dito("#vicino")
-    r.attendi(1.2)
-    if r.pg.locator("#raggio").is_visible():
-        r.cap("Scegli quanto sei disposto a viaggiare")
-        r.dito("#raggio button[data-km='100']")
-        r.attendi(1)
-    r.via()
-    r.cap("🗺️ Oppure guardale sulla mappa")
-    r.dito("#btnMappa")
-    r.via()
-    r.attendi(1.2)
-    r.scorri_a("#mappaBox", 20, 1)
-    if r.pg.locator(".leaflet-marker-icon").count():
-        r.cap("Tocca un segnaposto per vedere la serata", "", 2.2, su=True)
-        r.dito(".leaflet-marker-icon", dopo=0.8)
-        r.via()
+    r.togli_cap()
+    r.scorri_a("#lista", 10, 2.2)
     r.scorri(0, 1)
-    r.dito("#btnMappa")
+    r.svuota("#q")
+    r.cap("Oppure usa i filtri", "Regione, scuola, città e stile", 1)
+    r.dito("#regione", clic=False, dopo=0.2)
+    r.pg.locator("#regione").select_option("Lombardia")
+    balboa = r.pg.locator('#stili button[data-stile="Balboa"]')
+    if balboa.count():
+        r.dito(balboa)
     r.via()
-    if r.c_e("#lista .calendario"):
-        r.cap("Ti piace una serata?", "Aggiungila al calendario o condividila con chi balla con te", 3.2)
-        r.dito("#lista .calendario", clic=False, dopo=0.7)
-        r.dito("#lista .condividi", clic=False, dopo=0.7)
+    r.togli_cap()
+    r.scorri_a("#lista", 10, 2.2)
+    r.scorri(0, 1)
+    r.pg.locator("#regione").select_option("")
+    if balboa.count():
+        balboa.click()
+    r.cap("📍 Vicino a me", "Solo gli eventi intorno a te, anche sulla 🗺️ mappa", 0.8)
+    r.dito("#vicino", dopo=0.5)
+    r.dito("#btnMappa", dopo=0.3)
+    r.via()
+    r.togli_cap()
+    r.scorri_a("#mappaBox", 60, 2.6)
+    r.scorri(0, 0.8)
+    r.pg.locator("#btnMappa").click()
+    r.pg.locator("#vicino").click()
+    r.attendi(0.4)
+    if r.pg.locator("#btnNuovi").is_visible():
+        r.cap("🆕 Cosa c'è di nuovo?", "Solo gli eventi aggiunti dalla tua ultima visita", 1.8)
+        r.dito("#btnNuovi", dopo=0.6)
         r.via()
-    for scheda in ("Workshop", "Clandestini"):
+        r.togli_cap()
+        r.scorri_a("#lista", 10, 2.2)
+        r.dito("#ancheVecchi", dopo=0.4)
+        r.via()
+    r.scorri_a("#lista article", 150, 1)
+    scheda = r.pg.locator("#lista article").first
+    r.cap("Ti piace?", "Mettilo in calendario o mandalo a chi balla con te", 1.2, su=True)
+    for pulsante in (".calendario", ".condividi"):
+        r.dito(scheda.locator(pulsante), clic=False, dopo=0.2)
+    r.cap("È annullato o c'è un errore?", "Tocca ⚑ Qualcosa non va?", 0.8, su=True)
+    r.dito(scheda.locator(".segnala"), dopo=0.4)
+    r.togli_cap()
+    r.dito("#tMotivi input[value=annullato]", dopo=0.1)
+    r.dito("#tInvia", dopo=0.4)
+    r.cap("Lo controlliamo e lo correggiamo", "Non serve registrarsi", 2)
+    r.togli_cap()
+    r.pg.locator("#tChiudi").click()
+    r.via()
+    r.scorri(0, 1)
+    for scheda, sotto in (("Workshop", "Festival, stage e corsi"), ("Clandestini", "Si balla in piazza, al parco, sul lungomare")):
         tab = r.pg.get_by_role("tab", name=scheda)
         if tab.count():
-            r.cap("Passa a " + scheda)
-            r.dito(tab)
-            r.via()
+            r.cap(scheda, sotto, 0.4)
+            r.dito(tab, dopo=1)
     if r.pg.locator("#apriModulo").is_visible():
-        r.cap("Vuoi organizzare un clandestino?", "Tocca Aggiungi clandestino per proporlo.")
-        r.dito("#apriModulo", clic=False)
-        r.via()
+        r.cap("Ne organizzi uno? Aggiungilo qui", "", 0.4, su=True)
+        r.dito("#apriModulo", clic=False, dopo=0.8)
+    r.finale()
+
+
+def per_te(r):
+    r.cap("Consigli su misura", "Bastano due tocchi, senza registrarsi", 2.4)
+    r.togli_cap()
+    r.scorri_a("#primiPassi", 190, 1.2)
+    r.cap("Scegli la tua città e gli stili che balli", "", 1, su=True)
+    r.dito("#primiPassiCitta", clic=False, dopo=0.2)
+    r.pg.locator("#primiPassiCitta").select_option("Milano")
+    r.attendi(0.8)
+    for stile in ("Lindy Hop", "Balboa"):
+        r.dito(f'#primiPassiStili button[data-stile="{stile}"]', dopo=0.2)
+    r.dito("#primiPassiSalva", dopo=0.8)
+    r.via()
+    r.scorri(0, 1)
+    r.cap("🏠 La mia zona", "Il calendario mostra gli eventi lì intorno. Toccala per vederli tutti", 1.6)
+    r.dito("#zona", clic=False, dopo=1.6)
+    r.via()
+    r.togli_cap()
+    r.scorri_a("#anteprimaPerTe", 40, 1.2)
+    r.cap("Ecco i primi consigli", "", 2)
+    r.togli_cap()
+    # la prima scheda "Questo weekend" (o della sezione dopo stasera), portata in alto sotto la didascalia
+    scheda = r.pg.locator("#lista .sezione").nth(1).locator("article").first
+    scheda.evaluate("e => window.scrollTo({top: e.getBoundingClientRect().top + scrollY - 130, behavior: 'smooth'})")
+    r.attendi(1.2)
+    r.cap("☆ Segui quello che ti piace", "La scuola, la serie, la città o lo stile", 1.6, su=True)
+    r.dito(scheda.locator(".seguiEvento"), dopo=0.6)
+    r.dito(scheda.locator(".pannello-segui button").first, dopo=0.8)
+    r.via()
+    r.cap("Salva gli eventi da non perdere", "", 1, su=True)
+    r.dito(scheda.locator(".salvaEvento"), dopo=0.8)
+    r.via()
+    r.togli_cap()
+    r.scorri(0, 1)
+    r.cap("Li ritrovi in Per te", "", 1)
+    r.dito("#navPerTe", clic=False, dopo=0.2)
+    r.pg.locator("#navPerTe").click()
+    r.pg.wait_for_selector("#listaConsigliati article")
+    r.overlay()
+    r.attendi(0.8)
+    r.cap("Sopra ogni consiglio c'è il perché", "", 2.4)
+    r.togli_cap()
+    r.scorri_a("#titoloSalvati", 60, 2)
+    r.cap("Più in basso, i tuoi eventi salvati", "", 2)
+    r.togli_cap()
+    r.scorri(0, 1.2)
+    r.cap("Cambi idea? Apri le preferenze", "", 0.8)
+    r.dito("#vistaPerTe [data-apri-preferenze]", dopo=0.8)
+    r.togli_cap()
+    r.dito("#formZona select", clic=False, dopo=0.4)
+    r.cap("Il sito impara da solo", "Se cerchi spesso una cosa, ti chiede se vuoi seguirla", 2.6, su=True)
+    r.togli_cap()
+    r.dito("#collegaPreferenze", clic=False, dopo=0.2)
+    r.cap("Hai due telefoni?", "Con lo stesso codice le ritrovi su tutti e due", 2.6, su=True)
+    r.togli_cap()
+    r.dito("#chiudiPreferenze", dopo=0.2)
     r.finale()
 
 
@@ -208,7 +254,7 @@ def anno2026(r):
         if i == 1:
             r.cap("Scorri per passare alla schermata dopo", "", 2.4)
         else:
-            r.attendi(1.8)
+            r.attendi(2.4)
     if r.c_e("#condividi"):
         r.cap("Alla fine, condividilo nelle storie", "", 2.6)
         r.dito("#condividi", clic=False, dopo=0.8)
@@ -238,6 +284,11 @@ def bacheca(r):
     r.dito(r.pg.locator("#categorie button", has_text="Mercatino"), dopo=0.8)
     r.via()
     r.cap("Nel Mercatino trovi anche appuntamenti vintage")
+    r.scorri_a(".annuncio", 140, 1.2)
+    r.cap("Mandalo a chi potrebbe andarci", "", 0.8)
+    r.dito(".annuncio .condividi", clic=False, dopo=1)
+    r.via()
+    r.scorri(0, 1)
     r.dito(r.pg.locator("#categorie button", has_text="Tutti"), dopo=0.3)
     r.via()
     r.cap("…o cerca per città, evento o stile")
@@ -256,6 +307,7 @@ def bacheca(r):
     r.digita("#fCitta", "Genova")
     r.dito("#fArrivo", dopo=0.2)
     r.digita("#fArrivo", "Pescara")
+    r.togli_cap()
     r.dito("#fTesto", dopo=0.2)
     r.digita("#fTesto", "3 posti in auto, partenza venerdì")
     r.via()
@@ -310,7 +362,8 @@ def novita(r):
 
 
 PAGINE = {
-    "home": (home, "index.html", "#lista > *"),
+    "home": (home, "", "#lista > *"),
+    "per-te": (per_te, "", "#lista > *"),
     "storia": (storia, "storia.html", None),
     "rubriche": (rubriche, "rubriche.html", ".rubrica"),
     "scuole": (scuole, "scuole.html", "#filtro"),
@@ -322,11 +375,13 @@ PAGINE = {
     "novita": (novita, "novita.html", "#novita > *"),
 }
 
+PRIMA = {"home": visita_di_3_giorni_fa}   # cosa preparare nel browser prima di registrare
+
 if __name__ == "__main__":
     out = sys.argv[1]
     for nome in sys.argv[2:] or PAGINE:
         f, url, sel = PAGINE[nome]
         try:
-            registra(nome, f"{LOCALE}/{url}", f, out, sel, geo=(nome == "home"))
+            registra(nome, f"{LOCALE}/{url}", f, out, sel, geo=(nome == "home"), prepara=PRIMA.get(nome))
         except Exception as e:
             print(f"{nome}: ERRORE {e}", flush=True)

@@ -60,7 +60,7 @@
   .tess { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 18px; }
   .tess strong { display: block; font-size: clamp(34px, 8vw, 52px); font-weight: 900; letter-spacing: -.04em; line-height: 1;
     font-variant-numeric: tabular-nums; }
-  .tess span { color: var(--muted); font-size: 15px; }
+  .tess > span { color: var(--muted); font-size: 15px; }
 
   /* classifica */
   .classifica { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 8px; }
@@ -96,10 +96,10 @@
 
   /* pulsanti */
   .azioni { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
-  .bott { font: inherit; font-weight: 800; font-size: 16px; padding: 13px 20px; border-radius: 14px; cursor: pointer; text-decoration: none;
+  .azioni .bott { font: inherit; font-weight: 800; font-size: 16px; padding: 13px 20px; border-radius: 14px; cursor: pointer; text-decoration: none;
     border: 1px solid var(--accent); }
-  .bott.pieno { background: var(--accent); color: var(--on-accent); }
-  .bott.vuoto { background: transparent; color: var(--accent); }
+  .azioni .bott.pieno { background: var(--accent); color: var(--on-accent); }
+  .azioni .bott.vuoto { background: transparent; color: var(--accent); }
   .bott:focus-visible, .storia:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .storia { margin-top: 26px; font: inherit; font-size: 14px; font-weight: 700; color: var(--text); background: rgba(255,255,255,.06);
     border: 1px solid var(--border); border-radius: 999px; padding: 8px 15px; cursor: pointer; }

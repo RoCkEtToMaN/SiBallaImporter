@@ -1,6 +1,6 @@
 """Motore comune per i video how-to di siBalla: browser a misura di telefono, didascalie e "dito" disegnati nella
 pagina, fotogrammi catturati a 2x via CDP e montati in MP4 con ffmpeg."""
-import os, time, base64, shutil, subprocess
+import datetime, json, os, time, base64, shutil, subprocess
 import imageio_ffmpeg
 from playwright.sync_api import sync_playwright
 
@@ -28,18 +28,45 @@ OVERLAY = r"""
     background:rgba(255,190,40,.55);border:3px solid rgba(255,255,255,.95);box-shadow:0 2px 10px rgba(0,0,0,.35);
     left:50%;top:110%;transition:left .7s ease-in-out,top .7s ease-in-out,transform .15s;pointer-events:none}
   #hw-dito.giu{transform:scale(.7)}
-  #hwBtn{display:none!important}`;
+  #hwBtn,.invito-bacheca{display:none!important}`;
   document.head.appendChild(st);
   const c = document.createElement('div'); c.id = 'hw-cap'; document.body.appendChild(c);
   const d = document.createElement('div'); d.id = 'hw-dito'; document.body.appendChild(d);
 })()"""
 
 
+def _tra(giorni):
+    return (datetime.date.today() + datetime.timedelta(days=giorni)).isoformat()
+
+
+# annunci e clandestini inventati: nei video non finiscono nomi e contatti di persone vere
+ESEMPI = {
+    "/api/bacheca": {"annunci": [
+        {"id": 1, "categoria": "passaggio", "tipo": "offro", "evento": "Swing Weekend", "giorno": _tra(9), "citta": "Genova",
+         "arrivo": "Pescara", "testo": "3 posti in auto, ritorno la domenica", "nome": "Esempio", "messaggi": 0},
+        {"id": 2, "categoria": "partner", "tipo": "cerco", "evento": "Corso intermedio", "giorno": _tra(14), "citta": "Torino",
+         "ruolo": "follower", "stile": "Balboa", "testo": "Corso del martedì sera", "nome": "Esempio", "messaggi": 0},
+    ]},
+    "/api/messaggi": {"messaggi": []},
+    "/api/clandestini": {
+        "nome": "Clandestini",
+        "colonne": ["Data inizio", "Data fine", "", "", "Nome", "Luogo", "Organizzatore", "Stile", "Gratis", "Riferimento", "Ora"],
+        "eventi": [{"id": 1, "celle": [datetime.date.fromisoformat(_tra(4)).strftime("%d/%m/%Y"), "", "", "", "Lindy al Porto Antico",
+                                       "Italia, Genova, Porto Antico", "Porta una cassa!", "Lindy Hop", "sì", "", "21:00"]}],
+    },
+    "/api/antibot": {},
+    "/api/numeri": None,   # "2026 in numeri": senza la schermata con le visite del sito, che cambiano ogni giorno
+}
+
+
 def _api(route):
-    """In locale le funzioni Cloudflare non ci sono: le letture vanno al sito pubblico, gli invii non partono mai."""
+    """In locale le funzioni Cloudflare non ci sono: esempi inventati, il resto delle letture va al sito pubblico, gli invii non partono mai."""
     r = route.request
     if r.method != "GET":
         return route.fulfill(status=200, content_type="application/json", body='{"ok":true}')
+    percorso = r.url.split("?")[0].replace(LOCALE, "")
+    if percorso in ESEMPI:
+        return route.fulfill(status=200, content_type="application/json", body=json.dumps(ESEMPI[percorso]))
     try:
         resp = route.fetch(url=r.url.replace(LOCALE, PUBBLICO))
         if "json" in resp.headers.get("content-type", ""):
@@ -125,13 +152,15 @@ class Regia:
         self.cap("siballa.pages.dev", "Buone danze! 💃🕺", 3)
 
 
-def registra(nome, url, copione, out, attesa_sel=None, geo=False, formato="sito"):
+def registra(nome, url, copione, out, attesa_sel=None, geo=False, formato="sito", prepara=None):
+    """prepara(pagina): cosa fare prima di registrare (poi la pagina si ricarica), es. fingere una visita di 3 giorni fa."""
     W, H, K = FORMATI[formato]
     tmp = os.path.join(out, "_raw_" + nome)
     shutil.rmtree(tmp, ignore_errors=True)
     os.makedirs(tmp)
     with sync_playwright() as p:
-        br = p.chromium.launch()
+        # HOWTO_CHANNEL=chrome: usa il Chrome del PC (date e moduli in italiano) al posto di quello di Playwright
+        br = p.chromium.launch(channel=os.environ.get("HOWTO_CHANNEL"), args=["--lang=it-IT"])
         extra = dict(geolocation={"latitude": 45.4642, "longitude": 9.19}, permissions=["geolocation"]) if geo else {}
         ctx = br.new_context(viewport={"width": W, "height": H}, device_scale_factor=K, is_mobile=True,
                              has_touch=True, locale="it-IT", **extra)
@@ -140,6 +169,12 @@ def registra(nome, url, copione, out, attesa_sel=None, geo=False, formato="sito"
         pg.goto(url, wait_until="networkidle")
         if attesa_sel:
             pg.wait_for_selector(attesa_sel, timeout=20000)
+        if prepara:
+            pg.wait_for_timeout(800)
+            prepara(pg)
+            pg.reload(wait_until="networkidle")
+            if attesa_sel:
+                pg.wait_for_selector(attesa_sel, timeout=20000)
         pg.wait_for_timeout(800)
         r = Regia(pg)
         r.overlay()
