@@ -105,6 +105,7 @@
   .tag { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
   .tag span { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
   .tag span.gratis { background: rgba(37,211,102,.15); color: #25D366; }
+  .tag span.appena { background: var(--accent); color: var(--on-accent); font-weight: 700; }
   .azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
   .azioni button { font: inherit; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9px; cursor: pointer;
     border: 1px solid var(--border); background: transparent; color: var(--text); }
@@ -164,6 +165,7 @@
   .suggerimento button { padding: 6px 12px; }
   /* "Primi passi": zona e stili da scegliere finché non si segue niente */
   .primi-passi { flex-direction: column; align-items: stretch; }
+  .primi-passi p { flex: none; }
   .primi-passi-riga { display: flex; flex-wrap: wrap; gap: 8px; }
   .primi-passi-riga:empty { display: none; }
   .primi-passi button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
@@ -292,6 +294,7 @@
     <input type="search" id="q" placeholder="Cerca per nome, città, organizzatore…" aria-label="Cerca">
     <button type="button" class="vicino" id="vicino" aria-pressed="false">📍 Vicino a me</button>
     <button type="button" class="vicino" id="zona" aria-pressed="false" hidden>🏠 La mia zona</button>
+    <button type="button" class="vicino" id="btnNuovi" aria-pressed="false" hidden></button>
     <select id="regione" class="filtro-eventi" aria-label="Filtra per regione" hidden></select>
     <select id="scuola" class="filtro-eventi" aria-label="Filtra per scuola" hidden></select>
     <button type="button" class="vicino" id="seguiScuola" aria-pressed="false" hidden>☆ Segui scuola</button>
@@ -435,12 +438,12 @@
 </dialog>
 <dialog class="modulo" id="moduloTogli" aria-labelledby="titoloTogli">
   <form id="formTogli" novalidate>
-    <h2 id="titoloTogli">Chiedi di toglierlo</h2>
+    <h2 id="titoloTogli"></h2>
     <p class="nota" id="togliNome"></p>
-    <label>Perché?</label>
-    <div class="motivi" id="tMotivi"></div>
+    <label id="tPerche"></label>
+    <div class="motivi" id="tMotivi" role="radiogroup" aria-labelledby="tPerche"></div>
     <label for="tDettagli">Dettagli <small>(facoltativi, obbligatori con "Altro")</small></label>
-    <textarea id="tDettagli" maxlength="300" placeholder="Es. è stato spostato a sabato"></textarea>
+    <textarea id="tDettagli" maxlength="300"></textarea>
     <label for="tContatto">Il tuo contatto <small>(facoltativo, non viene pubblicato)</small></label>
     <input id="tContatto" maxlength="120" placeholder="Email o telefono">
     <div class="trappola" aria-hidden="true"><label for="tSito">Sito web</label><input id="tSito" tabindex="-1" autocomplete="off"></div>
@@ -448,12 +451,13 @@
     <p class="esito" id="tEsito" role="status"></p>
     <div class="fondo">
       <button type="button" class="btn sec" id="tAnnulla">Annulla</button>
-      <button type="submit" class="btn" id="tInvia">Invia richiesta</button>
+      <button type="submit" class="btn" id="tInvia">Invia</button>
     </div>
   </form>
 </dialog>
 <script type="module">
 import { preferenze } from "./preferenze.js";
+import { nuovi } from "./nuovi.js";
 (function () {
   var dati = null, attivo = 0, scelti = {};
   // /?q=nome&d=AAAAMMGG (link condiviso): mostra solo l'evento di quel giorno, non tutte le date con lo stesso nome
@@ -466,6 +470,7 @@ import { preferenze } from "./preferenze.js";
   $("vistaPerTe").hidden = !perTe;
   $(perTe ? "navPerTe" : "navCalendario").setAttribute("aria-current", "page");
   var gusti = preferenze({ ridisegna: disegna, esc: esc, scheda: scheda, perTe: perTe });
+  var arrivi = nuovi(function () { return localStorage; }), soloNuovi = false;   // eventi aggiunti dall'ultima visita
   var GIORNI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
   var MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
   var MESI_LUNGHI = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto",
@@ -526,7 +531,7 @@ import { preferenze } from "./preferenze.js";
     var col = {};
     f.colonne.forEach(function (c, i) { col[c.trim().toLowerCase()] = i; });
     var clandestini = /clandestin/i.test(f.nome);
-    f.eventi.forEach(function (ev) { ev._clandestino = clandestini && ev.id ? ev.id : 0; });
+    f.eventi.forEach(function (ev) { ev._clandestino = clandestini && ev.id ? ev.id : 0; ev._foglio = f.nome; });
     // i clandestini sono serate di una sera: stesse regole (spariscono il giorno dopo)
     var serate = clandestini || /serat/i.test(f.nome);
     f.eventi.forEach(function (ev) {
@@ -550,6 +555,7 @@ import { preferenze } from "./preferenze.js";
     });
     f._serate = serate;
     f._clandestini = clandestini;
+    arrivi.registra(f.eventi);
   }
 
   // sezione di un evento rispetto a oggi
@@ -577,7 +583,7 @@ import { preferenze } from "./preferenze.js";
       ? '<div class="gs">' + GIORNI[i.getDay()] + '</div><div class="g">' + i.getDate() + '</div><div class="m">' + MESI[i.getMonth()] + "</div>" +
         (!ev._unGiorno && f ? '<div class="fino">→ ' + f.getDate() + " " + MESI[f.getMonth()] + "</div>" : "")
       : '<div class="g">?</div>';
-    var tag = ev._stili.map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") +
+    var tag = (arrivi.nuovo(ev) ? '<span class="appena">Nuovo</span>' : "") + ev._stili.map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") +
       (ev._gratis ? '<span class="gratis">Gratis</span>' : "");
     var salvato = gusti.salvato(ev);
     var azioni = (!ev._clandestino ? '<button type="button" class="salvaEvento" data-ev="' + ev._id +
@@ -587,7 +593,8 @@ import { preferenze } from "./preferenze.js";
       (ev.mappa ? '<a data-ev="' + ev._id + '" href="' + esc(ev.mappa) + '" target="_blank" rel="noopener">Mappa</a>' : "") +
       (ev._inizio ? '<button type="button" class="calendario" data-ev="' + ev._id + '" title="Aggiungi al tuo calendario">📅 Calendario</button>' : "") +
       '<button type="button" class="condividi" data-ev="' + ev._id + '" title="Condividi questo evento">↗ Condividi</button>' +
-      (ev._clandestino ? '<button type="button" class="segnala" data-ev="' + ev._id + '" title="Annullato o sbagliato? Chiedi di toglierlo">⚑ Chiedi di toglierlo</button>' : "");
+      (ev._clandestino ? '<button type="button" class="segnala" data-ev="' + ev._id + '" title="Annullato o sbagliato? Chiedi di toglierlo">⚑ Chiedi di toglierlo</button>'
+        : ev.inizio ? '<button type="button" class="segnala" data-ev="' + ev._id + '" title="Annullato o sbagliato? Faccelo sapere">⚑ Qualcosa non va?</button>' : "");
     var dataHtml = '<div class="data">' + riquadro + "</div>";
     var dist = pos && ev._km != null ? ' · <span class="km">a ' + km(ev._km) + "</span>" : "";
     // con l'immagine la data va sopra l'immagine; se l'immagine non si carica torna accanto al testo (vedi "error" più sotto)
@@ -634,6 +641,8 @@ import { preferenze } from "./preferenze.js";
       if (soloGiorno && (!ev._inizio || giornoIcs(ev._inizio) !== soloGiorno)) return false;
       return !q || ev._testo.indexOf(q) >= 0;
     });
+    disegnaNuovi(eventi.filter(arrivi.nuovo).length);
+    if (soloNuovi) eventi = eventi.filter(arrivi.nuovo);
     // vicino a me: dentro ogni sezione prima i più vicini (l'ordine delle sezioni resta per data)
     if (pos) eventi.sort(function (a, b) {
       return (a._km == null) - (b._km == null) || (a._km || 0) - (b._km || 0);
@@ -655,10 +664,11 @@ import { preferenze } from "./preferenze.js";
     });
     ordine.sort();
     // il titolo chiede "stasera": se stasera non c'è niente lo dico, prima delle prossime date
-    var filtri = q || attivi.length || (pos && raggioKm) || regioneScelta || scuolaScelta || cittaScelta;
+    var filtri = soloNuovi || q || attivi.length || (pos && raggioKm) || regioneScelta || scuolaScelta || cittaScelta;
     var nienteStasera = foglio._serate && eventi.length && !gruppi["1"]
       ? '<p class="stasera">Stasera ' + (foglio._clandestini ? "nessun clandestino" : "nessuna serata") + (pos && raggioKm ? " entro " + raggioKm + " km" : filtri ? " con questi filtri" : "") +
         ": ecco le prossime.</p>" : "";
+    if (soloNuovi) nienteStasera = '<p class="solo-data">Eventi aggiunti dalla tua ultima visita, ' + arrivi.quando() + '. <button type="button" id="ancheVecchi">Mostra tutti</button></p>';
     if (soloGiorno) nienteStasera = '<p class="solo-data">Stai vedendo solo la data condivisa. <button type="button" id="tutteDate">Mostra tutte le date</button></p>';
     $("lista").innerHTML = nienteStasera + ordine.map(function (k) {
       var g = gruppi[k];
@@ -668,15 +678,24 @@ import { preferenze } from "./preferenze.js";
     }).join("");
     $("proponi").hidden = !foglio._clandestini;
     $("vuoto").textContent = foglio._clandestini && !foglio.eventi.length
-      ? "Nessun clandestino in vista. Se ne conosci uno, aggiungilo!" : "Nessun evento trovato.";
+      ? "Nessun clandestino in vista. Se ne conosci uno, aggiungilo!" : soloNuovi ? "Nessun evento nuovo qui." : "Nessun evento trovato.";
     $("vuoto").hidden = eventi.length > 0;
     // mappa: se cambiano i filtri torna a inquadrare i segnaposti
-    var chiave = [attivo, regioneScelta, scuolaScelta, cittaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
+    var chiave = [attivo, soloNuovi, regioneScelta, scuolaScelta, cittaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
     if (chiave !== chiaveMappa) { chiaveMappa = chiave; mappaCentrata = false; }
     aggiornaMappa(eventi);
 
   }
   var chiaveMappa = "";
+
+  // "🆕 3 nuovi": quanti eventi della scheda, con i filtri scelti, sono arrivati dall'ultima visita
+  function disegnaNuovi(n) {
+    $("btnNuovi").hidden = !n && !soloNuovi;
+    $("btnNuovi").textContent = "🆕 " + n + (n === 1 ? " nuovo" : " nuovi");
+    $("btnNuovi").title = "Aggiunti dalla tua ultima visita" + (arrivi.quando() ? ", " + arrivi.quando() : "");
+    $("btnNuovi").setAttribute("aria-pressed", String(soloNuovi));
+  }
+  $("btnNuovi").addEventListener("click", function () { soloNuovi = !soloNuovi; disegna(); });
 
   // la scheda Clandestini lampeggia finché c'è almeno un clandestino in programma (da oggi in poi)
   function clandestiniInVista(f) {
@@ -704,6 +723,7 @@ import { preferenze } from "./preferenze.js";
   $("q").addEventListener("input", function () { soloGiorno = ""; disegna(); });
   $("lista").addEventListener("click", function (e) {
     if (e.target.id === "tutteDate") { soloGiorno = ""; disegna(); }
+    if (e.target.id === "ancheVecchi") { soloNuovi = false; disegna(); }
   });
   $("stili").addEventListener("click", function (e) {
     var b = e.target.closest("button");
@@ -1275,19 +1295,42 @@ import { preferenze } from "./preferenze.js";
       });
   });
 
-  // --- "Chiedi di toglierlo" sotto un clandestino: la richiesta arriva per email a chi amministra, che decide ---
-  var MOTIVI_TOGLI = ["È stato annullato", "Data, ora o luogo sbagliati", "Sono l'organizzatore e non voglio che sia pubblicato", "Altro"];
-  var formTogliIniziale = null, abTogli = null, togliId = 0;
+  // --- "Qualcosa non va?" sotto un evento e "Chiedi di toglierlo" sotto un clandestino: stessa finestra, arriva un'email a
+  // chi amministra, che decide. I motivi sono [valore inviato, testo]: gli stessi di lib/segnalazioni.js e api/clandestini.js ---
+  var ALTRO_CLANDESTINO = "Altro";
+  var SEGNALA = {
+    evento: {
+      url: "/api/segnala", titolo: "Qualcosa non va?", nota: "", perche: "Cosa c'è di sbagliato?", invia: "Invia segnalazione",
+      esempio: "Es. è stata spostata a sabato 12, oppure è al Circolo Arci", grazie: "Controlliamo e, se serve, correggiamo l'evento.",
+      motivi: [["annullato", "È stato annullato"], ["data", "La data è sbagliata"], ["luogo", "Il luogo è sbagliato"],
+        ["nonswing", "Non è un evento di ballo swing"], ["altro", "Altro"]], altro: "altro"
+    },
+    clandestino: {
+      url: "/api/clandestini", titolo: "Chiedi di toglierlo", nota: " Lo controlliamo noi prima di toglierlo.", perche: "Perché?", invia: "Invia richiesta",
+      esempio: "Es. è stato spostato a sabato", grazie: "Abbiamo ricevuto la richiesta: la controlliamo e, se serve, togliamo il clandestino.",
+      motivi: ["È stato annullato", "Data, ora o luogo sbagliati", "Sono l'organizzatore e non voglio che sia pubblicato", ALTRO_CLANDESTINO]
+        .map(function (m) { return [m, m]; }), altro: ALTRO_CLANDESTINO
+    }
+  };
+  var formTogliIniziale = $("formTogli").innerHTML, abTogli = null, segnalato = null;
+  function tipoSegnalazione(ev) { return ev._clandestino ? SEGNALA.clandestino : SEGNALA.evento; }
   function tEsito(t, errore) { $("tEsito").textContent = t || ""; $("tEsito").className = "esito" + (errore ? " err" : ""); }
   function apriTogli(ev) {
-    if (formTogliIniziale === null) {
-      $("tMotivi").innerHTML = MOTIVI_TOGLI.map(function (m) {
-        return '<label><input type="radio" name="motivo" value="' + esc(m) + '"> ' + esc(m) + "</label>";
-      }).join("");
-      formTogliIniziale = $("formTogli").innerHTML;
-    }
-    togliId = ev._clandestino;
-    $("togliNome").textContent = ev._nome + (ev._dove ? " · " + ev._dove : "") + ". Lo controlliamo noi prima di toglierlo.";
+    var tipo = tipoSegnalazione(ev);
+    // ogni volta da capo: quello che si era scritto per un altro evento non deve restare
+    if (!$("tInvia")) { $("formTogli").innerHTML = formTogliIniziale; abTogli = null; }
+    $("formTogli").reset();
+    segnalato = ev;
+    $("titoloTogli").textContent = tipo.titolo;
+    $("togliNome").textContent = ev._nome + (ev._dove ? " · " + ev._dove : "") + (ev._inizio ? " · " + ev._inizio.toLocaleDateString("it-IT", { day: "numeric", month: "long" }) : "") +
+      (tipo.nota ? "." + tipo.nota : "");
+    $("tPerche").textContent = tipo.perche;
+    $("tMotivi").innerHTML = tipo.motivi.map(function (m) {
+      return '<label><input type="radio" name="motivo" value="' + esc(m[0]) + '"> ' + esc(m[1]) + "</label>";
+    }).join("");
+    $("tDettagli").placeholder = tipo.esempio;
+    $("tInvia").textContent = tipo.invia;
+    $("tInvia").disabled = false;
     tEsito("");
     $("moduloTogli").showModal();
     if (window.siBallaAntibot && $("tAntibot") && !$("tAntibot").hasChildNodes()) abTogli = siBallaAntibot.monta($("tAntibot"));
@@ -1300,23 +1343,27 @@ import { preferenze } from "./preferenze.js";
   });
   $("formTogli").addEventListener("submit", function (e) {
     e.preventDefault();
-    var f = this, scelto = f.querySelector('input[name="motivo"]:checked');
+    var f = this, ev = segnalato, tipo = tipoSegnalazione(ev), scelto = f.querySelector('input[name="motivo"]:checked');
     if (!scelto) { tEsito("Scegli il motivo.", true); return; }
-    if (scelto.value === "Altro" && !$("tDettagli").value.trim()) { tEsito("Scrivi in breve il motivo.", true); $("tDettagli").focus(); return; }
+    if (scelto.value === tipo.altro && !$("tDettagli").value.trim()) { tEsito("Scrivi in breve cosa non va.", true); $("tDettagli").focus(); return; }
     if (abTogli && abTogli.inAttesa()) { tEsito("Un attimo: verifica anti-spam in corso, poi premi di nuovo Invia.", true); return; }
-    var d = { azione: "rimozione", id: togliId, motivo: scelto.value, dettagli: $("tDettagli").value, contatto: $("tContatto").value,
+    var d = { motivo: scelto.value, dettagli: $("tDettagli").value, contatto: $("tContatto").value,
       sito_web: $("tSito").value, turnstile: abTogli ? abTogli.token() : "" };
+    if (ev._clandestino) { d.azione = "rimozione"; d.id = ev._clandestino; }
+    else { d.foglio = ev._foglio; d.giorno = ev.inizio; d.nome = (ev.celle[4] || "").trim(); d.luogo = (ev.celle[5] || "").trim(); }
     $("tInvia").disabled = true;
     tEsito("Invio…");
-    fetch("/api/clandestini", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) })
+    fetch(tipo.url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(d) })
       .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
       .then(function (x) {
         if (!x.ok || !x.j.ok) throw new Error(x.j.errore || "Invio non riuscito, riprova più tardi.");
-        f.innerHTML = '<div class="grazie"><b>🙏</b><h2>Grazie!</h2><p class="nota">Abbiamo ricevuto la richiesta: ' +
-          "la controlliamo e, se serve, togliamo il clandestino.</p>" +
+        // finestra chiusa (o aperta su un altro evento) nel frattempo: niente grazie, e la verifica anti-spam è già usata
+        if (!$("moduloTogli").open || segnalato !== ev) { if (abTogli) abTogli.reset(); return; }
+        f.innerHTML = '<div class="grazie"><b>🙏</b><h2>Grazie!</h2><p class="nota">' + esc(tipo.grazie) + "</p>" +
           '<div class="fondo" style="justify-content:center"><button type="button" class="btn" id="tChiudi">Chiudi</button></div></div>';
       })
       .catch(function (err) {
+        if (!$("tInvia") || segnalato !== ev) return;
         tEsito(err.message && !/fetch/i.test(err.message) ? err.message : "Invio non riuscito, controlla la connessione e riprova.", true);
         $("tInvia").disabled = false;
         if (abTogli) abTogli.reset();
