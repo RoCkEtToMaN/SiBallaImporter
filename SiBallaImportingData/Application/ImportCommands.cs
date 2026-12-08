@@ -242,6 +242,7 @@ internal static class ImportCommands
     /// </summary>
     internal static string? DecisioneTua(Event e) => e.LuogoVerificato switch
     {
+        _ when e.Annullato => null,
         ImportData.VerifiedSerataWorkshop => ImportData.VerifiedSerataWorkshop,
         ImportData.VerifiedWorkshop or ImportData.VerifiedMercatino or ImportData.VerifiedNo => ImportData.NotaCopiaDaSerate(e.NotaVerifica) || MemoriaSerie.ScrittoDalProgramma(e) ? null : e.LuogoVerificato,
         ImportData.VerifiedPending or ImportData.VerifiedNew or ImportData.VerifiedGemini or ImportData.VerifiedStorico => null,

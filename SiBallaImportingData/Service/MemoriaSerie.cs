@@ -255,6 +255,8 @@ namespace SiBallaImportingData.Service
 
         private static Voto VotoDi(Event e)
         {
+            // annullato: era un evento vero, non dice niente sulla serie né sull'organizzatore
+            if (e.Annullato) return Voto.Nessuno;
             var nota = e.NotaVerifica ?? "";
             // copia in Workshop di una riga di Serate: la decisione è già contata là
             if (ImportData.NotaCopiaDaSerate(nota)) return Voto.Nessuno;

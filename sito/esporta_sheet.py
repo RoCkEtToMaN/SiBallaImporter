@@ -50,6 +50,7 @@ COLONNE_ESCLUSE = {"lindy", "blues", "boogie", "balboa", ID_EVENTO_HEADER}
 VERIFIED_HEADER = "luogo verificato"
 VERIFIED_PENDING = "da verificare"
 VERIFIED_NO = "no"  # evento scartato a mano: resta nello Sheet ma non si pubblica
+VERIFIED_ANNULLATO = ("annullato", "annullata")  # come "no", ma la memoria dell'importatore non impara niente
 # mercatino (vintage, handmade...): non va nel calendario ma in Bacheca, categoria Mercatino (mercatini.json)
 VERIFIED_MERCATINO = "mercatino"
 # workshop/corso finito in Serate: l'importatore lo copia nella scheda Workshop, la riga in Serate resta solo come traccia
@@ -499,7 +500,7 @@ def main() -> None:
             if stato == VERIFIED_MERCATINO:
                 aggiungi_mercatino(mercatini, nome, intestazione, rf, inizio, fine, oggi, col_immagine)
                 continue
-            if stato in (VERIFIED_PENDING, VERIFIED_NO, VERIFIED_WORKSHOP):
+            if stato in (VERIFIED_PENDING, VERIFIED_NO, VERIFIED_WORKSHOP, *VERIFIED_ANNULLATO):
                 scartate_verifica += 1
                 continue
 

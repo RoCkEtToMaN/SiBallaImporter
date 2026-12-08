@@ -436,6 +436,7 @@ namespace SiBallaImportingData.Utils
         // immagine di anteprima dichiarata dalla pagina stessa (og:image, poi twitter:image)
         private static async Task<string?> FindPreviewImageAsync(string site)
         {
+            if (SitiEsclusi.Vietato(site)) return null;
             try
             {
                 using var response = await _client.GetAsync(site);
