@@ -201,9 +201,11 @@ internal static class ImportRunner
         var nuoviEventi = new List<Event>();
 
         // senza città non vanno nello Sheet (la colonna F vuole "Paese, Città"): li vedi nell'email e li aggiungi tu
-        foreach (var eventToCheck in eventiOnline.Where(x => !x.LuogoSconosciuto))
-            if (!NelloSheet(eventiSheet, eventToCheck))
-                nuoviEventi.Add(eventToCheck);
+        // Unique: la stessa serata può arrivare più volte nello stesso giro (stessa fonte o e-swing + SwingPlanit).
+        // NelloSheet guarda solo lo Sheet di partenza, quindi senza questo ogni copia finiva nello Sheet
+        nuoviEventi.AddRange(EventIdentity.Unique(eventiOnline
+            .Where(x => !x.LuogoSconosciuto)
+            .Where(x => !NelloSheet(eventiSheet, x))));
 
         // per il bot Telegram (AgenteRust, comando /importa): il calendario dello Sheet, nello stesso formato
         // che va su Appwrite, più gli eventi trovati online e non ancora nello Sheet. Lo scrivo sempre, anche

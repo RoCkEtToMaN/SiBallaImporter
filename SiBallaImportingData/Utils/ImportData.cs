@@ -220,7 +220,8 @@ namespace SiBallaImportingData.Utils
             var eventsToCheck = new List<Event>();
             var workshopsToCheck = new List<Event>();
 
-            foreach (var ev in events)
+            // una riga per evento anche se nella lista ce ne sono più copie (il controllo sopra guarda solo lo Sheet di partenza)
+            foreach (var ev in EventIdentity.Unique(events))
             {
                 var date = ev.DateFinish - ev.DateStart;
 
