@@ -68,7 +68,7 @@ jobs:
 
       - name: Prepara il sito
         run: |
-          cp sito/*.html sito/*.css sito/*.js sito/logo-app.svg sito/og*.png _sito/
+          cp sito/*.html sito/*.css sito/*.js sito/robots.txt sito/logo-app.svg sito/og*.png _sito/
           mkdir -p _sito/video && cp sito/video/*.mp4 sito/video/*.jpg _sito/video/   # video how-to (sito/howto.js)
 
       # versione mostrata in fondo alle pagine (sito/piede.js): numero dell'ultima versione delle Novità
