@@ -259,6 +259,24 @@
           "Lindy",
           "SoloJazz"
         ]
+      },
+      "savoy jam night christmas": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -511,7 +529,11 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08",
+        "stili": [
+          "Lindy"
+        ]
       },
       "lo swing del principe balboa rendez vous balboa shag social dance dj dom parker": {
         "organizer": null,
@@ -3429,6 +3451,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -13964,6 +13987,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "SoloJazz"
         ]
@@ -55211,6 +55235,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
