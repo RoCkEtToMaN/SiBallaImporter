@@ -101,6 +101,8 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
 - Su `anteprima`: rifatti i video how-to di eventi, Bacheca e "2026 in numeri" (prima mostrava numeri di esempio), nuovo video `per-te`, guida riscritta
   (`sito/guida.html`). Corretti "Primi passi" (stile scelto giallo su giallo) e `2026.html` (numeri piccoli nei riquadri, pulsante "Vedi gli eventi").
   **`2026.html` e `howto-2026` vanno su `master` prima del 10/12**, quando la pagina diventa pubblica: aspetta l'ok dell'utente.
+- Su `anteprima`: tetto ai codici nuovi della sincronizzazione (`sito/functions/api/preferenze.js`): 5 al giorno per connessione, 100 in tutto.
+  Chi ha già un codice sincronizza senza limiti. Test: `sito/tests/preferenze-limite.test.mjs`.
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
