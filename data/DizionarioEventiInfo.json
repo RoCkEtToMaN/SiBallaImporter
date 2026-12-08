@@ -50217,6 +50217,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -55008,6 +55009,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy",
           "Shag"
@@ -55040,15 +55042,15 @@
         "city": "Amsterdam",
         "country": "Netherlands",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "De Kompaszaal",
+        "address": "KNSM-laan 311",
+        "lat": 52.3772998,
+        "lng": 4.9397769,
+        "geocodedAddress": "KNSM-laan 311",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-08 via confermata dalla mappa; il testo dice: «Where?De Kompaszaal, KNSM-laan 311,Amsterdam»; fonte: https://jazzeventsamsterdam.com/neighbourhood-christmas-dinner",
         "stili": [
           "SoloJazz"
         ]
@@ -57840,9 +57842,9 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
+        "Blues",
         "Lindy",
-        "SoloJazz",
-        "Blues"
+        "SoloJazz"
       ]
     },
     "events": {
