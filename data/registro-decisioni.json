@@ -4552,6 +4552,18 @@
     "chi": "gemini",
     "quando": "2026-12-06"
   },
+  "2026-12-11|le cupole discoteca venerdi cupole con mokaclub live venerdi dicembre|le cupole discoteca|ravenna": {
+    "data": "2026-12-11",
+    "scheda": "Serate",
+    "titolo": "LE CUPOLE DISCOTECA - VENERDÌ CUPOLE! CON MOKACLUB LIVE! - VENERDÌ 11 DICEMBRE 2026",
+    "organizzatore": "Le Cupole Discoteca",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/lecupolediscoteca",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 08/12/2026: Le serate in discoteca generiche (Le Cupole Discoteca) senza social dance swing sono 'no' per le regole del curatore..",
+    "quando": "2026-12-08"
+  },
   "2026-12-11|learn to swing dance level up hour lesson social with ottawa swing dance society|ottawa swing dance society osds|ontario": {
     "data": "2026-12-11",
     "titolo": "✨Learn to Swing Dance + Level Up Hour ✨Lesson + Social with Ottawa Swing Dance Society",
@@ -4593,6 +4605,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-11|lo swing del principe lindy hop boogie woogie night dj mr barini|lo swing del principe milano|milano": {
+    "data": "2026-12-11",
+    "titolo": "☆ Lo Swing del Principe ☆ Lindy Hop & Boogie Woogie Night ☆ Dj Mr. Barini ☆",
+    "organizzatore": "Lo swing del Principe Milano",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/loswingdelprincipemilano",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-08"
   },
   "2026-12-11|mond on swing festival swing du lindy au wcs a mondonville|cornebarrieu danse bryan krdc e altri 3|colomiers": {
     "data": "2026-12-11",
@@ -5659,6 +5681,17 @@
     "curatore": "no",
     "curatoreIl": "2026-12-08",
     "tipo": "decisione"
+  },
+  "2026-12-13|festa natalizia salsa bachata kizomba balli di gruppo boogie woogie domen dicemb dalle|raffa e anto|milano": {
+    "data": "2026-12-13",
+    "titolo": "Festa Natalizia,Salsa-Bachata-Kizomba-Balli di Gruppo-Boogie woogie Domen. 13 DICEMB. 2026 dalle 20",
+    "organizzatore": "RAFFA E ANTO",
+    "citta": "Milano",
+    "link": "http://www.mctimeclub.it",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento di salsa, bachata, kizomba e liscio, escluso.",
+    "quando": "2026-12-08"
   },
   "2026-12-13|jitterbug sunday|charles despres e cap danse swing|laxou": {
     "data": "2026-12-13",
@@ -7422,6 +7455,16 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Organizzato da Westie Underground, l'evento è incentrato esclusivamente sul West Coast Swing, come confermato dalle altre date della stessa serie. Regola del curatore: il West Coast Swing quando è l'u….",
     "quando": "2026-12-03"
   },
+  "2026-12-19|savoy jam night christmas|savoy swing italy|roma": {
+    "data": "2026-12-19",
+    "titolo": "SAVOY JAM NIGHT     CHRISTMAS EDITION",
+    "organizzatore": "Savoy Swing Italy",
+    "citta": "Roma",
+    "link": "https://www.facebook.com/SavoySwingItaly",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-08"
+  },
   "2026-12-19|shall we blues|michelle lee|mapo gu": {
     "data": "2026-12-19",
     "titolo": "Shall We Blues 14",
@@ -7804,6 +7847,17 @@
     "chi": "gemini",
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Laboratorio didattico di Lindy Hop.",
     "quando": "2026-12-02"
+  },
+  "2026-12-20|rock that spritz|outatime swing dance school e luca mcfly rizzioli|ferrara": {
+    "data": "2026-12-20",
+    "titolo": "Rock That Spritz",
+    "organizzatore": "Outatime Swing Dance School e Luca Mcfly Rizzioli",
+    "citta": "Ferrara",
+    "link": "https://www.facebook.com/outatimeswingdanceschool",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con workshop e serate di social dance.",
+    "quando": "2026-12-08"
   },
   "2026-12-20|snow bal social|secret balboa club|metro vancouver regional district": {
     "data": "2026-12-20",
@@ -8278,6 +8332,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Festa country, esclusa dalle regole del curatore (country, line dance, ecc. sono no)..",
     "quando": "2026-11-29"
+  },
+  "2026-12-25|le cupole discoteca natale alle cupole venerdi dicembre|le cupole discoteca|ravenna": {
+    "data": "2026-12-25",
+    "titolo": "LE CUPOLE DISCOTECA - NATALE ALLE CUPOLE! - VENERDÌ 25 DICEMBRE 2026",
+    "organizzatore": "Le Cupole Discoteca",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/lecupolediscoteca",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Serata in discoteca generica, esclusa dalle regole.",
+    "quando": "2026-12-08"
   },
   "2026-12-25|mega christmas party retro style|ristorante freccia azzurra|ancona": {
     "data": "2026-12-25",
@@ -13556,6 +13621,17 @@
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
+  },
+  "2027-10-22|aix on west 11e festival west coast swing|rock caliente e aix on west|aix en provence": {
+    "data": "2027-10-22",
+    "titolo": "Aix On West 11e édition - Festival 100% West Coast Swing",
+    "organizzatore": "Rock'Caliente e Aix on West",
+    "citta": "Aix-en-Provence",
+    "link": "http://www.aixonwest.fr",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-08"
   },
   "2027-10-22|swing aus||lancaster pa": {
     "data": "2027-10-22",
