@@ -162,7 +162,7 @@ function avvia(D) {
   var settimane = Math.max(1, Math.round(mesiV.length * 4.35));
   var sigla = function (i) { return mesiV.length > 6 ? MESI[M0 + i].charAt(0) : MESI[M0 + i].slice(0, 3); };
   var primaCitta = D.classificaCitta[0];
-  var sito = D.sito && D.sito.visitatori ? D.sito : null;   // senza numeri del sito la schermata "E su siBalla" non c'è
+  var sito = D.sito && D.sito.visitatori >= 500 ? D.sito : null;   // con pochi visitatori (o senza numeri) la schermata "E su siBalla" non c'è
   var INDIRIZZO = "siballa.pages.dev/" + D.anno;
 
   // Ogni schermata: html per la pagina + "storia" = cosa disegnare nell'immagine 1080x1920 per Instagram.

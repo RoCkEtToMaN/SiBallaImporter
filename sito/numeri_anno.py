@@ -20,6 +20,7 @@ Regole:
   la pagina mostra solo i mesi da lì in poi.
 """
 
+import html
 import json
 import os
 import re
@@ -37,6 +38,19 @@ STILI = {  # intestazione della colonna -> nome mostrato
     "lindy": "Lindy Hop", "balboa": "Balboa", "blues": "Blues", "boogie": "Boogie Woogie",
     "shag": "Shag", "jazz": "Solo jazz", "aerials": "Aerials", "afrodance": "Afrodance",
 }
+# stessa città scritta in inglese o con il nome della provincia: si conta una volta sola
+NOMI_CITTA = {
+    "rome": "Roma", "milan": "Milano", "turin": "Torino", "genoa": "Genova", "florence": "Firenze", "venice": "Venezia",
+    "naples": "Napoli", "padua": "Padova", "mantua": "Mantova", "syracuse": "Siracusa",
+    "reggio nell emilia": "Reggio Emilia", "reggio di calabria": "Reggio Calabria", "forli cesena": "Forlì",
+    "monza e brianza": "Monza", "monza e della brianza": "Monza", "pesaro e urbino": "Pesaro", "massa carrara": "Massa",
+}
+# al posto della città c'è solo la regione: l'evento conta, la città no
+REGIONI = {
+    "abruzzo", "basilicata", "calabria", "campania", "emilia romagna", "friuli venezia giulia", "lazio", "liguria", "lombardia",
+    "marche", "molise", "piemonte", "puglia", "sardegna", "sicilia", "toscana", "trentino alto adige", "umbria",
+    "valle d aosta", "veneto",
+}
 QUANTI_CITTA = 5
 QUANTI_STILI = 5
 
@@ -47,14 +61,18 @@ def chiave_nome(nome: str) -> str:
 
 
 def citta_di(luogo: str) -> str:
-    """'Italia, Brescia(45,891;10,18658)' -> 'Brescia'; 'Italia, Provincia di Lecce' -> 'Lecce'."""
+    """'Italia, Brescia(45,891;10,18658)' -> 'Brescia'; 'Italia, Provincia di Lecce' -> 'Lecce'; 'Italia, Rome' -> 'Roma'."""
     senza = es.COORDINATE.sub("", luogo)
     parti = [p.strip() for p in senza.split(",")]
     if len(parti) < 2:
         return ""
     c = re.sub(r"\(.*?\)", "", parti[1]).strip()
     c = re.sub(r"^(provincia|citt[aà] metropolitana) di\s+", "", c, flags=re.I)
-    return re.sub(r"[<>&\"]", "", c)  # la pagina lo mette nell'HTML così com'è
+    c = html.unescape(c)  # "Reggio nell&#039;Emilia"
+    k = es.norm(c)
+    if k in REGIONI:
+        return ""
+    return re.sub(r"[<>&\"]", "", NOMI_CITTA.get(k, c))  # la pagina lo mette nell'HTML così com'è
 
 
 def calcola(schede: dict[str, tuple[list, list]], anno: int) -> dict:
