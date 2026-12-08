@@ -11824,7 +11824,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
       }
     }
   },
@@ -19426,6 +19427,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-18",
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -26938,6 +26940,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
