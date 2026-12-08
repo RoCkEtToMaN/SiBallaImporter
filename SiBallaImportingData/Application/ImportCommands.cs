@@ -243,7 +243,7 @@ internal static class ImportCommands
     internal static string? DecisioneTua(Event e) => e.LuogoVerificato switch
     {
         ImportData.VerifiedSerataWorkshop => ImportData.VerifiedSerataWorkshop,
-        ImportData.VerifiedWorkshop or ImportData.VerifiedMercatino or ImportData.VerifiedNo => NotaDelProgramma(e) && !e.RigaArancione ? null : e.LuogoVerificato,
+        ImportData.VerifiedWorkshop or ImportData.VerifiedMercatino or ImportData.VerifiedNo => ImportData.NotaCopiaDaSerate(e.NotaVerifica) || MemoriaSerie.ScrittoDalProgramma(e) ? null : e.LuogoVerificato,
         ImportData.VerifiedPending or ImportData.VerifiedNew or ImportData.VerifiedGemini or ImportData.VerifiedStorico => null,
         _ when e.SheetName == TipoEvento.Workshop.ToString() => NotaDelProgramma(e) ? null : ImportData.VerifiedWorkshop,
         _ => "swing",
@@ -389,6 +389,74 @@ internal static class ImportCommands
             Console.WriteLine($"[sheet] ⚠️ decisioni dell'agente non scritte: {ex.Message}");
         }
     }
+
+    // righe pubblicate ricontrollate per notte: ognuna costa qualche richiesta a Gemini (500 al giorno in tutto)
+    private const int MaxRicontrolli = 5;
+
+    /// <summary>
+    /// Ogni notte: l'agente ricontrolla alcune righe future già pubblicate ("nuovo"/"gemini"), prima quelle che somigliano a eventi decisi
+    /// dal curatore in un altro modo (CasiSimili.Sospetto), poi le più vicine. Se non è d'accordo lascia la proposta nella nota della
+    /// cella: lo stato non cambia mai, la riga resta su sito e app. La risposta del curatore in quella cella diventa un esempio
+    /// </summary>
+    public static async Task AgenteRicontrollaAsync(AppSettings settings, List<Event> sheetEvents, KnownVenueStore store, AddressResolver resolver, bool scrivi)
+    {
+        var simili = new CasiSimili(sheetEvents);
+        var righe = sheetEvents
+            .Where(e => e.LuogoVerificato is ImportData.VerifiedNew or ImportData.VerifiedGemini)
+            .Where(e => (e.DateFinish ?? e.DateStart).Date >= DateTime.Today && !string.IsNullOrWhiteSpace(e.PartyName))
+            .Where(e => !ImportData.NotaCopiaDaSerate(e.NotaVerifica))
+            .Where(e => !(e.NotaVerifica ?? "").Contains(MemoriaSerie.PrefissoAgente, StringComparison.OrdinalIgnoreCase) && !RegistroDecisioni.GiaControllata(e))
+            .Select(e => (Evento: e, Sospetto: simili.Sospetto(e)))
+            .OrderByDescending(x => x.Sospetto).ThenBy(x => x.Evento.DateStart).ToList();
+        Console.WriteLine();
+        Console.WriteLine($"===== Righe già pubblicate: l'agente ne ricontrolla {Math.Min(MaxRicontrolli, righe.Count)} su {righe.Count} " +
+                          $"({righe.Count(x => x.Sospetto > 0)} somigliano a eventi che hai deciso in un altro modo) =====");
+        if (!GeminiPronto(settings)) return;
+
+        var viste = new List<Event>();
+        var note = new List<(Event Evento, string Nota)>();
+        foreach (var e in righe.Take(MaxRicontrolli).Select(x => x.Evento))
+        {
+            var p = await AgenteVerifica.VerificaAsync(e, sheetEvents, store, resolver, settings.Gemini, Opzioni(settings.Import));
+            if (p is null && QuotaAgenteFinita(settings)) { Console.WriteLine("⏸️ quota giornaliera di Gemini finita: le righe rimaste alla prossima notte"); break; }
+            if (p is null) continue;
+            viste.Add(e);
+            if (!DaSegnalare(e, p)) continue;
+            var motivo = AgenteVerifica.Accorcia(p.Stato == AgenteVerifica.StatoIncerto ? string.Join("; ", p.Problemi) : p.Motivo, 200);
+            Console.WriteLine($"🤖 già pubblicata, proposta '{p.Stato}' (sicurezza {p.Sicurezza}) | {e.SheetName} riga {e.SheetRow} | " +
+                              $"{e.DateStart:yyyy-MM-dd} | {e.City?.Trim()} | {e.PartyName?.Trim()} — {motivo}");
+            var fonti = p.Fonti.Count > 0 ? $" Fonti: {string.Join(" ", p.Fonti.Take(2))}" : "";
+            note.Add((e, $"{(string.IsNullOrWhiteSpace(e.NotaVerifica) ? "" : e.NotaVerifica + "\n")}{MemoriaSerie.PrefissoAgente} proposta '{p.Stato}' " +
+                         $"(sicurezza {p.Sicurezza}) il {DateTime.Today:dd/MM/yyyy}: {motivo}.{fonti}\n" +
+                         "La riga resta pubblicata. Rispondi in questa cella e imparo: 'sì' se va bene così, altrimenti no / mercatino / workshop."));
+        }
+        Console.WriteLine($"===== Risultato righe già pubblicate: {viste.Count} ricontrollate, {note.Count} con una proposta nella nota =====");
+        if (!scrivi)
+        {
+            Console.WriteLine("Anteprima: niente scritto. Per applicare: --agente-decide-scrivi");
+            return;
+        }
+        try
+        {
+            await ImportData.ScriviNoteVerificaAsync(note);
+            foreach (var (e, nota) in note) e.NotaVerifica = nota;
+            foreach (var e in viste) RegistroDecisioni.SegnaControllata(e);
+            RegistroDecisioni.Salva();
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"[sheet] ⚠️ proposte dell'agente non scritte: {ex.Message}");
+        }
+    }
+
+    // l'agente la metterebbe altrove? Una riga pubblicata "da verificare" conta solo se ha trovato un problema (data sbagliata, annullata...)
+    private static bool DaSegnalare(Event e, AgenteVerifica.Proposta p) => p.Sicurezza != "bassa" && p.Stato switch
+    {
+        ImportData.VerifiedNo or ImportData.VerifiedMercatino => true,
+        ImportData.VerifiedWorkshop => e.SheetName == TipoEvento.Serate.ToString(),
+        AgenteVerifica.StatoIncerto => p.Problemi.Count > 0,
+        _ => false,   // ok, serata+workshop: resta pubblicata
+    };
 
     /// <summary>
     /// Agente di verifica sulle righe future in attesa del tuo controllo ("da verificare", "nuovo", "gemini"), le più vicine

@@ -169,6 +169,9 @@ namespace SiBallaImportingData.Service
         private static string? ChiaveOrganizzatore(Event e) =>
             string.IsNullOrWhiteSpace(e.Organizer) ? null : KnownVenueStore.MakeKey(e.Organizer, "");
 
+        /// <summary>Le decisioni del curatore più simili a un evento, da passare a Gemini come esempi</summary>
+        public CasiSimili? Simili { get; private set; }
+
         private MemoriaSerie() { }
 
         // mesi (it, en, fr, de, es) e ordinali ("4th", "3a"): "Brescia Balboa Series 4TH Edition February" e "... March" sono
@@ -197,6 +200,59 @@ namespace SiBallaImportingData.Service
             return KnownVenueStore.MakeKey(e.Organizer, e.City ?? "") + "|" + titolo;
         }
 
+        // parere dell'agente senza toccare la cella: "Agente: proposta 'no' (sicurezza alta) il …"
+        private static readonly System.Text.RegularExpressions.Regex NotaProposta = new(
+            @"^\s*Agente: proposta\b", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Multiline);
+        private static readonly System.Text.RegularExpressions.Regex NotaPubblicata = new(
+            @"^Agente: pubblicata \((?<stato>[^,)]+)", System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+        /// <summary>
+        /// Il valore in "Luogo verificato" l'ha scritto il programma? Non basta che la nota sia sua (Gemini, memoria, agente): se la nota
+        /// dice che lui aveva messo un altro valore, o che faceva solo una proposta, quello che c'è adesso l'hai scritto tu.
+        /// Fino all'08/12/2026 un tuo "no" su una riga "nuovo" con la nota "Memoria: …" o "Agente: …" non insegnava niente
+        /// </summary>
+        public static bool ScrittoDalProgramma(Event e)
+        {
+            // riga ancora arancione = l'hai appena cambiata da "da verificare" (colore e nota di Gemini spariscono al giro dopo)
+            if (e.RigaArancione) return false;
+            var nota = (e.NotaVerifica ?? "").TrimStart();
+            bool sua = nota.StartsWith("Gemini", StringComparison.OrdinalIgnoreCase)
+                       || nota.StartsWith(PrefissoNota, StringComparison.OrdinalIgnoreCase)
+                       || nota.StartsWith(PrefissoAgente, StringComparison.OrdinalIgnoreCase);
+            if (!sua) return false;
+            return ValoreNellaNota(nota) is not string suo || Gruppo(suo) == Gruppo(e.LuogoVerificato);
+        }
+
+        // il valore che il programma aveva messo quando ha scritto la nota, null se dalla nota non si capisce (nel dubbio è suo)
+        private static string? ValoreNellaNota(string nota)
+        {
+            bool Inizia(string s) => nota.StartsWith(s, StringComparison.OrdinalIgnoreCase);
+            if (NotaPubblicata.Match(nota) is { Success: true } m)
+                return m.Groups["stato"].Value.Trim() is var s && s == AgenteVerifica.StatoOk ? ImportData.VerifiedNew : s;
+            if (Inizia($"{PrefissoAgente} scartata")) return ImportData.VerifiedNo;
+            if (Inizia($"{PrefissoNota} mercatino") || Inizia("Gemini: mercatino, va in Bacheca")) return ImportData.VerifiedMercatino;
+            if (Inizia($"{PrefissoNota} swing") || Inizia($"{PrefissoNota} serata e anche workshop") || Inizia("Gemini: serata e anche workshop"))
+                return ImportData.VerifiedNew;
+            if (Inizia($"{PrefissoNota} workshop/corso") || Inizia("Gemini: workshop/corso, va nella scheda")) return ImportData.VerifiedWorkshop;
+            if (Inizia(PrefissoNota) && nota.Contains("segnate mercatino da te")) return ImportData.VerifiedMercatino;
+            if (Inizia(PrefissoNota) && nota.Contains("segnate workshop/corso da te")) return ImportData.VerifiedWorkshop;
+            if (Inizia(PrefissoNota) && nota.Contains("scartat")) return ImportData.VerifiedNo;
+            // per ultima: la proposta può stare sotto una nota che dice già il valore ("Gemini: workshop/corso…" + "Agente: proposta…")
+            if (NotaProposta.IsMatch(nota)) return ImportData.VerifiedPending;
+            return null;
+        }
+
+        // valori equivalenti: vuoto, ok, nuovo, gemini... sono tutti "pubblicata"
+        private static string Gruppo(string? valore) => (valore ?? "").Trim().ToLowerInvariant() switch
+        {
+            ImportData.VerifiedNo or ImportData.VerifiedMercatino or ImportData.VerifiedWorkshop or ImportData.VerifiedSerataWorkshop
+                or ImportData.VerifiedPending or ImportData.VerifiedStorico => valore!.Trim().ToLowerInvariant(),
+            _ => "pubblicata",
+        };
+
+        /// <summary>Riga pubblicata e passata senza che il curatore la toccasse: vale meno di una sua decisione</summary>
+        public static bool ConfermaTacita(Event e) => VotoDi(e) == Voto.SiTacito;
+
         private static Voto VotoDi(Event e)
         {
             var nota = e.NotaVerifica ?? "";
@@ -204,11 +260,7 @@ namespace SiBallaImportingData.Service
             if (ImportData.NotaCopiaDaSerate(nota)) return Voto.Nessuno;
             // riga di Workshop messa lì dalla memoria (workshop lungo più di un giorno): idem, non è una tua conferma
             if (e.SheetName == TipoEvento.Workshop.ToString() && nota.StartsWith(PrefissoNota, StringComparison.OrdinalIgnoreCase)) return Voto.Nessuno;
-            bool notaDelProgramma = nota.StartsWith("Gemini", StringComparison.OrdinalIgnoreCase)
-                                    || nota.StartsWith(PrefissoNota, StringComparison.OrdinalIgnoreCase)
-                                    || nota.StartsWith(PrefissoAgente, StringComparison.OrdinalIgnoreCase);
-            // riga ancora arancione = l'hai appena cambiata da "da verificare" (colore e nota di Gemini spariscono al giro dopo)
-            bool tuo = e.RigaArancione || !notaDelProgramma;
+            bool tuo = !ScrittoDalProgramma(e);
             switch (e.LuogoVerificato ?? "")
             {
                 case ImportData.VerifiedNo:
@@ -230,8 +282,9 @@ namespace SiBallaImportingData.Service
                     // l'agente aveva scartato la riga ("Agente: scartata …", H = no) e tu hai svuotato la cella: è una tua conferma
                     if (nota.StartsWith(PrefissoAgente, StringComparison.OrdinalIgnoreCase) && nota.Contains("scartata", StringComparison.OrdinalIgnoreCase))
                         return Voto.SiTuo;
-                    // valore scritto dall'agente (nota "Agente: …"): pubblicato ma non controllato da te, come "nuovo"
-                    if (nota.StartsWith(PrefissoAgente, StringComparison.OrdinalIgnoreCase))
+                    // valore scritto dall'agente (nota "Agente: …"): pubblicato ma non controllato da te, come "nuovo". Non se la nota è
+                    // solo una proposta (il valore l'hai messo tu) o se c'è scritto "ok", "sì"… (l'agente non li scrive mai)
+                    if (nota.StartsWith(PrefissoAgente, StringComparison.OrdinalIgnoreCase) && !NotaProposta.IsMatch(nota) && string.IsNullOrWhiteSpace(e.LuogoVerificato))
                         return e.DateStart.Date < DateTime.Today ? Voto.SiTacito : Voto.Nessuno;
                     return Voto.SiTuo;
             }
@@ -285,6 +338,8 @@ namespace SiBallaImportingData.Service
                               $"{perOrg.GetValueOrDefault(ImportData.VerifiedNo)} scartati, {perOrg.GetValueOrDefault(ImportData.VerifiedMercatino)} mercatini, " +
                               $"{perOrg.GetValueOrDefault(ImportData.VerifiedWorkshop)} workshop (su {memoria._organizzatori.Count} con una storia)");
 
+            memoria.Simili = new CasiSimili(sheetEvents);
+            Console.WriteLine($"[memoria] casi simili: {memoria.Simili.Quanti} decisioni da usare come esempi per Gemini");
             memoria.ImparaParole(sheetEvents);
             Console.WriteLine($"[memoria] regole imparate dalle parole dei titoli: {memoria._regoleParole.Count} (elenco in {RegoleImparateRepoPath})");
             foreach (var r in memoria.RegoleImparate()) Console.WriteLine(r);

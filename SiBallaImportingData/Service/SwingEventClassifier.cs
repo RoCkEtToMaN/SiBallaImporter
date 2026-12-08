@@ -41,7 +41,10 @@ namespace SiBallaImportingData.Service
             "Usala come indizio, non come regola: un evento simile ai titoli scartati va probabilmente in 'altro', " +
             "uno simile ai confermati probabilmente no, uno simile a quelli segnati workshop/corso probabilmente è 'workshop'; " +
             "ma decidi sempre guardando l'evento stesso, e se la storia " +
-            "ha influito sulla decisione dillo nel motivo.";
+            "ha influito sulla decisione dillo nel motivo. " +
+            "Alcuni eventi hanno 'casi simili': altri eventi già decisi dal curatore, con parole del titolo o organizzatore in comune " +
+            "('no' = scartato, 'pubblicata' = va bene). Se l'evento è dello stesso genere decidi come lui; se in comune c'è solo una città, " +
+            "un locale o una parola generica ignorali. Non bastano per scartare un evento che nomina uno stile swing.";
 
         public const string TipoSerata = "serata", TipoSerataWorkshop = "serata_e_workshop", TipoWorkshop = "workshop",
                             TipoMercatino = "mercatino", TipoAltro = "altro";
@@ -182,6 +185,9 @@ namespace SiBallaImportingData.Service
             if (memoria is not null)
                 Console.WriteLine($"[AI] storia dell'organizzatore passata a Gemini per {daFare.Count(e => memoria.StoriaOrganizzatore(e) is not null)}/{daFare.Count} eventi");
 
+            if (memoria?.Simili is { } casi)
+                Console.WriteLine($"[AI] casi simili passati a Gemini per {daFare.Count(e => casi.PerPrompt(e) is not null)}/{daFare.Count} eventi");
+
             // a gruppi: richieste brevi, e se un gruppo fallisce gli altri vanno avanti
             int gruppi = (daFare.Count + DimensioneGruppo - 1) / DimensioneGruppo;
             for (int g = 0; g < gruppi; g++)
@@ -224,6 +230,8 @@ namespace SiBallaImportingData.Service
                 elenco.AppendLine($"descrizione: {descrizione.Replace('\n', ' ')}");
                 if (memoria?.StoriaOrganizzatore(ev) is string storia)
                     elenco.AppendLine($"storia organizzatore: {storia}");
+                if (memoria?.Simili?.PerPrompt(ev) is string simili)
+                    elenco.AppendLine($"casi simili: {simili}");
                 elenco.AppendLine("---");
             }
 

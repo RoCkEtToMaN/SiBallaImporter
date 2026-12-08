@@ -626,7 +626,7 @@ namespace SiBallaImportingData.Utils
                 }
             }).ToList();
             await service.Spreadsheets.BatchUpdate(new BatchUpdateSpreadsheetRequest { Requests = requests }, spreadsheetId).ExecuteAsync();
-            Console.WriteLine($"[sheet] note dell'agente su {requests.Count} righe 'da verificare'");
+            Console.WriteLine($"[sheet] note dell'agente su {requests.Count} righe");
         }
 
         /// <summary>

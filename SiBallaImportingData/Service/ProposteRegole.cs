@@ -36,7 +36,7 @@ namespace SiBallaImportingData.Service
         public sealed record Errore(string Chi, string Da, string A, int Volte, List<string> Esempi);
 
         // stagioni e feste: dicono quando, non che cosa ("Garda Winter Swing" e "Winter Sun Dance Holiday" erano "no" per altri motivi)
-        private static readonly HashSet<string> ParoleDiCalendario = new(StringComparer.OrdinalIgnoreCase)
+        internal static readonly HashSet<string> ParoleDiCalendario = new(StringComparer.OrdinalIgnoreCase)
         {
             "winter", "summer", "spring", "autumn", "fall", "inverno", "estate", "estiva", "primavera", "autunno", "hiver", "ete",
             "printemps", "automne", "christmas", "xmas", "natale", "noel", "new", "year", "years", "capodanno", "halloween",

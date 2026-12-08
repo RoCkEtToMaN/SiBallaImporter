@@ -108,8 +108,12 @@ internal static class ImportRunner
                         await ConfermaStili.EseguiAsync(sheetEvents, settings.Gemini, opzioni.AgenteStiliMax, opzioni.AgenteStiliScrivi);
                 }
                 if (opzioni.AgenteDecide || opzioni.AgenteDecideScrivi)
+                {
                     await ImportCommands.AgenteDecideAsync(settings, sheetEvents, store, resolver, opzioni.AgenteDecideMax, opzioni.AgenteDecideScrivi,
                                                            maxPassate: opzioni.AgenteDecidePassateMax);
+                    // righe "nuovo"/"gemini" già pubblicate: solo una proposta nella nota, lo stato non cambia
+                    await ImportCommands.AgenteRicontrollaAsync(settings, sheetEvents, store, resolver, opzioni.AgenteDecideScrivi);
+                }
                 // di notte: le correzioni e decisioni del curatore rispetto al registro (prima del controllo qualità, che cancella righe)
                 if (opzioni.AgenteQualitaScrivi) StampaCorrezioniCuratore(sheetEvents);
                 // di notte: le regole che la memoria ha imparato dalle parole dei titoli (righe "🧠" nell'email, file data/regole-imparate.md)

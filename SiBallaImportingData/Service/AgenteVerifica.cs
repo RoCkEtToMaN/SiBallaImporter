@@ -553,6 +553,15 @@ namespace SiBallaImportingData.Service
             sb.AppendLine(serie.Count == 0 ? "ALTRE DATE DELLA STESSA SERIE: nessuna" : $"ALTRE DATE DELLA STESSA SERIE ({serie.Count} più vicine):");
             foreach (var e in serie) sb.AppendLine("- " + Descrivi(e, conStato: true));
 
+            // decisioni del curatore su eventi simili di altre serie: esempi, non regole
+            if (new CasiSimili(sheet.Where(e => !nascoste.Contains(e))).PerPrompt(riga) is string simili)
+            {
+                sb.AppendLine();
+                sb.AppendLine("CASI SIMILI GIÀ DECISI DAL CURATORE (parole del titolo o organizzatore in comune). Se l'evento è dello stesso genere decidi " +
+                              "come lui; se in comune c'è solo una città, un locale o una parola generica ignorali. Non bastano da soli per la sicurezza 'alta':");
+                sb.AppendLine(simili);
+            }
+
             // stesso giorno, stessa città: doppioni da altre fonti o eventi concorrenti
             var stessoGiorno = sheet
                 .Where(e => !nascoste.Contains(e) && e.DateStart.Date == riga.DateStart.Date
