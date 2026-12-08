@@ -39236,15 +39236,15 @@
         "city": "Gdańsk",
         "country": "Poland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Paszcza Lwa",
+        "address": "Ulica Kwietnia 40",
+        "lat": 54.4086467,
+        "lng": 18.5540021,
+        "geocodedAddress": "Ulica Kwietnia 40",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-08 via confermata dalla mappa; il testo dice: «Paszcza Lwa Swingowa Paszcza giovedì 17 dic, 19:30-23:00 giovedì 17 dicembre 23:00 Paszcza Lwa Ulica Kwietnia 40, 80-330 Gdańsk»; fonte: https://tricity.dance/tag/Paszcza%20Lwa",
         "stili": [
           "Balboa",
           "Shag",
@@ -54725,6 +54725,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
