@@ -6092,15 +6092,15 @@
         "city": "Bologna",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 44.702430725097656,
-        "lng": 11.403989791870117,
-        "geocodedAddress": null,
+        "venueName": "Discoteca Vivi - Le Grotte",
+        "address": "Via Oberdan 21",
+        "lat": 44.4969035,
+        "lng": 11.3461758,
+        "geocodedAddress": "Via Oberdan 21",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-08 via confermata dalla mappa; il testo dice: «P-51 in concerto \"DISCOTECA VIVI LE GROTTE\" S. P. in Casale (BO)takes place on Fri, 18 Dec, 2026 at 10:30 pm to Fri, 18 Dec, 2026 at 11:45 pmat Discoteca Vivi -…»; fonte: https://allevents.in/san-pietro-in-casale/p-51-in-concerto-discoteca-vivi-le-grotte-s-p-in-casale-bo/200031022063427",
         "stili": [
           "Lindy"
         ]
@@ -64067,6 +64067,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -64095,15 +64096,15 @@
         "city": "La Rochelle",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Les Tontons Binouz",
+        "address": "Rue des Trois Frères",
+        "lat": 46.1591233,
+        "lng": -1.1957646,
+        "geocodedAddress": "Rue des Trois Frères",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-08 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Les Tontons Binouz – Rue des Trois Frères, La Rochelle»; fonte: https://www.instagram.com/p/DgYFm74uv9U",
         "stili": [
           "Lindy"
         ]
