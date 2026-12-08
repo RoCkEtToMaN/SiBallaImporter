@@ -19998,14 +19998,17 @@
       "country": "Italia",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Via Nino Bertocchi 63c",
+      "lat": 44.500648498535156,
+      "lng": 11.290399551391602,
+      "geocodedAddress": "Via Nino Bertocchi 63c",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "crazy swing lab cosplay": {
@@ -20020,6 +20023,24 @@
         "geocodedAddress": null,
         "verified": false,
         "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "crazy swing lab xmas": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 44.500648498535156,
+        "lng": 11.290399551391602,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -64350,6 +64371,80 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "daily swing|toulouse": {
+    "default": {
+      "organizer": "Daily Swing",
+      "city": "Toulouse",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Chemin de Liffard 35",
+      "lat": 43.56217956542969,
+      "lng": 1.3791600465774536,
+      "geocodedAddress": "Chemin de Liffard 35",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "soiree gratuite rock salsa lindy hop bachata toulouse saint simon": {
+        "organizer": null,
+        "city": "Toulouse",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 43.56217956542969,
+        "lng": 1.3791600465774536,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "king louis club|colomiers": {
+    "default": {
+      "organizer": "KING LOUIS CLUB",
+      "city": "Colomiers",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "aprem rock swing boogie special noel": {
+        "organizer": null,
+        "city": "Colomiers",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Boogie Woogie"
         ]
       }
     }
