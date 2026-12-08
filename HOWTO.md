@@ -75,6 +75,7 @@ Valori di **Luogo verificato**, in sintesi:
 | `gemini` | il programma, indirizzo trovato da Gemini (vedi sotto) | sì | no, finché non scrivi `ok` |
 | `da verificare` | il programma, evento da controllare | **no** | no |
 | `no` | tu, evento scartato (niente app, sito né email); oppure la memoria delle serie, con la nota "Memoria: …" | **no** | no |
+| `annullato` | tu: evento vero ma annullato. Come `no`, però il programma non impara che eventi così non vanno bene | **no** | no |
 | `mercatino` | tu o Gemini: mercatino vintage senza ballo, va solo nella Bacheca del sito | **no** | no |
 | `workshop` | tu (scheda Serate): è un workshop o un corso. Il programma lo copia nella scheda Workshop come `nuovo` (nota "Spostato da Serate (riga N)…"); in Serate resta come traccia | **no** (va la copia in Workshop) | no |
 | `serata+workshop` | tu (scheda Serate): serata che è anche didattica (pratica, ripasso, lezione + serata). Vale come conferma e il programma ne mette una copia nella scheda Workshop (nota "Copiata da Serate (riga N)…") | **sì** (e la copia in Workshop) | sì, come `ok` |

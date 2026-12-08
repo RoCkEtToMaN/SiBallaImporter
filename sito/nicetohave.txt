@@ -203,8 +203,7 @@ ALTRE IDEE (18/11/2026)
 -----------------------
 [ ] Dati strutturati schema.org/Event nelle pagine degli eventi: Google puo' mostrare le
     serate nei risultati "eventi vicino a me". Poco lavoro, visite da Google oltre che da Instagram.
-[ ] Pagine per citta' (es. /milano, /genova) indicizzabili, con il filtro gia' applicato:
-    utili per Google e da condividere nei gruppi della Community.
+[-] Pagine per citta' (es. /milano, /genova): NON si fanno (08/12/2026), basta il filtro per citta'.
 [ ] Calendario abbonabile per regione (link .ics che si aggiorna da solo): oggi si salva
     un evento alla volta con "📅 Calendario".
 [ ] PWA (manifest + icona): sito installabile sul telefono, copre il buco finche' l'app
@@ -212,11 +211,28 @@ ALTRE IDEE (18/11/2026)
 [ ] "Segnala un evento" per gli organizzatori (modulo + approvazione come i clandestini):
     rende l'importer meno dipendente dalla ricerca automatica.
 
-ORDINE CONSIGLIATO (aggiornato il 18/11/2026)
+SPUNTI DA SWINGDANCE.APP (08/12/2026)
+-------------------------------------
+Altro calendario swing italiano (184 eventi in elenco l'8/12). Viste solo la home e la mappa del sito: il suo
+robots.txt chiede ai lettori automatici di non entrare. Si prendono le idee, non i testi ne' gli eventi.
+[-] A. Pagine per citta' e per evento, per Google: NON si fanno (08/12/2026), basta il filtro per citta'.
+[x] B. "QUALCOSA NON VA?" SU OGNI EVENTO (fatto l'08/12/2026, su anteprima). Scelte: annullato, data o luogo sbagliati,
+    non e' swing. Email al curatore e pagina /segnalazioni-admin; si corregge nello Sheet (vedi AGENTI.md).
+[x] C. "NUOVI DALLA TUA ULTIMA VISITA" (fatto l'08/12/2026, su anteprima): il browser ricorda gli eventi gia' visti.
+[x] robots.txt e pagina 404 (fatti l'08/12/2026).
+[ ] D. GUIDE PER CHI COMINCIA, da mettere in Rubriche: la prima serata, scegliere il primo festival, e per chi
+    organizza i permessi (SIAE). Testi nostri. Cambiano poco nel tempo: meno costanza della "mossa della settimana".
+[ ] E. QUIZ: ogni risultato con un suo link e una sua immagine da condividere (da aggiungere al Quiz qui sopra).
+[ ] F. PAGINA DI OGNI SCUOLA con le sue prossime date (loro ne hanno una per scuola, DJ, band e insegnante).
+    Noi partiamo dalle 98 scuole gia' in elenco; DJ e band quando c'e' Artisti.
+Da NON copiare: registrarsi per segnalare un evento, 9 eventi per pagina.
+
+ORDINE CONSIGLIATO (aggiornato l'08/12/2026)
 ------------------------------------------------
 1. "siBalla 2026 in numeri": si pubblica da sola il 10/12/2026; quel giorno controllarla e fare storie/Reel
 2. Controllare/accendere Turnstile sul sito pubblico (Bacheca, Clandestini e Community aperti a tutti)
 3. Pubblicare Storia e Scuole (quasi pronte)
 4. Riempire Rubriche e Musica (versione di prova) e poi pubblicarle
 5. Verso il 18/12/2026: guardare i numeri di "Come funziona" e decidere dove tenerlo
-6. Il resto quando serve
+6. Provare su anteprima "Nuovi" e "Qualcosa non va?": vanno sul pubblico insieme a "Per te"
+7. Il resto quando serve
