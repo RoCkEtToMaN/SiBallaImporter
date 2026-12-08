@@ -1,5 +1,6 @@
 using SiBallaImportingData.Model;
 using SiBallaImportingData.Service;
+using SiBallaImportingData.Utils;
 
 // cosa impara il programma dalle risposte del curatore, e i casi simili passati a Gemini
 Event Riga(string titolo, string org, string stato, string? nota = null, string scheda = "Serate", int giorni = 10) => new()
@@ -31,6 +32,16 @@ Check(Decisione("no", "Memoria: regola imparata: «x» nel titolo, 6 eventi cos�
 Check(Decisione("serata+workshop", "Agente: pubblicata (serata+workshop, sicurezza alta) il 01/12/2026: x") is null, "serata+workshop dell'agente non insegna");
 Check(Decisione("workshop", "Gemini: workshop/corso, va nella scheda Workshop. x\nAgente: proposta 'workshop' (sicurezza alta) il 01/12/2026: x") is null,
       "workshop di Gemini con la proposta dell'agente sotto non insegna");
+
+// annullato: fuori da tutto come "no", ma non insegna
+Check(ImportData.StatoLetto(" Annullata ") == "no" && ImportData.StatoLetto("Ok") == "ok" && ImportData.StatoLetto(null) is null, "annullato si legge come no");
+var annullata = Riga("Festa", "Org", "no");
+annullata.Annullato = true;
+Check(ImportData.Scartato(annullata) && MemoriaSerie.DecisioneDelCuratore(annullata) is null, "annullato: fuori, ma non insegna");
+
+// siti che non vogliono essere letti dai programmi
+Check(SitiEsclusi.Vietato("https://www.swingdance.app/events/x") && SitiEsclusi.Vietato("swingdance.app/x"), "swingdance.app escluso");
+Check(!SitiEsclusi.Vietato("https://altroswingdance.app/") && !SitiEsclusi.Vietato(null) && !SitiEsclusi.Vietato("boh"), "gli altri siti no");
 
 // casi simili
 var sheet = new List<Event>

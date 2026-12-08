@@ -136,6 +136,8 @@ namespace SiBallaImportingData.Utils
             foreach (var e in sheetEvents)
             {
                 if (string.IsNullOrWhiteSpace(e.PartyName) || !voci.TryGetValue(Chiave(e), out var v) || v.Curatore is not null) continue;
+                // annullato: non è una correzione del giudizio del programma
+                if (e.Annullato) continue;
                 // copie automatiche in Workshop: la decisione è quella della riga di Serate
                 if (ImportData.NotaCopiaDaSerate(e.NotaVerifica)) continue;
                 // stato scritto dal programma (nota Gemini/Memoria/Agente, senza arancione appena tolto): non è del curatore

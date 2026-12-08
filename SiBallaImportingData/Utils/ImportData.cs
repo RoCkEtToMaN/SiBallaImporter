@@ -157,7 +157,8 @@ namespace SiBallaImportingData.Utils
                                     SheetImageColumn = imageCol,
                                     SheetImageRaw = imageCol is int ir && row.Count > ir ? row[ir]?.ToString()?.Trim() : null,
                                     SheetStiliRaw = row.Count > 7 ? row[7]?.ToString()?.Trim() : null,
-                                    LuogoVerificato = verifiedCol is int vc && row.Count > vc ? row[vc]?.ToString()?.Trim().ToLowerInvariant() : null,
+                                    LuogoVerificato = verifiedCol is int vc && row.Count > vc ? StatoLetto(row[vc]?.ToString()) : null,
+                                    Annullato = verifiedCol is int va && row.Count > va && ScrittoAnnullato(row[va]?.ToString()),
                                     DateStart = Convert.ToDateTime(row[0]),
                                     DateFinish = Convert.ToDateTime(row[1]),
                                     Duration = duration > TimeSpan.Zero ? duration : TimeSpan.Zero,
@@ -1411,6 +1412,12 @@ namespace SiBallaImportingData.Utils
         // evento scartato da te: la riga resta nello Sheet (così il programma non lo riaggiunge) ma non va da nessuna parte:
         // né sul DB né sul sito né nell'email, e non insegna niente al dizionario
         public const string VerifiedNo = "no";
+        // evento annullato (lo scrivi tu, di solito dopo una segnalazione dal sito): fuori da tutto come "no", ma non insegna niente,
+        // perché un evento annullato era comunque swing. Nel codice è un "no" con Event.Annullato
+        public const string VerifiedAnnullato = "annullato";
+        public static bool ScrittoAnnullato(string? valore) => (valore ?? "").Trim().ToLowerInvariant() is VerifiedAnnullato or "annullata";
+        /// <summary>Valore di "Luogo verificato" come lo usa il programma</summary>
+        public static string? StatoLetto(string? valore) => ScrittoAnnullato(valore) ? VerifiedNo : valore?.Trim().ToLowerInvariant();
         // evento passato recuperato dalle vecchie versioni dello Sheet (storico per il riepilogo dell'anno), mai controllato:
         // non insegna niente al dizionario (luoghi e stili). Essendo passato non va comunque su DB, sito o email
         public const string VerifiedStorico = "storico";

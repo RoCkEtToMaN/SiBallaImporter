@@ -32,7 +32,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import esporta_sheet as es  # noqa: E402
 
 SCHEDE = {"serate": "serate", "workshop": "workshop"}
-STATI_FUORI = {es.VERIFIED_PENDING, es.VERIFIED_NO}
+STATI_FUORI = {es.VERIFIED_PENDING, es.VERIFIED_NO, *es.VERIFIED_ANNULLATO}
 STILI = {  # intestazione della colonna -> nome mostrato
     "lindy": "Lindy Hop", "balboa": "Balboa", "blues": "Blues", "boogie": "Boogie Woogie",
     "shag": "Shag", "jazz": "Solo jazz", "aerials": "Aerials", "afrodance": "Afrodance",
