@@ -19283,6 +19283,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -27535,15 +27536,15 @@
         "city": "Torino",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Sporting Dora Torino",
+        "address": "Corso Umbria, 83",
+        "lat": 45.0898151,
+        "lng": 7.6629048,
+        "geocodedAddress": "Corso Umbria, 83",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-08 via confermata dalla mappa; il testo dice: «SWING IT DUSTY ven 18 dic 2026 ore 21:30 Sporting Dora Torino — Torino Corso Umbria, 83 — Social Dance Maps»; fonte: https://www.swingdance.app/events/torino",
         "stili": [
           "Lindy"
         ]
@@ -28664,6 +28665,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
