@@ -64674,5 +64674,43 @@
         "agenteNonTrovato": "2026-12-08"
       }
     }
+  },
+  "mecanika swing e aude pom|saint martin d heres": {
+    "default": {
+      "organizer": "Mécanika'Swing e Aude & Pom",
+      "city": "Saint-Martin-d'Hères",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "propulse balboa decollage et mise en orbite": {
+        "organizer": null,
+        "city": "Saint-Martin-d'Hères",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08",
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
   }
 }
