@@ -4199,7 +4199,7 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
-    "quando": "2026-12-04"
+    "quando": "2026-12-08"
   },
   "2026-12-10|swing it wednesday baseless accusation queer swing seattle performance|swing it seattle e mark kihara|seattle": {
     "data": "2026-12-10",
@@ -4335,15 +4335,13 @@
   },
   "2026-12-11|boogie invitational weekend||oslo": {
     "data": "2026-12-11",
-    "scheda": "Workshop",
     "titolo": "Boogie Invitational Weekend",
-    "organizzatore": "",
     "citta": "Oslo",
     "link": "https://boogiefeetfestival.com/biw",
-    "valore": "serata+workshop",
-    "chi": "agente",
-    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 07/12/2026: Festival di Boogie Woogie con lezioni e serate (serata+workshop), come già correttamente inserito in altra riga dello stesso giorno.. Fonti: https://boogiefeetfestival.com/biw",
-    "quando": "2026-12-07"
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend festival di Boogie Woogie con lezioni e feste serali.",
+    "quando": "2026-12-08"
   },
   "2026-12-11|boogie invitational weekend|boogie feet festival e boogie invitational weekend biw|oslo": {
     "data": "2026-12-11",
@@ -4596,6 +4594,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-11|mond on swing festival swing du lindy au wcs a mondonville|cornebarrieu danse bryan krdc e altri 3|colomiers": {
+    "data": "2026-12-11",
+    "titolo": "Mond'On Swing : Festival Swing  du Lindy au WCS à Mondonville",
+    "organizzatore": "Cornebarrieu Danse, Bryan Krdc e altri 3",
+    "citta": "Colomiers",
+    "link": "https://festival-mondonswing.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing plurigiornaliero con workshop e serate di social dance.",
+    "quando": "2026-12-08"
+  },
   "2026-12-11|mond on swing festival swing du lindy au wcs a mondonville|cornebarrieu danse bryan krdc e altri 3|occitania": {
     "data": "2026-12-11",
     "titolo": "Mond'On Swing : Festival Swing  du Lindy au WCS à Mondonville",
@@ -4609,15 +4618,14 @@
   },
   "2026-12-11|mond on swing festival swing du lindy au wcs a mondonville|cornebarrieu danse e swing pres de toulouse|colomiers": {
     "data": "2026-12-11",
-    "scheda": "Workshop",
     "titolo": "Mond’On Swing : Festival Swing du Lindy au WCS à Mondonville 31700",
     "organizzatore": "Cornebarrieu Danse e Swing près de Toulouse",
     "citta": "Colomiers",
     "link": "https://festival-mondonswing.com",
-    "valore": "serata+workshop",
-    "chi": "agente",
-    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 07/12/2026: Festival swing di più giorni con Lindy Hop, Balboa, Boogie e serate con musica live, rientra nei weekend 'serata+workshop'.. Fonti: https://festival-mondonswing.com",
-    "quando": "2026-12-07"
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing con Lindy Hop e WCS che include momenti di social.",
+    "quando": "2026-12-08"
   },
   "2026-12-11|moonlight swing|follow my lead dance studio|kootenai county": {
     "data": "2026-12-11",
@@ -4693,6 +4701,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend intensivo di Balboa con pratica e serate.",
     "quando": "2026-12-04"
+  },
+  "2026-12-11|propulse balboa decollage et mise en orbite|mecanika swing e aude pom|saint martin d heres": {
+    "data": "2026-12-11",
+    "titolo": "Propulse Balboa - Décollage et mise en orbite",
+    "organizzatore": "Mécanika'Swing e Aude & Pom",
+    "citta": "Saint-Martin-d'Hères",
+    "link": "https://mecanikaswing.fr/evenements/propulse-balboa-2026/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di Balboa di più giorni con workshop e serate danzanti.",
+    "quando": "2026-12-08"
   },
   "2026-12-11|propulse balboa||grenoble": {
     "data": "2026-12-11",
@@ -7421,7 +7440,7 @@
     "link": "https://www.facebook.com/profile.php?id=61554897958520",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-06"
+    "quando": "2026-12-08"
   },
   "2026-12-19|soiree rock boogie lindy samedi decembre|lauris laeti rocking hop e altri 2|metropolitan france": {
     "data": "2026-12-19",
