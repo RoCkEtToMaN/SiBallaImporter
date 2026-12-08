@@ -64562,5 +64562,110 @@
         "agenteNonTrovato": "2026-12-08"
       }
     }
+  },
+  "tools rockers|toul": {
+    "default": {
+      "organizer": "Tools Rockers",
+      "city": "Toul",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "crazy weekend rockers part": {
+        "organizer": null,
+        "city": "Toul",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
+      }
+    }
+  },
+  "swing shack|brandenburg": {
+    "default": {
+      "organizer": "Swing Shack",
+      "city": "Brandenburg",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "scat swing festival": {
+        "organizer": null,
+        "city": "Brandenburg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
+      }
+    }
+  },
+  "boogie baren munchen e v|munchen": {
+    "default": {
+      "organizer": "Boogie-Bären München e.V.",
+      "city": "München",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "season of the switch": {
+        "organizer": null,
+        "city": "München",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
+      }
+    }
   }
 }
