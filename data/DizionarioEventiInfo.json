@@ -39937,6 +39937,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -42284,6 +42285,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -59360,15 +59362,15 @@
         "city": "Paris",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Studio STS",
+        "address": "25 rue Pétion",
+        "lat": 48.859319,
+        "lng": 2.3809564,
+        "geocodedAddress": "25 rue Pétion",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Le Lieu Studio STS 25 rue Pétion, 75011 Paris»; fonte: https://www.shakethatswing.com/lindy-hop-in-one-week-end",
         "stili": [
           "Lindy"
         ]
