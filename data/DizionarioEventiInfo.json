@@ -28902,6 +28902,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "sweety swing night": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -65277,6 +65296,193 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "motor city swing|detroit": {
+    "default": {
+      "organizer": "Motor City Swing",
+      "city": "Detroit",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingle bells second saturday swing dec": {
+        "organizer": null,
+        "city": "Detroit",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swingadoo andrea delledonne e altri 5|milano": {
+    "default": {
+      "organizer": "Swingadoo, Andrea Delledonne e altri 5",
+      "city": "Milano",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingadoo christmas night": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "fine city swing the foreign locals e hannah colby|norfolk": {
+    "default": {
+      "organizer": "Fine City Swing, The Foreign Locals e Hannah Colby",
+      "city": "Norfolk",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas eve dancing with the foreign locals": {
+        "organizer": null,
+        "city": "Norfolk",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the rhythm enemies|vicenza": {
+    "default": {
+      "organizer": "The Rhythm Enemies",
+      "city": "Vicenza",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the rhythm enemies live casello": {
+        "organizer": null,
+        "city": "Vicenza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "voulez vous danser|perigueux": {
+    "default": {
+      "organizer": "Voulez-vous danser",
+      "city": "Périgueux",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "reveillon dansant et son menu saint sylvestre": {
+        "organizer": null,
+        "city": "Périgueux",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
