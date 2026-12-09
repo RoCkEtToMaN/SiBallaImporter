@@ -107,6 +107,15 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
 - Su `master`: Novità 1.2.3.0 (filtro per scuola, pubblico dal 30/11 ma mai annunciato; ↗ Condividi sui mercatini; correzioni).
   Il primo deploy è fallito su Cloudflare ed è stato rilanciato a mano. Grafiche per WhatsApp in `sito/video/social/` (non committate).
 
+### 09/12/2026
+- `anteprima` pubblicata (prima era ferma ad `aae9a42`). Prove dell'utente sul sito di prova: email "[PROVA] ⚑" di "Qualcosa non va?" arrivata,
+  "Primi passi" ok, codice di sincronizzazione creato dal PC ("Preferenze sincronizzate").
+- Su `anteprima`: città nei menu (Primi passi, La mia zona, Segui, filtro del calendario) divise in Italia (dalla più ricca di eventi) ed Estero
+  (alfabetico); prima erano 440 in ordine alfabetico. `ordinaCitta` in `sito/preferenze.js`, test in `sito/tests/preferenze.test.mjs`.
+  Nell'app (Scopri → Primi passi) va fatto a parte.
+- La sincronizzazione dall'app non si può provare prima della 1.4.0.0: l'app usa il sito pubblico (oggi `/api/preferenze` risponde 405)
+  e il sito di prova è dietro il login di Cloudflare Access.
+
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
 - **Il curatore controlla solo ogni tanto**: nessun flusso deve aspettare il suo "ok"; l'agente non scrive mai "ok" al posto suo.
@@ -131,6 +140,8 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
    e valutare il nome della tabella `preferenze_anteprima`; scegliere le pagine pubbliche (`pubblica: true` in `sito/menu.js`, via `riservata.js`);
    riallineare `anteprima` a `master`. Prima verificare che il sito su `anteprima` sia completo (il commit `aae9a42` dice che era stato cancellato per errore da un merge).
    Il push su `master` solo su richiesta esplicita dell'utente.
+   Dopo il rilascio, da provare: sincronizzazione tra app e sito con un codice NUOVO creato sul pubblico (quello creato su `anteprima`
+   vale solo se Preview e Production usano lo stesso database D1), "🆕 nuovi" e il tetto ai codici nuovi.
 6. **Giro notturno in ritardo**: GitHub fa partire lo schedule di "Agente verifica" (`30 2 * * *`, le 3:30) con 8-17 ore di ritardo
    (dal 24/11 quasi sempre tra le 11 e le 15): l'email "notturna" arriva nel pomeriggio. Proposta: lanciarlo dallo Sheet come il giro
    orario (`sito/apps-script/AggiornaSito.gs`), con un input al posto di `github.event_name == 'schedule'`.
