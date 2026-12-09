@@ -27,6 +27,33 @@
       ]
     },
     {
+      versione: "1.2.3.0",
+      data: "Dicembre 2026",
+      titolo: "Filtro per scuola e correzioni",
+      intro: "Un filtro nuovo nel calendario, i mercatini da condividere e qualche problema risolto.",
+      voci: [
+        {
+          tipo: "Nuovo", titolo: "Filtro per scuola", link: "/",
+          punti: [
+            "Nel calendario, accanto alla regione, scegli una <b>scuola</b> e vedi solo i suoi eventi."
+          ]
+        },
+        {
+          tipo: "Migliorato", titolo: "Condividi i mercatini", link: "/bacheca",
+          punti: [
+            "Anche sui mercatini vintage della Bacheca ora c'è <b>↗ Condividi</b>."
+          ]
+        },
+        {
+          tipo: "Corretto", titolo: "Problemi risolti",
+          punti: [
+            "Lo stesso evento non dovrebbe più comparire più volte nel calendario.",
+            "Se un indirizzo è sbagliato, ora una pagina te lo dice e ti riporta agli eventi."
+          ]
+        }
+      ]
+    },
+    {
       versione: "1.2.2.0",
       data: "Novembre 2026",
       titolo: "Nuovo stile: Rhythm 'n' Blues",

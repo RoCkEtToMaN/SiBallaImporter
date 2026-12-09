@@ -274,6 +274,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -3582,6 +3583,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Balboa",
           "Shag"
@@ -3857,6 +3859,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -5484,6 +5487,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -5974,6 +5978,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Balboa"
         ]
@@ -11824,7 +11829,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-08"
       }
     }
   },
@@ -12076,6 +12082,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -17020,15 +17027,15 @@
         "city": "Berlin",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "PETER EDEL",
+        "address": "Berliner Allee 125",
+        "lat": 52.5509153,
+        "lng": 13.4615708,
+        "geocodedAddress": "Berliner Allee 125",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Location: PETER EDEL – Berliner Allee 125, 13088 Berlin»; fonte: https://www.facebook.com/SwingBase/posts/saturday-party-workshop-1912-the-winter-ball-details-and-tickets-our-last-big-sw/1792771192851339",
         "stili": [
           "Balboa",
           "Lindy"
@@ -19426,6 +19433,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-18",
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -24814,6 +24822,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Blues"
         ]
@@ -26938,6 +26947,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -27648,6 +27658,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Charleston"
         ]
@@ -27994,6 +28005,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -29067,6 +29079,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -29560,6 +29573,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -30161,6 +30175,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy",
           "Shag"
@@ -39804,6 +39819,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -39902,6 +39918,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -39920,6 +39937,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -39939,6 +39957,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -40087,6 +40106,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -42265,6 +42285,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -42716,15 +42737,15 @@
         "city": "Novara",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Royal Dancing Club",
+        "address": "Via Sempione, 2",
+        "lat": 45.4709543,
+        "lng": 8.6847056,
+        "geocodedAddress": "Via Sempione, 2",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «A.P.S. ROYAL DANCING CLUB Via Sempione, 2 (SS32)»; fonte: https://e-swing.it/events/christmas-party-2026-19-dicembre-royal-dancing-club/140934",
         "stili": [
           "Lindy"
         ]
@@ -42762,6 +42783,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -43430,6 +43452,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -44640,7 +44663,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09"
       }
     }
   },
@@ -51886,11 +51910,11 @@
       "eventCount": null,
       "venueName": null,
       "address": null,
-      "lat": null,
-      "lng": null,
+      "lat": 41.95209884643555,
+      "lng": -87.67769622802734,
       "geocodedAddress": null,
       "verified": false,
-      "source": null,
+      "source": "iniziale (via non trovata)",
       "verifiedOn": null,
       "notes": null,
       "stili": [
@@ -51905,11 +51929,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 41.95209884643555,
+        "lng": -87.67769622802734,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-05",
@@ -52070,9 +52094,9 @@
         "lat": 35.4438957,
         "lng": -97.4148934,
         "geocodedAddress": "Johnson Boulevard",
-        "verified": false,
-        "source": "agente",
-        "verifiedOn": null,
+        "verified": true,
+        "source": "sheet",
+        "verifiedOn": "2026-12-08",
         "notes": "2026-12-05 locale 'Rose State College' scritto nel titolo, trovato sulla mappa come 'Rose State College'; fonte: titolo dell'evento + mappa",
         "stili": [
           "Balboa",
@@ -52089,11 +52113,11 @@
       "eventCount": null,
       "venueName": null,
       "address": null,
-      "lat": null,
-      "lng": null,
+      "lat": 60.363189697265625,
+      "lng": 5.368370056152344,
       "geocodedAddress": null,
       "verified": false,
-      "source": null,
+      "source": "iniziale (via non trovata)",
       "verifiedOn": null,
       "notes": null,
       "stili": [
@@ -52108,11 +52132,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 60.363189697265625,
+        "lng": 5.368370056152344,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-05",
@@ -55290,6 +55314,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -55330,6 +55355,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -55370,6 +55396,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-08",
         "stili": [
           "Lindy"
         ]
@@ -55407,6 +55434,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -55447,6 +55475,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -55505,6 +55534,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -55560,6 +55590,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -55597,6 +55628,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -55634,6 +55666,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Blues"
         ]
@@ -55662,15 +55695,15 @@
         "city": "Cheltenham",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Tithe Barn Bishops Cleeve",
+        "address": "Cheltenham Road",
+        "lat": 51.8897055,
+        "lng": -2.0745266,
+        "geocodedAddress": "Cheltenham Road",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Tithe Barn Bishops CleeveCheltenham Road, Cheltenham, GL52 8, United Kingdom»; fonte: https://allevents.in/cheltenham/christmas-stomp-at-the-barn/200029644105613",
         "stili": [
           "Lindy"
         ]
@@ -55708,6 +55741,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -59328,15 +59362,15 @@
         "city": "Paris",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Studio STS",
+        "address": "25 rue Pétion",
+        "lat": 48.859319,
+        "lng": 2.3809564,
+        "geocodedAddress": "25 rue Pétion",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Le Lieu Studio STS 25 rue Pétion, 75011 Paris»; fonte: https://www.shakethatswing.com/lindy-hop-in-one-week-end",
         "stili": [
           "Lindy"
         ]
@@ -61207,6 +61241,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Boogie Woogie"
         ]
@@ -62119,6 +62154,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -62147,15 +62183,15 @@
         "city": "Omaha",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Omaha Jitterbugs Upstairs",
+        "address": "201 S. 24th St.",
+        "lat": 41.2584401,
+        "lng": -95.9464112,
+        "geocodedAddress": "201 S. 24th St.",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Where Omaha Jitterbugs Upstairs at 201 S. 24th St. Omaha, NE 68102»; fonte: https://jitterbugs.org/events/jitterbugs-night-out",
         "stili": [
           "Lindy"
         ]
@@ -62466,7 +62502,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-06"
+        "agenteNonTrovato": "2026-12-06",
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -62802,6 +62841,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -64755,6 +64795,41 @@
         "stili": [
           "Balboa"
         ]
+      }
+    }
+  },
+  "salvatore greco|bergamo": {
+    "default": {
+      "organizer": "Salvatore Greco ",
+      "city": "Bergamo",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "serata di ripassi": {
+        "organizer": null,
+        "city": "Bergamo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09"
       }
     }
   }
