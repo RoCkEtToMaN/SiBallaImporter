@@ -52,3 +52,13 @@ test("titolo della serie senza mesi, numeri ed edizioni", () => {
   assert.notEqual(titoloSerie("Swing Night", "Milano"), titoloSerie("Swing Night", "Torino"));
   assert.equal(titoloSerie("12/03", "Milano"), "");
 });
+
+test("città dei menu: prima le italiane dalla più ricca di eventi, poi le estere in ordine alfabetico", async () => {
+  const { ordinaCitta } = await import("../preferenze.js");
+  const voci = [["Aarhus C", false], ["Genova", true], ["Brescia", true], ["Brescia", true], ["Adelaide", false],
+    ["Genova", false], ["Brescia", true], ["Genova", true], ["", true], ["Asti", true], ["Ancona", true]];
+  assert.deepEqual(ordinaCitta(voci), {
+    italia: ["Brescia", "Genova", "Ancona", "Asti"],
+    estero: ["Aarhus C", "Adelaide"]
+  });
+});

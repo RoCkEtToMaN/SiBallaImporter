@@ -620,9 +620,7 @@ import { nuovi } from "./nuovi.js";
       .sort(function (a, b) { return a.localeCompare(b, "it"); });
     if (!citta.includes(cittaScelta)) cittaScelta = "";
     $("filtroCitta").hidden = !citta.length;
-    $("filtroCitta").innerHTML = '<option value="">Tutte le città</option>' + citta.map(function (nome) {
-      return '<option value="' + esc(nome) + '">' + esc(nome) + "</option>";
-    }).join("");
+    $("filtroCitta").innerHTML = '<option value="">Tutte le città</option>' + gusti.opzioniCitta(foglio.eventi);
     $("filtroCitta").value = cittaScelta;
     disegnaSuggerimento();
     var q = $("q").value.trim().toLowerCase();
@@ -847,9 +845,7 @@ import { nuovi } from "./nuovi.js";
     if (!p) { primiPassiPronti = false; return false; }
     if (primiPassiPronti) return true;   // già disegnato: non perdere le scelte in corso
     primiPassiPronti = true;
-    $("primiPassiCitta").innerHTML = '<option value="">La tua città (facoltativa)</option>' + p.citta.map(function (c) {
-      return '<option value="' + esc(c) + '">' + esc(c) + "</option>";
-    }).join("");
+    $("primiPassiCitta").innerHTML = '<option value="">La tua città (facoltativa)</option>' + p.opzioniCitta;
     $("primiPassiKm").innerHTML = p.km.map(function (k) {
       return '<option value="' + k[0] + '"' + (k[0] === 50 ? " selected" : "") + ">" + k[1] + "</option>";
     }).join("");

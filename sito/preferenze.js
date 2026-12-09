@@ -13,6 +13,22 @@ const PROPONIBILI = ["stile", "scuola", "citta", "regione"];
 const ARTICOLI = { stile: "lo stile", scuola: "la scuola", citta: "la città", regione: "la regione" };
 const KM = [[0, "solo la città"], [25, "entro 25 km"], [50, "entro 50 km"], [100, "entro 100 km"]];
 
+// Città dei menu (Primi passi, La mia zona, Segui, filtro del calendario): prima le italiane, dalla più ricca di eventi,
+// poi le estere in ordine alfabetico. voci = una coppia [città, in Italia?] per evento.
+export function ordinaCitta(voci) {
+  const conta = new Map(), italiane = new Set();
+  for (const [c, italia] of voci) {
+    if (!c) continue;
+    conta.set(c, (conta.get(c) || 0) + 1);
+    if (italia) italiane.add(c);
+  }
+  const nome = (a, b) => a.localeCompare(b, "it");
+  return {
+    italia: [...italiane].sort((a, b) => conta.get(b) - conta.get(a) || nome(a, b)),
+    estero: [...conta.keys()].filter(c => !italiane.has(c)).sort(nome)
+  };
+}
+
 function distanza(lat1, lng1, lat2, lng2) {
   const r = Math.PI / 180, dLat = (lat2 - lat1) * r, dLng = (lng2 - lng1) * r;
   const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(dLng / 2) ** 2;
@@ -99,6 +115,15 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
   }
 
   function citta(ev) { return (ev.celle[5] || "").split(",")[1]?.trim() || ""; }
+  const inItalia = ev => (!!ev.regione && ev.regione !== "Estero") || /^ital(ia|y)/i.test(ev.celle[5] || "");
+  // <option> delle città, divise in Italia ed Estero quando ci sono tutte e due; salta = città da non proporre
+  function opzioniCitta(eventi, scelta = "", salta = () => false) {
+    const { italia, estero } = ordinaCitta(eventi.map(ev => [citta(ev), inItalia(ev)]));
+    const opzioni = lista => lista.filter(c => !salta(c))
+      .map(c => '<option value="' + esc(c) + '"' + (c === scelta ? " selected" : "") + '>' + esc(c) + '</option>').join("");
+    const it = opzioni(italia), es = opzioni(estero);
+    return it && es ? '<optgroup label="Italia">' + it + '</optgroup><optgroup label="Estero">' + es + '</optgroup>' : it + es;
+  }
   function evento(ev) {
     return ev.idEvento || JSON.stringify([ev._nome, ev._chi, ev.celle[0], citta(ev)]);
   }
@@ -174,7 +199,7 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
     const conta = new Map();
     for (const ev of eventi) for (const s of ev._stili) conta.set(s, (conta.get(s) || 0) + 1);
     return {
-      citta: Array.from(new Set(eventi.map(citta).filter(Boolean))).sort((a, b) => a.localeCompare(b, "it")),
+      opzioniCitta: opzioniCitta(eventi),
       stili: Array.from(conta.keys()).sort((a, b) => conta.get(b) - conta.get(a) || a.localeCompare(b, "it")),
       km: KM
     };
@@ -288,13 +313,12 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
 
   function disegnaZona(eventi) {
     const z = zona();
-    const citta_ = Array.from(new Set(eventi.map(citta).filter(Boolean))).sort((a, b) => a.localeCompare(b, "it"));
     document.getElementById("sceltaZona").innerHTML =
       (z ? '<p>La tua zona: <b>' + esc(z.etichetta) + '</b> ' +
         pulsante("togli", "zona", z.citta + "|" + z.km, "Rimuovi", "Rimuovi la tua zona") + '</p>' : "") +
       '<form id="formZona" class="per-te-riga">' +
       '<select required class="filtro-eventi" aria-label="Città della tua zona"><option value="">Scegli una città</option>' +
-      citta_.map(c => '<option value="' + esc(c) + '"' + (z?.citta === c ? " selected" : "") + '>' + esc(c) + '</option>').join("") +
+      opzioniCitta(eventi, z?.citta) +
       '</select><select class="filtro-eventi" aria-label="Distanza dalla città">' +
       KM.map(([n, t]) => '<option value="' + n + '"' + ((z ? z.km : 50) === n ? " selected" : "") + '>' + t + '</option>').join("") +
       '</select><button class="btn" type="submit">' + (z ? "Cambia zona" : "Salva zona") + '</button></form>';
@@ -335,8 +359,8 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
         '<form data-segui="' + tipo + '" class="per-te-riga">' +
         (tipo === "scuola" ? '<input type="search" class="filtro-eventi" aria-label="Cerca scuola" placeholder="Cerca scuola">' : "") +
         '<select required class="filtro-eventi" aria-label="' + invito +
-        '"><option value="">' + invito + '</option>' + opzioni.map(v =>
-          '<option value="' + esc(v) + '">' + esc(nome(v)) + '</option>').join("") +
+        '"><option value="">' + invito + '</option>' + (tipo === "citta" ? opzioniCitta(eventi, "", v => seguito(tipo, v)) : opzioni.map(v =>
+          '<option value="' + esc(v) + '">' + esc(nome(v)) + '</option>').join("")) +
         '</select><button class="btn" type="submit">Segui</button></form>' : "") + '</section>';
     }).join("");
   }
@@ -416,7 +440,7 @@ export function preferenze({ ridisegna, esc, scheda, perTe }) {
   sincronizza();
 
   return {
-    citta, disegna, cambia, imposta, interesse, evento, seguito, zona, proposta, nascondiProposta, opzioniSegui,
+    citta, opzioniCitta, disegna, cambia, imposta, interesse, evento, seguito, zona, proposta, nascondiProposta, opzioniSegui,
     primiPassi, chiudiPrimiPassi,
     salvato: ev => seguito("evento", evento(ev))
   };
