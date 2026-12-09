@@ -17026,15 +17026,15 @@
         "city": "Berlin",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "PETER EDEL",
+        "address": "Berliner Allee 125",
+        "lat": 52.5509153,
+        "lng": 13.4615708,
+        "geocodedAddress": "Berliner Allee 125",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Location: PETER EDEL – Berliner Allee 125, 13088 Berlin»; fonte: https://www.facebook.com/SwingBase/posts/saturday-party-workshop-1912-the-winter-ball-details-and-tickets-our-last-big-sw/1792771192851339",
         "stili": [
           "Balboa",
           "Lindy"
@@ -55422,6 +55422,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -61222,6 +61223,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Boogie Woogie"
         ]
