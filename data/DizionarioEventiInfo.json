@@ -39954,6 +39954,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -62178,15 +62179,15 @@
         "city": "Omaha",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Omaha Jitterbugs Upstairs",
+        "address": "201 S. 24th St.",
+        "lat": 41.2584401,
+        "lng": -95.9464112,
+        "geocodedAddress": "201 S. 24th St.",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Where Omaha Jitterbugs Upstairs at 201 S. 24th St. Omaha, NE 68102»; fonte: https://jitterbugs.org/events/jitterbugs-night-out",
         "stili": [
           "Lindy"
         ]
@@ -62836,6 +62837,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
