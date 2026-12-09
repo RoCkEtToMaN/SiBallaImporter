@@ -42731,15 +42731,15 @@
         "city": "Novara",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Royal Dancing Club",
+        "address": "Via Sempione, 2",
+        "lat": 45.4709543,
+        "lng": 8.6847056,
+        "geocodedAddress": "Via Sempione, 2",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «A.P.S. ROYAL DANCING CLUB Via Sempione, 2 (SS32)»; fonte: https://e-swing.it/events/christmas-party-2026-19-dicembre-royal-dancing-club/140934",
         "stili": [
           "Lindy"
         ]
@@ -42777,6 +42777,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -43445,6 +43446,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
