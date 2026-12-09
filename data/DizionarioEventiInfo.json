@@ -40101,6 +40101,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -55656,6 +55657,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Blues"
         ]
@@ -55684,15 +55686,15 @@
         "city": "Cheltenham",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Tithe Barn Bishops Cleeve",
+        "address": "Cheltenham Road",
+        "lat": 51.8897055,
+        "lng": -2.0745266,
+        "geocodedAddress": "Cheltenham Road",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-09 via confermata dalla mappa; il testo dice: «Tithe Barn Bishops CleeveCheltenham Road, Cheltenham, GL52 8, United Kingdom»; fonte: https://allevents.in/cheltenham/christmas-stomp-at-the-barn/200029644105613",
         "stili": [
           "Lindy"
         ]
