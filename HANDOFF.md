@@ -2,10 +2,10 @@
 
 Per riprendere il lavoro da un'altra postazione: dopo il `git pull` dire a Claude
 "leggi HANDOFF.md e CLAUDE.md e continuiamo". Le regole stabili del progetto sono in `CLAUDE.md`;
-qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12/2026**.
+qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12/2026**.
 
 ## Dove eravamo rimasti (01/12/2026)
-- Ramo `anteprima`, molti commit in più di `master` (notifiche Firebase, filtro Scuola, Per te, preferenze e sincronizzazione,
+- Ramo `anteprima`, molti commit in più di `master` (notifiche Firebase, Per te, preferenze e sincronizzazione,
   guida, Impara dai filtri, La mia zona, Segui, Primi passi, Azzera che riparte da zero, pulsante "⚙️ Preferenze" grigio nella barra).
   Provato dall'utente. **Non portare ancora nulla sul pubblico**: il merge su `master` solo quando lo chiede
   (allora: voce `1.4.0.0` in `sito/novita.js`, host in `sito/functions/api/preferenze.js`, pagine pubbliche, riallineare `anteprima`).
@@ -104,6 +104,8 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
   (erano 86 con Rome/Roma, Turin/Torino… ora 79); la schermata "E su siBalla" compare solo da 500 visitatori in su.
 - Su `anteprima`: tetto ai codici nuovi della sincronizzazione (`sito/functions/api/preferenze.js`): 5 al giorno per connessione, 100 in tutto.
   Chi ha già un codice sincronizza senza limiti. Test: `sito/tests/preferenze-limite.test.mjs`.
+- Su `master`: Novità 1.2.3.0 (filtro per scuola, pubblico dal 30/11 ma mai annunciato; ↗ Condividi sui mercatini; correzioni).
+  Il primo deploy è fallito su Cloudflare ed è stato rilanciato a mano. Grafiche per WhatsApp in `sito/video/social/` (non committate).
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
@@ -129,7 +131,10 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
    e valutare il nome della tabella `preferenze_anteprima`; scegliere le pagine pubbliche (`pubblica: true` in `sito/menu.js`, via `riservata.js`);
    riallineare `anteprima` a `master`. Prima verificare che il sito su `anteprima` sia completo (il commit `aae9a42` dice che era stato cancellato per errore da un merge).
    Il push su `master` solo su richiesta esplicita dell'utente.
-6. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.
+6. **Giro notturno in ritardo**: GitHub fa partire lo schedule di "Agente verifica" (`30 2 * * *`, le 3:30) con 8-17 ore di ritardo
+   (dal 24/11 quasi sempre tra le 11 e le 15): l'email "notturna" arriva nel pomeriggio. Proposta: lanciarlo dallo Sheet come il giro
+   orario (`sito/apps-script/AggiornaSito.gs`), con un input al posto di `github.event_name == 'schedule'`.
+7. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.
 
 ## Note per l'altra postazione
 - Su questo PC (lavoro) mancano le chiavi di Gemini e Appwrite: ci sono sul PC di casa e nei secret di GitHub.
