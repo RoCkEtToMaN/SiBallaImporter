@@ -570,6 +570,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -4402,6 +4403,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -47353,6 +47355,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Balboa",
           "Lindy"
@@ -64830,6 +64833,46 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-09"
+      }
+    }
+  },
+  "dancemode london|london": {
+    "default": {
+      "organizer": "DanceMode London",
+      "city": "London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
+    },
+    "events": {
+      "london blues experience": {
+        "organizer": null,
+        "city": "London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
       }
     }
   }
