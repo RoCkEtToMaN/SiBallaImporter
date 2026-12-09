@@ -3714,6 +3714,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -19611,6 +19612,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -65215,6 +65217,44 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "grand rapids original swing dance events|grand rapids": {
+    "default": {
+      "organizer": "Grand Rapids Original Swing Dance Events",
+      "city": "Grand Rapids",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing tuesday at the public museum": {
+        "organizer": null,
+        "city": "Grand Rapids",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
