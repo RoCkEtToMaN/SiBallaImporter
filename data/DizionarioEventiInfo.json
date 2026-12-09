@@ -11568,6 +11568,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Balboa",
           "Lindy"
@@ -54295,6 +54296,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Lindy"
         ]
@@ -55817,6 +55819,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Balboa"
         ]
@@ -63934,7 +63937,12 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-07"
+        "agenteNonTrovato": "2026-12-07",
+        "stili": [
+          "Lindy",
+          "Balboa",
+          "Boogie Woogie"
+        ]
       }
     }
   },
