@@ -3699,6 +3699,24 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "gran ballo di natale regalo per tutti": {
+        "organizer": null,
+        "city": "Fermo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -19258,7 +19276,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "mad swing": {
@@ -19569,7 +19590,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "serata di balli swing al baladi di torre san patrizio fm": {
@@ -64872,6 +64896,324 @@
         "notes": null,
         "stili": [
           "Blues"
+        ]
+      }
+    }
+  },
+  "rockin montpellier|montpellier": {
+    "default": {
+      "organizer": "Rockin' Montpellier",
+      "city": "Montpellier",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Rue Roland Garros 84",
+      "lat": 43.589839935302734,
+      "lng": 3.937040090560913,
+      "geocodedAddress": "Rue Roland Garros 84",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rockin montpellier dj live parties": {
+        "organizer": null,
+        "city": "Montpellier",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 43.589839935302734,
+        "lng": 3.937040090560913,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "baltimore blues dance|baltimore": {
+    "default": {
+      "organizer": "Baltimore Blues Dance",
+      "city": "Baltimore",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
+    },
+    "events": {
+      "blues jam dancing december": {
+        "organizer": null,
+        "city": "Baltimore",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Blues"
+        ]
+      },
+      "live music dancing julia janx and the shared delusion": {
+        "organizer": null,
+        "city": "Baltimore",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "cleveland balboa club|cleveland heights": {
+    "default": {
+      "organizer": "Cleveland Balboa Club",
+      "city": "Cleveland Heights",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "slow bal saturday": {
+        "organizer": null,
+        "city": "Cleveland Heights",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Balboa",
+          "SlowBal"
+        ]
+      }
+    }
+  },
+  "joachim gaisser margret feller e lindy hop bern swingmachine|bern": {
+    "default": {
+      "organizer": "Joachim Gaisser, Margret Feller e Lindy Hop Bern (Swingmachine)",
+      "city": "Bern",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "beswingt poffet trio feat thomas knuchel": {
+        "organizer": null,
+        "city": "Bern",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "miss swing friends|nantes": {
+    "default": {
+      "organizer": "Miss Swing & Friends",
+      "city": "Nantes",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas swing time": {
+        "organizer": null,
+        "city": "Nantes",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing dance cork|cork": {
+    "default": {
+      "organizer": "Swing Dance Cork",
+      "city": "Cork",
+      "country": "Ireland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "winter toast afternoon swing dance social": {
+        "organizer": null,
+        "city": "Cork",
+        "country": "Ireland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the local shuffle|adelaide": {
+    "default": {
+      "organizer": "The Local Shuffle",
+      "city": "Adelaide",
+      "country": "Australia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "shuffle session christmas": {
+        "organizer": null,
+        "city": "Adelaide",
+        "country": "Australia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
+  },
+  "rimini jazz club e black coffee groove espresso|rimini": {
+    "default": {
+      "organizer": "Rimini Jazz Club e Black Coffee groove espresso",
+      "city": "Rimini",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "new year s swing eve capodanno": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
