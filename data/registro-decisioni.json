@@ -9528,7 +9528,8 @@
     "link": "https://www.facebook.com/bigappledance.novamilanese",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-06"
+    "quando": "2026-12-06",
+    "controllata": "2026-12-09"
   },
   "2027-01-08|the battle||toulouse": {
     "data": "2027-01-08",
@@ -9845,6 +9846,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-25"
+  },
+  "2027-01-16|stukswing|charlotte vitse e elise moureau|leuven": {
+    "data": "2027-01-16",
+    "scheda": "Serate",
+    "titolo": "STUKswing",
+    "organizzatore": "Charlotte Vitse e Elise Moureau",
+    "citta": "Leuven",
+    "link": "https://www.facebook.com/ChVitse",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-09"
   },
   "2027-01-16|swing jive party dance|berlin jive company|berlin": {
     "data": "2027-01-16",
@@ -12247,6 +12260,18 @@
     "motivo": "Gemini: serata e anche workshop. Festival di piu giorni con classi e party di lindy hop.",
     "quando": "2026-12-06"
   },
+  "2027-04-23|swing du fou|tic tac rock cholet|cholet": {
+    "data": "2027-04-23",
+    "scheda": "Serate",
+    "titolo": "Swing du Fou 8",
+    "organizzatore": "Tic Tac Rock Cholet",
+    "citta": "Cholet",
+    "link": "https://swingdufou.com",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-09"
+  },
   "2027-04-25|swing jam al passeig de sant joan|swing maniacs|barcelona": {
     "data": "2027-04-25",
     "titolo": "Swing Jam al Passeig de Sant Joan!",
@@ -12823,6 +12848,18 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Evento di più giorni con condivisione di abilità e social dance swing.",
     "quando": "2026-12-04"
+  },
+  "2027-05-27|lyon swing festival||lyon": {
+    "data": "2027-05-27",
+    "scheda": "Workshop",
+    "titolo": "Lyon Swing Festival",
+    "organizzatore": "",
+    "citta": "Lyon",
+    "link": "https://www.lyonswingfestival.com",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-09"
   },
   "2027-05-27|plenty hot||dresden": {
     "data": "2027-05-27",
@@ -13576,6 +13613,18 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con musica swing e social dance.",
     "quando": "2026-12-04"
+  },
+  "2027-08-14|balboa weekender frankfurt||frankfurt am main": {
+    "data": "2027-08-14",
+    "scheda": "Serate",
+    "titolo": "Balboa Weekender | Frankfurt",
+    "organizzatore": "",
+    "citta": "Frankfurt am Main",
+    "link": "https://swingjetsworkshops.carrd.co/",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-09"
   },
   "2027-08-18|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-08-18",
