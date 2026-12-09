@@ -10346,6 +10346,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Balboa",
           "Blues",
@@ -62304,6 +62305,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-09",
         "stili": [
           "Blues"
         ]
@@ -65495,6 +65497,41 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "the happy swingers e michael slim bonny bonomo|bologna": {
+    "default": {
+      "organizer": "The Happy Swingers e Michael Slim Bonny Bonomo",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "ths christmas party": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-09"
       }
     }
   }
