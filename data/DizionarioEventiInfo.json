@@ -30032,14 +30032,17 @@
       "country": "Italia",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Via Galileo Ferraris",
+      "lat": 43.67837905883789,
+      "lng": 10.437439918518066,
+      "geocodedAddress": "Via Galileo Ferraris",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "ballast che ti passa": {
@@ -30056,6 +30059,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "hoppy christmas social di natale": {
+        "organizer": null,
+        "city": "Pisa",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 43.67837905883789,
+        "lng": 10.437439918518066,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -64003,6 +64025,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Boogie Woogie"
         ]
@@ -65783,6 +65806,44 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-10"
+      }
+    }
+  },
+  "lato b l altro lato di milano|milano": {
+    "default": {
+      "organizer": "Lato B - l'altro lato di Milano",
+      "city": "Milano",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lato swing social dance xmas": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
