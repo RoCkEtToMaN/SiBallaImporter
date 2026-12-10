@@ -56519,6 +56519,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Blues",
           "Lindy",
@@ -65846,6 +65847,76 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "11th swiss boogie weekend crazy shakers zurich|zurich": {
+    "default": {
+      "organizer": "11th Swiss Boogie Weekend.\nCrazy Shakers Zürich",
+      "city": "Zürich",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "11th swiss boogie weekend": {
+        "organizer": null,
+        "city": "Zürich",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10"
+      }
+    }
+  },
+  "cologne swing weekend 2026 tanzschule tanzraum|cologne": {
+    "default": {
+      "organizer": "Cologne Swing Weekend 2026    .\nTanzschule tanzraum",
+      "city": "Cologne",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "cologne swing weekend": {
+        "organizer": null,
+        "city": "Cologne",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10"
       }
     }
   }
