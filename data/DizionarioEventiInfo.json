@@ -20455,6 +20455,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -56564,6 +56565,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "swing it konstanz": {
+        "organizer": null,
+        "city": "Konstanz",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10"
       }
     }
   },
@@ -65667,6 +65684,41 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "basel jitterbugs|basel": {
+    "default": {
+      "organizer": "Basel Jitterbugs",
+      "city": "Basel",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "shag delight": {
+        "organizer": null,
+        "city": "Basel",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10"
       }
     }
   }
