@@ -17076,15 +17076,15 @@
         "city": "Berlin",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Ballhaus Berlin",
+        "address": "Chausseestraße 102",
+        "lat": 52.5320796,
+        "lng": 13.380294,
+        "geocodedAddress": "Chausseestraße 102",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «Location remains king:\uD83D\uDCCD Ballhaus Berlin Ballroom, Chausseestraße 102»; fonte: https://swingbase.de/mondayswing",
         "stili": [
           "Lindy"
         ]
@@ -43444,6 +43444,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Blues"
         ]
@@ -55218,15 +55219,15 @@
         "city": "Amsterdam",
         "country": "Netherlands",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "KZ (Kompaszaal)",
+        "address": "KNSM-Laan 311",
+        "lat": 52.3772998,
+        "lng": 4.9397769,
+        "geocodedAddress": "KNSM-Laan 311",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «WHERE: KZ (KNSM-Laan 311, Amsterdam)»; fonte: https://jazzeventsamsterdam.com/christmas-special-lindy-hop-crash-course",
         "stili": [
           "Lindy"
         ]
