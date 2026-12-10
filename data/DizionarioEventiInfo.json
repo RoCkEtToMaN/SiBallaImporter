@@ -48084,6 +48084,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Balboa",
           "Shag",
@@ -56370,6 +56371,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -63557,6 +63559,22 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-07"
+      },
+      "christmas social": {
+        "organizer": null,
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10"
       }
     }
   },
