@@ -65187,15 +65187,15 @@
         "city": "Cork",
         "country": "Ireland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Cricket Ground",
+        "address": "Mardyke Walk",
+        "lat": 51.8963816,
+        "lng": -8.4946014,
+        "geocodedAddress": "Mardyke Walk",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «Cricket Ground, Mardyke Walk, Cork, Ireland»; fonte: https://www.facebook.com/SwingDanceCork",
         "stili": [
           "Lindy"
         ]
@@ -65233,6 +65233,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Balboa"
         ]
@@ -65570,6 +65571,41 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «\uD83D\uDDD3️ Domenica 20 DICEMBRE Circolo BLACKSTAR • Via Ravenna 104 - Ferrara»; fonte: https://www.facebook.com/events/circolo-blackstar/rock-that-spritz/1903156044022942"
+      }
+    }
+  },
+  "jenny thomas|brixham": {
+    "default": {
+      "organizer": "Jenny Thomas",
+      "city": "Brixham",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "hoppin in the hams with jenny thomas benjie talbott": {
+        "organizer": null,
+        "city": "Brixham",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10"
       }
     }
   }
