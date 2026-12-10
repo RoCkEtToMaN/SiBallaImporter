@@ -4210,6 +4210,16 @@
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-10"
   },
+  "2026-12-10|slow town blues night blues social dance|slow town blues|torino": {
+    "data": "2026-12-10",
+    "titolo": "Slow Town Blues Night > Blues Social Dance",
+    "organizzatore": "Slow Town Blues",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/slowtownblues",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-10"
+  },
   "2026-12-10|swing it wednesday baseless accusation queer swing seattle performance|swing it seattle e mark kihara|seattle": {
     "data": "2026-12-10",
     "titolo": "Swing It Wednesday - Baseless Accusation + Queer Swing Seattle Performance",
@@ -5029,6 +5039,17 @@
     "chi": "gemini",
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Atelier intensivo di balboa.",
     "quando": "2026-12-02"
+  },
+  "2026-12-12|2nd saturday swing lessons and dance with ch chunk|christine lebel e the lindy league of western massachusetts swing dancing|westfield": {
+    "data": "2026-12-12",
+    "titolo": "2nd Saturday Swing Lessons and Dance with Ch'Chunk!",
+    "organizzatore": "Christine LeBel e The Lindy League of Western Massachusetts (Swing Dancing)",
+    "citta": "Westfield",
+    "link": "https://www.facebook.com/christine.lebel.16",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento con lezioni e social dance swing.",
+    "quando": "2026-12-10"
   },
   "2026-12-12|al turaz swing me out red christmas party|swing moves modena|modena": {
     "data": "2026-12-12",
@@ -6072,6 +6093,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. L'evento unisce una lezione di iniziazione (initiation) a un concerto con social dance.",
     "quando": "2026-12-02"
+  },
+  "2026-12-13|sunday afternoon swing party|sicilyinswing|catania": {
+    "data": "2026-12-13",
+    "titolo": "Sunday afternoon swing party",
+    "organizzatore": "Sicilyinswing",
+    "citta": "Catania",
+    "link": "https://www.facebook.com/Sicilyinswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-10"
   },
   "2026-12-13|sunday dance party|grimaldi danse club|metropolitan france": {
     "data": "2026-12-13",
