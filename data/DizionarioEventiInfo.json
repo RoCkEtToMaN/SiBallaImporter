@@ -24757,6 +24757,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -65529,6 +65530,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Blues"
         ]
@@ -65735,6 +65737,41 @@
         "organizer": null,
         "city": "Basel",
         "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10"
+      }
+    }
+  },
+  "jive n boogie|hampshire": {
+    "default": {
+      "organizer": "Jive 'n' Boogie",
+      "city": "Hampshire",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "suzie q s inbetweeny party": {
+        "organizer": null,
+        "city": "Hampshire",
+        "country": "United Kingdom",
         "eventCount": null,
         "venueName": null,
         "address": null,
