@@ -44365,6 +44365,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -49146,6 +49147,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Blues"
         ]
@@ -56466,15 +56468,15 @@
         "city": "Grand Rapids",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "DeVos Place Convention Center",
+        "address": "Monroe Avenue Northwest 303",
+        "lat": 42.9687722,
+        "lng": -85.6731285,
+        "geocodedAddress": "Monroe Avenue Northwest 303",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 locale 'DeVos Place Convention Center' trovato sulla mappa; il testo dice: «New Year Glamour Formal Swing Dance with BrenaTue, Dec 29 • 7:00 PM DeVos Place Convention Center»; fonte: https://www.eventbrite.com/o/30941691235",
         "stili": [
           "Lindy"
         ]
