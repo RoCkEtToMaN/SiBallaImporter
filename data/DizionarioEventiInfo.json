@@ -720,6 +720,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "sunday afternoon swing party": {
+        "organizer": null,
+        "city": "Catania",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -3667,6 +3686,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -15709,7 +15729,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Blues"
+        "Blues",
+        "Lindy"
       ]
     },
     "events": {
@@ -65920,6 +65941,47 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-10"
+      }
+    }
+  },
+  "christine lebel e the lindy league of western massachusetts swing dancing|westfield": {
+    "default": {
+      "organizer": "Christine LeBel e The Lindy League of Western Massachusetts (Swing Dancing)",
+      "city": "Westfield",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "2nd saturday swing lessons and dance with ch chunk": {
+        "organizer": null,
+        "city": "Westfield",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
