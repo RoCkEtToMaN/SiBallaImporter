@@ -28889,6 +28889,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -50809,6 +50810,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -65624,6 +65626,44 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-10"
+      }
+    }
+  },
+  "francesca muoio|roma": {
+    "default": {
+      "organizer": "Francesca Muoio",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "aperitivo swing lindy hop": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-10",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
