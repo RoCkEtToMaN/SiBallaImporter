@@ -64381,15 +64381,15 @@
         "city": "Angers",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Kiosque du jardin du Mail",
+        "address": "1 Bd Résistance et Déportation",
+        "lat": 47.4708907,
+        "lng": -0.5472375,
+        "geocodedAddress": "1 Bd Résistance et Déportation",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «Kiosque du jardin du Mail, 1 Bd Résistance et Déportation, 49100 Angers, France»; fonte: https://swingcornerangers.wixsite.com/swing-corner",
         "stili": [
           "Lindy"
         ]
@@ -64430,6 +64430,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -65535,6 +65536,40 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-09"
+      }
+    }
+  },
+  "outatime swing dance school e luca mcfly rizzioli|ferrara": {
+    "default": {
+      "organizer": "Outatime Swing Dance School e Luca Mcfly Rizzioli",
+      "city": "Ferrara",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rock that spritz": {
+        "organizer": null,
+        "city": "Ferrara",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Circolo BLACKSTAR",
+        "address": "Via Ravenna 104",
+        "lat": 44.8189277,
+        "lng": 11.6277454,
+        "geocodedAddress": "Via Ravenna 104",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «\uD83D\uDDD3️ Domenica 20 DICEMBRE Circolo BLACKSTAR • Via Ravenna 104 - Ferrara»; fonte: https://www.facebook.com/events/circolo-blackstar/rock-that-spritz/1903156044022942"
       }
     }
   }
