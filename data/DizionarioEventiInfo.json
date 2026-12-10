@@ -16114,14 +16114,14 @@
         "country": "Germany",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": 51.241249084472656,
-        "lng": 6.845089912414551,
-        "geocodedAddress": null,
+        "address": "Bergische Landstraße 35",
+        "lat": 51.2411702,
+        "lng": 6.8450655,
+        "geocodedAddress": "Bergische Landstraße 35",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «Bergische Landstraße 35, 40629 Düsseldorf, Germany Dusseldorf, Germany Sun,»; fonte: https://eventsmapped.com/listings/die-kapelle-federolf-spielt-zum-5-uhr-tee-one-step-kurs"
       }
     }
   },
@@ -58755,6 +58755,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -58801,15 +58802,15 @@
         "city": "New York City",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "New Yorker Hotel",
+        "address": "481 8th Ave",
+        "lat": 40.752795,
+        "lng": -73.9936323,
+        "geocodedAddress": "481 8th Ave",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «Bridging the Lindy Hop Gap takes place on Sun, 20 Dec, 2026 at 12:30 pm to Sun, 20 Dec, 2026 at 03:30 pm at New Yorker Hotel, 481 8th Ave, New York, NY 10001-18…»; fonte: https://allevents.in/manhattan/bridging-the-lindy-hop-gap/200031131507501",
         "stili": [
           "Lindy"
         ]
