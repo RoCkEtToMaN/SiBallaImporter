@@ -19,7 +19,7 @@ Nessuno per ora.
 | Settimana dal | Righe decise dal programma | Tue correzioni | "Da verificare" decise da te |
 |---|---|---|---|
 | 23/11/2026 | 157 | 0 | 1 |
-| 30/11/2026 | 1078 | 0 | 5 |
-| 07/12/2026 | 85 | 1 | 11 |
+| 30/11/2026 | 1077 | 0 | 5 |
+| 07/12/2026 | 107 | 1 | 11 |
 
 Il registro tiene gli eventi fino a 60 giorni dopo la data: le settimane più vecchie possono contare meno righe.

@@ -5176,6 +5176,18 @@
     "chi": "gemini",
     "quando": "2026-11-25"
   },
+  "2026-12-12|christmas party save the date|michael speronello e hangar383|vicenza": {
+    "data": "2026-12-12",
+    "scheda": "Serate",
+    "titolo": "Christmas Party (Save the Date)",
+    "organizzatore": "Michael Speronello e Hangar383",
+    "citta": "Vicenza",
+    "link": "https://www.facebook.com/SperonelloMichael",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-10"
+  },
   "2026-12-12|christmas swingalong|pavilion big band norwich e lingwood village hall|norfolk": {
     "data": "2026-12-12",
     "titolo": "Christmas Swingalong",
@@ -7119,13 +7131,14 @@
   },
   "2026-12-18|hoppy christmas social di natale|rock swing easy|pisa": {
     "data": "2026-12-18",
+    "scheda": "Serate",
     "titolo": "HOPPY CHRISTMAS! - Social di Natale",
     "organizzatore": "Rock & Swing Easy",
     "citta": "Pisa",
     "link": "https://www.facebook.com/rockswingeasy",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini non ha classificato l'evento: controlla tu",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 10/12/2026: Serata social di Natale con Lindy Hop organizzata da Rock & Swing Easy a Pisa..",
     "quando": "2026-12-10"
   },
   "2026-12-18|jitterbugs night out|omaha jitterbugs|douglas county": {
@@ -7677,6 +7690,18 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Organizzato da Westie Underground, l'evento è incentrato esclusivamente sul West Coast Swing, come confermato dalle altre date della stessa serie. Regola del curatore: il West Coast Swing quando è l'u….",
     "quando": "2026-12-03"
   },
+  "2026-12-19|save the date|the zenaswingers swing a genova|genova": {
+    "data": "2026-12-19",
+    "scheda": "Workshop",
+    "titolo": "Save the date",
+    "organizzatore": "The Zenaswingers - Swing a Genova",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/zenaswingersofficialpage",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-10"
+  },
   "2026-12-19|savoy jam night christmas|savoy swing italy|roma": {
     "data": "2026-12-19",
     "titolo": "SAVOY JAM NIGHT     CHRISTMAS EDITION",
@@ -8104,13 +8129,14 @@
   },
   "2026-12-20|lato swing social dance xmas|lato b l altro lato di milano|milano": {
     "data": "2026-12-20",
+    "scheda": "Serate",
     "titolo": "Lato Swing | Social Dance Xmas Edition",
     "organizzatore": "Lato B - l'altro lato di Milano",
     "citta": "Milano",
     "link": "https://www.facebook.com/LatoBmilano",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini non ha classificato l'evento: controlla tu",
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 10/12/2026: Serata swing con social dance confermata dalla pagina Facebook del circolo Lato B..",
     "quando": "2026-12-10"
   },
   "2026-12-20|lindy hop swing dance christmas social|dance floor revival|cornwall": {
@@ -10492,6 +10518,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-30|save the date gennaio|your swing|genova": {
+    "data": "2027-01-30",
+    "scheda": "Serate",
+    "titolo": "Save The Date - 30 Gennaio!",
+    "organizzatore": "Your Swing",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/YourSwingItaly",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-10"
+  },
   "2027-01-30|winter dance festival|casino swing|occitania": {
     "data": "2027-01-30",
     "titolo": "Winter Dance Festival",
@@ -11783,6 +11821,18 @@
     "motivo": "Memoria: organizzatore con 3 date scartate da te, nessuna confermata",
     "quando": "2026-12-02"
   },
+  "2027-03-20|save the date marzo|your swing|genova": {
+    "data": "2027-03-20",
+    "scheda": "Serate",
+    "titolo": "Save The Date - 20 Marzo 2027!",
+    "organizzatore": "Your Swing",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/YourSwingItaly",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-10"
+  },
   "2027-03-23|pratique swing a jussieu jazzin session|rockin flip|ile de france": {
     "data": "2027-03-23",
     "titolo": "Pratique Swing à Jussieu - Jazzin' Session",
@@ -11997,7 +12047,8 @@
     "link": "https://www.facebook.com/zenaswingersofficialpage",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-10"
   },
   "2027-04-02|the blues malmo||malmo": {
     "data": "2027-04-02",
