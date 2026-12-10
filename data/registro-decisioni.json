@@ -1,16 +1,4 @@
 {
-  "2026-10-11|happy birthday country storm|happy birthday country storm alby countrydj laura zulian e altri 6|padova": {
-    "data": "2026-10-11",
-    "scheda": "Serate",
-    "titolo": "HAPPY BIRTHDAY COUNTRY STORM",
-    "organizzatore": "HAPPY BIRTHDAY COUNTRY STORM .\nAlby Countrydj, Laura Zulian e altri 6",
-    "citta": "Padova",
-    "link": "https://www.facebook.com/alby.countrydj",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è un raduno/festa di musica country (Country Storm, Alby Countrydj), non ballo swing. Regola del curatore: il country è no..",
-    "quando": "2026-12-03"
-  },
   "2026-10-15|wcs festival dusseldorf germany wsdc|wcs festival dusseldorf|dusseldorf": {
     "data": "2026-10-15",
     "scheda": "Workshop",
@@ -4816,6 +4804,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Concerto o serata retro/rock'n'roll senza social dance swing esplicita menzionata nel titolo o nella pagina.. Fonti: https://www.facebook.com/profile.php?id=100048919915542",
     "quando": "2026-12-03"
+  },
+  "2026-12-11|retro style venerdi vintage con the spinaches live|ristorante freccia azzurra|ancona": {
+    "data": "2026-12-11",
+    "titolo": "Retrò Style - Venerdì Vintage con The Spinaches live",
+    "organizzatore": "Ristorante Freccia Azzurra",
+    "citta": "Ancona",
+    "link": "https://www.facebook.com/profile.php?id=100048919915542",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-11"
   },
   "2026-12-11|rhythm a night music dance party|house of hoofing stepp steppdans tap dance bagarmossens folkets hus e svenska rytmsektionen|stockholm county": {
     "data": "2026-12-11",
