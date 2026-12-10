@@ -12760,15 +12760,15 @@
         "city": "Genova",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 44.40898895263672,
-        "lng": 8.902990341186523,
-        "geocodedAddress": null,
+        "venueName": "Music for Peace",
+        "address": "Via Balleydier 60",
+        "lat": 44.4088656,
+        "lng": 8.9029065,
+        "geocodedAddress": "Via Balleydier 60",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «Music for Peace – Via Balleydier 60, Genova.»; fonte: https://www.instagram.com/musicforpeace_official?hl=en",
         "stili": [
           "Lindy"
         ]
@@ -51509,6 +51509,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-10",
         "stili": [
           "Lindy"
         ]
@@ -56110,14 +56111,14 @@
         "country": "Netherlands",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "address": "Papaverweg 29G",
+        "lat": 52.3953213,
+        "lng": 4.9090163,
+        "geocodedAddress": "Papaverweg 29G",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-10 via confermata dalla mappa; il testo dice: «Papaverweg 29G, 1032 KE Amsterdam, Nederland»; fonte: https://www.facebook.com/events/papaverweg-29g-1032-ke-amsterdam-nederland/free-balboa-taster-party/1481422156778484",
         "stili": [
           "Balboa",
           "Lindy",
