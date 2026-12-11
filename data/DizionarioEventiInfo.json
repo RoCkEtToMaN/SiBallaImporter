@@ -5698,15 +5698,15 @@
         "city": "Milano",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "La Scighera",
+        "address": "Via Candiani 131",
+        "lat": 45.5028773,
+        "lng": 9.1615665,
+        "geocodedAddress": "Via Candiani 131",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-11 via confermata dalla mappa; il testo dice: «La Scighera - Milano Via Candiani 131, Quartiere Bovisa»; fonte: https://www.lascighera.org/rassegne/rockabilly-boogie-nights-stagione-2026-2027?page=2",
         "stili": [
           "Lindy"
         ]
@@ -40950,6 +40950,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
@@ -40978,15 +40979,15 @@
         "city": "Budapest",
         "country": "Hungary",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Simplyben",
+        "address": "Radnóti Miklós utca 2",
+        "lat": 47.5137252,
+        "lng": 19.0572631,
+        "geocodedAddress": "Radnóti Miklós utca 2",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-11 via confermata dalla mappa; il testo dice: «Radnóti Miklós utca 2 , Budapest, Hungary, 1133»; fonte: https://www.facebook.com/events/radn%C3%B3ti-mikl%C3%B3s-utca-2-budapest-hungary-1133/szilveszer-a-simplyben/1873830647131412",
         "stili": [
           "Lindy"
         ]
