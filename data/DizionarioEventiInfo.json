@@ -37949,6 +37949,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
@@ -56995,15 +56996,15 @@
         "city": "Paris",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Digital Village Paris",
+        "address": "Rue Albert Bayet",
+        "lat": 48.8315909,
+        "lng": 2.3580298,
+        "geocodedAddress": "Rue Albert Bayet",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-11 via confermata dalla mappa; il testo dice: «Digital Village Paris, Rue Albert Bayet, Paris, France»; fonte: https://www.billetweb.fr/whisper-not-by-hungry-jazz",
         "stili": [
           "Lindy"
         ]
@@ -62654,6 +62655,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
