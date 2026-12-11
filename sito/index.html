@@ -105,7 +105,12 @@
   .tag { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 9px; }
   .tag span { font-size: 12px; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
   .tag span.gratis { background: rgba(37,211,102,.15); color: #25D366; }
-  .tag span.appena { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+  /* evento aggiunto dall'ultima visita: bordo giallo e bollo "Nuovo" sull'immagine (senza immagine: sopra il titolo) */
+  .ev.ev-nuovo { border-color: rgba(255,212,0,.75); box-shadow: 0 0 0 1px rgba(255,212,0,.3), 0 0 22px rgba(255,212,0,.12); }
+  .bollo-nuovo { display: inline-block; margin-bottom: 7px; padding: 3px 10px; border-radius: 999px; background: var(--accent);
+    color: var(--on-accent); font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+    box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+  .media .bollo-nuovo { position: absolute; top: 12px; right: 12px; z-index: 1; margin: 0; }
   .azioni { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
   .azioni button { font: inherit; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 9px; cursor: pointer;
     border: 1px solid var(--border); background: transparent; color: var(--text); }
@@ -122,6 +127,13 @@
   .stasera { margin: 24px 0 -8px; color: var(--muted); font-size: 14px; }
   .solo-data { margin: 16px 0 -8px; color: var(--muted); font-size: 14px; }
   .solo-data button { font: inherit; font-weight: 600; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+  /* "Solo i nuovi" acceso: barra in cima alla lista (il pulsante la porta in vista) */
+  .banda-nuovi { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin: 16px 0 -4px;
+    padding: 12px 16px; border-radius: 14px; background: var(--accent-soft); border: 1px solid rgba(255,212,0,.55); font-size: 15px;
+    scroll-margin-top: 12px; }
+  .banda-nuovi b { color: var(--accent); }
+  .banda-nuovi button { font: inherit; font-size: 14px; font-weight: 700; padding: 7px 14px; border-radius: 10px; border: 0; cursor: pointer;
+    background: var(--accent); color: var(--on-accent); }
   .km { color: var(--accent); font-weight: 600; white-space: nowrap; }
   /* vicino a me */
   .vicino { font: inherit; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--border);
@@ -583,7 +595,8 @@ import { nuovi } from "./nuovi.js";
       ? '<div class="gs">' + GIORNI[i.getDay()] + '</div><div class="g">' + i.getDate() + '</div><div class="m">' + MESI[i.getMonth()] + "</div>" +
         (!ev._unGiorno && f ? '<div class="fino">→ ' + f.getDate() + " " + MESI[f.getMonth()] + "</div>" : "")
       : '<div class="g">?</div>';
-    var tag = (arrivi.nuovo(ev) ? '<span class="appena">Nuovo</span>' : "") + ev._stili.map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") +
+    var nuovo = arrivi.nuovo(ev), bollo = nuovo ? '<span class="bollo-nuovo">Nuovo</span>' : "";
+    var tag = ev._stili.map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") +
       (ev._gratis ? '<span class="gratis">Gratis</span>' : "");
     var salvato = gusti.salvato(ev);
     var azioni = (!ev._clandestino ? '<button type="button" class="salvaEvento" data-ev="' + ev._id +
@@ -598,9 +611,9 @@ import { nuovi } from "./nuovi.js";
     var dataHtml = '<div class="data">' + riquadro + "</div>";
     var dist = pos && ev._km != null ? ' · <span class="km">a ' + km(ev._km) + "</span>" : "";
     // con l'immagine la data va sopra l'immagine; se l'immagine non si carica torna accanto al testo (vedi "error" più sotto)
-    var media = ev.img ? '<div class="media"><img src="' + esc(ev.img) + '" alt="" loading="lazy" decoding="async">' + dataHtml + "</div>" : "";
-    return '<article class="ev">' + media + '<div class="riga">' + (media ? "" : dataHtml) + '<div class="corpo">' +
-      "<h3>" + esc(ev._nome) + "</h3>" +
+    var media = ev.img ? '<div class="media"><img src="' + esc(ev.img) + '" alt="" loading="lazy" decoding="async">' + dataHtml + bollo + "</div>" : "";
+    return '<article class="ev' + (nuovo ? " ev-nuovo" : "") + '">' + media + '<div class="riga">' + (media ? "" : dataHtml) + '<div class="corpo">' +
+      (media ? "" : bollo) + "<h3>" + esc(ev._nome) + "</h3>" +
       (ev._dove || dist || ev._ora ? '<div class="dove">' + esc(ev._dove) + (ev._ora ? (ev._dove ? " · " : "") + "ore " + esc(ev._ora) : "") + dist + "</div>" : "") +
       (ev._chi ? '<div class="chi">' + esc(ev._chi) + "</div>" : "") +
       (tag ? '<div class="tag">' + tag + "</div>" : "") +
@@ -662,11 +675,16 @@ import { nuovi } from "./nuovi.js";
     });
     ordine.sort();
     // il titolo chiede "stasera": se stasera non c'è niente lo dico, prima delle prossime date
-    var filtri = soloNuovi || q || attivi.length || (pos && raggioKm) || regioneScelta || scuolaScelta || cittaScelta;
+    var altriFiltri = q || attivi.length || (pos && raggioKm) || regioneScelta || scuolaScelta || cittaScelta;
+    var filtri = soloNuovi || altriFiltri;
     var nienteStasera = foglio._serate && eventi.length && !gruppi["1"]
       ? '<p class="stasera">Stasera ' + (foglio._clandestini ? "nessun clandestino" : "nessuna serata") + (pos && raggioKm ? " entro " + raggioKm + " km" : filtri ? " con questi filtri" : "") +
         ": ecco le prossime.</p>" : "";
-    if (soloNuovi) nienteStasera = '<p class="solo-data">Eventi aggiunti dalla tua ultima visita, ' + arrivi.quando() + '. <button type="button" id="ancheVecchi">Mostra tutti</button></p>';
+    if (soloNuovi) nienteStasera = '<div class="banda-nuovi" id="bandaNuovi"><span>🆕 ' + (eventi.length
+      ? "<b>" + (eventi.length === 1 ? "1 evento aggiunto" : eventi.length + " eventi aggiunti") + "</b> dalla tua ultima visita" +
+        (arrivi.quando() ? " di " + arrivi.quando() : "")
+      : "Nessun evento nuovo" + (altriFiltri ? " con questi filtri" : "")) +
+      '</span><button type="button" id="ancheVecchi">Mostra tutti</button></div>';
     if (soloGiorno) nienteStasera = '<p class="solo-data">Stai vedendo solo la data condivisa. <button type="button" id="tutteDate">Mostra tutte le date</button></p>';
     $("lista").innerHTML = nienteStasera + ordine.map(function (k) {
       var g = gruppi[k];
@@ -677,7 +695,7 @@ import { nuovi } from "./nuovi.js";
     $("proponi").hidden = !foglio._clandestini;
     $("vuoto").textContent = foglio._clandestini && !foglio.eventi.length
       ? "Nessun clandestino in vista. Se ne conosci uno, aggiungilo!" : soloNuovi ? "Nessun evento nuovo qui." : "Nessun evento trovato.";
-    $("vuoto").hidden = eventi.length > 0;
+    $("vuoto").hidden = eventi.length > 0 || (soloNuovi && !soloGiorno);   // con "solo i nuovi" lo dice già la barra
     // mappa: se cambiano i filtri torna a inquadrare i segnaposti
     var chiave = [attivo, soloNuovi, regioneScelta, scuolaScelta, cittaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
     if (chiave !== chiaveMappa) { chiaveMappa = chiave; mappaCentrata = false; }
@@ -686,14 +704,25 @@ import { nuovi } from "./nuovi.js";
   }
   var chiaveMappa = "";
 
-  // "🆕 3 nuovi": quanti eventi della scheda, con i filtri scelti, sono arrivati dall'ultima visita
+  // "🆕 3 nuovi": quanti eventi della scheda, con i filtri scelti, sono arrivati dall'ultima visita.
+  // Acceso diventa "🆕 Solo i 3 nuovi ✕", così si capisce che è un filtro e come si toglie
   function disegnaNuovi(n) {
-    $("btnNuovi").hidden = !n && !soloNuovi;
-    $("btnNuovi").textContent = "🆕 " + n + (n === 1 ? " nuovo" : " nuovi");
-    $("btnNuovi").title = "Aggiunti dalla tua ultima visita" + (arrivi.quando() ? ", " + arrivi.quando() : "");
-    $("btnNuovi").setAttribute("aria-pressed", String(soloNuovi));
+    var b = $("btnNuovi"), quando = arrivi.quando();
+    b.hidden = !n && !soloNuovi;
+    b.textContent = !soloNuovi ? "🆕 " + n + (n === 1 ? " nuovo" : " nuovi")
+      : n ? "🆕 Solo " + (n === 1 ? "1 nuovo" : "i " + n + " nuovi") + " ✕" : "🆕 Nessun evento nuovo ✕";
+    b.title = soloNuovi ? "Mostra tutti gli eventi"
+      : "Mostra solo gli eventi aggiunti dalla tua ultima visita" + (quando ? " (" + quando + ")" : "");
+    b.setAttribute("aria-pressed", String(soloNuovi));
   }
-  $("btnNuovi").addEventListener("click", function () { soloNuovi = !soloNuovi; disegna(); });
+  $("btnNuovi").addEventListener("click", function () {
+    soloNuovi = !soloNuovi;
+    disegna();
+    // la lista è più in basso (sul telefono molto): senza portarla in vista sembra che il pulsante non faccia niente
+    var banda = soloNuovi && $("bandaNuovi");
+    if (banda && banda.getBoundingClientRect().top > innerHeight * 0.4)
+      banda.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
 
   // la scheda Clandestini lampeggia finché c'è almeno un clandestino in programma (da oggi in poi)
   function clandestiniInVista(f) {
@@ -1144,8 +1173,9 @@ import { nuovi } from "./nuovi.js";
     var img = e.target;
     if (!img || img.tagName !== "IMG" || !img.closest(".media")) return;
     var media = img.closest(".media"), riga = media.parentNode.querySelector(".riga");
-    var data = media.querySelector(".data");
+    var data = media.querySelector(".data"), bollo = media.querySelector(".bollo-nuovo"), corpo = riga && riga.querySelector(".corpo");
     if (riga && data) riga.insertBefore(data, riga.firstChild);
+    if (corpo && bollo) corpo.insertBefore(bollo, corpo.firstChild);
     media.remove();
   }, true);
 

@@ -116,6 +116,12 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
 - La sincronizzazione dall'app non si può provare prima della 1.4.0.0: l'app usa il sito pubblico (oggi `/api/preferenze` risponde 405)
   e il sito di prova è dietro il login di Cloudflare Access.
 
+### 11/12/2026
+- Su `anteprima`, "🆕 nuovi" più evidente (l'utente pensava che il pulsante non facesse niente: il filtro c'era, ma la lista cambiava
+  più in basso): acceso diventa "🆕 Solo i N nuovi ✕" e porta in vista la lista, che inizia con una barra gialla "N eventi aggiunti
+  dalla tua ultima visita · Mostra tutti"; le schede nuove hanno il bordo giallo e il bollo "NUOVO" sull'immagine (senza immagine sopra
+  il titolo), anche in "Per te". Classe della scheda `ev-nuovo` (`.nuovo` è già del menu, `sito/menu.css`). Da provare dall'utente.
+
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
 - **Il curatore controlla solo ogni tanto**: nessun flusso deve aspettare il suo "ok"; l'agente non scrive mai "ok" al posto suo.
