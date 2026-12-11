@@ -245,16 +245,15 @@
         "city": "Roma",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Sala Savoy Centro Cavalieri di Colombo",
+        "address": "Via dei Sabelli 88 C",
+        "lat": 41.8971711,
+        "lng": 12.517243,
+        "geocodedAddress": "Via dei Sabelli 88 C",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-22",
+        "notes": "2026-12-11 via confermata dalla mappa; il testo dice: «Sala Savoy Centro Cavalieri di Colombo Via dei Sabelli 88 C»; fonte: https://www.facebook.com/SavoySwingItaly",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -25586,7 +25585,8 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-14"
+        "geminiNonTrovato": "2026-11-14",
+        "agenteNonTrovato": "2026-12-11"
       }
     }
   },
@@ -46069,6 +46069,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
