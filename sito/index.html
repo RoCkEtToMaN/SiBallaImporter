@@ -483,6 +483,7 @@ import { nuovi } from "./nuovi.js";
   $(perTe ? "navPerTe" : "navCalendario").setAttribute("aria-current", "page");
   var gusti = preferenze({ ridisegna: disegna, esc: esc, scheda: scheda, perTe: perTe });
   var arrivi = nuovi(function () { return localStorage; }), soloNuovi = false;   // eventi aggiunti dall'ultima visita
+  var fotoNuovi = null, filtrati = [];   // nuovi al clic su "🆕"; eventi della scheda con i filtri scelti
   var GIORNI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
   var MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
   var MESI_LUNGHI = ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto",
@@ -625,7 +626,7 @@ import { nuovi } from "./nuovi.js";
     var foglio = dati && dati.fogli[attivo];
     if (!foglio) return;
     gusti.disegna(dati);
-    if (perTe) return;
+    if (perTe) { osservaNuovi(); return; }
     disegnaZona();
     menuRegioni(foglio);
     menuScuole(foglio);
@@ -652,8 +653,10 @@ import { nuovi } from "./nuovi.js";
       if (soloGiorno && (!ev._inizio || giornoIcs(ev._inizio) !== soloGiorno)) return false;
       return !q || ev._testo.indexOf(q) >= 0;
     });
-    disegnaNuovi(eventi.filter(arrivi.nuovo).length);
-    if (soloNuovi) eventi = eventi.filter(arrivi.nuovo);
+    filtrati = eventi;
+    // "solo i nuovi": la lista resta quella del momento del clic, anche se intanto li guardi
+    if (soloNuovi) eventi = eventi.filter(function (ev) { return fotoNuovi.has(arrivi.chiave(ev)); });
+    disegnaNuovi(soloNuovi ? eventi.length : filtrati.filter(arrivi.nuovo).length);
     // vicino a me: dentro ogni sezione prima i più vicini (l'ordine delle sezioni resta per data)
     if (pos) eventi.sort(function (a, b) {
       return (a._km == null) - (b._km == null) || (a._km || 0) - (b._km || 0);
@@ -700,7 +703,7 @@ import { nuovi } from "./nuovi.js";
     var chiave = [attivo, soloNuovi, regioneScelta, scuolaScelta, cittaScelta, attivi.join(","), q, pos ? raggioKm : ""].join("|");
     if (chiave !== chiaveMappa) { chiaveMappa = chiave; mappaCentrata = false; }
     aggiornaMappa(eventi);
-
+    osservaNuovi();
   }
   var chiaveMappa = "";
 
@@ -717,12 +720,59 @@ import { nuovi } from "./nuovi.js";
   }
   $("btnNuovi").addEventListener("click", function () {
     soloNuovi = !soloNuovi;
+    fotoNuovi = null;
+    if (soloNuovi) {
+      fotoNuovi = new Set();
+      dati.fogli.forEach(function (f) { f.eventi.forEach(function (ev) { if (arrivi.nuovo(ev)) fotoNuovi.add(arrivi.chiave(ev)); }); });
+    }
     disegna();
     // la lista è più in basso (sul telefono molto): senza portarla in vista sembra che il pulsante non faccia niente
     var banda = soloNuovi && $("bandaNuovi");
     if (banda && banda.getBoundingClientRect().top > innerHeight * 0.4)
       banda.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   });
+
+  // Un evento nuovo smette di esserlo quando lo guardi. Clic sulla scheda: via subito bollo e bordo giallo.
+  // Scheda per almeno 1 secondo sullo schermo: il contatore scende subito, il bollo resta finché la lista non si ridisegna
+  // (se sparisse sotto gli occhi non lo noteresti)
+  function eventoDellaScheda(art) {
+    var x = art && art.querySelector("[data-ev]");
+    return x ? EVENTI_PER_ID[+x.getAttribute("data-ev")] : null;
+  }
+  function aggiornaContatore() {
+    if (!perTe && !soloNuovi) disegnaNuovi(filtrati.filter(arrivi.nuovo).length);
+  }
+  document.addEventListener("click", function (e) {   // in cattura: prima di Salva, che ridisegna la lista
+    var art = e.target.closest && e.target.closest("article.ev-nuovo");
+    if (!art || !arrivi.letto(eventoDellaScheda(art) || {})) return;
+    art.classList.remove("ev-nuovo");
+    [].forEach.call(art.querySelectorAll(".bollo-nuovo"), function (b) { b.remove(); });
+    aggiornaContatore();
+  }, true);
+  var guardati = new Map();   // scheda -> timer del secondo sullo schermo
+  var osservatore = "IntersectionObserver" in window && new IntersectionObserver(function (voci) {
+    voci.forEach(function (v) {
+      var art = v.target;
+      if (v.isIntersecting) {
+        if (!guardati.has(art)) guardati.set(art, setTimeout(function () {
+          guardati.delete(art);
+          if (document.hidden || !art.isConnected) return;
+          if (arrivi.letto(eventoDellaScheda(art) || {})) aggiornaContatore();
+          osservatore.unobserve(art);
+        }, 1000));
+      } else {
+        clearTimeout(guardati.get(art));
+        guardati.delete(art);
+      }
+    });
+  }, { threshold: 0.5 });
+  function osservaNuovi() {
+    if (!osservatore) return;
+    osservatore.disconnect();
+    guardati.forEach(clearTimeout);
+    guardati.clear();
+    [].forEach.call(document.querySelectorAll("article.ev-nuovo"), function (art) { osservatore.observe(art); });
+  }
 
   // la scheda Clandestini lampeggia finché c'è almeno un clandestino in programma (da oggi in poi)
   function clandestiniInVista(f) {
@@ -750,7 +800,7 @@ import { nuovi } from "./nuovi.js";
   $("q").addEventListener("input", function () { soloGiorno = ""; disegna(); });
   $("lista").addEventListener("click", function (e) {
     if (e.target.id === "tutteDate") { soloGiorno = ""; disegna(); }
-    if (e.target.id === "ancheVecchi") { soloNuovi = false; disegna(); }
+    if (e.target.id === "ancheVecchi") { soloNuovi = false; fotoNuovi = null; disegna(); }
   });
   $("stili").addEventListener("click", function (e) {
     var b = e.target.closest("button");

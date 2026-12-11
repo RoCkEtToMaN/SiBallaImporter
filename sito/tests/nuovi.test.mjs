@@ -30,6 +30,34 @@ test("ricaricando la pagina i nuovi restano, alla visita dopo non più", () => {
   assert.deepEqual(visita(b, "2026-12-10T10:00", [A, B, C]).nuovi, []);
 });
 
+test("un evento guardato o cliccato non è più nuovo, anche ricaricando la pagina", () => {
+  const b = browser();
+  visita(b, "2026-12-08T10:00", [A]);
+  const v = visita(b, "2026-12-09T10:00", [A, B, C]);
+  assert.equal(v.n.letto(B), true);
+  assert.equal(v.n.letto(B), false);   // già letto
+  assert.equal(v.n.letto(A), false);   // non era nuovo
+  assert.deepEqual([A, B, C].filter(v.n.nuovo).map(e => e._nome), ["Serata C"]);
+  assert.deepEqual(visita(b, "2026-12-09T11:00", [A, B, C]).nuovi, ["Serata C"]);
+  // visita dopo: si riparte senza letti, e nessuno dei tre è nuovo
+  const dopo = visita(b, "2026-12-10T10:00", [A, B, C, ev("2026-12-21", "Serata D")]);
+  assert.deepEqual(dopo.nuovi, ["Serata D"]);
+  assert.deepEqual(JSON.parse(b.dati["siballa-nuovi"]).letti, []);
+});
+
+test("memoria salvata prima dei letti: funziona lo stesso", () => {
+  const b = browser();
+  visita(b, "2026-12-08T10:00", [A]);
+  visita(b, "2026-12-09T10:00", [A, B]);
+  const s = JSON.parse(b.dati["siballa-nuovi"]);
+  delete s.letti;
+  b.dati["siballa-nuovi"] = JSON.stringify(s);
+  const v = visita(b, "2026-12-09T11:00", [A, B]);
+  assert.deepEqual(v.nuovi, ["Serata B"]);
+  assert.equal(v.n.letto(B), true);
+  assert.equal(apriVisita({ ...s, letti: "x" }, s.ultima).prima, null);
+});
+
 test("grassetto, maiuscole e accenti non fanno un evento nuovo; un'altra data sì", () => {
   const d = new Date("2026-12-12T00:00:00");
   assert.equal(chiaveEvento(d, "𝗢𝗿𝗰𝗵𝗲𝘀𝘁𝗿𝗮 Swing!"), chiaveEvento(d, "orchestra swing"));

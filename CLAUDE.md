@@ -30,7 +30,7 @@ Cronologia, decisioni recenti e lavori aperti (passaggio tra postazioni, da aggi
 - `sito.yml` copia solo `sito/*.html|css|js`, `robots.txt`, `logo-app.svg` e `og*.png`: altri file vanno aggiunti lì.
 - `sito/robots.txt` (08/12/2026): aperto ai motori di ricerca, chiuso alle raccolte per addestrare AI. Non elencarci le pagine nascoste.
   `sito/404.html`: senza, ogni indirizzo sbagliato rispondeva con la home.
-- "Nuovi dalla tua ultima visita" (`sito/nuovi.js`, solo localStorage) e "⚑ Qualcosa non va?" (`api/segnala.js`, `lib/segnalazioni.js`,
+- "Nuovi dalla tua ultima visita" (`sito/nuovi.js`, solo localStorage; un nuovo smette di esserlo quando lo guardi o ci clicchi) e "⚑ Qualcosa non va?" (`api/segnala.js`, `lib/segnalazioni.js`,
   `/segnalazioni-admin`, tabella D1 `segnalazioni_eventi`; `segnalazioni` è quella dei messaggi di Bacheca): su `anteprima` dall'08/12/2026.
 - Video how-to: pulsante "▶ Come funziona" da `sito/howto.js` (elenco `VIDEO`), file in `sito/video/howto-<pagina>.mp4|jpg`,
   rifatti con `sito/video/copioni.py` (istruzioni in cima). Se una pagina cambia molto, rifare il suo video.

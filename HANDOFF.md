@@ -121,6 +121,10 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
   più in basso): acceso diventa "🆕 Solo i N nuovi ✕" e porta in vista la lista, che inizia con una barra gialla "N eventi aggiunti
   dalla tua ultima visita · Mostra tutti"; le schede nuove hanno il bordo giallo e il bollo "NUOVO" sull'immagine (senza immagine sopra
   il titolo), anche in "Per te". Classe della scheda `ev-nuovo` (`.nuovo` è già del menu, `sito/menu.css`). Da provare dall'utente.
+- Poi, su richiesta dell'utente, un nuovo smette di esserlo quando lo guardi (`letto()` in `sito/nuovi.js`, elenco `letti` in localStorage,
+  azzerato a ogni visita nuova): clic sulla scheda = via subito bollo e bordo; scheda per 1 secondo sullo schermo (metà visibile) = il
+  contatore scende subito, il bollo resta fino al prossimo ridisegno. Con "Solo i nuovi" acceso la lista resta quella del clic (`fotoNuovi`)
+  finché non si preme "Mostra tutti". Provato in Chrome headless (PC e telefono).
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
