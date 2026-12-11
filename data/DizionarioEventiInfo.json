@@ -1207,7 +1207,12 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz",
+        "Balboa"
+      ]
     },
     "events": {
       "social swingage": {
@@ -1245,6 +1250,26 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "lindy hop solo jazz con karen fantasia": {
+        "organizer": null,
+        "city": "Palermo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -3412,7 +3437,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "apulia balboa experience taranto": {
@@ -3429,6 +3457,42 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "christmas in swing taranto": {
+        "organizer": null,
+        "city": "Taranto",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "christmas in swing martina franca": {
+        "organizer": null,
+        "city": "Taranto",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -66018,6 +66082,97 @@
       "retro style venerdi vintage con the spinaches live": {
         "organizer": null,
         "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "be swing|bari": {
+    "default": {
+      "organizer": "Be Swing",
+      "city": "Bari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas in swing bitonto": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "be swing|trani": {
+    "default": {
+      "organizer": "Be Swing",
+      "city": "Trani",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas in swing trani": {
+        "organizer": null,
+        "city": "Trani",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "bubbles vintage night be swing": {
+        "organizer": null,
+        "city": "Trani",
         "country": "Italia",
         "eventCount": null,
         "venueName": null,
