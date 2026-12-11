@@ -150,6 +150,11 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
    e valutare il nome della tabella `preferenze_anteprima`; scegliere le pagine pubbliche (`pubblica: true` in `sito/menu.js`, via `riservata.js`);
    riallineare `anteprima` a `master`. Prima verificare che il sito su `anteprima` sia completo (il commit `aae9a42` dice che era stato cancellato per errore da un merge).
    Il push su `master` solo su richiesta esplicita dell'utente.
+   12/12/2026: l'utente l'ha chiesto, poi ha preferito aspettare domenica 13/12 (merge annullato, niente pubblicato). Piano proposto:
+   tabella rinominata `preferenze` (perde solo il codice di prova del 09/12); `/guida` pubblica con `pubblica: true`, nascondendo sul
+   pubblico i link a scuole/musica/artisti/storia (ancora riservate); le altre pagine riservate restano com'erano. Il merge è pulito
+   (su `master` dopo l'ultimo allineamento solo commit automatici). Nota: il `master` locale di questo PC ha 2 commit di documenti
+   (`de48c5e`, `265c617`) mai pushati su `origin/master`, ma sono già dentro `anteprima`: col merge arrivano lo stesso.
    Dopo il rilascio, da provare: sincronizzazione tra app e sito con un codice NUOVO creato sul pubblico (quello creato su `anteprima`
    vale solo se Preview e Production usano lo stesso database D1), "🆕 nuovi" e il tetto ai codici nuovi.
 6. **Giro notturno in ritardo**: GitHub fa partire lo schedule di "Agente verifica" (`30 2 * * *`, le 3:30) con 8-17 ore di ritardo
