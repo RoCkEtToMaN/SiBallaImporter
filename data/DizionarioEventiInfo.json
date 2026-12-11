@@ -49534,14 +49534,14 @@
         "country": "Switzerland",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "address": "Dienerstrasse 90",
+        "lat": 47.3797162,
+        "lng": 8.5244655,
+        "geocodedAddress": "Dienerstrasse 90",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-11 via confermata dalla mappa; il testo dice: «07.01.2027 04.02.2027 04.03.2027 01.04.2027 06.05.2027 03.06.2027 Dienerstrasse 90,...»; fonte: https://www.facebook.com/fusetheblues",
         "stili": [
           "Blues"
         ]
@@ -57181,6 +57181,22 @@
           "Lindy",
           "SoloJazz"
         ]
+      },
+      "solo jazz improvisation with ann sofie in leuven": {
+        "organizer": null,
+        "city": "Leuven",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
       }
     }
   },
@@ -66221,6 +66237,41 @@
         "organizer": null,
         "city": "Trani",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "smt 26 swing man tau|bremen": {
+    "default": {
+      "organizer": "SMT!26.\nSwing Man Tau",
+      "city": "Bremen",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "smt": {
+        "organizer": null,
+        "city": "Bremen",
+        "country": "Germany",
         "eventCount": null,
         "venueName": null,
         "address": null,
