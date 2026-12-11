@@ -1643,6 +1643,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy",
           "Blues"
@@ -25202,6 +25203,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy",
           "Shag"
@@ -56677,6 +56679,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy",
           "SoloJazz"
