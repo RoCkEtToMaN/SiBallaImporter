@@ -2271,6 +2271,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-05|balboa nile exchange|bcn swing balboa|": {
+    "data": "2026-12-05",
+    "scheda": "Workshop",
+    "titolo": "Balboa Nile Exchange",
+    "organizzatore": "BCN Swing Balboa",
+    "citta": "القاهرة",
+    "link": "https://www.facebook.com/bcnswingbalboa",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-11"
+  },
   "2026-12-05|beyond the beat weekend con eloisa montevecchi aka dj big mama|centrale swing|latina": {
     "data": "2026-12-05",
     "titolo": "BEYOND THE BEAT - Weekend con Eloisa Montevecchi aka DJ Big Mama",
@@ -3397,7 +3409,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Programma didattico di Lindy Hop organizzato da Jazzy Feet.",
-    "quando": "2026-12-07"
+    "quando": "2026-12-07",
+    "controllata": "2026-12-11"
   },
   "2026-12-07|monday night swing lindy hop social dance|heptown e oresund swing blues dance calendar|skane county": {
     "data": "2026-12-07",
@@ -4187,6 +4200,18 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e feste.",
     "quando": "2026-12-06"
   },
+  "2026-12-10|shanghai lindy festival years anniversary|shanghai lindy festival|shanghai": {
+    "data": "2026-12-10",
+    "scheda": "Serate",
+    "titolo": "Shanghai Lindy Festival 2026 (10 years Anniversary )",
+    "organizzatore": "Shanghai Lindy Festival",
+    "citta": "Shanghai",
+    "link": "http://www.shanghailindyfestival.com",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-11"
+  },
   "2026-12-10|shanghai lindy festival|downtown swing|shanghai": {
     "data": "2026-12-10",
     "titolo": "Shanghai Lindy Festival 2026",
@@ -4226,7 +4251,8 @@
     "link": "https://www.facebook.com/lindyhopszczecin",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-11"
   },
   "2026-12-10|swingsters planet swing|swingsters swing dancers of luton dunstable e melanie lipman|bedford": {
     "data": "2026-12-10",
@@ -9080,7 +9106,8 @@
     "link": "https://www.facebook.com/swingandsmileassociazioneculturale",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-06"
+    "quando": "2026-12-06",
+    "controllata": "2026-12-11"
   },
   "2026-12-26|swingin christmas|the swing club|terni": {
     "data": "2026-12-26",
