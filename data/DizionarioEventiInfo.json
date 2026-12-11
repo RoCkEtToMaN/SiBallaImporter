@@ -60241,6 +60241,22 @@
           "Lindy",
           "SoloJazz"
         ]
+      },
+      "augsburg balboa shag festival": {
+        "organizer": null,
+        "city": "Augsburg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
       }
     }
   },
@@ -66352,6 +66368,76 @@
         "organizer": null,
         "city": "Luxembourg",
         "country": "Luxembourg",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "swingala 2026 swingala|roma": {
+    "default": {
+      "organizer": "Swingala 2026.\nSwìngala",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingala": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "xavier denis e alors on danse boogie et compagnie|marne la vallee": {
+    "default": {
+      "organizer": "Xavier Denis e alors on danse ...Boogie et compagnie",
+      "city": "Marne La Vallée",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie swing fever": {
+        "organizer": null,
+        "city": "Marne La Vallée",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
