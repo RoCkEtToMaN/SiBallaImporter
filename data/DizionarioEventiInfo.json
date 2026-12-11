@@ -16624,16 +16624,15 @@
         "city": "Pistoia",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 43.88412094116211,
-        "lng": 10.775620460510254,
-        "geocodedAddress": null,
+        "venueName": "HOTEL ADUA",
+        "address": "Viale Adua",
+        "lat": 43.9301257,
+        "lng": 10.9004207,
+        "geocodedAddress": "Viale Adua",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-10",
+        "notes": "2026-12-11 locale 'Viale Adua' trovato sulla mappa; il testo dice: «LocationHOTEL ADUA (4 stars hotel + SPA and warm swimming pool - www.hoteladua.it)»; fonte: http://www.crazyblues.it",
         "stili": [
           "Blues"
         ]
@@ -51131,6 +51130,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Blues"
         ]
@@ -66283,6 +66283,44 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "italian blues river e fabio nobili project|bellusco": {
+    "default": {
+      "organizer": "ITALIAN BLUES RIVER e Fabio Nobili Project",
+      "city": "Bellusco",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "xmas party memorial gianni mangione": {
+        "organizer": null,
+        "city": "Bellusco",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
