@@ -56893,6 +56893,22 @@
         "stili": [
           "Blues"
         ]
+      },
+      "lindy snacks": {
+        "organizer": null,
+        "city": "Dresden",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
       }
     }
   },
@@ -60647,6 +60663,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "SoloJazz",
           "Lindy"
@@ -66438,6 +66455,41 @@
         "organizer": null,
         "city": "Marne La Vallée",
         "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "melanie albert mov ment e altri 2|barcelona": {
+    "default": {
+      "organizer": "Melanie & Albert, Mov/ment e altri 2",
+      "city": "Barcelona",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "low slow international blues dance festival in la garriga barcelona": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
         "eventCount": null,
         "venueName": null,
         "address": null,
