@@ -41174,6 +41174,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Balboa",
           "Blues",
@@ -57064,6 +57065,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
@@ -57092,15 +57094,15 @@
         "city": "Cambridge",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Storey's Field Centre",
+        "address": "Eddington Avenue",
+        "lat": 52.218827,
+        "lng": 0.0887575,
+        "geocodedAddress": "Eddington Avenue",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-11 locale 'Storey's Field Centre' trovato sulla mappa; il testo dice: «Most of the weekend will be held at Storey's Field Centre in Eddington on the outskirts of Cambridge»; fonte: https://www.cambridgeswingdance.com/events/stfd",
         "stili": [
           "Balboa",
           "Shag"
