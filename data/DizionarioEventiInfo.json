@@ -6115,6 +6115,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -49006,15 +49007,15 @@
         "city": "Cardiff",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Bootlegger",
+        "address": "Womanby Street",
+        "lat": 51.4804877,
+        "lng": -3.1817016,
+        "geocodedAddress": "Womanby Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-11 locale 'The Bootlegger' trovato sulla mappa; il testo dice: «Wednesday Night Hop is held on the first Wednesday (at Bootlegger).»; fonte: https://swingproject.co.uk/wednesday-night-hop",
         "stili": [
           "Lindy"
         ]
@@ -57389,6 +57390,24 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "soiree lindy hop rock n swing et multi danses guinguette de noel": {
+        "organizer": null,
+        "city": "Annecy",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -62547,6 +62566,25 @@
     },
     "events": {
       "christmas in harlem": {
+        "organizer": null,
+        "city": "Watford",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "harlem nights a swing dance social": {
         "organizer": null,
         "city": "Watford",
         "country": "United Kingdom",
