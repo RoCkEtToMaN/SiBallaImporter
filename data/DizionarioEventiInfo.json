@@ -41871,6 +41871,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Blues"
         ]
@@ -64371,6 +64372,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
@@ -66326,6 +66328,41 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "swing the abbey 2026 swing the abbey|luxembourg": {
+    "default": {
+      "organizer": "Swing the Abbey 2026 .\nSwing the Abbey",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing the abbey": {
+        "organizer": null,
+        "city": "Luxembourg",
+        "country": "Luxembourg",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
       }
     }
   }
