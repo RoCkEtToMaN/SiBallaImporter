@@ -25375,6 +25375,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Balboa",
           "Shag"
@@ -48708,6 +48709,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -66568,6 +66570,41 @@
       "savoie balboa festival": {
         "organizer": null,
         "city": "Chambéry",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "claro de luna nicolas gorge e guijarro stephane|saint priest": {
+    "default": {
+      "organizer": "Claro De Luna, Nicolas Gorge e Guijarro Stéphane",
+      "city": "Saint-Priest",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "gone swing": {
+        "organizer": null,
+        "city": "Saint-Priest",
         "country": "France",
         "eventCount": null,
         "venueName": null,
