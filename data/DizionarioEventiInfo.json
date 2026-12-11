@@ -25560,6 +25560,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Balboa"
         ]
@@ -66495,6 +66496,76 @@
         "organizer": null,
         "city": "Barcelona",
         "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "nimes swing festival|metropolitan france": {
+    "default": {
+      "organizer": "Nîmes swing festival",
+      "city": "Metropolitan France",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "nimes swing festival": {
+        "organizer": null,
+        "city": "Metropolitan France",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
+      }
+    }
+  },
+  "savoie ca swing|chambery": {
+    "default": {
+      "organizer": "Savoie Ça Swing",
+      "city": "Chambéry",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "savoie balboa festival": {
+        "organizer": null,
+        "city": "Chambéry",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
