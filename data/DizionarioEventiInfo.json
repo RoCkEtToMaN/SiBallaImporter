@@ -41399,15 +41399,15 @@
         "city": "Münster",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "SpecOps Network",
+        "address": "Aegidiimarkt 5",
+        "lat": 51.9607162,
+        "lng": 7.6224732,
+        "geocodedAddress": "Aegidiimarkt 5",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-11 locale 'SpecOps' scritto nel titolo, trovato sulla mappa come 'SpecOps Network'; fonte: titolo dell'evento + mappa",
         "stili": [
           "Blues"
         ]
@@ -56585,6 +56585,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
@@ -56622,6 +56623,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-11",
         "stili": [
           "Lindy"
         ]
@@ -65985,6 +65987,41 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "ristorante freccia azzurra|ancona": {
+    "default": {
+      "organizer": "Ristorante Freccia Azzurra",
+      "city": "Ancona",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "retro style venerdi vintage con the spinaches live": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-11"
       }
     }
   }
