@@ -30236,7 +30236,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "c era una volta lo swing vintage party": {
@@ -30253,6 +30256,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "a swingin xmas vintage party": {
+        "organizer": null,
+        "city": "Lecce",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -64917,6 +64939,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Blues",
           "Lindy"
@@ -67025,6 +67048,41 @@
         "organizer": null,
         "city": "Milano",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "swing39 e v|magdeburg": {
+    "default": {
+      "organizer": "Swing39 e.V.",
+      "city": "Magdeburg",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "broadway swing": {
+        "organizer": null,
+        "city": "Magdeburg",
+        "country": "Germany",
         "eventCount": null,
         "venueName": null,
         "address": null,
