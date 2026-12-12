@@ -41632,6 +41632,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -48127,14 +48128,14 @@
         "country": "Switzerland",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "address": "Hohlstrasse 86a",
+        "lat": 47.3786281,
+        "lng": 8.5238156,
+        "geocodedAddress": "Hohlstrasse 86a",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-12 via confermata dalla mappa; il testo dice: «Address Hohlstrasse 86a, 8004 Zürich, Switzerland»; fonte: https://bal-inspiration.downtownswing.ch",
         "stili": [
           "Balboa"
         ]
@@ -66341,6 +66342,22 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-11"
+      },
+      "retro style live rockingo fifties band": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
       }
     }
   },
