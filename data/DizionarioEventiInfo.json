@@ -6196,6 +6196,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -59690,6 +59691,22 @@
         "stili": [
           "Balboa"
         ]
+      },
+      "the bridge city exchange": {
+        "organizer": null,
+        "city": "Toulouse",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
       }
     }
   },
@@ -66970,6 +66987,41 @@
         "organizer": null,
         "city": "Amsterdam",
         "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "swing n milan|milano": {
+    "default": {
+      "organizer": "Swing'n'Milan",
+      "city": "Milano",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing n milan 14th": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
         "eventCount": null,
         "venueName": null,
         "address": null,
