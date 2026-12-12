@@ -2090,6 +2090,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -66761,6 +66762,76 @@
       "swingomania swing loves blues": {
         "organizer": null,
         "city": "Nuremberg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "bluesin brussels sergio castro e karim dehbi|brussels": {
+    "default": {
+      "organizer": "Bluesin' Brussels, Sergio Castro e Karim Dehbi",
+      "city": "Brussels",
+      "country": "Belgium",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bluesin brussels xl a weekend full of blues": {
+        "organizer": null,
+        "city": "Brussels",
+        "country": "Belgium",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "betina fischer sunny side swing|hesse": {
+    "default": {
+      "organizer": "Betina Fischer - Sunny Side Swing",
+      "city": "Hesse",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "da solo jazz festival": {
+        "organizer": null,
+        "city": "Hesse",
         "country": "Germany",
         "eventCount": null,
         "venueName": null,
