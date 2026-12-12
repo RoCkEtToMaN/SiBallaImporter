@@ -1473,6 +1473,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-10",
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -57635,6 +57636,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -57666,15 +57668,15 @@
         "city": "Kortrijk",
         "country": "Belgium",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "OC Lange Munte",
+        "address": "Beeklaan 81",
+        "lat": 50.8119338,
+        "lng": 3.2995886,
+        "geocodedAddress": "Beeklaan 81",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-12 via confermata dalla mappa; il testo dice: «OC Lange Munte – Beeklaan 81, Kortrijk»; fonte: https://dansschool.thecherrydots.be/sessie/international-lindy-intensive-v27",
         "stili": [
           "Lindy"
         ]

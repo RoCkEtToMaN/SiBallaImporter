@@ -5287,6 +5287,16 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Corso intensivo o booster di balboa.",
     "quando": "2026-12-02"
   },
+  "2026-12-12|bounce swing lovers christmas swing party|bounce swing lovers|padova": {
+    "data": "2026-12-12",
+    "titolo": "Bounce Swing Lovers – Christmas Swing Party",
+    "organizzatore": "Bounce - Swing Lovers",
+    "citta": "Padova",
+    "link": "https://www.facebook.com/bounceswinglovers",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-12"
+  },
   "2026-12-12|christmas hop||hannover": {
     "data": "2026-12-12",
     "titolo": "Christmas Hop",
@@ -7609,6 +7619,17 @@
     "motivo": "Memoria: regola imparata: «westie» nel titolo, 18 eventi così scartati da te (9 organizzatori) e nessuno tenuto",
     "quando": "2026-12-04"
   },
+  "2026-12-18|venerdi dance republic peciale n wing live ambienti musicali|discoteca vivi le grotte|bologna": {
+    "data": "2026-12-18",
+    "titolo": "Venerdì Dance Republic⎥\uD835\uDDE6\uD835\uDDFD\uD835\uDDF2\uD835\uDDF0\uD835\uDDF6\uD835\uDDEE\uD835\uDDF9\uD835\uDDF2 \uD835\uDDE5'\uD835\uDDFB'\uD835\uDDE5 & \uD835\uDDE6\uD835\uDE04\uD835\uDDF6\uD835\uDDFB\uD835\uDDF4 ⎥ 2 Live - 4 Ambienti Musicali",
+    "organizzatore": "Discoteca Vivi - Le Grotte",
+    "citta": "Bologna",
+    "link": "https://www.facebook.com/ViviDiscoteca",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Serata in discoteca generica con musica rock and roll, senza social swing esplicita.",
+    "quando": "2026-12-12"
+  },
   "2026-12-18|winter wit et decembre|west in tours w i t alexandra fcr e nicolas eichenberger|metropolitan france": {
     "data": "2026-12-18",
     "titolo": "WINTER WIT - 18 et 19 décembre 2026",
@@ -8411,6 +8432,18 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Laboratorio didattico di Lindy Hop.",
     "quando": "2026-12-02"
   },
+  "2026-12-20|natale in pista|stefano invidia|lecce": {
+    "data": "2026-12-20",
+    "scheda": "Serate",
+    "titolo": "Natale in pista",
+    "organizzatore": "Stefano Invidia",
+    "citta": "Lecce",
+    "link": "https://www.facebook.com/share/1Fd6DwWGAH/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 12/12/2026: La pagina Facebook è un profilo personale generico e non fornisce dettagli sull'evento 'Natale in pista' né su stili swing o luoghi specifici.. Fonti: https://www.facebook.com/share/1Fd6DwWGAH/",
+    "quando": "2026-12-12"
+  },
   "2026-12-20|rock that spritz|outatime swing dance school e luca mcfly rizzioli|ferrara": {
     "data": "2026-12-20",
     "titolo": "Rock That Spritz",
@@ -9109,6 +9142,18 @@
     "chi": "gemini",
     "quando": "2026-12-06",
     "controllata": "2026-12-11"
+  },
+  "2026-12-26|santo stefano al red special saloon|laura costa|ferrara": {
+    "data": "2026-12-26",
+    "scheda": "Serate",
+    "titolo": "Santo Stefano al Red Special Saloon",
+    "organizzatore": "Laura Costa",
+    "citta": "Ferrara",
+    "link": "https://www.facebook.com/share/1CudMxRcKG/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 12/12/2026: Evento in un saloon senza alcuna menzione o prova di balli swing.. Fonti: https://www.facebook.com/share/1CudMxRcKG/",
+    "quando": "2026-12-12"
   },
   "2026-12-26|swingin christmas|the swing club|terni": {
     "data": "2026-12-26",
