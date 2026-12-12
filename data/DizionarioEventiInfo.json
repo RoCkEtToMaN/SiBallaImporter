@@ -6139,6 +6139,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -22716,6 +22717,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Balboa",
           "Blues",
@@ -67119,6 +67121,41 @@
       "le mans swing": {
         "organizer": null,
         "city": "Le Mans",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "michel daoud e cap danse swing|laxou": {
+    "default": {
+      "organizer": "Michel Daoud e CAP Danse Swing",
+      "city": "Laxou",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "nancy swing festival": {
+        "organizer": null,
+        "city": "Laxou",
         "country": "France",
         "eventCount": null,
         "venueName": null,
