@@ -1942,6 +1942,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -22858,6 +22859,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "SoloJazz"
         ]
@@ -62901,15 +62903,15 @@
         "city": "Archena",
         "country": "Spain",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Balneario de Archena",
+        "address": "Balneario de Archena",
+        "lat": 38.1285185,
+        "lng": -1.3043064,
+        "geocodedAddress": "Balneario de Archena",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-12 locale 'Balneario de Archena' trovato sulla mappa; il testo dice: «En el Balneario de Archena, Murcia.»; fonte: https://swingmaneje.com/",
         "stili": [
           "Lindy",
           "Shag"
