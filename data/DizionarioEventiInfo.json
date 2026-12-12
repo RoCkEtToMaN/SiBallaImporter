@@ -7158,6 +7158,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Blues",
           "Lindy"
@@ -22679,6 +22680,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -57850,6 +57852,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Balboa"
         ]
@@ -67168,6 +67171,86 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "that swing nbg|nuremberg": {
+    "default": {
+      "organizer": "that.swing.nbg",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "go hop the jitterbugs": {
+        "organizer": null,
+        "city": "Nuremberg",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "world of swing gbr|munich": {
+    "default": {
+      "organizer": "World of Swing GbR",
+      "city": "Munich",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rock that swing festival 20th": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag",
+          "SoloJazz"
+        ]
       }
     }
   }

@@ -7532,15 +7532,13 @@
   },
   "2026-12-18|retro style live rockingo fifties band|ristorante freccia azzurra|ancona": {
     "data": "2026-12-18",
-    "scheda": "Serate",
     "titolo": "Retro Style - Live Rockingo Fifties Band",
     "organizzatore": "Ristorante Freccia Azzurra",
     "citta": "Ancona",
     "link": "https://www.facebook.com/profile.php?id=100048919915542",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 11/12/2026: Concerto rockabilly/fifties senza social dance swing, coerente con la decisione già presa dal curatore sulle altre righe della stessa serie..",
-    "quando": "2026-12-11"
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-12"
   },
   "2026-12-18|soiree de fin d annee rock swing west coast concours de pull moche demos|rythmes cie e dance in west|metropolitan france": {
     "data": "2026-12-18",
@@ -8050,7 +8048,7 @@
     "link": "https://www.facebook.com/profile.php?id=61554897958520",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-11"
+    "quando": "2026-12-12"
   },
   "2026-12-19|soiree rock boogie lindy samedi decembre|lauris laeti rocking hop e altri 2|metropolitan france": {
     "data": "2026-12-19",
