@@ -6147,14 +6147,14 @@
         "country": "Italia",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "address": "Via Genova 76/b",
+        "lat": 45.5220517,
+        "lng": 10.1822592,
+        "geocodedAddress": "Via Genova 76/b",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-12 via confermata dalla mappa; il testo dice: «Brescia Balboa Series 4TH Edition February, Via Genova 76/b, 25125 Brescia, Italy, 5 February to 7 February»; fonte: https://allevents.in/brescia/brescia-balboa-series-4th-edition-february/200030997022128",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -17020,6 +17020,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Boogie Woogie"
         ]
@@ -63477,6 +63478,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
