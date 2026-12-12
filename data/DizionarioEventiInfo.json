@@ -17096,6 +17096,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-10",
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Blues"
         ]
@@ -17127,16 +17128,15 @@
         "city": "Berlin",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 52.53300857543945,
-        "lng": 13.422679901123047,
-        "geocodedAddress": null,
+        "venueName": "Swing Base",
+        "address": "Immanuelkirchstraße 3",
+        "lat": 52.5329206,
+        "lng": 13.4225919,
+        "geocodedAddress": "Immanuelkirchstraße 3",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-10",
+        "notes": "2026-12-12 via confermata dalla mappa; il testo dice: «at Swing Base, Immanuelkirchstraße 3, 10405 Berlin, Deutschland, Berlin, Germany.»; fonte: https://allevents.in/berlin/swing-it-berlin-2027-swing-dance-festival-10-years-swing-base/200030235237036",
         "stili": [
           "Lindy"
         ]
@@ -66724,6 +66724,41 @@
         "organizer": null,
         "city": "Rioja",
         "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "1 boogie woogie club nurnberg|nuremberg": {
+    "default": {
+      "organizer": "1. Boogie Woogie Club Nürnberg",
+      "city": "Nuremberg",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingomania swing loves blues": {
+        "organizer": null,
+        "city": "Nuremberg",
+        "country": "Germany",
         "eventCount": null,
         "venueName": null,
         "address": null,
