@@ -46594,6 +46594,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "nils bianca in amsterdam lindy hop special": {
+        "organizer": null,
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
       }
     }
   },
@@ -56926,6 +56942,22 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-11"
+      },
+      "dresden shag weekend": {
+        "organizer": null,
+        "city": "Dresden",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
       }
     }
   },
@@ -66832,6 +66864,41 @@
       "da solo jazz festival": {
         "organizer": null,
         "city": "Hesse",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "betina fischer sunny side swing e darmstadt swing friends|darmstadt": {
+    "default": {
+      "organizer": "Betina Fischer, Sunny Side Swing e Darmstadt Swing & friends",
+      "city": "Darmstadt",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "da solo jazz wknd": {
+        "organizer": null,
+        "city": "Darmstadt",
         "country": "Germany",
         "eventCount": null,
         "venueName": null,
