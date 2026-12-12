@@ -18840,6 +18840,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "slow bal love weekend": {
+        "organizer": null,
+        "city": "Prague",
+        "country": "Czechia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
       }
     }
   },
@@ -60846,6 +60862,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Blues"
         ]
@@ -67271,6 +67288,41 @@
           "Shag",
           "SoloJazz"
         ]
+      }
+    }
+  },
+  "balboa station|gasteiz vitoria": {
+    "default": {
+      "organizer": "Balboa Station",
+      "city": "Gasteiz / Vitoria",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "4o x aniversario de balboa station": {
+        "organizer": null,
+        "city": "Gasteiz / Vitoria",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
       }
     }
   }
