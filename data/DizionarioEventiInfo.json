@@ -41320,6 +41320,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -63432,6 +63433,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -65286,15 +65288,15 @@
         "city": "Montpellier",
         "country": "France",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 43.589839935302734,
-        "lng": 3.937040090560913,
-        "geocodedAddress": null,
+        "venueName": "STUDIOS SWING CAT",
+        "address": "84 rue Roland Garros",
+        "lat": 43.5901625,
+        "lng": 3.9365382,
+        "geocodedAddress": "84 rue Roland Garros",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null
+        "notes": "2026-12-12 via confermata dalla mappa; il testo dice: «STUDIOS SWING CAT 84 rue Roland Garros 34130 Mauguio»; fonte: http://www.rockinmontpellier.fr"
       }
     }
   },
