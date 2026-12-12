@@ -4063,7 +4063,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di Blues dance con classi, serate e band dal vivo.",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-12"
   },
   "2026-12-10|blues fever festival|blues fever festival e hamed jenabi|vienna": {
     "data": "2026-12-10",
@@ -4074,7 +4075,8 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-12"
   },
   "2026-12-10|blues jam dancing december|baltimore blues dance|baltimore": {
     "data": "2026-12-10",
@@ -4085,6 +4087,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-09"
+  },
+  "2026-12-10|breezy balboa camp week||bangkok": {
+    "data": "2026-12-10",
+    "scheda": "Workshop",
+    "titolo": "Breezy Balboa Camp Week 1",
+    "organizzatore": "",
+    "citta": "Bangkok",
+    "link": "https://breezythailand.com/balboa",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-12"
   },
   "2026-12-10|couve swing dance every wednesday|couve swing|clark county": {
     "data": "2026-12-10",
@@ -4233,6 +4247,18 @@
     "chi": "gemini",
     "quando": "2026-12-10"
   },
+  "2026-12-10|swing exchange regensburg||regensburg": {
+    "data": "2026-12-10",
+    "scheda": "Workshop",
+    "titolo": "Swing Exchange Regensburg",
+    "organizzatore": "",
+    "citta": "Regensburg",
+    "link": "https://swing-in-regensburg.de/veranstaltungen/",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-12"
+  },
   "2026-12-10|swing it wednesday baseless accusation queer swing seattle performance|swing it seattle e mark kihara|seattle": {
     "data": "2026-12-10",
     "titolo": "Swing It Wednesday - Baseless Accusation + Queer Swing Seattle Performance",
@@ -4293,7 +4319,8 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-12"
   },
   "2026-12-11|alh christmas party|aarhus lindy hoppers|arhus": {
     "data": "2026-12-11",
