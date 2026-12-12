@@ -28333,6 +28333,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-23",
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -46552,6 +46553,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-12",
         "stili": [
           "Lindy"
         ]
@@ -67083,6 +67085,41 @@
         "organizer": null,
         "city": "Magdeburg",
         "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "carremans swing|le mans": {
+    "default": {
+      "organizer": "CarréMans Swing",
+      "city": "Le Mans",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "le mans swing": {
+        "organizer": null,
+        "city": "Le Mans",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
