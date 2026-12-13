@@ -41827,6 +41827,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -41864,6 +41865,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -47651,6 +47653,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -67714,6 +67717,40 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-13"
+      }
+    }
+  },
+  "rockin resort|helmond": {
+    "default": {
+      "organizer": "Rockin' Resort",
+      "city": "Helmond",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rockin resort": {
+        "organizer": null,
+        "city": "Helmond",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": "Best Western Nobis Hotel",
+        "address": "Nobisweg 1",
+        "lat": 51.4166329,
+        "lng": 5.7554705,
+        "geocodedAddress": "Nobisweg 1",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-13 locale 'Best Western Hotel Nobis Asten' trovato sulla mappa; il testo dice: «Rockin' weekender in Asten,NL (between Eindhoven & Venlo) at the Best Western Nobis Hotel.»; fonte: https://www.facebook.com/RockinResortPage"
       }
     }
   }
