@@ -4053,7 +4053,8 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-13"
   },
   "2026-12-10|blues fever festival||wien": {
     "data": "2026-12-10",
@@ -4531,6 +4532,18 @@
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 07/12/2026: Festival di più giorni con Lindy Hop, Balboa, Boogie, Solo Swing, Rhythm&Blues e serate con musica dal vivo.. Fonti: https://festival-mondonswing.com",
     "quando": "2026-12-07"
   },
+  "2026-12-11|festival|cretan swing shots|crete": {
+    "data": "2026-12-11",
+    "scheda": "Workshop",
+    "titolo": "Festivalάτσι",
+    "organizzatore": "Cretan Swing Shots",
+    "citta": "Crete",
+    "link": "https://www.cretanswingshots.diy/festivalaki",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-13"
+  },
   "2026-12-11|fin4swing2026|ekarolas com e rake salo|pirkanmaa": {
     "data": "2026-12-11",
     "scheda": "Workshop",
@@ -4943,6 +4956,18 @@
     "motivo": "Gemini: Evento rockabilly e jive senza social dance swing.",
     "quando": "2026-12-02"
   },
+  "2026-12-11|shag delight||basel": {
+    "data": "2026-12-11",
+    "scheda": "Workshop",
+    "titolo": "Shag Delight",
+    "organizzatore": "",
+    "citta": "Basel",
+    "link": "http://www.jitterbugsdelight.ch",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-13"
+  },
   "2026-12-11|shake off the cold with swing dance lessons in morgantown thursdays|all things swing e morgantown swing|monongalia county": {
     "data": "2026-12-11",
     "titolo": "Shake off the Cold with Swing Dance Lessons in Morgantown (Thursdays!)",
@@ -5115,6 +5140,18 @@
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
     "quando": "2026-12-11"
   },
+  "2026-12-11|velo swing festival|lindy hop saarbrucken|saarbrucken": {
+    "data": "2026-12-11",
+    "scheda": "Workshop",
+    "titolo": "Velo Swing Festival 2026",
+    "organizzatore": "Lindy Hop Saarbrücken",
+    "citta": "Saarbrücken",
+    "link": "https://www.lindyhopsaarbruecken.de",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-13"
+  },
   "2026-12-11|west coast swing blues experience|emiliemichel|metropolitan france": {
     "data": "2026-12-11",
     "titolo": "West Coast Swing & Blues Experience",
@@ -5145,7 +5182,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di Lindy Hop e Solo Jazz con workshop e atmosfera natalizia.",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-13"
   },
   "2026-12-11|yrs party w soul peanuts live||regional unit of central athens": {
     "data": "2026-12-11",
