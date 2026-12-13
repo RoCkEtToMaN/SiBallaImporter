@@ -350,6 +350,24 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "venerdi dance republic peciale n wing live ambienti musicali": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -7760,6 +7778,28 @@
           "Lindy",
           "Shag"
         ]
+      },
+      "roffa fast feet live social with the imperial threads": {
+        "organizer": null,
+        "city": "South Holland",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Balboa",
+          "Charleston",
+          "Lindy",
+          "Shag"
+        ]
       }
     }
   },
@@ -14008,6 +14048,22 @@
           "Balboa",
           "Lindy"
         ]
+      },
+      "geno and his rocking dudes": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
       }
     }
   },
@@ -15662,6 +15718,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "sleepy swingmas h383": {
+        "organizer": null,
+        "city": "Vicenza",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -53585,7 +53659,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lindyland holiday dance party": {
@@ -53593,15 +53670,15 @@
         "city": "New York City",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Hungarian House",
+        "address": "213 E 82nd St",
+        "lat": 40.7761103,
+        "lng": -73.9549583,
+        "geocodedAddress": "213 E 82nd St",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «Venue Hungarian House 213 E 82nd St New York, NY 10028 United States»; fonte: https://lindyland.com/event/lindyland-holiday-dance-party-dec12",
         "stili": [
           "Lindy"
         ]
@@ -67343,6 +67420,161 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-12"
+      }
+    }
+  },
+  "midnight swing|milano": {
+    "default": {
+      "organizer": "Midnight Swing",
+      "city": "Milano",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "midnight swing xmas": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Charleston",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "swing alcala e taberna la dulce harleey|alcala de henares": {
+    "default": {
+      "organizer": "Swing Alcalá e Taberna \"LA Dulce Harleey\"",
+      "city": "Alcalá de Henares",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "el vermu se baila sesion de baile social con dj": {
+        "organizer": null,
+        "city": "Alcalá de Henares",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing avenue warsaw|ostroda county": {
+    "default": {
+      "organizer": "Swing Avenue Warsaw",
+      "city": "Ostróda County",
+      "country": "Poland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "new year s break": {
+        "organizer": null,
+        "city": "Ostróda County",
+        "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "warsaw swing friends|warsaw": {
+    "default": {
+      "organizer": "Warsaw Swing Friends",
+      "city": "Warsaw",
+      "country": "Poland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "nie tylko westowe dips tricks": {
+        "organizer": null,
+        "city": "Warsaw",
+        "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
