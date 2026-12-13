@@ -6620,6 +6620,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "Shag"
@@ -6658,6 +6659,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa"
         ]
@@ -46897,6 +46899,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Boogie Woogie"
         ]
@@ -64240,15 +64243,15 @@
         "city": "City of Edinburgh",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Lauriston Hall",
+        "address": "Lauriston Street",
+        "lat": 55.9456757,
+        "lng": -3.1988831,
+        "geocodedAddress": "Lauriston Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «location\":{\"@type\":\"Place\",\"name\":\"Lauriston Hall\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"GB\",\"streetAddress\":\"Lauriston Street, Edinburgh, Midlot…»; fonte: https://eusds.dancecloud.com/dance/events/university-of-swing-2027-202703121930",
         "stili": [
           "Lindy"
         ]
