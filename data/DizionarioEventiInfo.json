@@ -4165,8 +4165,7 @@
       "notes": null,
       "stili": [
         "Blues",
-        "Lindy",
-        "Balboa"
+        "Lindy"
       ]
     },
     "events": {
@@ -4200,6 +4199,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-18",
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Blues",
           "Lindy"
@@ -6721,6 +6721,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "Lindy"
@@ -18214,6 +18215,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-10",
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -67923,6 +67925,45 @@
         "stili": [
           "Lindy",
           "Charleston"
+        ]
+      }
+    }
+  },
+  "tara dentry|ottawa": {
+    "default": {
+      "organizer": "Tara Dentry",
+      "city": "Ottawa",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "balboa social pure havana dance starting at 2pm": {
+        "organizer": null,
+        "city": "Ottawa",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Balboa",
+          "Lindy"
         ]
       }
     }
