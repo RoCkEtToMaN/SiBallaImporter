@@ -9489,6 +9489,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -20039,6 +20040,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-08",
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "Lindy",
@@ -23692,6 +23694,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "Lindy",
@@ -28974,7 +28977,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "SoloJazz"
+        "SoloJazz",
+        "Boogie Woogie"
       ]
     },
     "events": {
@@ -29030,7 +29034,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-13"
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -63184,6 +63191,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
