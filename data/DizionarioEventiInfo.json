@@ -15980,6 +15980,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Blues"
         ]
@@ -53574,6 +53575,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -58870,6 +58872,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -68030,6 +68033,44 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-13"
+      }
+    }
+  },
+  "just jive lindy hop|gloucester": {
+    "default": {
+      "organizer": "Just Jive - Lindy Hop",
+      "city": "Gloucester",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jimmys joint record hop social dance": {
+        "organizer": null,
+        "city": "Gloucester",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
