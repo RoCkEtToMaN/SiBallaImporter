@@ -4162,7 +4162,12 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy",
+        "Balboa"
+      ]
     },
     "events": {
       "halloween special": {
@@ -4198,6 +4203,25 @@
         "stili": [
           "Blues",
           "Lindy"
+        ]
+      },
+      "balboa track masterclass": {
+        "organizer": null,
+        "city": "Perugia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Balboa"
         ]
       }
     }
@@ -19899,7 +19923,8 @@
         "verified": false,
         "source": null,
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
       }
     }
   },
@@ -45457,6 +45482,22 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-04"
+      },
+      "waiting for christmas il grillo bianco": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
       }
     }
   },
@@ -67806,6 +67847,83 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «Lieu Foyer des Ainés Place de la Mairie Tournefeuille, 31170 France»; fonte: https://cornebarrieu-danse.com/event/the-spring-swing-rock-party-avec-le-club-des-danseurs-de-tournefeuille"
+      }
+    }
+  },
+  "balla con me forever|ravenna": {
+    "default": {
+      "organizer": "Balla con me forever",
+      "city": "Ravenna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bip bam boogie balla con me": {
+        "organizer": null,
+        "city": "Ravenna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "myfullness|roncello": {
+    "default": {
+      "organizer": "Myfullness",
+      "city": "Roncello",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing brother swing roncello": {
+        "organizer": null,
+        "city": "Roncello",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13",
+        "stili": [
+          "Lindy",
+          "Charleston"
+        ]
       }
     }
   }
