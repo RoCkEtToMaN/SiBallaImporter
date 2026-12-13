@@ -17936,6 +17936,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy",
           "Shag",
@@ -41784,6 +41785,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -46810,14 +46812,14 @@
         "country": "Czechia",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": 49.19755172729492,
-        "lng": 16.614730834960938,
-        "geocodedAddress": null,
+        "address": "Koliště 43",
+        "lat": 49.1975836,
+        "lng": 16.6146625,
+        "geocodedAddress": "Koliště 43",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «Location: Koliště 43, 60200 Brno, Czech Republic»; fonte: https://somo.social/e/absolutely-shag-2026-1106",
         "stili": [
           "Shag"
         ]
@@ -58662,6 +58664,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
