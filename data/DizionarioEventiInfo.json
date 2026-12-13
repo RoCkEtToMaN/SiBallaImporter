@@ -25757,6 +25757,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa"
         ]
@@ -58831,6 +58832,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -61493,6 +61495,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -67992,6 +67995,41 @@
           "Balboa",
           "Lindy"
         ]
+      }
+    }
+  },
+  "swing in bloom|ottawa": {
+    "default": {
+      "organizer": "Swing in Bloom",
+      "city": "Ottawa",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing in bloom": {
+        "organizer": null,
+        "city": "Ottawa",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
       }
     }
   }
