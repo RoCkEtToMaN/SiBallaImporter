@@ -6822,15 +6822,15 @@
         "city": "Cologne",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 50.92728042602539,
-        "lng": 6.9441399574279785,
-        "geocodedAddress": null,
+        "venueName": "Tanzraum Zentrum",
+        "address": "Salierring 33",
+        "lat": 50.9272402,
+        "lng": 6.9440429,
+        "geocodedAddress": "Salierring 33",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «Tanzraum Zentrum, Salierring 33, 50677 Köln»; fonte: http://thenighttrain.de",
         "stili": [
           "Blues"
         ]
@@ -23612,6 +23612,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-11",
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa"
         ]
@@ -61097,6 +61098,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Blues"
         ]
@@ -61153,6 +61155,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Boogie Woogie"
         ]
