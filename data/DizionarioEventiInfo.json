@@ -27984,6 +27984,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "Lindy",
@@ -57135,6 +57136,22 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-12"
+      },
+      "switch out exchange": {
+        "organizer": null,
+        "city": "Dresden",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
       }
     }
   },
@@ -63759,6 +63776,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Charleston",
           "Lindy",
@@ -67637,6 +67655,41 @@
         "organizer": null,
         "city": "Padua",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
+      }
+    }
+  },
+  "story swing festival|grenoble": {
+    "default": {
+      "organizer": "Story Swing Festival",
+      "city": "Grenoble",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "story swing festival orient express": {
+        "organizer": null,
+        "city": "Grenoble",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
