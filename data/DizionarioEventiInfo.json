@@ -22972,6 +22972,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-12",
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -58152,15 +58153,15 @@
         "city": "Copenhagen",
         "country": "Denmark",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "YMCA Amager",
+        "address": "Oliebladsgade 7",
+        "lat": 55.661419,
+        "lng": 12.605301,
+        "geocodedAddress": "Oliebladsgade 7",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «Venue: A beautiful ballroom at YMCA Amager, Oliebladsgade 7, Copenhagen S»; fonte: https://www.balboaswing.dk",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -59063,6 +59064,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -67600,6 +67602,41 @@
         "organizer": null,
         "city": "Cologne",
         "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
+      }
+    }
+  },
+  "bounce swing lovers|padua": {
+    "default": {
+      "organizer": "Bounce Swing Lovers",
+      "city": "Padua",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bounce blues weekend": {
+        "organizer": null,
+        "city": "Padua",
+        "country": "Italia",
         "eventCount": null,
         "venueName": null,
         "address": null,
