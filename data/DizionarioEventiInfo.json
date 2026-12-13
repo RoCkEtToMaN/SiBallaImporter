@@ -11733,6 +11733,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa",
           "Lindy"
@@ -57782,6 +57783,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -58911,6 +58913,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Charleston",
           "Lindy",
@@ -68071,6 +68074,40 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "swing dance connect morgane besson e altri 2|clermont ferrand": {
+    "default": {
+      "organizer": "Swing Dance Connect, Morgane Besson e altri 2",
+      "city": "Clermont-Ferrand",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "volcano swing clermont": {
+        "organizer": null,
+        "city": "Clermont-Ferrand",
+        "country": "France",
+        "eventCount": null,
+        "venueName": "Complexe sportif Paul Bourzac",
+        "address": "Route de Cébazat",
+        "lat": 45.8253533,
+        "lng": 3.1291762,
+        "geocodedAddress": "Route de Cébazat",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-13 locale 'Complexe sportif Marcel Paul' trovato sulla mappa; il testo dice: «Complexe sportif Paul Bourzac · Aubière»; fonte: https://app.dansemanager.fr/e/volcano-swing-clermont/2027"
       }
     }
   }
