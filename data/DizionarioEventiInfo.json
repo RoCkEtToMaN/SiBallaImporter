@@ -46738,15 +46738,15 @@
         "city": "Amsterdam",
         "country": "Netherlands",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 52.377349853515625,
-        "lng": 4.940080165863037,
-        "geocodedAddress": null,
+        "venueName": "KZ",
+        "address": "KNSM-Laan 311",
+        "lat": 52.3772998,
+        "lng": 4.9397769,
+        "geocodedAddress": "KNSM-Laan 311",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «WHERE: KZ – KNSM-Laan 311, Amsterdam»; fonte: https://www.meetup.com/es-ES/nl-NL/swing-dance-amsterdam/events/317380230",
         "stili": [
           "Balboa"
         ]
@@ -57751,6 +57751,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -58255,6 +58256,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Blues"
         ]
@@ -61037,6 +61039,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
