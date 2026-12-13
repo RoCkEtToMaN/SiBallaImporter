@@ -356,15 +356,15 @@
         "city": "Bologna",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Vivi Le Grotte",
+        "address": "Via Guglielmo Oberdan, 21",
+        "lat": 44.4969035,
+        "lng": 11.3461758,
+        "geocodedAddress": "Via Guglielmo Oberdan, 21",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «VIVI LE GROTTE Via Guglielmo Oberdan, 21 – San Pietro in Casale (BO)»; fonte: https://thedanceatlas.com/events/p-51-in-concerto-discoteca-vivi-le-grotte-s-p-in-casale-bo/139235",
         "stili": [
           "Lindy"
         ]
@@ -67485,15 +67485,15 @@
         "city": "Alcalá de Henares",
         "country": "Spain",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Taberna La Dulce Harleey",
+        "address": "Calle Andrés Saborit 14B",
+        "lat": 40.4788887,
+        "lng": -3.3725434,
+        "geocodedAddress": "Calle Andrés Saborit 14B",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «Calle Andrés Saborit 14B, 28802 Alcalá de Henares»; fonte: https://ladulceharleey.com",
         "stili": [
           "Lindy"
         ]
@@ -67534,6 +67534,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -67575,6 +67576,41 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "queer lindy cologne|cologne": {
+    "default": {
+      "organizer": "Queer Lindy Cologne",
+      "city": "Cologne",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "queer lindy festival cologne": {
+        "organizer": null,
+        "city": "Cologne",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-13"
       }
     }
   }
