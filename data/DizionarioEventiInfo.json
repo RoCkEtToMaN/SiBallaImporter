@@ -6572,15 +6572,15 @@
         "city": "Karlsruhe",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 48.99959945678711,
-        "lng": 8.409480094909668,
-        "geocodedAddress": null,
+        "venueName": "Canisiushaus",
+        "address": "Augartenstraße 51",
+        "lat": 48.999606,
+        "lng": 8.4092669,
+        "geocodedAddress": "Augartenstraße 51",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-13 via confermata dalla mappa; il testo dice: «Canisiushaus · Augartenstraße 51, 76137 Karlsruhe»; fonte: https://www.swingincharlie.de/",
         "stili": [
           "Charleston",
           "Lindy",
@@ -46939,6 +46939,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Balboa"
         ]
@@ -46976,6 +46977,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
@@ -58423,6 +58425,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-13",
         "stili": [
           "Lindy"
         ]
