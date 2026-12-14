@@ -1,16 +1,4 @@
 {
-  "2026-10-15|wcs festival dusseldorf germany wsdc|wcs festival dusseldorf|dusseldorf": {
-    "data": "2026-10-15",
-    "scheda": "Workshop",
-    "titolo": "WCS Festival 2026 Düsseldorf/Germany (WSDC)",
-    "organizzatore": "WCS Festival Düsseldorf",
-    "citta": "Dusseldorf",
-    "link": "https://wcs-festival.de",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: È un festival di West Coast Swing (WSDC), stile escluso dalle regole del curatore (no).. Fonti: https://wcs-festival.de",
-    "quando": "2026-12-03"
-  },
   "2026-10-16|cours soiree wcs olympiades paris xiii|sylvain pele|ile de france": {
     "data": "2026-10-16",
     "scheda": "Serate",
@@ -7487,6 +7475,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-17|wednesday night swing and blues at the cbh|jason fenton marissa thorburn e albany swing dancing|albany": {
+    "data": "2026-12-17",
+    "titolo": "Wednesday Night Swing and Blues at the CBH!",
+    "organizzatore": "Jason Fenton, Marissa Thorburn e Albany Swing Dancing",
+    "citta": "Albany",
+    "link": "https://www.facebook.com/fentonjason",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
+  },
   "2026-12-18|ain t misbehavin monthly swing dance|swing dance bristol|west of england": {
     "data": "2026-12-18",
     "titolo": "Ain't Misbehavin' monthly swing dance",
@@ -7611,6 +7609,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-18|friday swing dance social maieftirio|kunia cultural hub|thessaloniki": {
+    "data": "2026-12-18",
+    "titolo": "Friday Swing Dance Social @Maieftirio",
+    "organizzatore": "Kunia Cultural Hub",
+    "citta": "Thessaloníki",
+    "link": "https://www.facebook.com/kuniahub",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
   },
   "2026-12-18|hoppy christmas social di natale|rock swing easy|pisa": {
     "data": "2026-12-18",
@@ -7765,6 +7773,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-12"
+  },
+  "2026-12-18|riverside swing|decadance|wiesbaden": {
+    "data": "2026-12-18",
+    "titolo": "Riverside Swing",
+    "organizzatore": "DecaDance",
+    "citta": "Wiesbaden",
+    "link": "https://www.facebook.com/profile.php?id=100063502659728",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
   },
   "2026-12-18|soiree de fin d annee rock swing west coast concours de pull moche demos|rythmes cie e dance in west|metropolitan france": {
     "data": "2026-12-18",
@@ -7922,6 +7940,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-07"
+  },
+  "2026-12-19|a christmas swing social dance party shows|hobnob e jump n jive athens swing team|ilioupoli": {
+    "data": "2026-12-19",
+    "titolo": "A Christmas Swing! - Social Dance Party & Shows",
+    "organizzatore": "Hobnob e Jump n Jive Athens Swing Team",
+    "citta": "Ilioúpoli",
+    "link": "https://www.facebook.com/welovehobnob",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
   },
   "2026-12-19|all togheter best xmas wishes|all together country dance school|verona": {
     "data": "2026-12-19",
@@ -8200,6 +8228,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 01/12/2026: Il country è escluso dalle regole del calendario, l'evento è 'no'..",
     "quando": "2026-12-01"
+  },
+  "2026-12-19|rock the boogie tanzstudio bailas|marcel bruelisauer e boogie bern|bern": {
+    "data": "2026-12-19",
+    "titolo": "Rock the Boogie @ Tanzstudio ¿Bailas?",
+    "organizzatore": "Marcel Bruelisauer e Boogie Bern",
+    "citta": "Bern",
+    "link": "http://www.boogiebern.ch",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
   },
   "2026-12-19|rock this house sab dicembre boogie jive christmas night|torino r b club e christian passarella|torino": {
     "data": "2026-12-19",
@@ -8537,6 +8575,16 @@
     "chi": "gemini",
     "quando": "2026-12-13"
   },
+  "2026-12-20|blues and swing social night with live music|trippplestep|thessaloniki": {
+    "data": "2026-12-20",
+    "titolo": "Blues and Swing social night with live music",
+    "organizzatore": "TripppleStep",
+    "citta": "Thessaloníki",
+    "link": "https://www.facebook.com/profile.php?id=61594488089730",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
+  },
   "2026-12-20|bluetopia december|britt victoria audra mastertolz e altri 3|chicago": {
     "data": "2026-12-20",
     "titolo": "Bluetopia: December 2026",
@@ -8598,6 +8646,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-20|christmas dinner party|mariangela salichou lori kougioumtzian e altri 2|athens": {
+    "data": "2026-12-20",
+    "titolo": "Christmas Dinner Party!",
+    "organizzatore": "Mariangela Salichou, Lori Kougioumtzian e altri 2",
+    "citta": "Athens",
+    "link": "https://www.facebook.com/mariangelasalichou",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
   },
   "2026-12-20|christmas hop|swing studio 22 asd|firenze": {
     "data": "2026-12-20",
@@ -9201,6 +9259,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-06"
+  },
+  "2026-12-22|west coast swing christmas party|west coast swing split|split": {
+    "data": "2026-12-22",
+    "titolo": "West Coast Swing Christmas Party",
+    "organizzatore": "West Coast Swing - Split",
+    "citta": "Split",
+    "link": "https://www.facebook.com/profile.php?id=100077092956846",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-15"
   },
   "2026-12-23|fast jam a sm|swing maniacs|barcelona": {
     "data": "2026-12-23",
@@ -10105,6 +10174,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-25"
+  },
+  "2026-12-31|san silvestro in ballo sale atmosfere musicali special dinner dance nuovalunadiscoteca|discoteca nuova luna|bologna": {
+    "data": "2026-12-31",
+    "titolo": "San Silvestro in Ballo⎥2 SALE - 3 ATMOSFERE MUSICALI ⎥Special Dinner & Dance @NuovaLunaDiscoteca",
+    "organizzatore": "Discoteca Nuova Luna",
+    "citta": "Bologna",
+    "link": "https://www.facebook.com/NuovaLunaDiscoteca",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Serata in discoteca generica, esclusa dalle regole.",
+    "quando": "2026-12-15"
   },
   "2026-12-31|shake that thing sylvesterparty|shake that thing|venlo": {
     "data": "2026-12-31",
@@ -12735,6 +12815,16 @@
     "motivo": "Gemini: serata e anche workshop. Weekend di lezioni e ballo con band dal vivo.",
     "quando": "2026-12-04"
   },
+  "2027-03-19|the triple step social|swing dance cumbria|penrith": {
+    "data": "2027-03-19",
+    "titolo": "The Triple Step Social",
+    "organizzatore": "Swing Dance Cumbria",
+    "citta": "Penrith",
+    "link": "https://www.facebook.com/swingdancecumbria",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
+  },
   "2027-03-20|jumpin up live rock around the clock|jumpin up|north northamptonshire": {
     "data": "2027-03-20",
     "titolo": "JUMPIN'UP Live @Rock Around The Clock",
@@ -14401,6 +14491,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend di Lindy Hop con insegnanti e tre serate di social dancing.",
     "quando": "2026-12-04"
+  },
+  "2027-06-11|newcastle lindy festival|swing tyne e swing tyne|newcastle upon tyne": {
+    "data": "2027-06-11",
+    "titolo": "Newcastle Lindy Festival",
+    "organizzatore": "Swing Tyne e Swing Tyne!",
+    "citta": "Newcastle upon Tyne",
+    "link": "https://swingtyne.com/summer-tyne-swing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di lindy hop con serate e workshop.",
+    "quando": "2026-12-15"
   },
   "2027-06-11|swing tyne presents newcastle lindy festival||newcastle upon tyne": {
     "data": "2027-06-11",
