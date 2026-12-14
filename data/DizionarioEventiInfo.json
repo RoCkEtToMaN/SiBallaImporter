@@ -18960,6 +18960,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Balboa"
         ]
@@ -19023,15 +19024,15 @@
         "city": "Augsburg",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 48.3662109375,
-        "lng": 10.885560035705566,
-        "geocodedAddress": null,
+        "venueName": "Hep Cat Club",
+        "address": "Viktoriastraße 3B",
+        "lat": 48.3662746,
+        "lng": 10.8855152,
+        "geocodedAddress": "Viktoriastraße 3B",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «The location for all workshops, performances & parties is the Hep Cat Club at Viktoriastraße 3B, 86150 Augsburg, Germany.»; fonte: https://www.choreocamp.eu"
       }
     }
   },
@@ -61926,6 +61927,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
@@ -63212,6 +63214,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
