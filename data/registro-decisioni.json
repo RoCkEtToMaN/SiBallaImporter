@@ -4565,7 +4565,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival Balboa di più giorni con eventi di ballo.",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-14"
   },
   "2026-12-11|friday night shuffle december|swedish swing society e bengt edewald|stockholm county": {
     "data": "2026-12-11",
@@ -5962,6 +5963,18 @@
     "chi": "gemini",
     "quando": "2026-12-13"
   },
+  "2026-12-13|cafe de balboa|swingin folks|como": {
+    "data": "2026-12-13",
+    "scheda": "Serate",
+    "titolo": "Cafè de Balboa",
+    "organizzatore": "Swingin'Folks",
+    "citta": "Como",
+    "link": "https://www.facebook.com/swinginfolks",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-14"
+  },
   "2026-12-13|choo choo ch boogie christmas hop 13th december|jivin jim dandy|brighton": {
     "data": "2026-12-13",
     "titolo": "Choo Choo Ch'Boogie Christmas Hop - 13th December",
@@ -6098,6 +6111,30 @@
     "chi": "gemini",
     "motivo": "Gemini: Evento di salsa, bachata, kizomba e liscio, escluso.",
     "quando": "2026-12-08"
+  },
+  "2026-12-13|impromptu swing party avec live band dj sylvain gautier place colette dimanche|sylvain gautier|paris": {
+    "data": "2026-12-13",
+    "scheda": "Serate",
+    "titolo": "Impromptu Swing party avec live band + DJ Sylvain Gautier place Colette dimanche",
+    "organizzatore": "Sylvain Gautier",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/monsieur.gautier",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-14"
+  },
+  "2026-12-13|it s swing party time lindy hop boogie woogie|gipsy swing|torino": {
+    "data": "2026-12-13",
+    "scheda": "Serate",
+    "titolo": "It's Swing Party Time - Lindy Hop & Boogie Woogie",
+    "organizzatore": "GIPSY SWING",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/GipsySwingDanceSchool",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-14"
   },
   "2026-12-13|jitterbug sunday|charles despres e cap danse swing|laxou": {
     "data": "2026-12-13",
@@ -6484,6 +6521,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-11-25"
+  },
+  "2026-12-13|swing showcase competition crea il tuo show|tuballoswing|firenze": {
+    "data": "2026-12-13",
+    "scheda": "Serate",
+    "titolo": "SWING SHOWCASE COMPETITION! Crea il tuo Show!",
+    "organizzatore": "Tuballoswing",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/tuballoswingpage",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-14"
   },
   "2026-12-13|swingclub cafe kaboom|swing crew wien|vienna": {
     "data": "2026-12-13",
