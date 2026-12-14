@@ -54488,6 +54488,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Balboa",
           "Shag"
@@ -60443,6 +60444,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
@@ -68470,6 +68472,41 @@
           "Lindy",
           "SoloJazz"
         ]
+      }
+    }
+  },
+  "swing city chicago|arlington heights": {
+    "default": {
+      "organizer": "Swing City Chicago",
+      "city": "Arlington Heights",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing city chicago": {
+        "organizer": null,
+        "city": "Arlington Heights",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14"
       }
     }
   }
