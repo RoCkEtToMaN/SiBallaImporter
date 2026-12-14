@@ -11467,6 +11467,7 @@
         "verifiedOn": null,
         "notes": null,
         "geminiNonTrovato": "2026-11-09",
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Balboa",
           "Lindy",
@@ -26861,15 +26862,15 @@
         "city": "Berlin",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Junges Tanzhaus Berlin",
+        "address": "Lucy-Lameck-Strasse 32",
+        "lat": 52.4838008,
+        "lng": 13.4225619,
+        "geocodedAddress": "Lucy-Lameck-Strasse 32",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «VENUE MAIN VENUE Junges Tanzhaus Berlin Lucy-Lameck-Strasse 32 12049 Berlin, Germany»; fonte: https://www.crossflowfestival.com/",
         "stili": [
           "Lindy"
         ]
@@ -59053,15 +59054,15 @@
         "city": "Houston",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Royal Sonesta",
+        "address": "West Loop South 2222",
+        "lat": 29.7439975,
+        "lng": -95.4587975,
+        "geocodedAddress": "West Loop South 2222",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-14 locale 'The Royal Sonesta Houston Galleria' trovato sulla mappa; il testo dice: «Back Hotel - Royal Sonesta»; fonte: http://www.theisdc.com",
         "stili": [
           "Lindy"
         ]
@@ -68220,6 +68221,41 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "ekarolas com e rake salo|tampere": {
+    "default": {
+      "organizer": "Ekarolas.com e Rake Salo",
+      "city": "Tampere",
+      "country": "Finland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "fin4swing2026": {
+        "organizer": null,
+        "city": "Tampere",
+        "country": "Finland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14"
       }
     }
   }
