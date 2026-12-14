@@ -57722,6 +57722,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
@@ -59145,6 +59146,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
@@ -59739,6 +59741,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Balboa",
           "Charleston",
@@ -68264,6 +68267,40 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-14"
+      }
+    }
+  },
+  "vintage for victory vintage festival wales e valley jive|cardiff": {
+    "default": {
+      "organizer": "Vintage For Victory - Vintage Festival Wales e Valley Jive",
+      "city": "Cardiff",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "harlem rhythm cats": {
+        "organizer": null,
+        "city": "Cardiff",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": "The Library Gardens",
+        "address": "Whitchurch Library Gardens",
+        "lat": 51.5164777,
+        "lng": -3.2264707,
+        "geocodedAddress": "Whitchurch Library Gardens",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-14 locale 'Whitchurch Library Gardens' trovato sulla mappa; il testo dice: «return of the Annual Vintage For Victory weekend at The Library Gardens in Whitchurch Village, a leafy suburb of Cardiff»; fonte: http://www.vintageforvictory.co.uk"
       }
     }
   }
