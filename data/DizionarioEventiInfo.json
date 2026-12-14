@@ -18812,6 +18812,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Balboa",
           "Blues",
@@ -23256,14 +23257,14 @@
         "country": "Canada",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "address": "1627 10th Ave SW",
+        "lat": 51.0412539,
+        "lng": -114.0984499,
+        "geocodedAddress": "1627 10th Ave SW",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «1627 10th Ave SW, Calgary, AB,»; fonte: https://www.facebook.com/sunnycityswing",
         "stili": [
           "Lindy"
         ]
@@ -61748,15 +61749,15 @@
         "city": "Pilsen",
         "country": "Czechia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "DEPO2015",
+        "address": "Presslova 14",
+        "lat": 49.7380927,
+        "lng": 13.3819202,
+        "geocodedAddress": "Presslova 14",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «Venue: DEPO2015, Presslova 14, Plzeň - classes and parties.»; fonte: https://swingyoulater.com/festivals/series/lindy-hop-herbst-camp",
         "stili": [
           "Balboa",
           "Blues",
@@ -64427,6 +64428,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
