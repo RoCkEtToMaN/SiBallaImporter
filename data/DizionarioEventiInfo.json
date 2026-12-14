@@ -7225,6 +7225,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Blues",
           "Lindy"
@@ -27630,6 +27631,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Shag"
         ]
@@ -61686,15 +61688,15 @@
         "city": "Spalding",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Springfields Event Centre",
+        "address": "Springfields Horticultural Society",
+        "lat": 52.800141,
+        "lng": -0.1265258,
+        "geocodedAddress": "Springfields Horticultural Society",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «Springfields Event Centre Springfields Horticultural Society, Spalding, PE12 6, United Kingdom»; fonte: https://allevents.in/spalding/hot-rock-n-boogie-7/200028197190712",
         "stili": [
           "Boogie Woogie"
         ]
@@ -63350,15 +63352,15 @@
         "city": "London",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "The 100 Club",
+        "address": "100 Club",
+        "lat": 51.5161082,
+        "lng": -0.1353568,
+        "geocodedAddress": "100 Club",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-14 locale '100 Club' trovato sulla mappa; il testo dice: «The 100 Club»; fonte: https://www.facebook.com/events/the-100-club/doo-wop-explosion-saturday-night-at-the-100-club/989569706754419",
         "stili": [
           "Lindy"
         ]
