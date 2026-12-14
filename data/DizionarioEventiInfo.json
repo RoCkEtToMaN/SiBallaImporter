@@ -7398,7 +7398,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie"
+      ]
     },
     "events": {
       "swing boogie": {
