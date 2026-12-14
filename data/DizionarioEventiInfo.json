@@ -2825,8 +2825,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Balboa",
-        "Lindy"
+        "Balboa"
       ]
     },
     "events": {
@@ -2932,6 +2931,25 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "balboa night live balbozzi": {
+        "organizer": null,
+        "city": "Pistoia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14",
+        "stili": [
+          "Balboa"
         ]
       }
     }
@@ -11092,10 +11110,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Shag",
-        "SoloJazz"
+        "Lindy"
       ]
     },
     "events": {
@@ -11135,6 +11150,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "carro in swing the christmas ball con daisy marcello el maldito dj": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
@@ -14127,6 +14161,25 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-13"
+      },
+      "holy swing night spirit swing band": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -20367,7 +20420,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing night i swingin monkey tornano all arci grossoni": {
@@ -20384,6 +20440,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "social swing slow drag note calde per il dopo natale": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
@@ -68526,6 +68601,43 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-14"
+      }
+    }
+  },
+  "swing tonic napoli e swingout napoli|napoli": {
+    "default": {
+      "organizer": "Swing Tonic Napoli e Swingout - Napoli",
+      "city": "Napoli",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "enchantment under the sea": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
