@@ -68641,5 +68641,341 @@
         ]
       }
     }
+  },
+  "jason fenton marissa thorburn e albany swing dancing|albany": {
+    "default": {
+      "organizer": "Jason Fenton, Marissa Thorburn e Albany Swing Dancing",
+      "city": "Albany",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "wednesday night swing and blues at the cbh": {
+        "organizer": null,
+        "city": "Albany",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "The City Beer Hall",
+        "address": "42 Howard Street",
+        "lat": 42.649651,
+        "lng": -73.754905,
+        "geocodedAddress": "42 Howard Street",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «The City Beer Hall42 Howard Street, Albany, United States»; fonte: https://allevents.in/albany/albany-wednesday-nite-swing-and-blues-dance/100001985393909629?slot=2026-10-07+19%3A00",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "decadance|wiesbaden": {
+    "default": {
+      "organizer": "DecaDance",
+      "city": "Wiesbaden",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "riverside swing": {
+        "organizer": null,
+        "city": "Wiesbaden",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "kunia cultural hub|thessaloniki": {
+    "default": {
+      "organizer": "Kunia Cultural Hub",
+      "city": "Thessaloníki",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "friday swing dance social maieftirio": {
+        "organizer": null,
+        "city": "Thessaloníki",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "hobnob e jump n jive athens swing team|ilioupoli": {
+    "default": {
+      "organizer": "Hobnob e Jump n Jive Athens Swing Team",
+      "city": "Ilioúpoli",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "a christmas swing social dance party shows": {
+        "organizer": null,
+        "city": "Ilioúpoli",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": "Oazis",
+        "address": "Zan Moreas 1",
+        "lat": 37.9633067,
+        "lng": 23.7227043,
+        "geocodedAddress": "Zan Moreas 1",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «A Christmas Swing! - Social Dance Party & Shows - Oazis - Sabato 19 dicembre 2026, 21:00, Zan Moreas 1, 11741 Athens, Greece.»; fonte: https://oazis.app/it/evento/a-christmas-swing-social-dance-party-shows",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "trippplestep|thessaloniki": {
+    "default": {
+      "organizer": "TripppleStep",
+      "city": "Thessaloníki",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues and swing social night with live music": {
+        "organizer": null,
+        "city": "Thessaloníki",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "mariangela salichou lori kougioumtzian e altri 2|athens": {
+    "default": {
+      "organizer": "Mariangela Salichou, Lori Kougioumtzian e altri 2",
+      "city": "Athens",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas dinner party": {
+        "organizer": null,
+        "city": "Athens",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing dance cumbria|penrith": {
+    "default": {
+      "organizer": "Swing Dance Cumbria",
+      "city": "Penrith",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the triple step social": {
+        "organizer": null,
+        "city": "Penrith",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing tyne e swing tyne|newcastle upon tyne": {
+    "default": {
+      "organizer": "Swing Tyne e Swing Tyne!",
+      "city": "Newcastle upon Tyne",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "newcastle lindy festival": {
+        "organizer": null,
+        "city": "Newcastle upon Tyne",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "marcel bruelisauer e boogie bern|bern": {
+    "default": {
+      "organizer": "Marcel Bruelisauer e Boogie Bern",
+      "city": "Bern",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rock the boogie tanzstudio bailas": {
+        "organizer": null,
+        "city": "Bern",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15"
+      }
+    }
   }
 }
