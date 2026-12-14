@@ -29286,6 +29286,44 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-12"
+      },
+      "tag der offenen tur im vintage club": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": "Vintage Club",
+        "address": "Sonnenstr. 12b / III Rgb.",
+        "lat": 48.1370372,
+        "lng": 11.5639411,
+        "geocodedAddress": "Sonnenstr. 12b / III Rgb.",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-14 locale 'Vintage Club' trovato sulla mappa; il testo dice: «Vintage Club Zugang über City-Kino Passage Sonnenstr. 12b / III Rgb., 80331 München»; fonte: http://www.vintage-club.de",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "fifties record hop die 50s traditionsveranstaltung seit": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": "Vintage Club",
+        "address": "Sonnenstr. 12b",
+        "lat": 48.1369392,
+        "lng": 11.5637689,
+        "geocodedAddress": "Sonnenstr. 12b",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «Zugang über City-Kino Passage Sonnenstr. 12b / III Rgb., 80331 München»; fonte: http://www.vintage-club.de",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -68308,6 +68346,122 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-14 locale 'Whitchurch Library Gardens' trovato sulla mappa; il testo dice: «return of the Annual Vintage For Victory weekend at The Library Gardens in Whitchurch Village, a leafy suburb of Cardiff»; fonte: http://www.vintageforvictory.co.uk"
+      }
+    }
+  },
+  "kmita swing e klub spotkan poczta g owna|krakow": {
+    "default": {
+      "organizer": "KMiTa Swing e Klub Spotkań Poczta Główna",
+      "city": "Kraków",
+      "country": "Poland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingowa potancowka na poczcie wyjatkowo wtorek": {
+        "organizer": null,
+        "city": "Kraków",
+        "country": "Poland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "chris ziegler|limerick": {
+    "default": {
+      "organizer": "Chris Ziegler",
+      "city": "Limerick",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jump jive swing dance social": {
+        "organizer": null,
+        "city": "Limerick",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "danse swing canada studio 88 swing e altri 3|montreal": {
+    "default": {
+      "organizer": "Danse Swing Canada, Studio 88 Swing e altri 3",
+      "city": "Montréal",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jazz hot live escape your family avec p l et les oopin doopin boys": {
+        "organizer": null,
+        "city": "Montréal",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-14",
+        "stili": [
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   }
