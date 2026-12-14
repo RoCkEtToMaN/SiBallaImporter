@@ -11925,7 +11925,8 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
-        "geminiNonTrovato": "2026-11-18"
+        "geminiNonTrovato": "2026-11-18",
+        "agenteNonTrovato": "2026-12-14"
       }
     }
   },
@@ -23217,16 +23218,15 @@
         "city": "Riga",
         "country": "Latvia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Riga Islande Hotel",
+        "address": "2 Kipsalas street",
+        "lat": 56.9513098,
+        "lng": 24.0840346,
+        "geocodedAddress": "2 Kipsalas street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "geminiNonTrovato": "2026-11-12",
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «Riga Islande Hotel. 2 Kipsalas street, Riga, Latvia-1048.»; fonte: https://www.facebook.com/events/riga-islande-hotel/riga-swing-back-2027/1043299794806502",
         "stili": [
           "Lindy"
         ]
@@ -24090,6 +24090,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -42227,6 +42228,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
