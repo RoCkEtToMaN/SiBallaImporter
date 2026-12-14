@@ -50929,6 +50929,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy",
           "Shag"
@@ -56043,6 +56044,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
@@ -59091,15 +59093,15 @@
         "city": "Indianapolis",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Indiana Landmarks Center",
+        "address": "1201 Central Ave",
+        "lat": 39.7833039,
+        "lng": -86.1489199,
+        "geocodedAddress": "1201 Central Ave",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «Back Home Again will be held at the gorgeous Indiana Landmarks Center’s Cook Theater in the heart of Indianapolis’s historic Old Northside neighborhood. Address…»; fonte: https://www.backhomeagain.dance/venues-2026",
         "stili": [
           "Lindy"
         ]
@@ -61800,6 +61802,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy"
         ]
