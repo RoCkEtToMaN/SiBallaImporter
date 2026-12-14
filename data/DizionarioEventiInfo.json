@@ -9757,6 +9757,26 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "il circolo dello swing the fuzzy dice live show e lucio vallisnery dj set": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Circolo Cittadino",
+        "address": "Via XX Settembre 2",
+        "lat": 43.6156972,
+        "lng": 13.5054162,
+        "geocodedAddress": "Via XX Settembre 2",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «DOVE: Circolo Cittadino – Via XX Settembre 2, Jesi»; fonte: https://sugar-swing-asd.s2.yapla.com/it/event-136434",
+        "stili": [
+          "Blues",
+          "Lindy",
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -10977,6 +10997,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-14",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -68118,6 +68139,83 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-13 locale 'Complexe sportif Marcel Paul' trovato sulla mappa; il testo dice: «Complexe sportif Paul Bourzac · Aubière»; fonte: https://app.dansemanager.fr/e/volcano-swing-clermont/2027"
+      }
+    }
+  },
+  "felt music club school|roma": {
+    "default": {
+      "organizer": "FELT MUSIC Club & School",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingin felt": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Felt Music Club",
+        "address": "via degli Ausoni 84",
+        "lat": 41.8965279,
+        "lng": 12.5185979,
+        "geocodedAddress": "via degli Ausoni 84",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «Ci trovi a via degli Ausoni 84, Roma»; fonte: https://www.linkedin.com/company/felt-music-club-%26-school",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "glasgow lindyhoppers e glasgow lindyhoppers|glasgow city": {
+    "default": {
+      "organizer": "Glasgow Lindyhoppers e Glasgow Lindyhoppers",
+      "city": "Glasgow City",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "swing dance free taster night": {
+        "organizer": null,
+        "city": "Glasgow City",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": "Sloans Ballroom",
+        "address": "108 Argyle St",
+        "lat": 55.8584929,
+        "lng": -4.2537308,
+        "geocodedAddress": "108 Argyle St",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-14 via confermata dalla mappa; il testo dice: «Venue : Woodside Halls, 36 Glenfarg St, Glasgow G20 7QE — temporarily, while Sloans is unavailable. We expect to be back at Sloans Ballroom, 108 Argyle St»; fonte: https://www.glasgowlindyhoppers.co.uk/classes",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
