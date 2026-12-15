@@ -70206,11 +70206,50 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Balboa",
           "Lindy",
           "Shag",
           "SoloJazz"
+        ]
+      }
+    }
+  },
+  "danz swing officina|catania": {
+    "default": {
+      "organizer": "Danz Swing Officina",
+      "city": "Catania",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jump for joy christmas": {
+        "organizer": null,
+        "city": "Catania",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
         ]
       }
     }
