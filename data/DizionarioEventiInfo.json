@@ -70168,5 +70168,51 @@
         "notes": "2026-12-15 locale 'Pasadena City Hall' trovato sulla mappa; il testo dice: «LocationFor all classes and dances - Grace Hall73 N. Hill Ave., Pasadena, CA 91106 (Behind Hill Avenue Grace Lutheran Church)»; fonte: http://www.PBDA.dance"
       }
     }
+  },
+  "happy feet|perugia": {
+    "default": {
+      "organizer": "Happy Feet",
+      "city": "Perugia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy",
+        "Shag",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "swing bells": {
+        "organizer": null,
+        "city": "Perugia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag",
+          "SoloJazz"
+        ]
+      }
+    }
   }
 }
