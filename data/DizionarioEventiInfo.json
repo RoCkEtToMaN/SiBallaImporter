@@ -49504,6 +49504,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -69319,15 +69320,15 @@
         "city": "Blackpool",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Blackpool Tower Ballroom",
+        "address": "FY1 4BJ",
+        "lat": 53.8158944,
+        "lng": -3.0552392,
+        "geocodedAddress": "FY1 4BJ",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «Location Blackpool Tower Ballroom, FY1 4BJ»; fonte: https://buytickets.at/vintagespotlight/2531012",
         "stili": [
           "Lindy"
         ]
@@ -69365,7 +69366,84 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing cats italy|roma": {
+    "default": {
+      "organizer": "Swing Cats Italy",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "harry xmas": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "hot swing club firenze|firenze": {
+    "default": {
+      "organizer": "Hot Swing Club - Firenze",
+      "city": "Firenze",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "hot swing club dinner experience w live natty congeroo gennaio renny club": {
+        "organizer": null,
+        "city": "Firenze",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Renny Club",
+        "address": "Via Francesco Baracca",
+        "lat": 43.7870791,
+        "lng": 11.2257795,
+        "geocodedAddress": "Via Francesco Baracca",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-15 locale 'Renny Club' scritto nel titolo, trovato sulla mappa come 'Renny Club'; fonte: titolo dell'evento + mappa",
+        "stili": [
+          "Charleston",
           "Lindy"
         ]
       }
