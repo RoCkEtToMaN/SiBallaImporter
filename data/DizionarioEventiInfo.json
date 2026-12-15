@@ -757,6 +757,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "merry swing christmas party": {
+        "organizer": null,
+        "city": "Catania",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15"
       }
     }
   },
@@ -44658,6 +44674,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "christmas is coming swing social dance": {
+        "organizer": null,
+        "city": "Cagliari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15"
       }
     }
   },
@@ -69678,6 +69710,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -69715,6 +69748,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -69755,6 +69789,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -70019,6 +70054,44 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "bacha swing|clermont ferrand": {
+    "default": {
+      "organizer": "Bacha Swing",
+      "city": "Clermont-Ferrand",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bacha swing festival": {
+        "organizer": null,
+        "city": "Clermont-Ferrand",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Balboa"
         ]
       }
     }
