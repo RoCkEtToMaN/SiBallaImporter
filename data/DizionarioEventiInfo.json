@@ -69575,6 +69575,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Shag"
         ]
@@ -70064,15 +70065,15 @@
         "city": "Long Beach",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "S.S. Lane Victory",
+        "address": "2400 Miner St.",
+        "lat": 33.7690164,
+        "lng": -118.191604,
+        "geocodedAddress": "2400 Miner St.",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «Located on Berth 52 • 2400 Miner St., San Pedro, California»; fonte: https://www.buytickets.at/losangelesharborhop/2506880",
         "stili": [
           "Lindy"
         ]
