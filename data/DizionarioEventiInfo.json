@@ -27127,7 +27127,13 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Blues",
+        "Shag",
+        "Lindy"
+      ]
     },
     "events": {
       "balooze party": {
@@ -27148,6 +27154,25 @@
           "Balboa",
           "Blues",
           "Shag"
+        ]
+      },
+      "the swing rabbit": {
+        "organizer": null,
+        "city": "Venezia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -69444,6 +69469,555 @@
         "notes": "2026-12-15 locale 'Renny Club' scritto nel titolo, trovato sulla mappa come 'Renny Club'; fonte: titolo dell'evento + mappa",
         "stili": [
           "Charleston",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "atomic ballroom|santa ana": {
+    "default": {
+      "organizer": "Atomic Ballroom",
+      "city": "Santa Ana",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "shuffle swing swing dance lessons social dancing atomic ballroom": {
+        "organizer": null,
+        "city": "Santa Ana",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "collegiate shag beginning bootcamp sarah jeremy atomic ballroom": {
+        "organizer": null,
+        "city": "Santa Ana",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Shag"
+        ]
+      }
+    }
+  },
+  "asi lang edens heaven e paul j hermelin|glendale": {
+    "default": {
+      "organizer": "Asi Lang, Edens Heaven e Paul J. Hermelin",
+      "city": "Glendale",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "snow ball social the holiday 50s 60s dance at brews brothers in burbank wed from 10pm": {
+        "organizer": null,
+        "city": "Glendale",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "netter abouser|paderborn": {
+    "default": {
+      "organizer": "Netter Abouser",
+      "city": "Paderborn",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "pader swing": {
+        "organizer": null,
+        "city": "Paderborn",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "vittoria social cafe viterbo|viterbo": {
+    "default": {
+      "organizer": "Vittoria Social Cafè - Viterbo",
+      "city": "Viterbo",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lo swing torna al vittoria social cafe": {
+        "organizer": null,
+        "city": "Viterbo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "veejay mhappic|bari": {
+    "default": {
+      "organizer": "VeeJay Mhappic",
+      "city": "Bari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing dance night": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "lindygroove|pasadena": {
+    "default": {
+      "organizer": "LindyGroove",
+      "city": "Pasadena",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindygroove holiday party": {
+        "organizer": null,
+        "city": "Pasadena",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "circolo zoo|udine": {
+    "default": {
+      "organizer": "Circolo ZOO",
+      "city": "Udine",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "the christmas swing pratica": {
+        "organizer": null,
+        "city": "Udine",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "stefanie pepping and the sassafras swing set|dallas": {
+    "default": {
+      "organizer": "Stefanie Pepping and the Sassafras Swing Set",
+      "city": "Dallas",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "holiday swing brunch nova": {
+        "organizer": null,
+        "city": "Dallas",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cooper tomasick geno blackmun e altri 2|bell gardens": {
+    "default": {
+      "organizer": "Cooper Tomasick, Geno Blackmun e altri 2",
+      "city": "Bell Gardens",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "winter dance party cochran club legion post": {
+        "organizer": null,
+        "city": "Bell Gardens",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "l a jitterbug swing dance academy e stephen edward sayer|los angeles": {
+    "default": {
+      "organizer": "L.A. Jitterbug Swing Dance Academy e Stephen Edward Sayer",
+      "city": "Los Angeles",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingin soul christmas": {
+        "organizer": null,
+        "city": "Los Angeles",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "motivo l a natalie hanna mendoza e altri 4|los angeles": {
+    "default": {
+      "organizer": "Motivo L.A., Natalie Hanna Mendoza e altri 4",
+      "city": "Los Angeles",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "club velvet natalie hanna mendoza the tinsel tigers": {
+        "organizer": null,
+        "city": "Los Angeles",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "old towne swing|anaheim": {
+    "default": {
+      "organizer": "Old Towne Swing",
+      "city": "Anaheim",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "old towne swing christmas with dave stuckey the hot house gang": {
+        "organizer": null,
+        "city": "Anaheim",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing baie des chaleurs|gaspesie iles de la madeleine": {
+    "default": {
+      "organizer": "Swing Baie-des-Chaleurs",
+      "city": "Gaspésie–Îles-de-la-Madeleine",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "a swing": {
+        "organizer": null,
+        "city": "Gaspésie–Îles-de-la-Madeleine",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "los angeles harbor hop elise m roth e kamrin ortiz|long beach": {
+    "default": {
+      "organizer": "Los Angeles Harbor Hop, Elise M Roth e Kamrin Ortiz",
+      "city": "Long Beach",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "6th annual los angeles harbor hop": {
+        "organizer": null,
+        "city": "Long Beach",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
           "Lindy"
         ]
       }
