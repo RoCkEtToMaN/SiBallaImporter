@@ -3111,6 +3111,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "ugly sweater christmas party": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15"
       }
     }
   },
@@ -69932,15 +69948,15 @@
         "city": "Los Angeles",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Motivo LA",
+        "address": "3509 Casitas Avenue",
+        "lat": 34.1118706,
+        "lng": -118.2470367,
+        "geocodedAddress": "3509 Casitas Avenue",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «address\":\"3509 Casitas Avenue\\nLos Angeles, CA, 90039\\nUnited States»; fonte: https://elmotivola.com",
         "stili": [
           "Lindy"
         ]
@@ -69978,6 +69994,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -70015,6 +70032,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
