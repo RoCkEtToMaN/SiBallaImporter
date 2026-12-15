@@ -28566,6 +28566,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "merry xmas party villa torchi": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15"
       }
     }
   },
