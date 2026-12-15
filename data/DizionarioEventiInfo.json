@@ -68823,6 +68823,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -68860,6 +68861,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -68888,15 +68890,15 @@
         "city": "Penrith",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Sergeant Collier",
+        "address": "Crown Square",
+        "lat": 54.6625286,
+        "lng": -2.750756,
+        "geocodedAddress": "Crown Square",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «Sergeant Collier, Crown Square, Penrith, CA11 7AB»; fonte: https://www.facebook.com/events/sergeant-collier-crown-square-penrith-ca11-7ab/the-triple-step-social/4478938962323927",
         "stili": [
           "Lindy"
         ]
@@ -68937,6 +68939,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
