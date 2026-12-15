@@ -19400,6 +19400,24 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "swingin avernum christmas dance time": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -20434,6 +20452,25 @@
         "notes": null,
         "stili": [
           "Lindy"
+        ]
+      },
+      "xmas night party swing lab": {
+        "organizer": null,
+        "city": "Latina",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Shag"
         ]
       }
     }
@@ -44668,6 +44705,22 @@
           "Lindy",
           "Blues"
         ]
+      },
+      "natale in centrale": {
+        "organizer": null,
+        "city": "Latina",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15"
       }
     }
   },
@@ -70236,6 +70289,82 @@
       "jump for joy christmas": {
         "organizer": null,
         "city": "Catania",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing dance trento|trento": {
+    "default": {
+      "organizer": "Swing Dance Trento",
+      "city": "Trento",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas party swing dance trento": {
+        "organizer": null,
+        "city": "Trento",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "summer jamboree dance academy|ancona": {
+    "default": {
+      "organizer": "Summer Jamboree Dance Academy",
+      "city": "Ancona",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rockin around the christmas tree christmas dance party": {
+        "organizer": null,
+        "city": "Ancona",
         "country": "Italia",
         "eventCount": null,
         "venueName": null,
