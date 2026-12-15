@@ -25385,7 +25385,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swing time al nazionale dal waiting for christmas": {
@@ -25402,6 +25405,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "swing time con fatma vinyl dj": {
+        "organizer": null,
+        "city": "Torino",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -69138,7 +69160,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-15"
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -70365,6 +70390,44 @@
       "rockin around the christmas tree christmas dance party": {
         "organizer": null,
         "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing dance forever|lecce": {
+    "default": {
+      "organizer": "Swing Dance Forever",
+      "city": "Lecce",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "social di natale in piazza vittoria": {
+        "organizer": null,
+        "city": "Lecce",
         "country": "Italia",
         "eventCount": null,
         "venueName": null,
