@@ -6698,6 +6698,30 @@
     "motivo": "Gemini: serata e anche workshop. Pratica di ballo per Shag assimilata alle practice night.",
     "quando": "2026-12-02"
   },
+  "2026-12-14|december date change collegiate shag dance practice|give shag a hoot e molly mccarthy|portland": {
+    "data": "2026-12-14",
+    "scheda": "Serate",
+    "titolo": "DECEMBER DATE CHANGE: Collegiate Shag Dance Practice",
+    "organizzatore": "Give Shag a Hoot e Molly McCarthy",
+    "citta": "Portland",
+    "link": "https://www.facebook.com/profile.php?id=61591633585137",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-15"
+  },
+  "2026-12-14|fast feet muntpunt stadsoase|emilie maccarini|brussels": {
+    "data": "2026-12-14",
+    "scheda": "Serate",
+    "titolo": "Fast Feet @ Muntpunt Stadsoase",
+    "organizzatore": "Emilie Maccarini",
+    "citta": "Brussels",
+    "link": "https://www.facebook.com/emilie.maccarini",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-15"
+  },
   "2026-12-14|fast feet muntpunt stadsoase|emilie maccarini|brussels capital": {
     "data": "2026-12-14",
     "titolo": "Fast Feet @ Muntpunt Stadsoase",
@@ -6726,7 +6750,8 @@
     "link": "https://www.facebook.com/bauke.van.der.heijden",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-15"
   },
   "2026-12-14|monday night swing|santa fe swing e elli hindmarch|santa fe": {
     "data": "2026-12-14",
@@ -6749,6 +6774,18 @@
     "motivo": "Gemini: serata e anche workshop. Serata speciale con taster introduttivo e musica dal vivo.",
     "quando": "2026-12-02"
   },
+  "2026-12-14|special social dance with taster talk and live band pol belardi friends come a la maison|swing dance luxembourg asbl|luxembourg": {
+    "data": "2026-12-14",
+    "scheda": "Serate",
+    "titolo": "Special Social Dance with taster, talk and LIVE Band \"Pol Belardi & friends\" @ Come à la maison",
+    "organizzatore": "Swing Dance Luxembourg ASBL",
+    "citta": "Luxembourg",
+    "link": "https://www.facebook.com/swingdanceluxembourg",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-15"
+  },
   "2026-12-14|sunday swing dance lesson and social dance|starkville swing dance|starkville": {
     "data": "2026-12-14",
     "titolo": "Sunday swing dance - lesson and social dance",
@@ -6769,6 +6806,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-14|swingshoes christmas party|swingshoes|copenhagen": {
+    "data": "2026-12-14",
+    "scheda": "Serate",
+    "titolo": "Swingshoes Christmas Party",
+    "organizzatore": "SwingShoes",
+    "citta": "Copenhagen",
+    "link": "https://swingshoes.dk/events/swingshoes-christmas-party-2026",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-15"
   },
   "2026-12-15|amphi daure la la land avec l association caen ca swing|cinema lux caen ca swing e universite de caen normandie|normandy": {
     "data": "2026-12-15",
