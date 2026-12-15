@@ -69827,6 +69827,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -69864,6 +69865,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -69901,6 +69903,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
         ]
@@ -70089,10 +70092,45 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy",
           "Balboa"
         ]
+      }
+    }
+  },
+  "pasadena ballroom dance association|pasadena": {
+    "default": {
+      "organizer": "Pasadena Ballroom Dance Association",
+      "city": "Pasadena",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "pbda s annual holiday dance w lil mo the dynaflos extra festivities fun saturday dec 19th": {
+        "organizer": null,
+        "city": "Pasadena",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "Grace Hall",
+        "address": "73 N. Hill Ave.",
+        "lat": 29.6916727,
+        "lng": -95.1961981,
+        "geocodedAddress": "73 N. Hill Ave.",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-15 locale 'Pasadena City Hall' trovato sulla mappa; il testo dice: «LocationFor all classes and dances - Grace Hall73 N. Hill Ave., Pasadena, CA 91106 (Behind Hill Avenue Grace Lutheran Church)»; fonte: http://www.PBDA.dance"
       }
     }
   }
