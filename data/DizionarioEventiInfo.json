@@ -49489,6 +49489,24 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "cardiff summer swing out": {
+        "organizer": null,
+        "city": "Cardiff",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -68978,6 +68996,378 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-15"
+      }
+    }
+  },
+  "stompin the blues|london": {
+    "default": {
+      "organizer": "Stompin' The Blues",
+      "city": "London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "stompin the blues xmas party with live music from the zuzu kings": {
+        "organizer": null,
+        "city": "London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "david and kim s juke joint|ventura": {
+    "default": {
+      "organizer": "David and Kim's Juke Joint",
+      "city": "Ventura",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "holiday swing dance party and snack style potluck": {
+        "organizer": null,
+        "city": "Ventura",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "nighthawks club e uptown swing|london": {
+    "default": {
+      "organizer": "Nighthawks Club e Uptown Swing",
+      "city": "London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "mini nighthawks a christmas special": {
+        "organizer": null,
+        "city": "London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "upstairs at the ritzy swing patrol london e altri 2|london": {
+    "default": {
+      "organizer": "Upstairs at the Ritzy, Swing Patrol London e altri 2",
+      "city": "London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blues at the ritzy christmas party feat the cinelli brothers": {
+        "organizer": null,
+        "city": "London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "tony stickland|bolton": {
+    "default": {
+      "organizer": "Tony Stickland",
+      "city": "Bolton",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "bolton hepcat hop christmas party": {
+        "organizer": null,
+        "city": "Bolton",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-15",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "the bedford swingland dance classes events windsor e altri 8|london": {
+    "default": {
+      "organizer": "The Bedford, Swingland Dance Classes & Events, Windsor e altri 8",
+      "city": "London",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "new year s eve at the club": {
+        "organizer": null,
+        "city": "London",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cheltenhamswing dance|cheltenham": {
+    "default": {
+      "organizer": "CheltenhamSwing.Dance",
+      "city": "Cheltenham",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "new year social dance in andoversford": {
+        "organizer": null,
+        "city": "Cheltenham",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": "Andoversford Village Hall",
+        "address": "Crossfields",
+        "lat": 51.8995685,
+        "lng": -2.0711559,
+        "geocodedAddress": "Crossfields",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «Venue Andoversford Village Hall, Crossfields, Andoversford, Cheltenham, GL54 4LE.»; fonte: https://cheltenhamswing.dance/2026/01/910-jan-2027-jo-james",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "mersey swing|liverpool": {
+    "default": {
+      "organizer": "Mersey Swing",
+      "city": "Liverpool",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "mersey swing winter ball": {
+        "organizer": null,
+        "city": "Liverpool",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": "St Bride's Church",
+        "address": "Percy Street",
+        "lat": 53.3972326,
+        "lng": -2.9695519,
+        "geocodedAddress": "Percy Street",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-15 via confermata dalla mappa; il testo dice: «Catch them at our Winter Ball on Friday 5th February at the gorgeous St Bride's Church on Percy Street.»; fonte: https://www.facebook.com/merseyswing",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "marie mccahery|blackpool": {
+    "default": {
+      "organizer": "Marie McCahery",
+      "city": "Blackpool",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blackpool tower vintage swing dance": {
+        "organizer": null,
+        "city": "Blackpool",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "cheshire swing cats|preston": {
+    "default": {
+      "organizer": "Cheshire Swing Cats",
+      "city": "Preston",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "cheshire swing cats 10th birthday bash": {
+        "organizer": null,
+        "city": "Preston",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
