@@ -8137,6 +8137,18 @@
     "motivo": "Gemini: Gli eventi di country dance sono esclusi dal calendario.",
     "quando": "2026-12-04"
   },
+  "2026-12-19|aspettando il natale a nizza|old wild west country western dance music|asti": {
+    "data": "2026-12-19",
+    "scheda": "Serate",
+    "titolo": "ASPETTANDO IL NATALE A NIZZA",
+    "organizzatore": "Old Wild West Country Western Dance & Music",
+    "citta": "Asti",
+    "link": "https://www.facebook.com/share/1GF4Hkyeom/",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 15/12/2026: L'evento è organizzato da Old Wild West Country Western Dance & Music ed è un evento di country dance, quindi non fa parte degli stili swing (regola curatore: Country è no).. Fonti: https://www.facebook.com/share/1GF4Hkyeom/",
+    "quando": "2026-12-15"
+  },
   "2026-12-19|bad santa swing dance with the fabulettes|gottaswing|fairfax county": {
     "data": "2026-12-19",
     "titolo": "Bad Santa Swing Dance with THE FABULETTES",
@@ -8978,6 +8990,17 @@
     "chi": "gemini",
     "quando": "2026-12-15"
   },
+  "2026-12-20|country afternoon at fondazione santa caterina imola|western academy|bologna": {
+    "data": "2026-12-20",
+    "titolo": "Country Afternoon at Fondazione Santa Caterina Imola",
+    "organizzatore": "Western Academy",
+    "citta": "Bologna",
+    "link": "https://www.westernacademy.it/",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
+    "quando": "2026-12-15"
+  },
   "2026-12-20|fifties record hop die 50s traditionsveranstaltung seit|vintage club|munich": {
     "data": "2026-12-20",
     "titolo": "Fifties Record Hop - die 50s Traditionsveranstaltung seit 1972",
@@ -9569,6 +9592,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-23|merry xmas party villa torchi|simona francia|bologna": {
+    "data": "2026-12-23",
+    "titolo": "Merry Xmas Party - Villa Torchi",
+    "organizzatore": "Simona Francia",
+    "citta": "Bologna",
+    "link": "https://www.facebook.com/share/196buFragh/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-15"
+  },
   "2026-12-23|merry xmas party villa torschi|simona francia|bologna": {
     "data": "2026-12-23",
     "titolo": "Merry Xmas Party - Villa Torschi",
@@ -9989,6 +10022,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-27|christmas time villa la meridiana di casalecchio bo|western academy|bologna": {
+    "data": "2026-12-27",
+    "titolo": "Christmas Time @Villa La Meridiana di Casalecchio (BO)",
+    "organizzatore": "Western Academy",
+    "citta": "Bologna",
+    "link": "https://www.facebook.com/share/1D4q8wihfv/",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
+    "quando": "2026-12-15"
   },
   "2026-12-27|december west coast swing social dance at the way you move|the way you move|escambia county": {
     "data": "2026-12-27",
