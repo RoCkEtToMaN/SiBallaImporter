@@ -7459,6 +7459,25 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "hague hoppers social swing dance at open amare": {
+        "organizer": null,
+        "city": "South Holland",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -71211,6 +71230,79 @@
       "serata boogie woogie": {
         "organizer": null,
         "city": "Modena",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16"
+      }
+    }
+  },
+  "dancing with shannon bill charmin michelle s fan page e altri 3|minneapolis": {
+    "default": {
+      "organizer": "Dancing with Shannon & Bill, Charmin Michelle's Fan Page e altri 3",
+      "city": "Minneapolis",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "charmin michelle swing combo at swing dance wednesday": {
+        "organizer": null,
+        "city": "Minneapolis",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing al teatro|cosenza": {
+    "default": {
+      "organizer": "Swing al teatro",
+      "city": "Cosenza",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas swing concerto e social dance": {
+        "organizer": null,
+        "city": "Cosenza",
         "country": "Italia",
         "eventCount": null,
         "venueName": null,
