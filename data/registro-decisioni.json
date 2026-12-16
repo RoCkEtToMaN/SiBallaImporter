@@ -9694,6 +9694,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival o evento di più giorni con stili swing.",
     "quando": "2026-12-15"
   },
+  "2026-12-20|swing blues night big harp blues band|vinile torino|torino": {
+    "data": "2026-12-20",
+    "titolo": "Swing & Blues Night \\ Big Harp Blues Band",
+    "organizzatore": "Vinile Torino",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/viniletorino",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
+  },
   "2026-12-20|swing corner|ville d angers|angers": {
     "data": "2026-12-20",
     "titolo": "Swing Corner",
@@ -10707,6 +10717,28 @@
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
   },
+  "2026-12-29|raffaele kohler band|spirit de milan|milano": {
+    "data": "2026-12-29",
+    "titolo": "Raffaele Kohler Band",
+    "organizzatore": "Spirit de Milan",
+    "citta": "Milano",
+    "link": "https://spiritdemilan.it/ristorante",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
+  },
+  "2026-12-29|rovigo accesa p airplanes live|p 51 airplanes|rovigo": {
+    "data": "2026-12-29",
+    "scheda": "Serate",
+    "titolo": "ROVIGO ACCESA - P-51 Airplanes live",
+    "organizzatore": "P-51 Airplanes",
+    "citta": "Rovigo",
+    "link": "https://www.facebook.com/p51airplanes",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 17/12/2026: Concerto rockabilly/swing della band senza social dance swing esplicita nel contesto natalizio..",
+    "quando": "2026-12-17"
+  },
   "2026-12-29|serata boogie woogie|boogie base|modena": {
     "data": "2026-12-29",
     "titolo": "Serata Boogie Woogie",
@@ -11251,6 +11283,16 @@
     "chi": "gemini",
     "motivo": "Gemini: Party rockabilly e rock'n'roll senza social dance swing esplicita.",
     "quando": "2026-12-09"
+  },
+  "2027-01-05|shake that swing|swingin up academy|prato": {
+    "data": "2027-01-05",
+    "titolo": "Shake that SWING",
+    "organizzatore": "Swingin’ Up Academy",
+    "citta": "Prato",
+    "link": "https://shorturl.at/cioGw",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
   },
   "2027-01-05|swing boogie|fantasy rock|bologna": {
     "data": "2027-01-05",
@@ -12867,6 +12909,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Dance festival incentrato sullo stile Blues.",
     "quando": "2026-12-04"
+  },
+  "2027-02-12|save the date connection sessions wcs intensive weekend|eastonswing e lee easton|london": {
+    "data": "2027-02-12",
+    "titolo": "SAVE THE DATE | Connection Sessions | WCS Intensive Weekend",
+    "organizzatore": "EastonSwing e Lee Easton",
+    "citta": "London",
+    "link": "https://www.facebook.com/EastonSwing",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-17"
   },
   "2027-02-12|west caen swing 3eme|danse avec moi west caen swing e sylvain vimond|normandy": {
     "data": "2027-02-12",
@@ -16054,6 +16107,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-06"
+  },
+  "2027-08-13|balboario summer camp|balboario|brescia": {
+    "data": "2027-08-13",
+    "titolo": "BALBOARIO SUMMER CAMP",
+    "organizzatore": "Balboario",
+    "citta": "Brescia",
+    "link": "https://www.facebook.com/profile.php?id=61587118101620",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Camp estivo di più giorni dedicato al Balboa con serate",
+    "quando": "2026-12-17"
   },
   "2027-08-13|dixie swing festival weiz|dixie swingfestival weiz aut|bezirk weiz": {
     "data": "2027-08-13",
