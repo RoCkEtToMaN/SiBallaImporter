@@ -71184,9 +71184,45 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-16",
         "stili": [
           "Blues"
         ]
+      }
+    }
+  },
+  "boogie base|modena": {
+    "default": {
+      "organizer": "Boogie Base",
+      "city": "Modena",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "serata boogie woogie": {
+        "organizer": null,
+        "city": "Modena",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16"
       }
     }
   }
