@@ -4332,6 +4332,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "switch the beat festa di natale": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -7546,6 +7565,25 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "christmas social dance": {
+        "organizer": null,
+        "city": "Palermo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -27322,7 +27360,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "balboa meeting": {
@@ -27339,6 +27380,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-16",
         "stili": [
           "Balboa"
         ]
@@ -48520,8 +48562,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa"
+        "Lindy"
       ]
     },
     "events": {
@@ -48559,6 +48600,25 @@
         "notes": null,
         "stili": [
           "Balboa",
+          "Lindy"
+        ]
+      },
+      "musicalita live band": {
+        "organizer": null,
+        "city": "Cesena",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
           "Lindy"
         ]
       }
@@ -70775,6 +70835,115 @@
         "stili": [
           "Blues"
         ]
+      }
+    }
+  },
+  "dusty jazz trapani|trapani": {
+    "default": {
+      "organizer": "Dusty Jazz Trapani",
+      "city": "Trapani",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dusty trapani parade winter": {
+        "organizer": null,
+        "city": "Trapani",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "yerevan swing dance|kentron": {
+    "default": {
+      "organizer": "Yerevan Swing Dance",
+      "city": "Kentron",
+      "country": "Armenia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "last swing party of the year": {
+        "organizer": null,
+        "city": "Kentron",
+        "country": "Armenia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "andreas rico junger|modling": {
+    "default": {
+      "organizer": "Andreas Rico Jünger",
+      "city": "Mödling",
+      "country": "Austria",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rock this christmas swing this christmas": {
+        "organizer": null,
+        "city": "Mödling",
+        "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16"
       }
     }
   }
