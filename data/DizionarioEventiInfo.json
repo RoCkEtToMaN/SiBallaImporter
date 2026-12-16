@@ -70586,5 +70586,196 @@
         ]
       }
     }
+  },
+  "cafe ray e swing helsingborg|helsingborg": {
+    "default": {
+      "organizer": "Cafe Ray e Swing Helsingborg",
+      "city": "Helsingborg",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing helsingborg dance night nr": {
+        "organizer": null,
+        "city": "Helsingborg",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": "Cafe Ray",
+        "address": "Södra Storgatan 39A",
+        "lat": 56.0447095,
+        "lng": 12.6999359,
+        "geocodedAddress": "Södra Storgatan 39A",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-16 via confermata dalla mappa; il testo dice: «Cafe Ray - HepTown - SWING HELSINGBORG DANCE NIGHT – NR:17. December 19, 2026 @ 19:00 - 21:00. Södra Storgatan 39A, 25223 Helsingborg, Sweden Södra Storgatan 39…»; fonte: https://www.heptown.com/organizer/cafe-ray",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "socal westy|los angeles": {
+    "default": {
+      "organizer": "SoCal Westy",
+      "city": "Los Angeles",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "blackout fridays instructor sam vaden dj frizz byob": {
+        "organizer": null,
+        "city": "Los Angeles",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "sharlot sharlot e swing affair saturday sas|costa mesa": {
+    "default": {
+      "organizer": "Sharlot Sharlot e Swing Affair Saturday (SAS)",
+      "city": "Costa Mesa",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "swing affair saturday sas with kyle sarah holiday cheer": {
+        "organizer": null,
+        "city": "Costa Mesa",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "SAS",
+        "address": "Bristol Street 3313",
+        "lat": 33.7025461,
+        "lng": -117.8844667,
+        "geocodedAddress": "Bristol Street 3313",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-16 locale 'SAS' scritto nel titolo, trovato sulla mappa come 'SAS'; fonte: titolo dell'evento + mappa",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "mission city swing|san francisco": {
+    "default": {
+      "organizer": "Mission City Swing",
+      "city": "San Francisco",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "mission city swing last dance of": {
+        "organizer": null,
+        "city": "San Francisco",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swingcopation|cork": {
+    "default": {
+      "organizer": "Swingcopation",
+      "city": "Cork",
+      "country": "Ireland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingcopation live music with swing you sinners": {
+        "organizer": null,
+        "city": "Cork",
+        "country": "Ireland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
   }
 }
