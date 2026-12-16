@@ -20183,6 +20183,22 @@
         "source": null,
         "verifiedOn": null,
         "notes": null
+      },
+      "christmas sunday social a rock n roll brunch": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16"
       }
     }
   },
@@ -27279,6 +27295,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "festa per i anni del centro garibaldi boogie woogie": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16"
       }
     }
   },
@@ -70860,15 +70892,15 @@
         "city": "Trapani",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Casina delle Palme",
+        "address": "Piazza Generale Alberto Dalla Chiesa",
+        "lat": 38.0145272,
+        "lng": 12.508887,
+        "geocodedAddress": "Piazza Generale Alberto Dalla Chiesa",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-16 via confermata dalla mappa; il testo dice: «DOVE: Ritrovo alla Casina delle Palme (Piazza Generale Alberto Dalla Chiesa, TP)»; fonte: https://www.dustyjazz.it/it/eventi/dusty-trapani-parade---winter-edition-202612201730",
         "stili": [
           "Lindy"
         ]
@@ -70933,6 +70965,117 @@
         "organizer": null,
         "city": "Mödling",
         "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16"
+      }
+    }
+  },
+  "wt werter|rimini": {
+    "default": {
+      "organizer": "Wt werter",
+      "city": "Rimini",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "grillo bianco boogie speciale natale": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "royal city swing|new westminster": {
+    "default": {
+      "organizer": "Royal City Swing",
+      "city": "New Westminster",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rcs monday ugly sweater night swing": {
+        "organizer": null,
+        "city": "New Westminster",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "christian bregeras|cesena": {
+    "default": {
+      "organizer": "Christian Brégeras",
+      "city": "Cesena",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rockin roots al capriccio": {
+        "organizer": null,
+        "city": "Cesena",
+        "country": "Italia",
         "eventCount": null,
         "venueName": null,
         "address": null,
