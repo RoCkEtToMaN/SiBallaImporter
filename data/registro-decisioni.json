@@ -1,16 +1,4 @@
 {
-  "2026-10-16|cours soiree wcs olympiades paris xiii|sylvain pele|ile de france": {
-    "data": "2026-10-16",
-    "scheda": "Serate",
-    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
-    "organizzatore": "Sylvain Pelé",
-    "citta": "Ile-de-France",
-    "link": "https://www.facebook.com/sylvain.pele",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è interamente dedicato al West Coast Swing (WCS), che per le regole del curatore è 'no' quando è l'unico stile..",
-    "quando": "2026-12-03"
-  },
   "2026-10-22|initiation et soiree wcs a nantes|l a west|metropolitan france": {
     "data": "2026-10-22",
     "scheda": "Serate",
@@ -7140,6 +7128,16 @@
     "chi": "gemini",
     "quando": "2026-12-06"
   },
+  "2026-12-16|christmas with the yours|osmanngold e prato festival|prato": {
+    "data": "2026-12-16",
+    "titolo": "Christmas with the yours",
+    "organizzatore": "OsmannGold e Prato Festival",
+    "citta": "Prato",
+    "link": "https://www.facebook.com/osmanngold",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-16"
+  },
   "2026-12-16|fast jam a sm|swing maniacs|barcelona": {
     "data": "2026-12-16",
     "titolo": "Fast Jam a SM!",
@@ -8144,6 +8142,17 @@
     "motivo": "Gemini: Serata in discoteca generica con musica rock and roll, senza social swing esplicita.",
     "quando": "2026-12-12"
   },
+  "2026-12-18|wcs christmas dance social|kirill voloshin e wcs west coast swing modern swing lithuania lietuva|vilnius": {
+    "data": "2026-12-18",
+    "titolo": "WCS Christmas Dance Social",
+    "organizzatore": "Kirill Voloshin e WCS • West Coast Swing • Modern Swing | Lithuania • Lietuva",
+    "citta": "Vilnius",
+    "link": "https://www.facebook.com/kiratut",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-16"
+  },
   "2026-12-18|winter wit et decembre|west in tours w i t alexandra fcr e nicolas eichenberger|metropolitan france": {
     "data": "2026-12-18",
     "titolo": "WINTER WIT - 18 et 19 décembre 2026",
@@ -8284,6 +8293,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-19|christmas soiree al gran caffe|boogie killers|parma": {
+    "data": "2026-12-19",
+    "titolo": "Christmas Soirée al Gran Caffé",
+    "organizzatore": "Boogie Killers",
+    "citta": "Parma",
+    "link": "https://www.facebook.com/boogiekillers",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Serata di festa con social dance e storia organizzatore confermata.",
+    "quando": "2026-12-16"
   },
   "2026-12-19|christmas stomp at the barn sold out|stomp at the barn|gloucestershire": {
     "data": "2026-12-19",
@@ -10481,6 +10501,17 @@
     "curatoreIl": "2026-12-08",
     "tipo": "decisione"
   },
+  "2026-12-30|siu nye special hopspot with balboa drop in class domplein marnixzaal|swing in utrecht|utrecht": {
+    "data": "2026-12-30",
+    "titolo": "SiU - NYE special HopSpot with Balboa Drop-in Class (Domplein, Marnixzaal)",
+    "organizzatore": "Swing in Utrecht",
+    "citta": "Utrecht",
+    "link": "https://www.facebook.com/SwingInUtrecht",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Social dance con lezione di Balboa drop-in inclusa nel programma.",
+    "quando": "2026-12-16"
+  },
   "2026-12-30|spotlight new year s celebration|jason annmarie marker|middle tennessee": {
     "data": "2026-12-30",
     "titolo": "Spotlight New Year's Celebration 2026/2027",
@@ -11290,6 +11321,17 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-07"
+  },
+  "2027-01-09|west coast swing experience|stephane bosquet|torcy": {
+    "data": "2027-01-09",
+    "titolo": "West Coast Swing expérience",
+    "organizzatore": "Stéphane Bosquet",
+    "citta": "Torcy",
+    "link": "https://www.helloasso.com/associations/association-de-danse-de-ferrieres-en-brie-rythm-danse/evenements/soiree-a-capdanse",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-16"
   },
   "2027-01-10|save the date serata con ospiti speciali|the zenaswingers swing a genova|genova": {
     "data": "2027-01-10",
@@ -15101,6 +15143,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-06"
+  },
+  "2027-06-10|save the date storlien swing weekend|linda tillman fd krantz e christian tillman|jamtland county": {
+    "data": "2027-06-10",
+    "titolo": "SAVE THE DATE - Storlien Swing Weekend - 2027",
+    "organizzatore": "Linda Tillman Fd Krantz e Christian Tillman",
+    "citta": "Jämtland County",
+    "link": "https://www.facebook.com/linda.tillmanfdkrantz",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend swing plurigiornaliero con workshop e feste sociali.",
+    "quando": "2026-12-16"
   },
   "2027-06-11|balorado a community oriented balboa festival||denver co": {
     "data": "2027-06-11",

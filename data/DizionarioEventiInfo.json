@@ -28605,7 +28605,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "serata boogie woogie rock n roll villa torchi": {
@@ -28641,6 +28644,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-15"
+      },
+      "merry xmas party villa torschi": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Villa Torchi",
+        "address": "Via Colombarola 42",
+        "lat": 44.5439601,
+        "lng": 11.3586931,
+        "geocodedAddress": "Via Colombarola 42",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-16 via confermata dalla mappa; il testo dice: «Parco di Villa Torchi - Via Colombarola 42 40128 Bologna»; fonte: https://www.bolognawelcome.com/en/events/music-and-dance/freschino-en",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
