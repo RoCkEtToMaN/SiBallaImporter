@@ -6817,6 +6817,18 @@
     "chi": "gemini",
     "quando": "2026-12-07"
   },
+  "2026-12-15|annette returns to slow town|slow town blues|torino": {
+    "data": "2026-12-15",
+    "scheda": "Serate",
+    "titolo": "Annette Returns to Slow Town!",
+    "organizzatore": "Slow Town Blues",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/slowtownblues",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-16"
+  },
   "2026-12-15|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|los angeles county": {
     "data": "2026-12-15",
     "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
@@ -6878,6 +6890,18 @@
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
     "quando": "2026-12-11"
+  },
+  "2026-12-15|kyoto swing project|kyoto swing project|kyoto": {
+    "data": "2026-12-15",
+    "scheda": "Serate",
+    "titolo": "Kyoto Swing Project",
+    "organizzatore": "Kyoto Swing Project",
+    "citta": "Kyoto",
+    "link": "https://www.facebook.com/people/Kyoto-Swing-Project/100083405147359/",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-16"
   },
   "2026-12-15|kyoto swing project|kyoto swing project|kyoto prefecture": {
     "data": "2026-12-15",
@@ -7011,7 +7035,8 @@
     "link": "https://www.facebook.com/CelebrateSwingLG",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-16"
   },
   "2026-12-15|swingdance buckinghamshire christmas party|swingdanceuk e swing dance buckinghamshire lindy hop classes dancing|buckinghamshire": {
     "data": "2026-12-15",
@@ -7064,6 +7089,18 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
+  },
+  "2026-12-15|tuesday night hop satama bar bistro herttoniemi|tuesday night hop|helsinki": {
+    "data": "2026-12-15",
+    "scheda": "Serate",
+    "titolo": "Tuesday Night Hop @Satama Bar & Bistro Herttoniemi",
+    "organizzatore": "Tuesday Night Hop",
+    "citta": "Helsinki",
+    "link": "https://www.facebook.com/tuesdaynighthop",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-16"
   },
   "2026-12-15|tuesday night hop satama bar bistro herttoniemi|tuesday night hop|uusimaa": {
     "data": "2026-12-15",
@@ -9635,7 +9672,8 @@
     "link": "https://www.facebook.com/crazyballet",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-16"
+    "quando": "2026-12-16",
+    "controllata": "2026-12-16"
   },
   "2026-12-20|the golden swing gala by capital o|west coast swing cdmx|benito juarez": {
     "data": "2026-12-20",
