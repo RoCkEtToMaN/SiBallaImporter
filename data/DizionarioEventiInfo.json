@@ -988,6 +988,25 @@
         "stili": [
           "Blues"
         ]
+      },
+      "siu nye special hopspot with balboa drop in class domplein marnixzaal": {
+        "organizer": null,
+        "city": "Utrecht",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -4450,6 +4469,27 @@
         "agenteNonTrovato": "2026-12-05",
         "stili": [
           "Lindy"
+        ]
+      },
+      "christmas soiree al gran caffe": {
+        "organizer": null,
+        "city": "Parma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
         ]
       }
     }
@@ -70463,6 +70503,86 @@
         "agenteNonTrovato": "2026-12-15",
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "osmanngold e prato festival|prato": {
+    "default": {
+      "organizer": "OsmannGold e Prato Festival",
+      "city": "Prato",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "christmas with the yours": {
+        "organizer": null,
+        "city": "Prato",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Piazza del Comune",
+        "address": "Piazza del Comune",
+        "lat": 43.8806229,
+        "lng": 11.0968948,
+        "geocodedAddress": "Piazza del Comune",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-16 via confermata dalla mappa; il testo dice: «18 Dicembre 2026 Christmas with the yours Piazza del Comune - Prato»; fonte: https://tempolibero.comune.prato.it/category/a2726130-f2b0-11ea-acb2-d5ccd1dc432d",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "linda tillman fd krantz e christian tillman|jamtland county": {
+    "default": {
+      "organizer": "Linda Tillman Fd Krantz e Christian Tillman",
+      "city": "Jämtland County",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "save the date storlien swing weekend": {
+        "organizer": null,
+        "city": "Jämtland County",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
         ]
       }
     }
