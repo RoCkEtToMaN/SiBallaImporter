@@ -14215,7 +14215,8 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy"
+        "Lindy",
+        "Balboa"
       ]
     },
     "events": {
@@ -14274,7 +14275,8 @@
         "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Balboa",
-          "Lindy"
+          "Lindy",
+          "SoloJazz"
         ]
       },
       "geno and his rocking dudes": {
@@ -22019,9 +22021,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa",
-        "Blues"
+        "Balboa"
       ]
     },
     "events": {
@@ -22101,6 +22101,25 @@
         "notes": "2026-12-05 via confermata dalla mappa; il testo dice: «Cat’s Corner 1956 Rue Frontenac, Montréal, QC H2K 2Z1»; fonte: https://ckut.ca/music/where-its-at-montreal-edition-april-12",
         "stili": [
           "Blues"
+        ]
+      },
+      "downtown shuffle soiree danse sociale balboa": {
+        "organizer": null,
+        "city": "Montréal",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-17",
+        "stili": [
+          "Balboa"
         ]
       }
     }
@@ -71362,6 +71381,120 @@
         "organizer": null,
         "city": "Torino",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-17",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing shift big band|perth": {
+    "default": {
+      "organizer": "Swing Shift Big Band",
+      "city": "Perth",
+      "country": "Australia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "iconic swingin sunday sessions christmas special": {
+        "organizer": null,
+        "city": "Perth",
+        "country": "Australia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-17",
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "wesley boz e carolina dance club|raleigh": {
+    "default": {
+      "organizer": "Wesley Boz e Carolina Dance Club",
+      "city": "Raleigh",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sunday afternoon ballroom dancing and evening swing dance": {
+        "organizer": null,
+        "city": "Raleigh",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "Raleigh Elks Lodge",
+        "address": "5538 Lead Mine Road",
+        "lat": 35.8387187,
+        "lng": -78.6739589,
+        "geocodedAddress": "5538 Lead Mine Road",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-17 via confermata dalla mappa; il testo dice: «Raleigh Elks Lodge No. 735, 5538 Lead Mine Road, Raleigh, North Carolina.»; fonte: https://triangleonthecheap.com/carolina-dance-club",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "soiree latino rock|brittany": {
+    "default": {
+      "organizer": "Soirée Latino-Rock",
+      "city": "Brittany",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "soiree concert salle des fetes de la chalotais a vern seiche": {
+        "organizer": null,
+        "city": "Brittany",
+        "country": "France",
         "eventCount": null,
         "venueName": null,
         "address": null,
