@@ -7957,9 +7957,10 @@
     "organizzatore": "Ristorante Freccia Azzurra e Ingo Singer Pasquali",
     "citta": "Ancona",
     "link": "https://www.facebook.com/profile.php?id=100048919915542",
-    "valore": "nuovo",
+    "valore": "da verificare",
     "chi": "gemini",
-    "quando": "2026-12-16"
+    "motivo": "Gemini: Concerto rockabilly senza esplicita social dance swing.",
+    "quando": "2026-12-17"
   },
   "2026-12-18|live christmas eventi con rockingo fifties band venerdi dicembre retro style freccia azzurra|ristorante freccia azzurra e ingo singer pasquali|ancona": {
     "data": "2026-12-18",
@@ -8872,6 +8873,18 @@
     "chi": "gemini",
     "quando": "2026-12-15"
   },
+  "2026-12-19|soiree danse rock noel|danse avec guillaume|paris": {
+    "data": "2026-12-19",
+    "scheda": "Serate",
+    "titolo": "Soirée Danse Rock Noël",
+    "organizzatore": "Danse Avec Guillaume",
+    "citta": "Paris",
+    "link": "https://www.danseavecguillaume.fr/calendrier-cours-evenements.php",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 17/12/2026: Serata di rock 6 temps francese, non è ballo swing del calendario..",
+    "quando": "2026-12-17"
+  },
   "2026-12-19|soiree de noel boogie woogie lindy hop|only swing e michael marquet|liege": {
     "data": "2026-12-19",
     "titolo": "Soirée de Noël – Boogie Woogie & Lindy Hop !",
@@ -9472,6 +9485,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-20|iconic swingin sunday sessions christmas special|swing shift big band|perth": {
+    "data": "2026-12-20",
+    "titolo": "Iconic Swingin' Sunday Sessions - Christmas Special",
+    "organizzatore": "Swing Shift Big Band",
+    "citta": "Perth",
+    "link": "https://www.facebook.com/swingshiftbigband",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
+  },
   "2026-12-20|jazz train xmas jam swing|jazz train dance community|chania": {
     "data": "2026-12-20",
     "titolo": "Jazz Train -XMAS- Jam | 20/12 | 17.30 | Swing",
@@ -10013,6 +10036,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-16"
+  },
+  "2026-12-22|slide pistons|spirit de milan|milano": {
+    "data": "2026-12-22",
+    "titolo": "Slide Pistons",
+    "organizzatore": "Spirit de Milan",
+    "citta": "Milano",
+    "link": "https://spiritdemilan.it/ristorante",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
   },
   "2026-12-22|soiree westie du mardi a l espace des arts west coast swing|westie montreal|montreal": {
     "data": "2026-12-22",
@@ -10640,6 +10673,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-14"
+  },
+  "2026-12-27|social de west coast swing al aire libre baile vermu en la explanada|levante west coast swing|alicante": {
+    "data": "2026-12-27",
+    "titolo": "Social de West Coast Swing al aire libre · Baile + Vermú en la Explanada",
+    "organizzatore": "Levante West Coast Swing",
+    "citta": "Alicante",
+    "link": "https://www.facebook.com/profile.php?id=61583861103592",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-17"
   },
   "2026-12-27|social swing slow drag note calde per il dopo natale|circolo arci grossoni|milano": {
     "data": "2026-12-27",
@@ -11291,6 +11335,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-03|sunday afternoon ballroom dancing and evening swing dance|wesley boz e carolina dance club|raleigh": {
+    "data": "2027-01-03",
+    "titolo": "Sunday Afternoon Ballroom Dancing and Evening Swing Dance",
+    "organizzatore": "Wesley Boz e Carolina Dance Club",
+    "citta": "Raleigh",
+    "link": "https://www.facebook.com/wesley.boz",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
+  },
   "2027-01-04|swing dance free taster night|glasgow lindyhoppers e glasgow lindyhoppers|glasgow city": {
     "data": "2027-01-04",
     "titolo": "Swing Dance - Free Taster Night",
@@ -11535,6 +11589,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend immersivo dedicato alla blues dance con lezioni e party.",
     "quando": "2026-12-04"
+  },
+  "2027-01-08|downtown shuffle soiree danse sociale balboa|cat s corner|montreal": {
+    "data": "2027-01-08",
+    "titolo": "Downtown Shuffle - soirée danse sociale balboa",
+    "organizzatore": "Cat's Corner",
+    "citta": "Montréal",
+    "link": "https://www.facebook.com/CatsCornerMontreal",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
   },
   "2027-01-08|friday night swing live music lindy hop social in antwerp|the antwerp lindy hoppers|antwerp": {
     "data": "2027-01-08",
@@ -12705,6 +12769,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-02-05|downtown shuffle soiree danse sociale balboa|cat s corner|montreal": {
+    "data": "2027-02-05",
+    "titolo": "Downtown Shuffle - soirée danse sociale balboa",
+    "organizzatore": "Cat's Corner",
+    "citta": "Montréal",
+    "link": "https://www.facebook.com/CatsCornerMontreal",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
+  },
   "2027-02-05|happy days|boogie spirit|metropolitan france": {
     "data": "2027-02-05",
     "titolo": "Happy Days 2027",
@@ -13055,6 +13129,16 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «westie» nel titolo, 18 eventi così scartati da te (9 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
+  },
+  "2027-02-13|soiree concert salle des fetes de la chalotais a vern seiche|soiree latino rock|brittany": {
+    "data": "2027-02-13",
+    "titolo": "Soirée-Concert salle des fêtes de la Chalotais à Vern/Seiche",
+    "organizzatore": "Soirée Latino-Rock",
+    "citta": "Brittany",
+    "link": "http://bananaswing.fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
   },
   "2027-02-15|breezy balboa camp week||hua hin": {
     "data": "2027-02-15",
@@ -14132,6 +14216,16 @@
     "motivo": "Gemini: serata e anche workshop. Workshop di Lindy Hop con lezioni diurne e due serate di social dance.",
     "quando": "2026-12-04"
   },
+  "2027-04-02|downtown shuffle soiree danse sociale balboa|cat s corner|montreal": {
+    "data": "2027-04-02",
+    "titolo": "Downtown Shuffle - soirée danse sociale balboa",
+    "organizzatore": "Cat's Corner",
+    "citta": "Montréal",
+    "link": "https://www.facebook.com/CatsCornerMontreal",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
+  },
   "2027-04-02|gentse hoppers exchange||ghent": {
     "data": "2027-04-02",
     "titolo": "Gentse Hoppers Exchange",
@@ -14983,6 +15077,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-05-07|downtown shuffle soiree danse sociale balboa|cat s corner|montreal": {
+    "data": "2027-05-07",
+    "titolo": "Downtown Shuffle - soirée danse sociale balboa",
+    "organizzatore": "Cat's Corner",
+    "citta": "Montréal",
+    "link": "https://www.facebook.com/CatsCornerMontreal",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
+  },
   "2027-05-07|maytime mess around||titchfield fareham": {
     "data": "2027-05-07",
     "titolo": "Maytime Mess Around",
@@ -15518,6 +15622,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend comunitario di Lindy Hop con workshop e serate.",
     "quando": "2026-12-04"
+  },
+  "2027-06-04|downtown shuffle soiree danse sociale balboa|cat s corner|montreal": {
+    "data": "2027-06-04",
+    "titolo": "Downtown Shuffle - soirée danse sociale balboa",
+    "organizzatore": "Cat's Corner",
+    "citta": "Montréal",
+    "link": "https://www.facebook.com/CatsCornerMontreal",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-17"
   },
   "2027-06-04|malaga balboa weekend||malaga": {
     "data": "2027-06-04",
