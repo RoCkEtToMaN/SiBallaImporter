@@ -14215,8 +14215,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa"
+        "Lindy"
       ]
     },
     "events": {
@@ -14309,6 +14308,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-14",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "raffaele kohler band": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Spirit de Milan",
+        "address": "viale Molise 62",
+        "lat": 45.4601826,
+        "lng": 9.2236904,
+        "geocodedAddress": "viale Molise 62",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-17 via confermata dalla mappa; il testo dice: «trovi Spirit de Milan nel quartiere Aria (ex-Macello) in viale Molise 62 a Milano dal martedì alla domenica»; fonte: https://spiritdemilan.it/ristorante",
         "stili": [
           "Lindy"
         ]
@@ -46533,7 +46550,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "balboario summer camp": {
@@ -46550,7 +46570,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-04"
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -71315,6 +71338,44 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-16"
+      }
+    }
+  },
+  "vinile torino|torino": {
+    "default": {
+      "organizer": "Vinile Torino",
+      "city": "Torino",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing blues night big harp blues band": {
+        "organizer": null,
+        "city": "Torino",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-17",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   }
