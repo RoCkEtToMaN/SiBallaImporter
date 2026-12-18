@@ -5137,6 +5137,21 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "branzo con dj mauro get rhythm": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "La Balera dell'Ortica",
+        "address": "VIA GIOVANNI ANTONIO AMADEO 78",
+        "lat": 45.4700413,
+        "lng": 9.2403004,
+        "geocodedAddress": "VIA GIOVANNI ANTONIO AMADEO 78",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-18 via confermata dalla mappa; il testo dice: «BOCCIOFILA FERRO LA BALERA DELL' ORTICA VIA GIOVANNI ANTONIO AMADEO 78 MILANO»; fonte: https://e-swing.it/events/la-balera-dell-039-ortica/129240"
       }
     }
   },

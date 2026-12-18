@@ -7897,6 +7897,16 @@
     "motivo": "Gemini: Evento non chiaramente identificato come social dance swing.",
     "quando": "2026-12-04"
   },
+  "2026-12-18|crossroads in concerto dj big harry|crossroads 50|ancona": {
+    "data": "2026-12-18",
+    "titolo": "Crossroads '50 in concerto + Dj Big Harry",
+    "organizzatore": "Crossroads'50",
+    "citta": "Ancona",
+    "link": "https://www.facebook.com/profile.php?id=61577434143987",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-18"
+  },
   "2026-12-18|firehouse swing dance dj nights december|the firehouse swing dance|la mesa": {
     "data": "2026-12-18",
     "titolo": "Firehouse Swing Dance- DJ Nights DECEMBER 2026",
@@ -7968,6 +7978,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-18|le cupole discoteca venerdi cupole con qluedo live band venerdi dicembre|le cupole discoteca|ravenna": {
+    "data": "2026-12-18",
+    "titolo": "LE CUPOLE DISCOTECA - VENERDÌ CUPOLE! CON QLUEDO LIVE BAND! - VENERDÌ 18 DICEMBRE 2026",
+    "organizzatore": "Le Cupole Discoteca",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/lecupolediscoteca",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Le serate in discoteca generiche sono escluse da regola.",
+    "quando": "2026-12-18"
   },
   "2026-12-18|les jeudis swing aux salons d edgar|les salons d edgar|capitale nationale": {
     "data": "2026-12-18",
@@ -8232,6 +8253,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-18|swing social dance con cotton swing|cotton swing|napoli": {
+    "data": "2026-12-18",
+    "titolo": "Swing Social Dance con Cotton Swing",
+    "organizzatore": "Cotton Swing",
+    "citta": "Napoli",
+    "link": "https://www.facebook.com/CottonSwing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-18"
   },
   "2026-12-18|swing weihnachtsfeier|some like it hot e juliette stremitzer|vienna": {
     "data": "2026-12-18",
@@ -10247,6 +10278,17 @@
     "chi": "gemini",
     "quando": "2026-12-04"
   },
+  "2026-12-23|rock n roll dancers gaziview|rockabilly boogies tolis gianneas e gogo bounarbali|athens": {
+    "data": "2026-12-23",
+    "titolo": "Rock n Roll Dancers - Gaziview",
+    "organizzatore": "Rockabilly Boogies, Tolis Gianneas e Gogo Bounarbali",
+    "citta": "Athens",
+    "link": "https://www.facebook.com/rockabilly.boogies.9",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento rockabilly senza social dance swing esplicita.",
+    "quando": "2026-12-18"
+  },
   "2026-12-23|swing dance every wednesday|couve swing|clark county": {
     "data": "2026-12-23",
     "titolo": "Swing Dance Every Wednesday!",
@@ -10823,6 +10865,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-06"
+  },
+  "2026-12-28|serata siciliana a castelnovo di sotto|acroboogie|reggio emilia": {
+    "data": "2026-12-28",
+    "scheda": "Serate",
+    "titolo": "Serata Siciliana a Castelnovo di Sotto",
+    "organizzatore": "Acroboogie",
+    "citta": "Reggio Emilia",
+    "link": "https://www.facebook.com/profile.php?id=100094582563387",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 18/12/2026: Concerto e spettacolo rockabilly / rock'n'roll (Blue Moon Boys e Acroboogie) senza social dance swing esplicita, non idoneo al calendario..",
+    "quando": "2026-12-18"
   },
   "2026-12-28|southwick christmas leave|gwen jordan e southwick jump jive n wail|hampshire": {
     "data": "2026-12-28",
@@ -11859,6 +11913,16 @@
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-07"
   },
+  "2027-01-09|swing that boogie|swingin up academy|roma": {
+    "data": "2027-01-09",
+    "titolo": "Swing that Boogie",
+    "organizzatore": "Swingin’ Up Academy",
+    "citta": "Roma",
+    "link": "https://www.facebook.com/swinginup",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-18"
+  },
   "2027-01-09|west coast swing experience|stephane bosquet|torcy": {
     "data": "2027-01-09",
     "titolo": "West Coast Swing expérience",
@@ -11910,6 +11974,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-01-13|boogie woogie night|andrea zap zappoli d j e andrea zappoli|villafranca di forli": {
+    "data": "2027-01-13",
+    "titolo": "BOOGIE WOOGIE NIGHT #3",
+    "organizzatore": "Andrea ZAP Zappoli d.j. e Andrea Zappoli",
+    "citta": "Villafranca Di Forlì",
+    "link": "https://www.facebook.com/profile.php?id=100090088995281",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-18"
   },
   "2027-01-13|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-01-13",
@@ -12111,6 +12185,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-16|lo swing di pendente|swingin up academy|pisa": {
+    "data": "2027-01-16",
+    "titolo": "Lo Swing di...Pendente!",
+    "organizzatore": "Swingin’ Up Academy",
+    "citta": "Pisa",
+    "link": "https://www.facebook.com/swinginup",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-18"
+  },
   "2027-01-16|slow swing dance night social dance|cityswing moers|kreis wesel": {
     "data": "2027-01-16",
     "titolo": "Slow Swing Dance Night - Social Dance",
@@ -12266,6 +12350,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend invernale di Balboa con lezioni tematiche e feste.",
     "quando": "2026-12-04"
+  },
+  "2027-01-22|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-01-22",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
   },
   "2027-01-22|crowdfunding live albums hot swing sextet the big five ft nicolle rochelle|swing base|berlin": {
     "data": "2027-01-22",
@@ -13383,6 +13478,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival di blues dance con lezioni e serate danzanti.",
     "quando": "2026-12-06"
   },
+  "2027-02-26|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-02-26",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
+  },
   "2027-02-26|dayton swing smackdown||dayton": {
     "data": "2027-02-26",
     "titolo": "Dayton Swing Smackdown",
@@ -14160,6 +14266,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con classi, band dal vivo e serate.",
     "quando": "2026-12-04"
   },
+  "2027-03-26|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-03-26",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
+  },
   "2027-03-26|istherehop||zurich": {
     "data": "2027-03-26",
     "titolo": "IsThereHop?",
@@ -14800,6 +14917,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il Ceroc non è uno stile del calendario swing (è una forma di Modern Jive, affine al WCS/partner dance moderna), quindi l'evento va scartato..",
     "quando": "2026-12-03"
+  },
+  "2027-04-23|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-04-23",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
   },
   "2027-04-23|fast feet charlie||karlsruhe": {
     "data": "2027-04-23",
@@ -15504,6 +15632,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e social dance swing.",
     "quando": "2026-12-04"
   },
+  "2027-05-28|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-05-28",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
+  },
   "2027-05-28|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-05-28",
     "scheda": "Serate",
@@ -15977,6 +16116,17 @@
     "motivo": "Gemini: serata e anche workshop. Weekend estivo di Balboa con workshop, feste e tour in barca.",
     "quando": "2026-12-04"
   },
+  "2027-06-25|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-06-25",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
+  },
   "2027-06-25|fast foot jam||sydney": {
     "data": "2027-06-25",
     "titolo": "Fast Foot Jam",
@@ -16192,6 +16342,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni dedicato interamente al Boogie Woogie.",
     "quando": "2026-12-04"
+  },
+  "2027-07-23|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-07-23",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
   },
   "2027-07-23|keep bal weird||portland oregon": {
     "data": "2027-07-23",
@@ -16414,6 +16575,17 @@
     "chi": "gemini",
     "quando": "2026-12-06"
   },
+  "2027-08-26|calgary town open|calgary town open|calgary": {
+    "data": "2027-08-26",
+    "titolo": "Calgary Town Open 2027",
+    "organizzatore": "Calgary Town Open",
+    "citta": "Calgary",
+    "link": "https://ctodance.ca",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento di danza senza alcun riferimento a stili swing.",
+    "quando": "2026-12-18"
+  },
   "2027-08-26|velo swing festival||saarbruecken": {
     "data": "2027-08-26",
     "titolo": "Velo Swing Festival",
@@ -16423,6 +16595,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival swing con band dal vivo, workshop internazionali e serate.",
     "quando": "2026-12-04"
+  },
+  "2027-08-27|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
+    "data": "2027-08-27",
+    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
+    "organizzatore": "Sylvain Pelé",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/sylvain.pele",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: 6 date di questa serie scartate da te, nessuna confermata",
+    "quando": "2026-12-18"
   },
   "2027-09-01|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-09-01",
