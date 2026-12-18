@@ -10595,7 +10595,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lo swing di pendente": {
@@ -31372,8 +31375,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "SoloJazz"
+        "Lindy"
       ]
     },
     "events": {
@@ -31413,6 +31415,26 @@
         "agenteNonTrovato": "2026-12-04",
         "stili": [
           "Lindy"
+        ]
+      },
+      "swing social dance con cotton swing": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-18",
+        "stili": [
+          "Lindy",
+          "Blues"
         ]
       }
     }
@@ -63846,7 +63868,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie",
+        "Lindy"
+      ]
     },
     "events": {
       "crossroads swing boogie boogie e rock n roll dal vivo": {
@@ -63866,6 +63892,25 @@
         "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Boogie Woogie"
+        ]
+      },
+      "crossroads in concerto dj big harry": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-18",
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -71562,6 +71607,80 @@
           "Charleston",
           "Lindy"
         ]
+      }
+    }
+  },
+  "swingin up academy|roma": {
+    "default": {
+      "organizer": "Swingin’ Up Academy",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing that boogie": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-18",
+        "stili": [
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "andrea zap zappoli d j e andrea zappoli|villafranca di forli": {
+    "default": {
+      "organizer": "Andrea ZAP Zappoli d.j. e Andrea Zappoli",
+      "city": "Villafranca Di Forlì",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie woogie night": {
+        "organizer": null,
+        "city": "Villafranca Di Forlì",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-18"
       }
     }
   }

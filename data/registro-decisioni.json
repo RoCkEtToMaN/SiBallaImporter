@@ -16577,13 +16577,14 @@
   },
   "2027-08-26|calgary town open|calgary town open|calgary": {
     "data": "2027-08-26",
+    "scheda": "Serate",
     "titolo": "Calgary Town Open 2027",
     "organizzatore": "Calgary Town Open",
     "citta": "Calgary",
     "link": "https://ctodance.ca",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di danza senza alcun riferimento a stili swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 18/12/2026: L'evento è interamente dedicato a West Coast Swing e Country Line Dance, stili esclusi dal calendario.. Fonti: https://ctodance.ca",
     "quando": "2026-12-18"
   },
   "2027-08-26|velo swing festival||saarbruecken": {
