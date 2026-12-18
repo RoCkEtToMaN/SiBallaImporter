@@ -7536,7 +7536,8 @@
     "link": "https://www.facebook.com/RennyClubFirenze",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-11-25"
+    "quando": "2026-11-25",
+    "controllata": "2026-12-18"
   },
   "2026-12-17|la cena di natale|tuballoswing|firenze": {
     "data": "2026-12-17",
@@ -7662,6 +7663,18 @@
     "chi": "gemini",
     "quando": "2026-12-15"
   },
+  "2026-12-17|social swing dance|garage hoppers|genova": {
+    "data": "2026-12-17",
+    "scheda": "Serate",
+    "titolo": "Social Swing Dance",
+    "organizzatore": "Garage Hoppers",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/profile.php?id=61569179646341",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-18"
+  },
   "2026-12-17|soiree swing|les tontons binouz|la rochelle": {
     "data": "2026-12-17",
     "titolo": "Soirée Swing",
@@ -7672,6 +7685,18 @@
     "chi": "gemini",
     "quando": "2026-12-07"
   },
+  "2026-12-17|solo swingdans i toldkammeret|kulturv rftet|helsingborg": {
+    "data": "2026-12-17",
+    "scheda": "Serate",
+    "titolo": "Solo Swingdans i Toldkammeret",
+    "organizzatore": "Kulturværftet",
+    "citta": "Helsingborg",
+    "link": "https://www.facebook.com/Kulturvaerftet",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-18"
+  },
   "2026-12-17|swingowa paszcza|shag n bal college e paszcza lwa|gdansk": {
     "data": "2026-12-17",
     "titolo": "SWINGOWA PASZCZA",
@@ -7680,7 +7705,8 @@
     "link": "https://www.facebook.com/shagnbalcollege",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-18"
   },
   "2026-12-17|swingsters planet swing|swingsters swing dancers of luton dunstable e melanie lipman|bedford": {
     "data": "2026-12-17",
@@ -7711,6 +7737,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-17|thursday night swing dancing|gainesville swing dancing e gainesville swing dancing|gainesville": {
+    "data": "2026-12-17",
+    "scheda": "Serate",
+    "titolo": "Thursday Night Swing Dancing",
+    "organizzatore": "Gainesville Swing Dancing e Gainesville Swing Dancing",
+    "citta": "Gainesville",
+    "link": "https://www.gainesvilleswingdancing.com/faq",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-18"
   },
   "2026-12-17|wednesday night swing and blues at the cbh|jason fenton marissa thorburn e albany swing dancing|albany": {
     "data": "2026-12-17",
