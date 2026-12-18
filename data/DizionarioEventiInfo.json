@@ -71511,5 +71511,43 @@
         ]
       }
     }
+  },
+  "atac e tramjazz roma|roma": {
+    "default": {
+      "organizer": "Atac e TramJazz Roma",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "vieni a ballare lo swing di natale": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "stazioni di Anagnina e Cipro della metro A e Colosseo della metro C",
+        "address": "Anagnina e Cipro e Colosseo",
+        "lat": 41.8427897,
+        "lng": 12.5860901,
+        "geocodedAddress": "Anagnina e Cipro e Colosseo",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-18 via confermata dalla mappa; il testo dice: «Per domani, venerdì 18 dicembre, ATAC ha organizzato un evento itinerante che si svolgerà fra le 12 e le 18 nelle stazioni di Anagnina e Cipro della metro A e C…»; fonte: https://www.atac.roma.it/media/news-e-iniziative/2026/12/17/atac--natale-in-metro-a-ritmo-di-swing",
+        "stili": [
+          "Charleston",
+          "Lindy"
+        ]
+      }
+    }
   }
 }
