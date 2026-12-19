@@ -71684,5 +71684,40 @@
         "agenteNonTrovato": "2026-12-18"
       }
     }
+  },
+  "andrea zap zappoli d j e andrea zappoli|forli": {
+    "default": {
+      "organizer": "Andrea ZAP Zappoli d.j. e Andrea Zappoli",
+      "city": "Forlì",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie woogie night": {
+        "organizer": null,
+        "city": "Forlì",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-19"
+      }
+    }
   }
 }
