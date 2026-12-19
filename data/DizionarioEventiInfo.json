@@ -14234,8 +14234,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Balboa"
+        "Lindy"
       ]
     },
     "events": {
@@ -14347,6 +14346,24 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-17 via confermata dalla mappa; il testo dice: «trovi Spirit de Milan nel quartiere Aria (ex-Macello) in viale Molise 62 a Milano dal martedì alla domenica»; fonte: https://spiritdemilan.it/ristorante",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "holy swing night swing faces": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Spirit de Milan",
+        "address": "viale Molise 62",
+        "lat": 45.4601826,
+        "lng": 9.2236904,
+        "geocodedAddress": "viale Molise 62",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-19 via confermata dalla mappa; il testo dice: «trovi Spirit de Milan nel quartiere Aria (ex-Macello) in viale Molise 62 a Milano»; fonte: https://spiritdemilan.it/ristorante",
         "stili": [
           "Lindy"
         ]
