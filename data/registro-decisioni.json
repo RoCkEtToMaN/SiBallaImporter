@@ -9563,6 +9563,17 @@
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-15"
   },
+  "2026-12-20|country party al bandiera gialla|redneckfeltre a s d|belluno": {
+    "data": "2026-12-20",
+    "titolo": "COUNTRY PARTY AL BANDIERA GIALLA",
+    "organizzatore": "Redneckfeltre a.s.d.",
+    "citta": "Belluno",
+    "link": "https://www.facebook.com/redneckasd",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il country è escluso dalle regole del curatore, nonostante lo stile indicato.",
+    "quando": "2026-12-19"
+  },
   "2026-12-20|dusty trapani parade winter|dusty jazz trapani|trapani": {
     "data": "2026-12-20",
     "titolo": "Dusty Trapani Parade - Winter Edition",
@@ -9748,6 +9759,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 12/12/2026: La pagina Facebook è un profilo personale generico e non fornisce dettagli sull'evento 'Natale in pista' né su stili swing o luoghi specifici.. Fonti: https://www.facebook.com/share/1Fd6DwWGAH/",
     "quando": "2026-12-12"
+  },
+  "2026-12-20|open west coast|incerti susy e crazy friends|reggio emilia": {
+    "data": "2026-12-20",
+    "titolo": "OPEN WEST COAST",
+    "organizzatore": "Incerti Susy e Crazy Friends",
+    "citta": "Reggio Emilia",
+    "link": "https://www.facebook.com/susy.incerti.71",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2026-12-19"
   },
   "2026-12-20|pbda s annual holiday dance w lil mo the dynaflos extra festivities fun saturday dec 19th|pasadena ballroom dance association|pasadena": {
     "data": "2026-12-20",
@@ -10822,6 +10844,17 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 14/12/2026: Concerto rock'n'roll in un pub senza social dance swing o balli del calendario..",
     "quando": "2026-12-14"
+  },
+  "2026-12-27|one last ride|asd free easy|milano": {
+    "data": "2026-12-27",
+    "titolo": "ONE LAST RIDE",
+    "organizzatore": "ASD Free&Easy",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/profile.php?id=61593616067667",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Evento senza chiari riferimenti a social dance o stili swing validi.",
+    "quando": "2026-12-19"
   },
   "2026-12-27|serata boogie con la dany||piacenza": {
     "data": "2026-12-27",

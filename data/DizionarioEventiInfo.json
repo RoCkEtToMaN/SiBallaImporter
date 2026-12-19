@@ -71719,5 +71719,39 @@
         "agenteNonTrovato": "2026-12-19"
       }
     }
+  },
+  "slow flow fest e big mama ballroom|madrid": {
+    "default": {
+      "organizer": "Slow Flow Fest e Big Mama Ballroom",
+      "city": "Madrid",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "slow flow festival madrid": {
+        "organizer": null,
+        "city": "Madrid",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": "Big Mama Ballroom",
+        "address": "C. de Bernardino Obregón, 3",
+        "lat": 40.4021888,
+        "lng": -3.6986396,
+        "geocodedAddress": "C. de Bernardino Obregón, 3",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-19 via confermata dalla mappa; il testo dice: «C. de Bernardino Obregón, 3, Arganzuela, 28012 Madrid»; fonte: https://events.musicofourdesire.com/venue/big-mama-ballroom-jazz-club-y-sala-de-conciertos-madrid"
+      }
+    }
   }
 }
