@@ -7751,6 +7751,25 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null
+      },
+      "stompifania": {
+        "organizer": null,
+        "city": "Rimini",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-20",
+        "stili": [
+          "SoloJazz"
+        ]
       }
     }
   },
@@ -52468,7 +52487,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "foyer hop": {
@@ -71771,6 +71793,85 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-19 via confermata dalla mappa; il testo dice: «C. de Bernardino Obregón, 3, Arganzuela, 28012 Madrid»; fonte: https://events.musicofourdesire.com/venue/big-mama-ballroom-jazz-club-y-sala-de-conciertos-madrid"
+      }
+    }
+  },
+  "hepcats copenhagen e kulturhuset indre by|copenhagen": {
+    "default": {
+      "organizer": "Hepcats Copenhagen e Kulturhuset Indre By",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sunday swing autumn weekly socials for all swingdancers in cph lindyhop balboa shag": {
+        "organizer": null,
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-20",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "umea dansklubb umea salsa club e altri 3|umea": {
+    "default": {
+      "organizer": "Umeå Dansklubb, Umeå Salsa Club e altri 3",
+      "city": "Umeå",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "dance for hope": {
+        "organizer": null,
+        "city": "Umeå",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-20",
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
       }
     }
   }
