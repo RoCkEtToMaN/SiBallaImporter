@@ -7800,7 +7800,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e serate di ballo swing.",
-    "quando": "2026-12-15"
+    "quando": "2026-12-15",
+    "controllata": "2026-12-20"
   },
   "2026-12-18|bal blues escale du port arthur decembre|blues boom 45|orleans": {
     "data": "2026-12-18",
@@ -7832,7 +7833,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend swing natalizio con lezioni e social dance.",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-20"
   },
   "2026-12-18|blues at the ritzy christmas party feat the cinelli brothers|upstairs at the ritzy swing patrol london e altri 2|london": {
     "data": "2026-12-18",
@@ -7958,6 +7960,18 @@
     "chi": "agente",
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 10/12/2026: Serata social di Natale con Lindy Hop organizzata da Rock & Swing Easy a Pisa..",
     "quando": "2026-12-10"
+  },
+  "2026-12-18|istherehop||zurich": {
+    "data": "2026-12-18",
+    "scheda": "Workshop",
+    "titolo": "IsThereHop?",
+    "organizzatore": "",
+    "citta": "Zurich",
+    "link": "http://www.istherehop.ch",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-20"
   },
   "2026-12-18|jimmys joint record hop social dance|just jive lindy hop|gloucester": {
     "data": "2026-12-18",
@@ -8536,6 +8550,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-19|balboa night lost in the shuffle|lost in the shuffle|milano": {
+    "data": "2026-12-19",
+    "scheda": "Serate",
+    "titolo": "Balboa Night Lost In The Shuffle",
+    "organizzatore": "Lost In The Shuffle",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/lostshuffle",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-20"
+  },
   "2026-12-19|blackout fridays instructor sam vaden dj frizz byob|socal westy|los angeles": {
     "data": "2026-12-19",
     "titolo": "Blackout Fridays! Instructor Sam Vaden / DJ Frizz / BYOB",
@@ -8705,6 +8731,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-09"
+  },
+  "2026-12-19|happy bal avec initiation balboa de 18h a 19h|maguy yvi e danser a dijon et alentours happy bal|dijon": {
+    "data": "2026-12-19",
+    "scheda": "Serate",
+    "titolo": "HAPPY BAL avec initiation Balboa de 18h à 19h",
+    "organizzatore": "Maguy Yvi e DANSER A DIJON ET ALENTOURS HAPPY BAL",
+    "citta": "Dijon",
+    "link": "https://www.facebook.com/profile.php?id=100001350874444",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-20"
   },
   "2026-12-19|harry xmas|swing cats italy|roma": {
     "data": "2026-12-19",
