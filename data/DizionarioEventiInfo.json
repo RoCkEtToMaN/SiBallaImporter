@@ -70577,6 +70577,24 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-15 locale 'Pasadena City Hall' trovato sulla mappa; il testo dice: «LocationFor all classes and dances - Grace Hall73 N. Hill Ave., Pasadena, CA 91106 (Behind Hill Avenue Grace Lutheran Church)»; fonte: http://www.PBDA.dance"
+      },
+      "dec 26th it s a black white swing dance ball at pbda pre new year s fun": {
+        "organizer": null,
+        "city": "Pasadena",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "Grace Hall",
+        "address": "73 N. Hill Ave.",
+        "lat": 29.6916727,
+        "lng": -95.1961981,
+        "geocodedAddress": "73 N. Hill Ave.",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-21 locale 'Pasadena City Hall' trovato sulla mappa; il testo dice: «LocationFor all classes and dances - Grace Hall73 N. Hill Ave., Pasadena, CA 91106 (Behind Hill Avenue Grace Lutheran Church)»; fonte: http://www.PBDA.dance",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
