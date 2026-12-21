@@ -71960,5 +71960,80 @@
         ]
       }
     }
+  },
+  "jason fenton e albany swing dancing|albany": {
+    "default": {
+      "organizer": "Jason Fenton e Albany Swing Dancing",
+      "city": "Albany",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Howard Street 42",
+      "lat": 42.64963912963867,
+      "lng": -73.75489807128906,
+      "geocodedAddress": "Howard Street 42",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "wednesday night swing and blues at the cbh before x mas": {
+        "organizer": null,
+        "city": "Albany",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "The City Beer Hall",
+        "address": "42 Howard Street",
+        "lat": 42.649651,
+        "lng": -73.754905,
+        "geocodedAddress": "42 Howard Street",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-21 via confermata dalla mappa; il testo dice: «The City Beer Hall, 42 Howard Street, Albany, United States»; fonte: https://allevents.in/albany/albany-wednesday-nite-swing-and-blues-dance/100001985393909629?slot=2026-10-07+19%3A00",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "woodchopper s ball kamrin ortiz e nick rossi|san francisco": {
+    "default": {
+      "organizer": "Woodchopper's Ball, Kamrin Ortiz e Nick Rossi",
+      "city": "San Francisco",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "nick rossi and his swing six after hours jam at the woodchopper s ball holiday swing party": {
+        "organizer": null,
+        "city": "San Francisco",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "Verdi Club",
+        "address": "2424 Mariposa Street",
+        "lat": 37.7633866,
+        "lng": -122.4079222,
+        "geocodedAddress": "2424 Mariposa Street",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-21 via confermata dalla mappa; il testo dice: «At the Verdi Club: 2424 Mariposa Street (near Potrero Ave) San Francisco, CA 94110»; fonte: https://www.woodchoppersball.com/band-schedule",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
   }
 }
