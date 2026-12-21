@@ -71915,5 +71915,50 @@
         ]
       }
     }
+  },
+  "swingin at the woodside|buenos aires": {
+    "default": {
+      "organizer": "Swingin' at the Woodside",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Charleston",
+        "Lindy",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "swingin at the woodside": {
+        "organizer": null,
+        "city": "Buenos Aires",
+        "country": "Argentina",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-21",
+        "stili": [
+          "Charleston",
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
   }
 }
