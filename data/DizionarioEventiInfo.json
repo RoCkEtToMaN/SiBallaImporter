@@ -19463,6 +19463,24 @@
         "stili": [
           "Balboa"
         ]
+      },
+      "bellmer balboa w dj cheesecake the last balboa party at bellmer in": {
+        "organizer": null,
+        "city": "Berlin",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
+        ]
       }
     }
   },
@@ -46255,7 +46273,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "sac immacolata swinging": {
@@ -46273,6 +46294,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "sac s stefano swinging": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -67122,7 +67161,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-10"
+        "agenteNonTrovato": "2026-12-10",
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -71401,7 +71443,10 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-16"
+        "agenteNonTrovato": "2026-12-16",
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -72050,6 +72095,43 @@
         "stili": [
           "Lindy",
           "SoloJazz"
+        ]
+      }
+    }
+  },
+  "rockabilly boogies tolis gianneas e gogo bounarbali|athens": {
+    "default": {
+      "organizer": "Rockabilly Boogies, Tolis Gianneas e Gogo Bounarbali",
+      "city": "Athens",
+      "country": "Greece",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "rock n roll dancers gaziview": {
+        "organizer": null,
+        "city": "Athens",
+        "country": "Greece",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
         ]
       }
     }
