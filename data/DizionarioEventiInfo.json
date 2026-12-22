@@ -19469,15 +19469,15 @@
         "city": "Berlin",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Crack Bellmer",
+        "address": "Revaler Str. 99",
+        "lat": 52.5076116,
+        "lng": 13.451645,
+        "geocodedAddress": "Revaler Str. 99",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-22 via confermata dalla mappa; il testo dice: «Crack Bellmer Revaler Str. 99, Berlin-Bezirk Friedrichshain-Kreuzberg»; fonte: https://events.musicofourdesire.com/event/0cir-bellmer-balboa-live-berlin-germany",
         "stili": [
           "Balboa"
         ]
@@ -46312,6 +46312,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-22",
         "stili": [
           "Lindy"
         ]
@@ -72130,6 +72131,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-22",
         "stili": [
           "Blues"
         ]
