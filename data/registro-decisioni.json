@@ -10176,7 +10176,8 @@
     "link": "https://www.facebook.com/SwingManiacsBarcelona",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-22"
   },
   "2026-12-21|lunedi boogie woogie||forli": {
     "data": "2026-12-21",
@@ -10186,7 +10187,8 @@
     "link": "",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-21"
+    "quando": "2026-12-21",
+    "controllata": "2026-12-22"
   },
   "2026-12-21|midnight swing xmas|midnight swing|milano": {
     "data": "2026-12-21",
@@ -10196,7 +10198,8 @@
     "link": "",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-13"
+    "quando": "2026-12-13",
+    "controllata": "2026-12-22"
   },
   "2026-12-21|monday night swing|santa fe swing e elli hindmarch|santa fe": {
     "data": "2026-12-21",
@@ -10206,7 +10209,8 @@
     "link": "https://www.facebook.com/santafeswing",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-06"
+    "quando": "2026-12-06",
+    "controllata": "2026-12-22"
   },
   "2026-12-21|monday swing party with the swingin hermlins ballhaus berlin|swing base|berlin": {
     "data": "2026-12-21",
@@ -10216,7 +10220,8 @@
     "link": "https://swingbase.de/mondayswing",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-22"
   },
   "2026-12-21|wcs vianocna party|west coast swing slovakia|bratislava": {
     "data": "2026-12-21",
@@ -10680,7 +10685,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Serata in discoteca generica, esclusa dalle regole.",
-    "quando": "2026-12-08"
+    "quando": "2026-12-08",
+    "curatore": "no",
+    "curatoreIl": "2026-12-22",
+    "tipo": "decisione"
   },
   "2026-12-25|mega christmas party retro style|ristorante freccia azzurra|ancona": {
     "data": "2026-12-25",
@@ -10997,7 +11005,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-12-21"
+    "quando": "2026-12-21",
+    "curatore": "no",
+    "curatoreIl": "2026-12-22",
+    "tipo": "decisione"
   },
   "2026-12-27|jazz hot live escape your family avec p l et les oopin doopin boys|danse swing canada studio 88 swing e altri 3|montreal": {
     "data": "2026-12-27",
@@ -11040,7 +11051,10 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Evento senza chiari riferimenti a social dance o stili swing validi.",
-    "quando": "2026-12-19"
+    "quando": "2026-12-19",
+    "curatore": "no",
+    "curatoreIl": "2026-12-22",
+    "tipo": "decisione"
   },
   "2026-12-27|serata boogie con la dany||piacenza": {
     "data": "2026-12-27",
