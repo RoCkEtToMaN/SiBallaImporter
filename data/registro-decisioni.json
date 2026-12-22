@@ -1,16 +1,4 @@
 {
-  "2026-10-22|initiation et soiree wcs a nantes|l a west|metropolitan france": {
-    "data": "2026-10-22",
-    "scheda": "Serate",
-    "titolo": "Initiation et soirée WCS à Nantes",
-    "organizzatore": "L.A. WEST",
-    "citta": "Metropolitan France",
-    "link": "https://www.facebook.com/L.A.West.44",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Il West Coast Swing quando è l'unico stile è escluso dalle regole del curatore..",
-    "quando": "2026-12-03"
-  },
   "2026-10-23|cours soiree wcs olympiades paris xiii|sylvain pele|ile de france": {
     "data": "2026-10-23",
     "scheda": "Serate",
@@ -10253,14 +10241,15 @@
   },
   "2026-12-22|bellmer balboa w dj cheesecake the last balboa party at bellmer in|bellmer balboa|berlin": {
     "data": "2026-12-22",
+    "scheda": "Serate",
     "titolo": "Bellmer Balboa w/ DJ Cheesecake !!! The last Balboa party at Bellmer in 2026 !!!",
     "organizzatore": "Bellmer Balboa",
     "citta": "Berlin",
     "link": "https://www.facebook.com/bellmerbalboa",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-12-21"
+    "valore": "nuovo",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (ok, sicurezza alta) il 22/12/2026: Serata social dance Balboa regolare al Crack Bellmer di Berlino..",
+    "quando": "2026-12-22"
   },
   "2026-12-22|big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm|big band alumni|los angeles county": {
     "data": "2026-12-22",
