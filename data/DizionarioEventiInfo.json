@@ -14386,6 +14386,44 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "holy swing night jumping jive": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Spirit de Milan",
+        "address": "viale Molise 62",
+        "lat": 45.4601826,
+        "lng": 9.2236904,
+        "geocodedAddress": "viale Molise 62",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-22 via confermata dalla mappa; il testo dice: «trovi Spirit de Milan nel quartiere Aria (ex-Macello) in viale Molise 62 a Milano»; fonte: https://spiritdemilan.it/ristorante",
+        "stili": [
+          "Balboa",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "spirit in blues gloria turrini and the doctor": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Spirit de Milan",
+        "address": "viale Molise 62",
+        "lat": 45.4601826,
+        "lng": 9.2236904,
+        "geocodedAddress": "viale Molise 62",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-22 via confermata dalla mappa; il testo dice: «trovi Spirit de Milan nel quartiere Aria (ex-Macello) in viale Molise 62 a Milano»; fonte: https://spiritdemilan.it/ristorante",
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
@@ -53535,7 +53573,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
     },
     "events": {
       "blues dancing at the goat": {
@@ -53553,6 +53594,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-05",
+        "stili": [
+          "Blues"
+        ]
+      },
+      "blues dancing to the terraplane rounders": {
+        "organizer": null,
+        "city": "Dallas",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "Revelers Hall",
+        "address": "412 N Bishop Ave",
+        "lat": 32.7486344,
+        "lng": -96.8282003,
+        "geocodedAddress": "412 N Bishop Ave",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-22 via confermata dalla mappa; il testo dice: «Blues dancing at the bar to the Terraplane Rounders at Revelers Hall. 7:30-10:30pm, the cover is $4 per check, pay … tify me Frequently Asked Questions About Bl…»; fonte: https://allevents.in/dallas/blues-dancing-to-the-terraplane-rounders/200030316834705",
         "stili": [
           "Blues"
         ]
@@ -66548,7 +66607,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "beswingt poffet trio feat thomas knuchel": {
@@ -66566,6 +66628,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-09",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "beswingt hot club de berne": {
+        "organizer": null,
+        "city": "Bern",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
@@ -72134,6 +72214,122 @@
         "agenteNonTrovato": "2026-12-22",
         "stili": [
           "Blues"
+        ]
+      }
+    }
+  },
+  "asa and daniel heedman|lulea": {
+    "default": {
+      "organizer": "Åsa and Daniel Heedman",
+      "city": "Luleå",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "feel the flow vinterro": {
+        "organizer": null,
+        "city": "Luleå",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-22",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "andfour dance|auckland": {
+    "default": {
+      "organizer": "andFour Dance",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "social dance picnic friendsmas": {
+        "organizer": null,
+        "city": "Auckland",
+        "country": "New Zealand",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-22",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "norfolk tank museum|norfolk": {
+    "default": {
+      "organizer": "Norfolk Tank Museum",
+      "city": "Norfolk",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "s hangar dance saturday 14th august": {
+        "organizer": null,
+        "city": "Norfolk",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
         ]
       }
     }
