@@ -49212,15 +49212,15 @@
         "city": "London",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Chiswick Town Hall",
+        "address": "Heathfield Terrace",
+        "lat": 51.4922424,
+        "lng": -0.2628462,
+        "geocodedAddress": "Heathfield Terrace",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-23 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Chiswick Town Hall, Heathfield Terrace, Turnham Green, Chiswick, London W4 4JN»; fonte: https://swingdanceuk.cademy.io/black-white-ball",
         "stili": [
           "Lindy"
         ]
@@ -72553,6 +72553,82 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-23 via confermata dalla mappa; il testo dice: «12:00 Largo IV Marzo, Corso Garibaldi “Retro Christmas” con i Nuoro Swing Pioneers: musica dal vivo ed esibizione di gruppo di ballo swing»; fonte: https://www.comune.nuoro.it/download/ff4b70e168df485aa9883a6178fab82b/Programma%20Pasca%20de%20Nadale%20def.pdf?eaee293ba443863400e8e2f7155f2845=",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "mauri roller|torino": {
+    "default": {
+      "organizer": "Mauri Roller",
+      "city": "Torino",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "abballi di natale il clandestino dj": {
+        "organizer": null,
+        "city": "Torino",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-23",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "let s get wild|stuttgart": {
+    "default": {
+      "organizer": "Let's Get Wild",
+      "city": "Stuttgart",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "let s get wild the new year rockin roots music party": {
+        "organizer": null,
+        "city": "Stuttgart",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-23",
         "stili": [
           "Lindy"
         ]
