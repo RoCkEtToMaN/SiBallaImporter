@@ -32,6 +32,8 @@ Cronologia, decisioni recenti e lavori aperti (passaggio tra postazioni, da aggi
   `sito/404.html`: senza, ogni indirizzo sbagliato rispondeva con la home.
 - "Nuovi dalla tua ultima visita" (`sito/nuovi.js`, solo localStorage; un nuovo smette di esserlo quando lo guardi o ci clicchi) e "⚑ Qualcosa non va?" (`api/segnala.js`, `lib/segnalazioni.js`,
   `/segnalazioni-admin`, tabella D1 `segnalazioni_eventi`; `segnalazioni` è quella dei messaggi di Bacheca): su `anteprima` dall'08/12/2026.
+- Proposte (`sito/proposte.html`, `api/proposte.js`, `lib/proposte.js`, `/proposte-admin`, tabelle D1 `proposte` e `voti_proposte`, su `anteprima`
+  dal 23/12/2026): idee dei visitatori, in attesa finché non le approva chi amministra, poi votate (un voto per browser, si toglie).
 - Video how-to: pulsante "▶ Come funziona" da `sito/howto.js` (elenco `VIDEO`), file in `sito/video/howto-<pagina>.mp4|jpg`,
   rifatti con `sito/video/copioni.py` (istruzioni in cima). Se una pagina cambia molto, rifare il suo video.
   Reel per Instagram (1080×1920): `sito/video/social.py` → `sito/video/social/` (non vanno sul sito).

@@ -2,7 +2,7 @@
 
 Per riprendere il lavoro da un'altra postazione: dopo il `git pull` dire a Claude
 "leggi HANDOFF.md e CLAUDE.md e continuiamo". Le regole stabili del progetto sono in `CLAUDE.md`;
-qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12/2026**.
+qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12/2026**.
 
 ## Dove eravamo rimasti (01/12/2026)
 - Ramo `anteprima`, molti commit in più di `master` (notifiche Firebase, Per te, preferenze e sincronizzazione,
@@ -102,7 +102,7 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
   (`sito/guida.html`). Corretti "Primi passi" (stile scelto giallo su giallo) e `2026.html` (numeri piccoli nei riquadri, pulsante "Vedi gli eventi").
 - Su `master` (primo aggiornamento, ok dell'utente): `2026.html` corretta e video `howto-2026`; città contate una volta sola in `sito/numeri_anno.py`
   (erano 86 con Rome/Roma, Turin/Torino… ora 79); la schermata "E su siBalla" compare solo da 500 visitatori in su.
-- Su `anteprima`: tetto ai codici nuovi della sincronizzazione (`sito/functions/api/preferenze.js`): 5 al giorno per connessione, 100 in tutto.
+- Su `anteprima`: tetto ai codici nuovi della sincronizzazione (`sito/functions/api/preferenze.js`): 5 al giorno per connessione, 100 al giorno in tutto.
   Chi ha già un codice sincronizza senza limiti. Test: `sito/tests/preferenze-limite.test.mjs`.
 - Su `master`: Novità 1.2.3.0 (filtro per scuola, pubblico dal 30/11 ma mai annunciato; ↗ Condividi sui mercatini; correzioni).
   Il primo deploy è fallito su Cloudflare ed è stato rilanciato a mano. Grafiche per WhatsApp in `sito/video/social/` (non committate).
@@ -125,6 +125,16 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
   azzerato a ogni visita nuova): clic sulla scheda = via subito bollo e bordo; scheda per 1 secondo sullo schermo (metà visibile) = il
   contatore scende subito, il bollo resta fino al prossimo ridisegno. Con "Solo i nuovi" acceso la lista resta quella del clic (`fotoNuovi`)
   finché non si preme "Mostra tutti". Provato in Chrome headless (PC e telefono).
+
+### 23/12/2026
+- Su `anteprima`: pagina riservata **`/proposte`** (idee dei visitatori, votate con ▲) e gestione su `/proposte-admin?chiave=STATS_KEY`.
+  Stesso database D1 `VISITE` (tabelle `proposte` e `voti_proposte`), nessuna impostazione nuova su Cloudflare. Una proposta nuova resta in attesa
+  (la vede solo chi l'ha scritta) e arriva un'email; da lì Approva / In programma / Fatta / Togli e una risposta pubblica. Un voto per browser
+  (codice segreto di Bacheca), si può togliere; chi propone vota la sua idea. Mentre si scrive, la pagina mostra le proposte simili ("Forse c'è già").
+  Limiti: 3 proposte e 100 voti al giorno per rete, 30 proposte in attesa in tutto, Turnstile se acceso, doppioni esatti rifiutati.
+  Provata in Chrome headless in locale (PC e telefono). Test: `node --experimental-sqlite --test sito/tests/proposte.test.mjs`.
+  Da provare su `anteprima` dall'utente. Per pubblicarla: togliere `riservata.js` da `sito/proposte.html` e `pubblica: true` in `sito/menu.js`.
+- I test `.cjs` del sito (musica e community-admin) hanno 7 errori già presenti nell'ultimo commit: da guardare a parte.
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
@@ -150,7 +160,8 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **09/12
    e valutare il nome della tabella `preferenze_anteprima`; scegliere le pagine pubbliche (`pubblica: true` in `sito/menu.js`, via `riservata.js`);
    riallineare `anteprima` a `master`. Prima verificare che il sito su `anteprima` sia completo (il commit `aae9a42` dice che era stato cancellato per errore da un merge).
    Il push su `master` solo su richiesta esplicita dell'utente.
-   12/12/2026: l'utente l'ha chiesto, poi ha preferito aspettare domenica 13/12 (merge annullato, niente pubblicato). Piano proposto:
+   12/12/2026: l'utente l'ha chiesto, poi ha preferito aspettare domenica 13/12 (merge annullato, niente pubblicato).
+   **15/12/2026: rimandato a mercoledì 16/12 sera** (ricontrollato il 15: merge di prova senza conflitti, 29 test del sito su 29). Piano proposto:
    tabella rinominata `preferenze` (perde solo il codice di prova del 09/12); `/guida` pubblica con `pubblica: true`, nascondendo sul
    pubblico i link a scuole/musica/artisti/storia (ancora riservate); le altre pagine riservate restano com'erano. Il merge è pulito
    (su `master` dopo l'ultimo allineamento solo commit automatici). Nota: il `master` locale di questo PC ha 2 commit di documenti

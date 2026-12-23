@@ -20,6 +20,8 @@
       ico: '<path d="M9 3h6l-1 6 4 4H6l4-4zM12 13v8"/>' },
     { url: "/novita", t: "Novità", d: "Cosa c'è di nuovo su siBalla", pronta: true, pubblica: true,
       ico: '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>' },
+    { url: "/proposte", t: "Proposte", d: "Idee per siBalla: proponi e vota", pronta: true,
+      ico: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/>' },
     { url: "/guida", t: "Come usare siBalla", d: "Guida rapida e video", pronta: true,
       ico: '<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.4 2.7c-.9.5-1.4 1-1.4 2.3M12 17h.01"/>' },
     { url: "/2026", t: "2026 in numeri", d: "Il tuo anno di swing", pronta: true, pubblica: "2026-12-10",

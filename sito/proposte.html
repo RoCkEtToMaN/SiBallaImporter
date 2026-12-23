@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<script src="riservata.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposte · siBalla</title>
+<meta name="description" content="Idee per siBalla: proponi quello che ti manca e vota le idee degli altri.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo-app.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0E0E12">
+<link rel="stylesheet" href="pagina.css">
+<link rel="stylesheet" href="menu.css">
+<style>
+  .btn { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 16px; cursor: pointer; background: var(--accent); color: var(--on-accent); }
+  .btn.sec { background: var(--surface-2); color: var(--text); }
+  .btn[disabled] { opacity: .6; cursor: default; }
+  .btn:focus-visible, .voto:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .proponi-form { max-width: 760px; margin: 0 0 20px; display: grid; gap: 4px; }
+  .proponi-form[hidden], .chips[hidden] { display: none; }
+  .proponi-form h3 { font-size: 19px; }
+  .proponi-form label { font-size: 13px; font-weight: 600; margin-top: 10px; }
+  .proponi-form label small { font-weight: 400; color: var(--muted); }
+  .proponi-form input, .proponi-form textarea { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border);
+    border-radius: 10px; padding: 9px 12px; }
+  .proponi-form textarea { min-height: 90px; resize: vertical; }
+  .proponi-form input:focus, .proponi-form textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .simili { margin-top: 6px; padding: 10px 12px; border: 1px dashed rgba(255,212,0,.5); border-radius: 10px; font-size: 14px; }
+  .simili ul { margin: 6px 0 0; padding-left: 18px; }
+  .simili a { color: var(--accent); }
+  .trappola { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .esito { min-height: 1.2em; margin: 10px 0 0; font-size: 14px; }
+  .esito.errore { color: #FF6B6B; }
+  .fondo { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+  .lista-p { display: grid; gap: 12px; max-width: 760px; }
+  .proposta { display: flex; gap: 14px; align-items: flex-start; scroll-margin-top: 16px; }
+  .proposta.evidenziato { border-color: var(--accent); }
+  .proposta.attesa { border-style: dashed; }
+  .voto { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 54px; padding: 8px 6px;
+    font: inherit; font-size: 13px; color: var(--text); background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; cursor: pointer; }
+  .voto .freccia { font-size: 15px; line-height: 1; }
+  .voto b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .voto:hover:not([disabled]) { border-color: var(--accent); }
+  .voto[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .voto[disabled] { cursor: default; opacity: .75; }
+  .corpo-p { flex: 1; min-width: 0; }
+  .stato-p { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 2px 8px;
+    border-radius: 999px; margin-bottom: 6px; border: 1px solid var(--border); color: var(--muted); }
+  .stato-p.programma { color: var(--accent); border-color: rgba(255,212,0,.5); }
+  .stato-p.fatta { color: #25D366; border-color: rgba(37,211,102,.5); }
+  .corpo-p .testo { margin-top: 6px; font-size: 14px; color: rgba(255,255,255,.85); white-space: pre-line; overflow-wrap: anywhere; }
+  .corpo-p .firma { margin-top: 8px; font-size: 13px; color: var(--muted); }
+  .corpo-p .tua { margin-left: 6px; font-size: 10.5px; letter-spacing: .03em; border: 1px solid var(--border); border-radius: 999px; padding: 1px 7px; }
+  .corpo-p .risposta { margin-top: 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 0 10px 10px 0;
+    font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+  .corpo-p .azioni button { font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 9px; cursor: pointer;
+    border: 1px solid var(--border); background: transparent; color: var(--text); }
+  .corpo-p .azioni button:hover { border-color: var(--accent); }
+  .esito-p { font-size: 13px; color: var(--muted); align-self: center; }
+  .esito-p.errore { color: #FF6B6B; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-in">
+      <a href="/" aria-label="Torna agli eventi"><img class="logo" src="logo-app.svg" alt="" width="84" height="84"></a>
+      <div>
+        <h1>Dove <span class="brand">siBalla</span> stasera?</h1>
+        <p class="sub">Proposte</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <h2 class="titolo-sez">Proposte</h2>
+    <p class="intro">Cosa ti manca su siBalla? Proponi un'idea e vota con ▲ quelle degli altri: realizziamo prima le più votate.
+      Le proposte nuove compaiono qui dopo una lettura.</p>
+    <p><button type="button" class="btn" id="apri">💡 Proponi un'idea</button></p>
+
+    <form class="card proponi-form" id="modulo" hidden novalidate>
+      <h3>La tua idea</h3>
+      <label for="fTitolo">In una frase</label>
+      <input id="fTitolo" maxlength="100" required placeholder="Es. Avvisami quando c'è un festival vicino a me" autocomplete="off">
+      <div class="simili" id="simili" hidden></div>
+      <label for="fTesto">Spiega meglio <small>(facoltativo)</small></label>
+      <textarea id="fTesto" maxlength="500" placeholder="A cosa ti servirebbe, come te la immagini…"></textarea>
+      <label for="fNome">Il tuo nome <small>(facoltativo, visibile a tutti)</small></label>
+      <input id="fNome" maxlength="40" placeholder="Nome o soprannome" autocomplete="nickname">
+      <div class="trappola" aria-hidden="true"><label for="fSito">Sito web</label><input id="fSito" tabindex="-1" autocomplete="off"></div>
+      <div class="antibot" id="fAntibot"></div>
+      <p class="esito" id="esito" role="status"></p>
+      <div class="fondo">
+        <button type="button" class="btn sec" id="annulla">Annulla</button>
+        <button type="submit" class="btn" id="invia">Invia</button>
+      </div>
+    </form>
+
+    <div class="chips" role="group" aria-label="Ordine" id="schede" hidden></div>
+    <div id="lista"><p class="vuoto">Caricamento…</p></div>
+  </main>
+</div>
+<script>
+// Proposte dei visitatori (functions/api/proposte.js): un voto per browser per proposta, si può togliere.
+// Il browser ricorda un codice segreto (lo stesso di Bacheca e sondaggio): serve solo a riconoscere i propri voti e le proprie proposte.
+// /proposte?id=N porta a una proposta precisa (è il link che si condivide).
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var lista = $("lista"), schede = $("schede"), modulo = $("modulo"), esito = $("esito");
+  var proposte = [], scheda = "votate", ab = null, attesaVoto = {};
+  var SCHEDE = [["votate", "Più votate"], ["nuove", "Nuove"], ["fatte", "Fatte"]];
+  var STATI = { attesa: "In attesa di approvazione", programma: "In programma", fatta: "Fatta" };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function data(iso) {
+    return iso ? new Date(iso).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Rome" }) : "";
+  }
+  var token = "";
+  try { token = localStorage.getItem("siballa-token") || ""; } catch (e) {}
+  if (!/^[A-Za-z0-9-]{20,100}$/.test(token)) {
+    token = crypto.randomUUID ? crypto.randomUUID() + "-" + crypto.randomUUID()
+      : Array.from(crypto.getRandomValues(new Uint8Array(24)), function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+    try { localStorage.setItem("siballa-token", token); } catch (e) {}
+  }
+  function manda(corpo) {
+    corpo.token = token;
+    return fetch("/api/proposte", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(corpo) })
+      .then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) {
+          if (!r.ok) { var e = new Error(j.errore || "Errore " + r.status + ", riprova."); e.dati = j; throw e; }
+          return j;
+        });
+      });
+  }
+
+  // ---- elenco ----
+  function inScheda(p) {
+    if (scheda === "fatte") return p.stato === "fatta";
+    return p.stato === "aperta" || p.stato === "programma";
+  }
+  function ordinate() {
+    var l = proposte.filter(inScheda);
+    if (scheda === "nuove") l.sort(function (a, b) { return b.id - a.id; });
+    else l.sort(function (a, b) { return b.voti - a.voti || b.id - a.id; });
+    // le proprie in attesa (le vede solo chi le ha scritte) sempre in cima, tranne tra le fatte
+    if (scheda !== "fatte") l = proposte.filter(function (p) { return p.stato === "attesa"; }).concat(l);
+    return l;
+  }
+  function card(p) {
+    var votabile = p.stato === "aperta" || p.stato === "programma";
+    return '<article class="card proposta' + (p.stato === "attesa" ? " attesa" : "") + '" id="p' + p.id + '">' +
+      (p.stato === "attesa" ? "" :
+        '<button type="button" class="voto" data-id="' + p.id + '" aria-pressed="' + !!p.votata + '"' + (votabile ? "" : " disabled") +
+        ' aria-label="' + (p.votata ? "Togli il voto" : "Vota") + " (" + p.voti + ' voti)"><span class="freccia" aria-hidden="true">▲</span><b>' + p.voti + "</b></button>") +
+      '<div class="corpo-p">' +
+      (STATI[p.stato] ? '<span class="stato-p ' + p.stato + '">' + STATI[p.stato] + "</span>" : "") +
+      "<h3>" + esc(p.titolo) + "</h3>" +
+      (p.testo ? '<div class="testo">' + esc(p.testo) + "</div>" : "") +
+      '<div class="firma">' + (p.nome ? "di " + esc(p.nome) + " · " : "") + esc(data(p.creato)) + (p.mia ? '<span class="tua">LA TUA</span>' : "") + "</div>" +
+      (p.stato === "attesa" ? '<div class="firma">La vedi solo tu finché non viene approvata.</div>' : "") +
+      (p.risposta ? '<div class="risposta"><b>siBalla:</b> ' + esc(p.risposta) + "</div>" : "") +
+      '<div class="azioni">' + (p.stato !== "attesa" ? '<button type="button" class="condividi" data-id="' + p.id + '">↗ Condividi</button>' : "") +
+      (p.mia && (p.stato === "attesa" || p.stato === "aperta") ? '<button type="button" class="ritira" data-id="' + p.id + '">Ritira</button>' : "") +
+      '<span class="esito-p" role="status"></span></div>' +
+      "</div></article>";
+  }
+  function disegna() {
+    var conta = { votate: 0, nuove: 0, fatte: 0 };
+    proposte.forEach(function (p) {
+      if (p.stato === "fatta") conta.fatte++;
+      else if (p.stato !== "attesa") { conta.votate++; conta.nuove++; }
+    });
+    schede.innerHTML = SCHEDE.filter(function (s) { return s[0] !== "fatte" || conta.fatte; }).map(function (s) {
+      return '<button type="button" data-s="' + s[0] + '" aria-pressed="' + (s[0] === scheda) + '">' + s[1] + '<span class="n">' + conta[s[0]] + "</span></button>";
+    }).join("");
+    schede.hidden = !proposte.length;
+    var l = ordinate();
+    lista.innerHTML = l.length ? '<div class="lista-p">' + l.map(card).join("") + "</div>"
+      : '<p class="box">' + (scheda === "fatte" ? "Ancora nessuna proposta realizzata." : "Ancora nessuna proposta: <b>la prima puoi farla tu</b>.") + "</p>";
+  }
+  function aggiornaVoto(p) {
+    var b = document.querySelector("#p" + p.id + " .voto");
+    if (!b) return;
+    b.setAttribute("aria-pressed", String(!!p.votata));
+    b.setAttribute("aria-label", (p.votata ? "Togli il voto" : "Vota") + " (" + p.voti + " voti)");
+    b.querySelector("b").textContent = p.voti;
+  }
+  function trova(id) { return proposte.filter(function (p) { return p.id === id; })[0]; }
+  function vaiA(id) {
+    var p = trova(id);
+    if (!p) return;
+    if (!inScheda(p) && p.stato !== "attesa") { scheda = p.stato === "fatta" ? "fatte" : "votate"; disegna(); }
+    var el = $("p" + id);
+    if (!el) return;
+    [].forEach.call(document.querySelectorAll(".proposta.evidenziato"), function (x) { x.classList.remove("evidenziato"); });
+    el.classList.add("evidenziato");
+    el.scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+
+  schede.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-s]");
+    if (b) { scheda = b.getAttribute("data-s"); disegna(); }
+  });
+
+  lista.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (!b) return;
+    var id = +b.getAttribute("data-id"), p = trova(id);
+    if (!p) return;
+    var esitoEl = b.closest(".proposta").querySelector(".esito-p");
+    if (b.classList.contains("voto")) {
+      if (attesaVoto[id]) return;
+      var voto = !p.votata, prima = { votata: p.votata, voti: p.voti };
+      // subito sullo schermo, poi il server conferma il conteggio vero; l'ordine cambia solo al prossimo ridisegno
+      p.votata = voto; p.voti += voto ? 1 : -1; attesaVoto[id] = true;
+      aggiornaVoto(p);
+      esitoEl.textContent = ""; esitoEl.className = "esito-p";
+      manda({ azione: "vota", id: id, voto: voto })
+        .then(function (d) { p.votata = d.votata; p.voti = d.voti; })
+        .catch(function (err) {
+          p.votata = prima.votata; p.voti = prima.voti;
+          esitoEl.textContent = err.message; esitoEl.className = "esito-p errore";
+        })
+        .then(function () { delete attesaVoto[id]; aggiornaVoto(p); });
+    } else if (b.classList.contains("ritira")) {
+      if (!confirm("Ritirare la tua proposta? Sparisce dall'elenco con i suoi voti.")) return;
+      b.disabled = true;
+      manda({ azione: "ritira", id: id })
+        .then(function () { proposte = proposte.filter(function (x) { return x.id !== id; }); disegna(); })
+        .catch(function (err) { b.disabled = false; esitoEl.textContent = err.message; esitoEl.className = "esito-p errore"; });
+    } else if (b.classList.contains("condividi")) {
+      var url = location.origin + "/proposte?id=" + id;
+      if (navigator.share) { navigator.share({ title: "Proposta per siBalla", text: p.titolo, url: url }).catch(function () {}); return; }
+      if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { esitoEl.textContent = "Link copiato"; }, function () { esitoEl.textContent = url; });
+      else esitoEl.textContent = url;
+    }
+  });
+
+  // ---- "Forse c'è già": proposte con parole in comune col titolo che si sta scrivendo ----
+  var VUOTE = "siballa sarebbe bello bella poter potere poterlo vorrei avere mettere aggiungere fare della delle degli dello nella nelle negli anche come questo questa quando dove quale quali tutti tutte sempre ogni dopo prima sito pagina evento eventi".split(" ");
+  function parole(s) {
+    var visti = {};
+    return String(s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/[^a-z0-9]+/)
+      .filter(function (w) { return w.length >= 4 && VUOTE.indexOf(w) < 0; })
+      // stessa radice per singolare e plurale (mappa/mappe, notifica/notifiche)
+      .map(function (w) { return w.slice(0, 5); })
+      .filter(function (w) { return visti[w] ? false : (visti[w] = true); });
+  }
+  function mostraSimili() {
+    var mie = parole($("fTitolo").value), box = $("simili");
+    var trovate = mie.length ? proposte.filter(function (p) { return p.stato !== "attesa"; }).map(function (p) {
+      var sue = parole(p.titolo + " " + p.testo);
+      return { p: p, n: mie.filter(function (w) { return sue.indexOf(w) >= 0; }).length };
+    }).filter(function (x) { return x.n > 0; }).sort(function (a, b) { return b.n - a.n || b.p.voti - a.p.voti; }).slice(0, 3) : [];
+    box.hidden = !trovate.length;
+    box.innerHTML = trovate.length ? "Forse c'è già: se è la stessa idea, votala invece di riproporla." +
+      "<ul>" + trovate.map(function (x) {
+        return '<li><a href="?id=' + x.p.id + '" data-id="' + x.p.id + '">' + esc(x.p.titolo) + "</a> · ▲ " + x.p.voti + (STATI[x.p.stato] ? " · " + STATI[x.p.stato].toLowerCase() : "") + "</li>";
+      }).join("") + "</ul>" : "";
+  }
+  var timer = 0;
+  $("fTitolo").addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(mostraSimili, 250); });
+  $("simili").addEventListener("click", function (e) {
+    var a = e.target.closest("a[data-id]");
+    if (!a) return;
+    e.preventDefault();
+    chiudi();
+    vaiA(+a.getAttribute("data-id"));
+  });
+
+  // ---- modulo ----
+  function apri() {
+    modulo.hidden = false;
+    $("apri").hidden = true;
+    if (window.siBallaAntibot && !$("fAntibot").hasChildNodes()) ab = siBallaAntibot.monta($("fAntibot"));
+    $("fTitolo").focus();
+  }
+  function chiudi() {
+    modulo.hidden = true;
+    $("apri").hidden = false;
+    esito.textContent = ""; esito.className = "esito";
+  }
+  $("apri").addEventListener("click", apri);
+  $("annulla").addEventListener("click", chiudi);
+  modulo.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var titolo = $("fTitolo").value.trim();
+    if (titolo.length < 5) { esito.textContent = "Scrivi la tua idea in poche parole."; esito.className = "esito errore"; $("fTitolo").focus(); return; }
+    if (ab && ab.inAttesa()) { esito.textContent = "Un attimo: verifica anti-spam in corso…"; esito.className = "esito"; return; }
+    $("invia").disabled = true; esito.textContent = "Invio…"; esito.className = "esito";
+    manda({ azione: "proponi", titolo: titolo, testo: $("fTesto").value, nome: $("fNome").value,
+      sito_web: $("fSito").value, turnstile: ab ? ab.token() : "" })
+      .then(function (d) {
+        if (d.proposta) proposte.unshift(d.proposta);
+        $("fTitolo").value = ""; $("fTesto").value = ""; $("simili").hidden = true;
+        chiudi();
+        if (scheda === "fatte") scheda = "votate";
+        disegna();
+        if (d.proposta) vaiA(d.proposta.id);
+      })
+      .catch(function (err) {
+        esito.textContent = err.message; esito.className = "esito errore";
+        if (err.dati && err.dati.id && trova(err.dati.id)) {
+          esito.innerHTML = esc(err.message) + ' <a href="?id=' + err.dati.id + '" id="vaiDoppia" style="color:var(--accent)">Vai alla proposta</a>';
+          $("vaiDoppia").addEventListener("click", function (ev) { ev.preventDefault(); var id = err.dati.id; chiudi(); vaiA(id); });
+        }
+      })
+      .then(function () { $("invia").disabled = false; if (ab) ab.reset(); });
+  });
+
+  fetch("/api/proposte?token=" + encodeURIComponent(token), { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      if (!d.attivo) { lista.innerHTML = '<p class="vuoto">Le proposte non sono ancora attive.</p>'; $("apri").hidden = true; return; }
+      proposte = d.proposte || [];
+      disegna();
+      var id = 0;
+      try { id = +new URLSearchParams(location.search).get("id") || 0; } catch (e) {}
+      if (id) vaiA(id);
+    })
+    .catch(function () { lista.innerHTML = '<p class="vuoto">Impossibile caricare le proposte, riprova più tardi.</p>'; });
+})();
+</script>
+<script src="antibot.js"></script>
+<script src="menu.js"></script>
+<script src="novita.js"></script>
+<script src="piede.js"></script>
+<script src="howto.js"></script>
+<script src="conta.js"></script>
+</body>
+</html>

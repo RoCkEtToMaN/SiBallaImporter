@@ -78,6 +78,7 @@ button.no{color:#FF6B6B;border-color:rgba(255,107,107,.4)}
 </style></head><body><main>
 <h1>Segnalazioni <span>siBalla</span></h1>
 <p class="sub">Cosa non va secondo i visitatori. Si corregge nello <a href="${SHEET}" target="_blank" rel="noopener">Sheet</a>: poi la segnalazione passa da sola tra quelle sistemate.
+· <a href="/proposte-admin?chiave=${encodeURIComponent(chiave)}">Proposte</a>
 · <a href="/statistiche?chiave=${encodeURIComponent(chiave)}">Statistiche delle visite</a></p>
 ${corpo}
 </main></body></html>`;
