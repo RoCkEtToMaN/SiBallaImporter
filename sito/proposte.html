@@ -5,7 +5,7 @@
 <script src="riservata.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proposte · siBalla</title>
-<meta name="description" content="Idee per siBalla: proponi quello che ti manca e vota le idee degli altri.">
+<meta name="description" content="Idee per siBalla e clandestini da organizzare insieme: proponi e vota.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="logo-app.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0E0E12">
@@ -13,60 +13,88 @@
 <link rel="stylesheet" href="menu.css">
 <style>
   .btn { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 16px; cursor: pointer; background: var(--accent); color: var(--on-accent); }
-  .btn.sec { background: var(--surface-2); color: var(--text); }
+  .btn.sec { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
   .btn[disabled] { opacity: .6; cursor: default; }
-  .btn:focus-visible, .voto:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .btn:focus-visible, .voto:focus-visible, .voto-data:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .bottoni-proponi { display: flex; flex-wrap: wrap; gap: 8px; }
+  .bottoni-proponi[hidden], .proponi-form[hidden], .chips[hidden], [hidden] { display: none; }
   .proponi-form { max-width: 760px; margin: 0 0 20px; display: grid; gap: 4px; }
-  .proponi-form[hidden], .chips[hidden] { display: none; }
   .proponi-form h3 { font-size: 19px; }
-  .proponi-form label { font-size: 13px; font-weight: 600; margin-top: 10px; }
+  .proponi-form .nota-form { margin: 0; font-size: 14px; color: var(--muted); }
+  .proponi-form label { font-size: 13px; font-weight: 600; margin-top: 10px; display: block; }
   .proponi-form label small { font-weight: 400; color: var(--muted); }
-  .proponi-form input, .proponi-form textarea { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border);
-    border-radius: 10px; padding: 9px 12px; }
+  input, textarea { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; }
+  input[type="date"], input[type="time"] { color-scheme: dark; }
+  .proponi-form input, .proponi-form textarea { width: 100%; }
   .proponi-form textarea { min-height: 90px; resize: vertical; }
-  .proponi-form input:focus, .proponi-form textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .due { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .riga-data { display: grid; grid-template-columns: 150px 110px 1fr 40px; gap: 6px; margin-top: 6px; }
+  .riga-data.tre { grid-template-columns: 150px 110px 1fr; }
+  .riga-data input { width: 100%; min-width: 0; }
+  .togli-data { font: inherit; border: 1px solid var(--border); border-radius: 10px; background: transparent; color: var(--muted); cursor: pointer; }
+  .togli-data:hover { color: var(--text); border-color: var(--accent); }
+  .link-btn { justify-self: start; font: inherit; font-size: 14px; font-weight: 600; margin-top: 8px; padding: 0; border: 0; background: none; color: var(--accent); cursor: pointer; }
+  @media (max-width: 560px) {
+    .due { grid-template-columns: 1fr; gap: 0; }
+    .riga-data { grid-template-columns: 1fr 1fr 40px; }
+    .riga-data.tre { grid-template-columns: 1fr 1fr; }
+    .riga-data .dLuogo { grid-column: 1 / 3; }
+  }
   .simili { margin-top: 6px; padding: 10px 12px; border: 1px dashed rgba(255,212,0,.5); border-radius: 10px; font-size: 14px; }
   .simili ul { margin: 6px 0 0; padding-left: 18px; }
   .simili a { color: var(--accent); }
   .trappola { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
   .esito { min-height: 1.2em; margin: 10px 0 0; font-size: 14px; }
-  .esito.errore { color: #FF6B6B; }
+  .esito.errore, .esito-p.errore, .esito-data.errore { color: #FF6B6B; }
   .fondo { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
   .lista-p { display: grid; gap: 12px; max-width: 760px; }
   .proposta { display: flex; gap: 14px; align-items: flex-start; scroll-margin-top: 16px; }
   .proposta.evidenziato { border-color: var(--accent); }
   .proposta.attesa { border-style: dashed; }
-  .voto { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 54px; padding: 8px 6px;
-    font: inherit; font-size: 13px; color: var(--text); background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; cursor: pointer; }
+  .voto, .persone { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 54px; padding: 8px 6px;
+    font: inherit; font-size: 13px; color: var(--text); background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; }
+  .voto { cursor: pointer; }
   .voto .freccia { font-size: 15px; line-height: 1; }
-  .voto b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .voto b, .persone b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .persone small { font-size: 10.5px; color: var(--muted); }
   .voto:hover:not([disabled]) { border-color: var(--accent); }
   .voto[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
   .voto[disabled] { cursor: default; opacity: .75; }
   .corpo-p { flex: 1; min-width: 0; }
   .stato-p { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 2px 8px;
     border-radius: 999px; margin-bottom: 6px; border: 1px solid var(--border); color: var(--muted); }
-  .stato-p.programma { color: var(--accent); border-color: rgba(255,212,0,.5); }
+  .stato-p.programma, .stato-p.clan { color: var(--accent); border-color: rgba(255,212,0,.5); }
   .stato-p.fatta { color: #25D366; border-color: rgba(37,211,102,.5); }
+  .corpo-p .dove { margin-top: 2px; font-size: 14px; color: var(--muted); }
   .corpo-p .testo { margin-top: 6px; font-size: 14px; color: rgba(255,255,255,.85); white-space: pre-line; overflow-wrap: anywhere; }
   .corpo-p .firma { margin-top: 8px; font-size: 13px; color: var(--muted); }
   .corpo-p .tua { margin-left: 6px; font-size: 10.5px; letter-spacing: .03em; border: 1px solid var(--border); border-radius: 999px; padding: 1px 7px; }
   .corpo-p .risposta { margin-top: 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--surface-2); border-radius: 0 10px 10px 0;
     font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
-  .corpo-p .azioni button { font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 9px; cursor: pointer;
+  .corpo-p .risposta a { color: var(--accent); font-weight: 600; }
+  .date { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px; }
+  .data { display: flex; align-items: center; gap: 10px; padding: 6px 10px 6px 6px; border: 1px solid var(--border); border-radius: 10px; scroll-margin-top: 16px; }
+  .data.testa { border-color: rgba(255,212,0,.6); }
+  .data.evidenziato { border-color: var(--accent); background: var(--surface-2); }
+  .voto-data { flex: none; display: flex; align-items: center; gap: 4px; min-width: 52px; justify-content: center; padding: 5px 8px; font: inherit; font-size: 13px;
+    color: var(--text); background: var(--surface-2); border: 1px solid var(--border); border-radius: 9px; cursor: pointer; }
+  .voto-data b { font-variant-numeric: tabular-nums; }
+  .voto-data:hover:not([disabled]) { border-color: var(--accent); }
+  .voto-data[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .voto-data[disabled] { cursor: default; opacity: .75; }
+  .data .cosa { flex: 1; min-width: 0; font-size: 14px; overflow-wrap: anywhere; }
+  .data .segno { flex: none; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
+  .come { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+  .nuova-data { margin-top: 8px; padding: 10px; border: 1px dashed var(--border); border-radius: 10px; }
+  .nuova-data .fondo-data { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+  .esito-data { margin: 6px 0 0; font-size: 13px; min-height: 1em; }
+  .corpo-p .azioni button, .apri-data, .fondo-data button { font: inherit; font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 9px; cursor: pointer;
     border: 1px solid var(--border); background: transparent; color: var(--text); }
-  .corpo-p .azioni button:hover { border-color: var(--accent); }
+  .apri-data { margin-top: 8px; }
+  .fondo-data .aggiungi-data { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .corpo-p .azioni button:hover, .apri-data:hover { border-color: var(--accent); }
   .esito-p { font-size: 13px; color: var(--muted); align-self: center; }
-  .esito-p.errore { color: #FF6B6B; }
-  .opzioni { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
-  .opzione { display: flex; gap: 10px; align-items: flex-start; padding: 10px; background: var(--surface-2); border-radius: 10px; margin-bottom: 8px; }
-  .voto-opzione { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 48px; padding: 6px 4px; font: inherit; font-size: 12px; color: var(--text); background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; cursor: pointer; }
-  .voto-opzione .freccia { font-size: 13px; line-height: 1; }
-  .voto-opzione b { font-size: 15px; font-variant-numeric: tabular-nums; }
-  .voto-opzione:hover:not([disabled]) { border-color: var(--accent); }
-  .voto-opzione[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-  .testo-opzione { flex: 1; font-size: 14px; }
-  .label-opzioni { font-size: 13px; font-weight: 600; margin-top: 10px; color: var(--text); }
 </style>
 </head>
 <body>
@@ -83,18 +111,31 @@
   <main>
     <h2 class="titolo-sez">Proposte</h2>
     <p class="intro">Cosa ti manca su siBalla? Proponi un'idea e vota con ▲ quelle degli altri: realizziamo prima le più votate.
+      Oppure organizza un clandestino: proponi date e luoghi, si votano, e quella scelta compare tra i Clandestini.
       Le proposte nuove compaiono qui dopo una lettura.</p>
-    <p><button type="button" class="btn" id="apri">💡 Proponi un'idea</button></p>
+    <p class="bottoni-proponi" id="bottoni">
+      <button type="button" class="btn" id="apriIdea">💡 Proponi un'idea</button>
+      <button type="button" class="btn sec" id="apriClan">🎷 Organizza un clandestino</button>
+    </p>
 
     <form class="card proponi-form" id="modulo" hidden novalidate>
-      <h3>La tua idea</h3>
-      <label for="fTitolo">In una frase</label>
-      <input id="fTitolo" maxlength="100" required placeholder="Es. Avvisami quando c'è un festival vicino a me" autocomplete="off">
+      <h3 id="mTitolo">La tua idea</h3>
+      <p class="nota-form" id="mNota" hidden>Proponi una o più date con il luogo. Dopo l'approvazione tutti possono votarle e aggiungerne altre;
+        il giorno dopo l'ultimo giorno di voto, la data più votata diventa un clandestino e compare nella scheda Clandestini.</p>
+      <label for="fTitolo" id="lTitolo">In una frase</label>
+      <input id="fTitolo" maxlength="100" required autocomplete="off">
       <div class="simili" id="simili" hidden></div>
-      <label for="fTesto">Spiega meglio <small>(facoltativo)</small></label>
-      <textarea id="fTesto" maxlength="500" placeholder="A cosa ti servirebbe, come te la immagini…"></textarea>
-      <label for="fOpzioni">Opzioni che gli utenti possono votare <small>(una per riga, facoltativo)</small></label>
-      <textarea id="fOpzioni" maxlength="1000" placeholder="Es. Giugno&#10;Luglio&#10;Agosto" style="min-height: 60px;"></textarea>
+      <div id="campiClan" hidden>
+        <div class="due">
+          <div><label for="fCitta">Città</label><input id="fCitta" maxlength="60" placeholder="Es. Milano" autocomplete="address-level2"></div>
+          <div><label for="fScadenza">Si vota fino al</label><input id="fScadenza" type="date"></div>
+        </div>
+        <label id="lDate">Date e luoghi da votare</label>
+        <div id="fDate" role="group" aria-labelledby="lDate"></div>
+        <button type="button" class="link-btn" id="piuDate">+ Un'altra data</button>
+      </div>
+      <label for="fTesto" id="lTesto">Spiega meglio <small>(facoltativo)</small></label>
+      <textarea id="fTesto" maxlength="500"></textarea>
       <label for="fNome">Il tuo nome <small>(facoltativo, visibile a tutti)</small></label>
       <input id="fNome" maxlength="40" placeholder="Nome o soprannome" autocomplete="nickname">
       <div class="trappola" aria-hidden="true"><label for="fSito">Sito web</label><input id="fSito" tabindex="-1" autocomplete="off"></div>
@@ -111,15 +152,21 @@
   </main>
 </div>
 <script>
-// Proposte dei visitatori (functions/api/proposte.js): un voto per browser per proposta, si può togliere.
+// Proposte dei visitatori (functions/api/proposte.js). Due tipi:
+// - idea: un voto per browser (▲), si può togliere;
+// - clandestino: si votano le date (anche più d'una) e chiunque ne aggiunge; dopo l'ultimo giorno di voto la più votata
+//   diventa da sola un clandestino (lib/proposte.js, decidiClandestini).
 // Il browser ricorda un codice segreto (lo stesso di Bacheca e sondaggio): serve solo a riconoscere i propri voti e le proprie proposte.
 // /proposte?id=N porta a una proposta precisa (è il link che si condivide).
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var lista = $("lista"), schede = $("schede"), modulo = $("modulo"), esito = $("esito");
-  var proposte = [], scheda = "votate", ab = null, attesaVoto = {};
+  var proposte = [], scheda = "votate", tipoModulo = "idea", ab = null, inCorso = {};
   var SCHEDE = [["votate", "Più votate"], ["nuove", "Nuove"], ["fatte", "Fatte"]];
   var STATI = { attesa: "In attesa di approvazione", programma: "In programma", fatta: "Fatta" };
+  var MAX_DATE_MODULO = 5;
+  // "oggi" di Roma: quello del server appena arriva l'elenco (l'orologio del telefono può sbagliare)
+  var oggi = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date());
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -129,6 +176,10 @@
   function data(iso) {
     return iso ? new Date(iso).toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Rome" }) : "";
   }
+  function piu(g, n) { return new Date(Date.parse(g + "T12:00:00Z") + n * 86400000).toISOString().slice(0, 10); }
+  function breve(g) { return new Date(g + "T12:00:00Z").toLocaleDateString("it-IT", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }); }
+  function quando(o) { return breve(o.giorno) + (o.ora ? ", " + o.ora : ""); }
+
   var token = "";
   try { token = localStorage.getItem("siballa-token") || ""; } catch (e) {}
   if (!/^[A-Za-z0-9-]{20,100}$/.test(token)) {
@@ -160,32 +211,76 @@
     if (scheda !== "fatte") l = proposte.filter(function (p) { return p.stato === "attesa"; }).concat(l);
     return l;
   }
-  function card(p) {
+  function siVota(p) { return p.tipo === "clandestino" && p.stato === "aperta" && p.scadenza >= oggi; }
+  function primaLaData(a, b) { return a.giorno < b.giorno ? -1 : a.giorno > b.giorno ? 1 : a.ora < b.ora ? -1 : a.ora > b.ora ? 1 : a.id - b.id; }
+  // stessa regola della decisione automatica: più voti tra le date non passate, a parità la più vicina
+  function inTesta(p) {
+    var ok = p.opzioni.filter(function (o) { return o.giorno >= oggi && o.voti > 0; });
+    ok.sort(function (a, b) { return b.voti - a.voti || primaLaData(a, b); });
+    return ok.length && p.opzioni.length > 1 ? ok[0].id : 0;
+  }
+  function firma(p) {
+    return '<div class="firma">' + (p.nome ? "di " + esc(p.nome) + " · " : "") + esc(data(p.creato)) + (p.mia ? '<span class="tua">LA TUA</span>' : "") + "</div>";
+  }
+  function azioni(p) {
+    return '<div class="azioni">' + (p.stato !== "attesa" ? '<button type="button" class="condividi">↗ Condividi</button>' : "") +
+      (p.mia && (p.stato === "attesa" || p.stato === "aperta") ? '<button type="button" class="ritira">Ritira</button>' : "") +
+      '<span class="esito-p" role="status"></span></div>';
+  }
+  function cardIdea(p) {
     var votabile = p.stato === "aperta" || p.stato === "programma";
-    var opz = (p.opzioni || []).map(function (o) {
-      return '<div class="opzione">' +
-        '<button type="button" class="voto-opzione" data-azione="vota-opzione" data-opzione="' + o.id + '" aria-pressed="' + !!o.votata + '"' + (votabile ? "" : " disabled") +
-        ' aria-label="' + (o.votata ? "Togli il voto" : "Vota") + " (" + o.voti + ' voti)"><span class="freccia" aria-hidden="true">▲</span><b>' + o.voti + "</b></button>" +
-        '<div class="testo-opzione">' + esc(o.testo) + "</div>" +
-        '</div>';
-    }).join("");
     return '<article class="card proposta' + (p.stato === "attesa" ? " attesa" : "") + '" id="p' + p.id + '">' +
       (p.stato === "attesa" ? "" :
-        '<button type="button" class="voto" data-id="' + p.id + '" aria-pressed="' + !!p.votata + '"' + (votabile ? "" : " disabled") +
+        '<button type="button" class="voto" aria-pressed="' + !!p.votata + '"' + (votabile ? "" : " disabled") +
         ' aria-label="' + (p.votata ? "Togli il voto" : "Vota") + " (" + p.voti + ' voti)"><span class="freccia" aria-hidden="true">▲</span><b>' + p.voti + "</b></button>") +
       '<div class="corpo-p">' +
       (STATI[p.stato] ? '<span class="stato-p ' + p.stato + '">' + STATI[p.stato] + "</span>" : "") +
       "<h3>" + esc(p.titolo) + "</h3>" +
       (p.testo ? '<div class="testo">' + esc(p.testo) + "</div>" : "") +
-      '<div class="firma">' + (p.nome ? "di " + esc(p.nome) + " · " : "") + esc(data(p.creato)) + (p.mia ? '<span class="tua">LA TUA</span>' : "") + "</div>" +
+      firma(p) +
       (p.stato === "attesa" ? '<div class="firma">La vedi solo tu finché non viene approvata.</div>' : "") +
-      (opz ? '<div class="opzioni"><div class="label-opzioni">Opzioni</div>' + opz + '</div>' : '') +
       (p.risposta ? '<div class="risposta"><b>siBalla:</b> ' + esc(p.risposta) + "</div>" : "") +
-      '<div class="azioni">' + (p.stato !== "attesa" ? '<button type="button" class="condividi" data-id="' + p.id + '">↗ Condividi</button>' : "") +
-      (p.mia && (p.stato === "attesa" || p.stato === "aperta") ? '<button type="button" class="ritira" data-id="' + p.id + '">Ritira</button>' : "") +
-      '<span class="esito-p" role="status"></span></div>' +
-      "</div></article>";
+      azioni(p) + "</div></article>";
   }
+  function cardClan(p) {
+    var aperta = siVota(p);
+    var testa = p.stato === "fatta" ? p.scelta : p.stato === "aperta" ? inTesta(p) : 0;
+    var scelta = p.opzioni.filter(function (o) { return o.id === p.scelta; })[0];
+    var date = p.opzioni.slice().sort(primaLaData).map(function (o) {
+      var cosa = quando(o) + " · " + o.luogo;
+      return '<li class="data' + (o.id === testa ? " testa" : "") + '" id="o' + o.id + '">' +
+        '<button type="button" class="voto-data" data-opzione="' + o.id + '" aria-pressed="' + !!o.votata + '"' + (aperta && o.giorno >= oggi ? "" : " disabled") +
+        ' aria-label="' + esc((o.votata ? "Togli il voto: " : "Vota: ") + cosa) + " (" + o.voti + ' voti)"><span aria-hidden="true">▲</span><b>' + o.voti + "</b></button>" +
+        '<span class="cosa"><b>' + esc(quando(o)) + "</b> · " + esc(o.luogo) + "</span>" +
+        (o.id === testa ? '<span class="segno">' + (p.stato === "fatta" ? "✓ scelta" : "in testa") + "</span>" : "") + "</li>";
+    }).join("");
+    var voto = p.stato === "attesa" ? "si voterà fino a " + breve(p.scadenza)
+      : aperta ? (p.scadenza === oggi ? "si vota fino a oggi" : "si vota fino a " + breve(p.scadenza)) : "votazione chiusa";
+    // il clandestino scelto, nella home: stesso link di "Condividi" di un evento (/?q=nome&d=aaaammgg)
+    var vedi = p.clandestino && scelta && scelta.giorno >= oggi
+      ? ' <a href="/?q=' + encodeURIComponent(p.titolo) + "&d=" + scelta.giorno.replace(/-/g, "") + '">Vedi nei Clandestini</a>' : "";
+    return '<article class="card proposta clan' + (p.stato === "attesa" ? " attesa" : "") + '" id="p' + p.id + '">' +
+      '<div class="persone" title="Persone che hanno votato almeno una data"><span aria-hidden="true">🎷</span><b>' + p.voti + "</b><small>" +
+      (p.voti === 1 ? "persona" : "persone") + "</small></div>" +
+      '<div class="corpo-p">' +
+      '<span class="stato-p clan">🎷 Clandestino' + (p.stato === "attesa" ? " · in attesa di approvazione" : p.stato === "fatta" ? " · si fa" : "") + "</span>" +
+      "<h3>" + esc(p.titolo) + "</h3>" +
+      '<div class="dove">📍 ' + esc(p.citta) + " · " + esc(voto) + "</div>" +
+      (p.testo ? '<div class="testo">' + esc(p.testo) + "</div>" : "") +
+      '<ul class="date" aria-label="Date e luoghi">' + date + "</ul>" +
+      (aperta ? '<p class="come">Vota tutte le date in cui ci saresti.</p>' +
+        '<button type="button" class="apri-data">+ Aggiungi data e luogo</button>' +
+        '<div class="nuova-data" hidden>' +
+        '<div class="riga-data tre"><input type="date" class="dGiorno" aria-label="Data" min="' + piu(p.scadenza, 1) + '" max="' + piu(oggi, 90) + '">' +
+        '<input type="time" class="dOra" aria-label="Ora (facoltativa)"><input class="dLuogo" maxlength="120" placeholder="Luogo: parco, piazza, locale" aria-label="Luogo"></div>' +
+        '<p class="esito-data" role="status"></p>' +
+        '<div class="fondo-data"><button type="button" class="annulla-data">Annulla</button><button type="button" class="aggiungi-data">Aggiungi</button></div></div>' : "") +
+      firma(p) +
+      (p.stato === "attesa" ? '<div class="firma">La vedi solo tu finché non viene approvata: poi tutti possono votare le date e aggiungerne altre.</div>' : "") +
+      (p.risposta ? '<div class="risposta"><b>siBalla:</b> ' + esc(p.risposta) + vedi + "</div>" : "") +
+      azioni(p) + "</div></article>";
+  }
+  function card(p) { return p.tipo === "clandestino" ? cardClan(p) : cardIdea(p); }
   function disegna() {
     var conta = { votate: 0, nuove: 0, fatte: 0 };
     proposte.forEach(function (p) {
@@ -200,12 +295,15 @@
     lista.innerHTML = l.length ? '<div class="lista-p">' + l.map(card).join("") + "</div>"
       : '<p class="box">' + (scheda === "fatte" ? "Ancora nessuna proposta realizzata." : "Ancora nessuna proposta: <b>la prima puoi farla tu</b>.") + "</p>";
   }
-  function aggiornaVoto(p) {
-    var b = document.querySelector("#p" + p.id + " .voto");
-    if (!b) return;
-    b.setAttribute("aria-pressed", String(!!p.votata));
-    b.setAttribute("aria-label", (p.votata ? "Togli il voto" : "Vota") + " (" + p.voti + " voti)");
-    b.querySelector("b").textContent = p.voti;
+  // ridisegna una scheda sola (l'ordine dell'elenco cambia solo al prossimo ridisegno, per non spostarla sotto il dito)
+  function rifai(p, fuoco) {
+    var el = $("p" + p.id);
+    if (!el) return;
+    var evidenziato = el.classList.contains("evidenziato");
+    el.outerHTML = card(p);
+    if (evidenziato) $("p" + p.id).classList.add("evidenziato");
+    var f = fuoco && $("p" + p.id).querySelector(fuoco);
+    if (f) f.focus();
   }
   function trova(id) { return proposte.filter(function (p) { return p.id === id; })[0]; }
   function vaiA(id) {
@@ -226,60 +324,88 @@
 
   lista.addEventListener("click", function (e) {
     var b = e.target.closest("button");
-    if (!b) return;
-    var azione = b.getAttribute("data-azione");
-    if (azione === "vota-opzione") {
-      var opzione = +b.getAttribute("data-opzione");
-      var id = +b.closest(".proposta").id.slice(1);
-      var p = trova(id);
-      if (!p || !p.opzioni) return;
-      var o = p.opzioni.filter(function (x) { return x.id === opzione; })[0];
-      if (!o) return;
-      var key = "opzione-" + opzione;
-      if (attesaVoto[key]) return;
-      var voto = !o.votata, prima = { votata: o.votata, voti: o.voti };
-      o.votata = voto; o.voti += voto ? 1 : -1; attesaVoto[key] = true;
-      var esitoEl = b.closest(".opzione") || b.closest(".proposta").querySelector(".esito-p");
-      b.setAttribute("aria-pressed", String(!!voto));
-      b.setAttribute("aria-label", (voto ? "Togli il voto" : "Vota") + " (" + o.voti + " voti)");
-      b.querySelector("b").textContent = o.voti;
-      manda({ azione: voto ? "vota-opzione" : "ritira-voto-opzione", opzione: opzione, voto: voto })
-        .then(function (d) { o.votata = d.votata; o.voti = d.voti; })
-        .catch(function (err) { o.votata = prima.votata; o.voti = prima.voti; b.setAttribute("aria-pressed", String(!!prima.votata)); b.querySelector("b").textContent = prima.voti; })
-        .then(function () { delete attesaVoto[key]; });
-      return;
-    }
-    var id = +b.getAttribute("data-id"), p = trova(id);
+    var art = b && b.closest(".proposta");
+    if (!art) return;
+    var id = +art.id.slice(1), p = trova(id);
     if (!p) return;
-    var esitoEl = b.closest(".proposta").querySelector(".esito-p");
+    var esitoEl = art.querySelector(".esito-p");
+    function errore(el, testo) { el.textContent = testo; el.className = el.className.replace(/ errore/g, "") + (testo ? " errore" : ""); }
+    // voto subito sullo schermo, poi il server conferma il conteggio vero (o lo rimette com'era, con il motivo)
+    function votoVeloce(chiave, sel, cambia, richiesta, conferma, annulla) {
+      if (inCorso[chiave]) return;
+      inCorso[chiave] = true;
+      cambia();
+      rifai(p, sel);
+      var msg = "";
+      manda(richiesta).then(conferma).catch(function (err) { annulla(); msg = err.message; }).then(function () {
+        delete inCorso[chiave];
+        var el = $("p" + id), dentro = el && el.contains(document.activeElement);
+        rifai(p, dentro ? sel : "");
+        if (msg) errore($("p" + id).querySelector(".esito-p"), msg);
+      });
+    }
+
     if (b.classList.contains("voto")) {
-      if (attesaVoto[id]) return;
       var voto = !p.votata, prima = { votata: p.votata, voti: p.voti };
-      p.votata = voto; p.voti += voto ? 1 : -1; attesaVoto[id] = true;
-      aggiornaVoto(p);
-      esitoEl.textContent = ""; esitoEl.className = "esito-p";
-      manda({ azione: "vota", id: id, voto: voto })
-        .then(function (d) { p.votata = d.votata; p.voti = d.voti; })
-        .catch(function (err) {
-          p.votata = prima.votata; p.voti = prima.voti;
-          esitoEl.textContent = err.message; esitoEl.className = "esito-p errore";
+      votoVeloce("p" + id, ".voto",
+        function () { p.votata = voto; p.voti += voto ? 1 : -1; },
+        { azione: "vota", id: id, voto: voto },
+        function (d) { p.votata = d.votata; p.voti = d.voti; },
+        function () { p.votata = prima.votata; p.voti = prima.voti; });
+
+    } else if (b.classList.contains("voto-data")) {
+      var oid = +b.getAttribute("data-opzione"), o = p.opzioni.filter(function (x) { return x.id === oid; })[0];
+      if (!o) return;
+      var votoD = !o.votata, primaD = { votata: o.votata, voti: o.voti };
+      votoVeloce("o" + oid, '[data-opzione="' + oid + '"]',
+        function () { o.votata = votoD; o.voti += votoD ? 1 : -1; },
+        { azione: "vota-opzione", opzione: oid, voto: votoD },
+        function (d) { o.votata = d.votata; o.voti = d.voti; p.voti = d.persone; },
+        function () { o.votata = primaD.votata; o.voti = primaD.voti; });
+
+    } else if (b.classList.contains("apri-data")) {
+      b.hidden = true;
+      art.querySelector(".nuova-data").hidden = false;
+      art.querySelector(".dGiorno").focus();
+    } else if (b.classList.contains("annulla-data")) {
+      art.querySelector(".nuova-data").hidden = true;
+      art.querySelector(".apri-data").hidden = false;
+    } else if (b.classList.contains("aggiungi-data")) {
+      var box = art.querySelector(".nuova-data"), es = box.querySelector(".esito-data");
+      var nuova = { giorno: box.querySelector(".dGiorno").value, ora: box.querySelector(".dOra").value, luogo: box.querySelector(".dLuogo").value.trim() };
+      if (!nuova.giorno) { errore(es, "Scegli la data."); return; }
+      if (nuova.giorno <= p.scadenza) { errore(es, "La data deve essere dopo " + breve(p.scadenza) + ", l'ultimo giorno per votare."); return; }
+      if (nuova.luogo.length < 2) { errore(es, "Scrivi il luogo."); return; }
+      b.disabled = true; errore(es, ""); es.textContent = "Invio…";
+      manda({ azione: "opzione", id: id, giorno: nuova.giorno, ora: nuova.ora, luogo: nuova.luogo })
+        .then(function (d) {
+          p.opzioni.push(d.opzione); p.voti = d.persone;
+          rifai(p);
+          var li = $("o" + d.opzione.id);
+          if (li) { li.classList.add("evidenziato"); li.querySelector("button").focus(); }
         })
-        .then(function () { delete attesaVoto[id]; aggiornaVoto(p); });
+        .catch(function (err) {
+          b.disabled = false; errore(es, err.message);
+          var gia = err.dati && err.dati.opzione && $("o" + err.dati.opzione);
+          if (gia) gia.classList.add("evidenziato");
+        });
+
     } else if (b.classList.contains("ritira")) {
       if (!confirm("Ritirare la tua proposta? Sparisce dall'elenco con i suoi voti.")) return;
       b.disabled = true;
       manda({ azione: "ritira", id: id })
         .then(function () { proposte = proposte.filter(function (x) { return x.id !== id; }); disegna(); })
-        .catch(function (err) { b.disabled = false; esitoEl.textContent = err.message; esitoEl.className = "esito-p errore"; });
+        .catch(function (err) { b.disabled = false; errore(esitoEl, err.message); });
     } else if (b.classList.contains("condividi")) {
       var url = location.origin + "/proposte?id=" + id;
-      if (navigator.share) { navigator.share({ title: "Proposta per siBalla", text: p.titolo, url: url }).catch(function () {}); return; }
+      var testo = p.tipo === "clandestino" ? "Vota le date: " + p.titolo + " (" + p.citta + ")" : p.titolo;
+      if (navigator.share) { navigator.share({ title: "Proposta per siBalla", text: testo, url: url }).catch(function () {}); return; }
       if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { esitoEl.textContent = "Link copiato"; }, function () { esitoEl.textContent = url; });
       else esitoEl.textContent = url;
     }
   });
 
-  // ---- "Forse c'è già": proposte con parole in comune col titolo che si sta scrivendo ----
+  // ---- "Forse c'è già": proposte dello stesso tipo con parole in comune col titolo che si sta scrivendo ----
   var VUOTE = "siballa sarebbe bello bella poter potere poterlo vorrei avere mettere aggiungere fare della delle degli dello nella nelle negli anche come questo questa quando dove quale quali tutti tutte sempre ogni dopo prima sito pagina evento eventi".split(" ");
   function parole(s) {
     var visti = {};
@@ -291,14 +417,17 @@
   }
   function mostraSimili() {
     var mie = parole($("fTitolo").value), box = $("simili");
-    var trovate = mie.length ? proposte.filter(function (p) { return p.stato !== "attesa"; }).map(function (p) {
-      var sue = parole(p.titolo + " " + p.testo);
+    var trovate = mie.length ? proposte.filter(function (p) { return p.stato !== "attesa" && p.tipo === tipoModulo; }).map(function (p) {
+      var sue = parole(p.titolo + " " + p.testo + " " + (p.citta || ""));
       return { p: p, n: mie.filter(function (w) { return sue.indexOf(w) >= 0; }).length };
     }).filter(function (x) { return x.n > 0; }).sort(function (a, b) { return b.n - a.n || b.p.voti - a.p.voti; }).slice(0, 3) : [];
     box.hidden = !trovate.length;
-    box.innerHTML = trovate.length ? "Forse c'è già: se è la stessa idea, votala invece di riproporla." +
+    box.innerHTML = trovate.length ? (tipoModulo === "clandestino" ? "Forse c'è già: se è la stessa serata, vota le sue date invece di riproporla."
+      : "Forse c'è già: se è la stessa idea, votala invece di riproporla.") +
       "<ul>" + trovate.map(function (x) {
-        return '<li><a href="?id=' + x.p.id + '" data-id="' + x.p.id + '">' + esc(x.p.titolo) + "</a> · ▲ " + x.p.voti + (STATI[x.p.stato] ? " · " + STATI[x.p.stato].toLowerCase() : "") + "</li>";
+        return '<li><a href="?id=' + x.p.id + '" data-id="' + x.p.id + '">' + esc(x.p.titolo) + "</a>" + (x.p.citta ? " · " + esc(x.p.citta) : "") +
+          " · " + (x.p.tipo === "clandestino" ? x.p.voti + (x.p.voti === 1 ? " persona" : " persone") : "▲ " + x.p.voti) +
+          (STATI[x.p.stato] ? " · " + STATI[x.p.stato].toLowerCase() : "") + "</li>";
       }).join("") + "</ul>" : "";
   }
   var timer = 0;
@@ -312,49 +441,108 @@
   });
 
   // ---- modulo ----
-  function apri() {
+  function rigaData() {
+    var min = piu($("fScadenza").value || piu(oggi, 7), 1);
+    var div = document.createElement("div");
+    div.className = "riga-data";
+    div.innerHTML = '<input type="date" class="dGiorno" aria-label="Data" min="' + min + '" max="' + piu(oggi, 90) + '">' +
+      '<input type="time" class="dOra" aria-label="Ora (facoltativa)">' +
+      '<input class="dLuogo" maxlength="120" placeholder="Luogo: parco, piazza, locale" aria-label="Luogo">' +
+      '<button type="button" class="togli-data" aria-label="Togli questa data">✕</button>';
+    $("fDate").appendChild(div);
+    $("piuDate").hidden = $("fDate").children.length >= MAX_DATE_MODULO;
+    return div;
+  }
+  $("piuDate").addEventListener("click", function () { rigaData().querySelector(".dGiorno").focus(); });
+  $("fDate").addEventListener("click", function (e) {
+    var b = e.target.closest(".togli-data");
+    if (!b) return;
+    if ($("fDate").children.length > 1) b.parentNode.remove();
+    else b.parentNode.querySelectorAll("input").forEach(function (i) { i.value = ""; });
+    $("piuDate").hidden = false;
+  });
+  // le date si votano dopo l'ultimo giorno di voto
+  $("fScadenza").addEventListener("change", function () {
+    var min = piu($("fScadenza").value || piu(oggi, 7), 1);
+    [].forEach.call($("fDate").querySelectorAll(".dGiorno"), function (i) { i.min = min; });
+  });
+  function dateModulo() {
+    return [].map.call($("fDate").querySelectorAll(".riga-data"), function (r) {
+      return { giorno: r.querySelector(".dGiorno").value, ora: r.querySelector(".dOra").value, luogo: r.querySelector(".dLuogo").value.trim() };
+    }).filter(function (o) { return o.giorno || o.luogo; });
+  }
+
+  function apri(tipo) {
+    tipoModulo = tipo;
+    var clan = tipo === "clandestino";
+    $("mTitolo").textContent = clan ? "Il tuo clandestino" : "La tua idea";
+    $("mNota").hidden = !clan;
+    $("lTitolo").textContent = clan ? "Nome della serata" : "In una frase";
+    $("fTitolo").placeholder = clan ? "Es. Swing al parco" : "Es. Avvisami quando c'è un festival vicino a me";
+    $("lTesto").innerHTML = clan ? "Descrizione <small>(facoltativa)</small>" : "Spiega meglio <small>(facoltativo)</small>";
+    $("fTesto").placeholder = clan ? "Musica, pavimento, cosa portare, chi lo organizza…" : "A cosa ti servirebbe, come te la immagini…";
+    $("campiClan").hidden = !clan;
+    if (clan) {
+      var s = $("fScadenza");
+      s.min = piu(oggi, 2); s.max = piu(oggi, 60);
+      if (!s.value) s.value = piu(oggi, 7);
+      if (!$("fDate").children.length) rigaData();
+    }
+    $("simili").hidden = true;
+    esito.textContent = ""; esito.className = "esito";
     modulo.hidden = false;
-    $("apri").hidden = true;
+    $("bottoni").hidden = true;
     if (window.siBallaAntibot && !$("fAntibot").hasChildNodes()) ab = siBallaAntibot.monta($("fAntibot"));
     $("fTitolo").focus();
+    if ($("fTitolo").value) mostraSimili();
   }
   function chiudi() {
     modulo.hidden = true;
-    $("apri").hidden = false;
+    $("bottoni").hidden = false;
     esito.textContent = ""; esito.className = "esito";
   }
-  $("apri").addEventListener("click", apri);
+  function sbaglio(testo, campo) {
+    esito.textContent = testo; esito.className = "esito errore";
+    if (campo) campo.focus();
+  }
+  $("apriIdea").addEventListener("click", function () { apri("idea"); });
+  $("apriClan").addEventListener("click", function () { apri("clandestino"); });
   $("annulla").addEventListener("click", chiudi);
   modulo.addEventListener("submit", function (e) {
     e.preventDefault();
+    var clan = tipoModulo === "clandestino";
     var titolo = $("fTitolo").value.trim();
-    if (titolo.length < 5) { esito.textContent = "Scrivi la tua idea in poche parole."; esito.className = "esito errore"; $("fTitolo").focus(); return; }
+    if (titolo.length < 5) return sbaglio(clan ? "Dai un nome alla serata." : "Scrivi la tua idea in poche parole.", $("fTitolo"));
+    var corpo = { azione: "proponi", tipo: tipoModulo, titolo: titolo, testo: $("fTesto").value, nome: $("fNome").value, sito_web: $("fSito").value };
+    if (clan) {
+      corpo.citta = $("fCitta").value.trim();
+      corpo.scadenza = $("fScadenza").value;
+      corpo.opzioni = dateModulo();
+      if (corpo.citta.length < 2) return sbaglio("Scrivi la città.", $("fCitta"));
+      if (!corpo.scadenza) return sbaglio("Scegli fino a quando si vota.", $("fScadenza"));
+      if (!corpo.opzioni.length) return sbaglio("Proponi almeno una data con il luogo.", $("fDate").querySelector(".dGiorno"));
+      for (var i = 0; i < corpo.opzioni.length; i++) {
+        var o = corpo.opzioni[i], riga = $("fDate").querySelectorAll(".riga-data")[i];
+        if (!o.giorno) return sbaglio("Scegli la data per ogni luogo.", riga && riga.querySelector(".dGiorno"));
+        if (o.giorno <= corpo.scadenza) return sbaglio("Le date devono essere dopo l'ultimo giorno per votare (" + breve(corpo.scadenza) + ").", riga && riga.querySelector(".dGiorno"));
+        if (o.luogo.length < 2) return sbaglio("Scrivi il luogo per ogni data.", riga && riga.querySelector(".dLuogo"));
+      }
+    }
     if (ab && ab.inAttesa()) { esito.textContent = "Un attimo: verifica anti-spam in corso…"; esito.className = "esito"; return; }
+    corpo.turnstile = ab ? ab.token() : "";
     $("invia").disabled = true; esito.textContent = "Invio…"; esito.className = "esito";
-    var opzioni = $("fOpzioni").value.trim().split("\n").map(function (s) { return s.trim(); }).filter(function (s) { return s.length >= 2; });
-    manda({ azione: "proponi", titolo: titolo, testo: $("fTesto").value, nome: $("fNome").value,
-      sito_web: $("fSito").value, turnstile: ab ? ab.token() : "" })
-      .then(function (d) {
-        if (!d.proposta) return Promise.resolve(d);
-        var p = d.proposta;
-        // dopo aver creato la proposta, aggiungi le opzioni
-        return Promise.all(opzioni.map(function (testo) {
-          return manda({ azione: "aggiungi-opzione", proposta: p.id, testo: testo }).then(function (o) {
-            if (!p.opzioni) p.opzioni = [];
-            p.opzioni.push(o);
-          }).catch(function () {}); // se un'opzione fallisce continua comunque
-        })).then(function () { return d; });
-      })
+    manda(corpo)
       .then(function (d) {
         if (d.proposta) proposte.unshift(d.proposta);
-        $("fTitolo").value = ""; $("fTesto").value = ""; $("fOpzioni").value = ""; $("simili").hidden = true;
+        $("fTitolo").value = ""; $("fTesto").value = ""; $("fCitta").value = ""; $("fScadenza").value = ""; $("fDate").innerHTML = "";
+        $("simili").hidden = true;
         chiudi();
         if (scheda === "fatte") scheda = "votate";
         disegna();
         if (d.proposta) vaiA(d.proposta.id);
       })
       .catch(function (err) {
-        esito.textContent = err.message; esito.className = "esito errore";
+        sbaglio(err.message);
         if (err.dati && err.dati.id && trova(err.dati.id)) {
           esito.innerHTML = esc(err.message) + ' <a href="?id=' + err.dati.id + '" id="vaiDoppia" style="color:var(--accent)">Vai alla proposta</a>';
           $("vaiDoppia").addEventListener("click", function (ev) { ev.preventDefault(); var id = err.dati.id; chiudi(); vaiA(id); });
@@ -366,7 +554,8 @@
   fetch("/api/proposte?token=" + encodeURIComponent(token), { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) {
-      if (!d.attivo) { lista.innerHTML = '<p class="vuoto">Le proposte non sono ancora attive.</p>'; $("apri").hidden = true; return; }
+      if (!d.attivo) { lista.innerHTML = '<p class="vuoto">Le proposte non sono ancora attive.</p>'; $("bottoni").hidden = true; return; }
+      if (/^\d{4}-\d{2}-\d{2}$/.test(d.oggi || "")) oggi = d.oggi;
       proposte = d.proposte || [];
       disegna();
       var id = 0;

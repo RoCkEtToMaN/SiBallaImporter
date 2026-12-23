@@ -134,6 +134,14 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
   Limiti: 3 proposte e 100 voti al giorno per rete, 30 proposte in attesa in tutto, Turnstile se acceso, doppioni esatti rifiutati.
   Provata in Chrome headless in locale (PC e telefono). Test: `node --experimental-sqlite --test sito/tests/proposte.test.mjs`.
   Da provare su `anteprima` dall'utente. Per pubblicarla: togliere `riservata.js` da `sito/proposte.html` e `pubblica: true` in `sito/menu.js`.
+- Poi, su richiesta dell'utente, proposte di tipo **clandestino** ("🎷 Organizza un clandestino"): nome, città, ultimo giorno di voto (tra 2 giorni
+  e 2 mesi) e da 1 a 5 date con luogo (ora facoltativa). Dopo l'approvazione chiunque aggiunge date (max 15, dopo l'ultimo giorno di voto, entro 3 mesi)
+  e ne vota quante vuole; chi aggiunge una data la vota. Dal giorno dopo l'ultimo giorno di voto la data più votata (a parità la più vicina) diventa
+  da sola un clandestino già approvato (`stato = 'ok'` nella tabella `clandestini`, coordinate da Photon, link alla proposta) e arriva un'email;
+  senza date ancora valide la proposta passa a "no". In `/proposte-admin`: "🎷 Decidi ora" e il cambio dell'ultimo giorno di voto.
+  Le "opzioni" di solo testo del commit `e067532` sono state tolte (non erano quello che l'utente voleva, e le opzioni scritte nel modulo andavano perse):
+  sul database di prova possono restare le loro tabelle `opzioni_proposte` e `voti_opzioni`, non più usate. `coordinate()` spostata in `lib/clandestini.js`.
+  9 test in `sito/tests/proposte.test.mjs`, 48 controlli in Chrome headless (PC e telefono). Da provare su `anteprima` dall'utente.
 - I test `.cjs` del sito (musica e community-admin) hanno 7 errori già presenti nell'ultimo commit: da guardare a parte.
 
 ## Decisioni importanti (da rispettare)
