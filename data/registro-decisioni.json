@@ -16118,6 +16118,16 @@
     "motivo": "Gemini: serata e anche workshop. Weekend residenziale di Slow Bal con lezioni e serate danzanti.",
     "quando": "2026-12-04"
   },
+  "2027-05-14|athens balboa festival||athens": {
+    "data": "2027-05-14",
+    "titolo": "Athens Balboa Festival",
+    "citta": "Athens",
+    "link": "http://www.athensbalboafestival.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e serate dedicato al Balboa.",
+    "quando": "2026-12-23"
+  },
   "2027-05-14|garage hoppers festival||genova": {
     "data": "2027-05-14",
     "titolo": "Garage Hoppers Festival",
@@ -17286,6 +17296,16 @@
     "chi": "gemini",
     "quando": "2026-12-06"
   },
+  "2027-08-12|harvest moon swing dance camp||rietberg": {
+    "data": "2027-08-12",
+    "titolo": "Harvest Moon Swing Dance Camp",
+    "citta": "Rietberg",
+    "link": "https://www.harvestmoon.camp/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Camp di più giorni con lezioni al mattino e serate con musica dal vivo.",
+    "quando": "2026-12-23"
+  },
   "2027-08-13|balboario summer camp|balboario|brescia": {
     "data": "2027-08-13",
     "titolo": "BALBOARIO SUMMER CAMP",
@@ -17349,6 +17369,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di danza con workshop e serate di social dancing.",
     "quando": "2026-12-04"
+  },
+  "2027-08-19|harvest moon between the beats||rietberg": {
+    "data": "2027-08-19",
+    "titolo": "Harvest Moon - Between the beats",
+    "citta": "Rietberg",
+    "link": "https://www.harvestmoon.camp/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Camp di più giorni con workshop e serate di social dance.",
+    "quando": "2026-12-23"
   },
   "2027-08-20|la folie swing|la nuit swing|aubervilliers": {
     "data": "2027-08-20",
@@ -17653,6 +17683,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend festival di più giorni con lezioni e social dance.",
     "quando": "2026-12-04"
+  },
+  "2027-10-08|grand heidel bal||heidelberg": {
+    "data": "2027-10-08",
+    "titolo": "Grand-Heidel-Bal",
+    "citta": "Heidelberg",
+    "link": "https://www.balboa-heidelberg.de/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di festival con lezioni, insegnanti e feste serali.",
+    "quando": "2026-12-23"
   },
   "2027-10-08|oslo balboa weekend||oslo": {
     "data": "2027-10-08",
