@@ -3906,6 +3906,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "gran ballo di natale brioschi": {
+        "organizer": null,
+        "city": "Fermo",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-23",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -11337,6 +11356,24 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-14",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "la befana vien ballando al carro in swing live music swinginmonkeys": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Carro Social Club",
+        "address": "Via Luigi Granelli 1",
+        "lat": 45.529574,
+        "lng": 9.2209217,
+        "geocodedAddress": "Via Luigi Granelli 1",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-23 via confermata dalla mappa; il testo dice: «05 genLa Befana vien Ballando...al CARRO IN SWING 5.01.27Edizione speciale al CarroInSwing con Live MusicScopri →31 genALISON & ISSIAKA - Workshop & Serata al C…»; fonte: http://www.swingsocialclub.it/",
         "stili": [
           "Lindy"
         ]
@@ -72346,6 +72383,47 @@
         "agenteNonTrovato": "2026-12-22",
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "bigodino pin up|orciano di pesaro": {
+    "default": {
+      "organizer": "Bigodino Pin Up",
+      "city": "Orciano di Pesaro",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Boogie Woogie"
+      ]
+    },
+    "events": {
+      "let s dance boogie swing stagione": {
+        "organizer": null,
+        "city": "Orciano di Pesaro",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-23",
+        "stili": [
+          "Boogie Woogie"
         ]
       }
     }
