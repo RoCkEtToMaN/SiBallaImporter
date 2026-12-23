@@ -5751,16 +5751,15 @@
         "city": "Pisa",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 43.712608337402344,
-        "lng": 10.406100273132324,
-        "geocodedAddress": null,
+        "venueName": "Jazz Road Lab",
+        "address": "Via Bovio, 11",
+        "lat": 43.7126577,
+        "lng": 10.4061605,
+        "geocodedAddress": "Via Bovio, 11",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "agenteNonTrovato": "2026-11-24",
+        "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «Jazz Road Lab - Via Bovio, 11, Pisa»; fonte: https://www.instagram.com/p/DdQ9REaFgzl",
         "stili": [
           "Lindy"
         ]
