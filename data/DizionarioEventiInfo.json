@@ -67498,6 +67498,25 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-12"
+      },
+      "retro style xmas swing party": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-23",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -72424,6 +72443,118 @@
         "agenteNonTrovato": "2026-12-23",
         "stili": [
           "Boogie Woogie"
+        ]
+      }
+    }
+  },
+  "swing park events|cagliari": {
+    "default": {
+      "organizer": "Swing Park Events",
+      "city": "Cagliari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "auguri in swing con i locomotive swing": {
+        "organizer": null,
+        "city": "Cagliari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Jester Club",
+        "address": "via Roma 257",
+        "lat": 39.2180946,
+        "lng": 9.1062806,
+        "geocodedAddress": "via Roma 257",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-23 via confermata dalla mappa; il testo dice: «Al Jester Club, in via Roma 257 – Cagliari»; fonte: https://www.facebook.com/groups/939440571803813",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "speakeasy lindy hop bari conversano|bari": {
+    "default": {
+      "organizer": "Speakeasy Lindy Hop Bari/Conversano",
+      "city": "Bari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing christmas aperitivo di natale": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-23",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "roberto zanda|nuoro": {
+    "default": {
+      "organizer": "Roberto Zanda",
+      "city": "Nuoro",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "retro christmas l aperitivo di natale": {
+        "organizer": null,
+        "city": "Nuoro",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Largo IV Marzo",
+        "address": "Largo IV Marzo",
+        "lat": 40.3209393,
+        "lng": 9.3321274,
+        "geocodedAddress": "Largo IV Marzo",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-23 via confermata dalla mappa; il testo dice: «12:00 Largo IV Marzo, Corso Garibaldi “Retro Christmas” con i Nuoro Swing Pioneers: musica dal vivo ed esibizione di gruppo di ballo swing»; fonte: https://www.comune.nuoro.it/download/ff4b70e168df485aa9883a6178fab82b/Programma%20Pasca%20de%20Nadale%20def.pdf?eaee293ba443863400e8e2f7155f2845=",
+        "stili": [
+          "Lindy"
         ]
       }
     }

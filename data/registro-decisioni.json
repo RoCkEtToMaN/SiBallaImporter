@@ -10741,6 +10741,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-25|abballi di natale il clandestino dj|mauri roller|torino": {
+    "data": "2026-12-25",
+    "titolo": "Abballi di Natale — Il Clandestino Dj",
+    "organizzatore": "Mauri Roller",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/mauri.roller",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-23"
+  },
   "2026-12-25|country christmas party|nasty boys|treviso": {
     "data": "2026-12-25",
     "scheda": "Serate",
@@ -11427,6 +11437,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-30|let s get wild the new year rockin roots music party|let s get wild|stuttgart": {
+    "data": "2026-12-30",
+    "titolo": "Let’s Get wild ! The New Year Rockin Roots Music Party",
+    "organizzatore": "Let's Get Wild",
+    "citta": "Stuttgart",
+    "link": "https://www.facebook.com/letsgetwildfestival",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-23"
   },
   "2026-12-30|new year glamour formal swing dance with brena|eventbrite|kent county": {
     "data": "2026-12-30",
@@ -12416,6 +12436,17 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-07"
+  },
+  "2027-01-09|serata balera|new dance dance|modena": {
+    "data": "2027-01-09",
+    "titolo": "SERATA BALERA",
+    "organizzatore": "New Dance & Dance",
+    "citta": "Modena",
+    "link": "https://www.facebook.com/profile.php?id=61571256815286",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
+    "quando": "2026-12-23"
   },
   "2027-01-09|swing that boogie|swingin up academy|roma": {
     "data": "2027-01-09",
@@ -14122,6 +14153,17 @@
     "motivo": "Gemini: serata e anche workshop. Weekend di più giorni con workshop e social dance.",
     "quando": "2026-12-06"
   },
+  "2027-02-26|rockin eddie and the dynamites in concerto a il gabbiano conselice ra|rockin eddie and the dynamites|ravenna": {
+    "data": "2027-02-26",
+    "titolo": "Rockin' Eddie and the Dynamites in concerto a \"IL GABBIANO\" Conselice (RA)",
+    "organizzatore": "Rockin' Eddie and the Dynamites",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/dynamitetrio",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: organizzatore con 3 date scartate da te, nessuna confermata",
+    "quando": "2026-12-23"
+  },
   "2027-02-26|sofia blues festival||sofia": {
     "data": "2027-02-26",
     "titolo": "Sofia Blues Festival",
@@ -14899,6 +14941,18 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival swing internazionale con classi, band dal vivo e serate.",
     "quando": "2026-12-04"
+  },
+  "2027-03-26|berlin shake r n r weekender|berlin shake wildcat bjorn e olaf haspel|berlin": {
+    "data": "2027-03-26",
+    "scheda": "Serate",
+    "titolo": "Berlin Shake R'n'R Weekender #5",
+    "organizzatore": "Berlin Shake, Wildcat Björn e Olaf Haspel",
+    "citta": "Berlin",
+    "link": "http://www.berlinshake.com",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 23/12/2026: Weekender rock'n'roll/rockabilly senza social dance swing esplicita nel programma principale.. Fonti: http://www.berlinshake.com",
+    "quando": "2026-12-23"
   },
   "2027-03-26|cours soiree wcs olympiades paris xiii|sylvain pele|paris": {
     "data": "2027-03-26",
@@ -17725,6 +17779,16 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 3 date scartate da te, nessuna confermata",
     "quando": "2026-12-02"
+  },
+  "2027-12-04|black white ball with piece big band king groovy the horn stars|swingdanceuk|london": {
+    "data": "2027-12-04",
+    "titolo": "Black & White Ball with 17 piece Big Band King Groovy & The Horn Stars!",
+    "organizzatore": "Swingdanceuk",
+    "citta": "London",
+    "link": "https://swingdanceuk.cademy.io/black-white-ball",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-23"
   },
   "2027-12-07|tuesday blues dancing|edward stephen gavlick iii gainesville swing dancing e gainesville swing dancing|gainesville": {
     "data": "2027-12-07",
