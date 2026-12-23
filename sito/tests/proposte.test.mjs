@@ -42,6 +42,8 @@ async function manda(env, dati, ip = "192.0.2.1") {
 }
 const proponi = (env, dati = {}, ip) => manda(env, { azione: "proponi", titolo: "Mappa degli eventi", testo: "Con i pin", nome: "Ada", ...dati }, ip);
 const vota = (env, id, voto = true, token = ALTRO, ip) => manda(env, { azione: "vota", id, voto, token }, ip);
+const aggiungiOpzione = (env, proposta, testo, ip = "192.0.2.1") => manda(env, { azione: "aggiungi-opzione", proposta, testo }, ip);
+const votaOpzione = (env, opzione, voto = true, token = ALTRO, ip = "192.0.2.1") => manda(env, { azione: voto ? "vota-opzione" : "ritira-voto-opzione", opzione, voto, token }, ip);
 async function elenco(env, token = ALTRO) {
   const r = await onRequestGet({ env, request: new Request("https://siballa.pages.dev/api/proposte?token=" + token) });
   return (await r.json()).proposte;
@@ -147,4 +149,44 @@ test("pagina di gestione: chiave, risposta pubblica, eliminazione", async (t) =>
   assert.deepEqual(env.righe("SELECT * FROM voti_proposte"), []);
   html = await (await pagina(env)).text();
   assert.match(html, /Nessuna proposta in attesa/);
+});
+
+test("opzioni: aggiungerle, votarle, limiti anti-spam", async (t) => {
+  const env = ambiente(t);
+  const { proposta: { id } } = await proponi(env);
+  // non si possono aggiungere opzioni a una proposta in attesa
+  assert.equal((await aggiungiOpzione(env, id, "Giugno")).stato, 409);
+  await admin(env, "approva", id);
+  // aggiungere opzioni
+  const o1 = await aggiungiOpzione(env, id, "Giugno");
+  assert.equal(o1.stato, 200);
+  assert.ok(o1.id);
+  assert.equal(o1.testo, "Giugno");
+  assert.equal(o1.voti, 0);
+  const o2 = await aggiungiOpzione(env, id, "Luglio");
+  assert.equal(o2.id !== o1.id, true);
+  // controllare che le opzioni appaiano nell'elenco
+  const [p] = await elenco(env);
+  assert.equal(p.opzioni.length, 2);
+  assert.equal(p.opzioni[0].id, o2.id); // ordinate per ID DESC quando hanno lo stesso numero di voti
+  assert.equal(p.opzioni[0].votata, false);
+  // votare le opzioni
+  assert.deepEqual(await votaOpzione(env, o1.id), { stato: 200, ok: true, id: o1.id, voti: 1, votata: true });
+  assert.deepEqual(await votaOpzione(env, o2.id), { stato: 200, ok: true, id: o2.id, voti: 1, votata: true });
+  const [p2] = await elenco(env, ALTRO); // ALTRO ha votato le opzioni
+  assert.equal(p2.opzioni.filter((x) => x.votata).length, 2);
+  // limiti anti-spam: 20 opzioni al giorno per rete
+  // già ne abbiamo 2 (Giugno, Luglio), quindi aggiungiamo 18 per arrivare a 20
+  for (let i = 0; i < 18; i++) {
+    const r = await aggiungiOpzione(env, id, "Opzione " + i);
+    assert.equal(r.stato, 200);
+  }
+  assert.equal((await aggiungiOpzione(env, id, "Troppi")).stato, 429);
+  // 100 voti per opzione al giorno per rete
+  await admin(env, "approva", id);
+  for (let i = 0; i < 100; i++) {
+    const r = await votaOpzione(env, o2.id, true, "v".repeat(20) + i, "198.51.100.1");
+    if (i < 100) assert.equal(r.stato, 200);
+  }
+  assert.equal((await votaOpzione(env, o2.id, true, "w".repeat(30), "198.51.100.1")).stato, 429);
 });

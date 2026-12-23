@@ -1,7 +1,8 @@
-// Proposte: idee dei visitatori per siBalla (pagina /proposte), votate dagli altri. Stesso database D1 delle visite (binding "VISITE").
-// stato: "attesa" (appena inviata, la vede solo chi l'ha scritta) -> "aperta" (approvata, si vota) -> "programma" -> "fatta";
+// Proposte: idee dei visitatori per siBalla (pagina /proposte), votate dagli altri con opzioni aggiunte da chiunque.
+// Stesso database D1 delle visite (binding "VISITE").
+// stato proposta: "attesa" (appena inviata, la vede solo chi l'ha scritta) -> "aperta" (approvata, si vota) -> "programma" -> "fatta";
 // "no" = rifiutata da chi amministra, "ritirata" = tolta da chi l'ha scritta. Si gestiscono da /proposte-admin?chiave=STATS_KEY.
-// Un voto per browser per proposta, riconosciuto dall'impronta del suo codice segreto (come Bacheca e sondaggio delle rubriche).
+// Un voto per browser per proposta + uno per opzione, riconosciuti dall'impronta del codice segreto (come Bacheca).
 
 export const STATI = {
   attesa: "In attesa di approvazione",
@@ -14,6 +15,7 @@ export const STATI = {
 export const VISIBILI = ["aperta", "programma", "fatta"];
 export const VOTABILI = ["aperta", "programma"];
 export const MAX_TITOLO = 100, MAX_TESTO = 500, MAX_NOME = 40, MIN_TITOLO = 5;
+export const MAX_OPZIONE = 100, MIN_OPZIONE = 2;
 
 let tabellaPronta = null;
 
@@ -42,6 +44,26 @@ export async function preparaProposte(db) {
        PRIMARY KEY (proposta, chi)
      )`).run();
   await db.prepare(`CREATE INDEX IF NOT EXISTS voti_proposte_rete ON voti_proposte (rete)`).run();
+  await db.prepare(
+    `CREATE TABLE IF NOT EXISTS opzioni_proposte (
+       id INTEGER PRIMARY KEY AUTOINCREMENT,
+       proposta INTEGER NOT NULL,
+       testo TEXT NOT NULL,
+       creato TEXT NOT NULL,
+       autore TEXT NOT NULL,                  -- impronta del codice segreto di chi aggiunge l'opzione
+       rete TEXT NOT NULL DEFAULT '',
+       aggiornato TEXT NOT NULL DEFAULT ''
+     )`).run();
+  await db.prepare(`CREATE INDEX IF NOT EXISTS opzioni_proposte_proposta ON opzioni_proposte (proposta)`).run();
+  await db.prepare(
+    `CREATE TABLE IF NOT EXISTS voti_opzioni (
+       opzione INTEGER NOT NULL,
+       chi TEXT NOT NULL,
+       creato TEXT NOT NULL,
+       rete TEXT NOT NULL DEFAULT '',
+       PRIMARY KEY (opzione, chi)
+     )`).run();
+  await db.prepare(`CREATE INDEX IF NOT EXISTS voti_opzioni_rete ON voti_opzioni (rete)`).run();
   tabellaPronta = db;
 }
 
@@ -63,4 +85,43 @@ export async function elenco(db, stati, chi = "") {
 
 export async function contaVoti(db, id) {
   return (await db.prepare(`SELECT COUNT(*) AS n FROM voti_proposte WHERE proposta = ?1`).bind(id).first()).n;
+}
+
+export async function aggiungiOpzione(db, proposta, testo, autore, rete, creato) {
+  await db.prepare(
+    `INSERT INTO opzioni_proposte (proposta, testo, creato, autore, rete, aggiornato)
+     VALUES (?1, ?2, ?3, ?4, ?5, ?3)`
+  ).bind(proposta, testo, creato, autore, rete).run();
+  const o = await db.prepare(`SELECT MAX(id) AS id FROM opzioni_proposte WHERE proposta = ?1`)
+    .bind(proposta).first();
+  return o && o.id ? o.id : 0;
+}
+
+export async function elencoOpzioni(db, proposta, chi = "") {
+  const { results } = await db.prepare(
+    `SELECT o.*, (SELECT COUNT(*) FROM voti_opzioni v WHERE v.opzione = o.id) AS voti,
+            EXISTS (SELECT 1 FROM voti_opzioni v WHERE v.opzione = o.id AND v.chi = ?2) AS votata
+     FROM opzioni_proposte o WHERE o.proposta = ?1 ORDER BY voti DESC, o.id DESC`
+  ).bind(proposta, chi).all();
+  return results.map((r) => ({ ...r, votata: !!r.votata, mia: !!chi && r.autore === chi }));
+}
+
+export async function contaVotiOpzione(db, id) {
+  return (await db.prepare(`SELECT COUNT(*) AS n FROM voti_opzioni WHERE opzione = ?1`).bind(id).first()).n;
+}
+
+export async function votaOpzione(db, opzione, chi, creato, rete) {
+  try {
+    await db.prepare(
+      `INSERT INTO voti_opzioni (opzione, chi, creato, rete) VALUES (?1, ?2, ?3, ?4)`
+    ).bind(opzione, chi, creato, rete).run();
+    return true;
+  } catch {
+    return false; // già votato
+  }
+}
+
+export async function ritiraVotoOpzione(db, opzione, chi) {
+  const r = await db.prepare(`DELETE FROM voti_opzioni WHERE opzione = ?1 AND chi = ?2`).bind(opzione, chi).run();
+  return r.changes > 0;
 }

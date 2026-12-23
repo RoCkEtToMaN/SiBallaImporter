@@ -58,6 +58,15 @@
   .corpo-p .azioni button:hover { border-color: var(--accent); }
   .esito-p { font-size: 13px; color: var(--muted); align-self: center; }
   .esito-p.errore { color: #FF6B6B; }
+  .opzioni { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .opzione { display: flex; gap: 10px; align-items: flex-start; padding: 10px; background: var(--surface-2); border-radius: 10px; margin-bottom: 8px; }
+  .voto-opzione { flex: none; display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 48px; padding: 6px 4px; font: inherit; font-size: 12px; color: var(--text); background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; cursor: pointer; }
+  .voto-opzione .freccia { font-size: 13px; line-height: 1; }
+  .voto-opzione b { font-size: 15px; font-variant-numeric: tabular-nums; }
+  .voto-opzione:hover:not([disabled]) { border-color: var(--accent); }
+  .voto-opzione[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .testo-opzione { flex: 1; font-size: 14px; }
+  .label-opzioni { font-size: 13px; font-weight: 600; margin-top: 10px; color: var(--text); }
 </style>
 </head>
 <body>
@@ -84,6 +93,8 @@
       <div class="simili" id="simili" hidden></div>
       <label for="fTesto">Spiega meglio <small>(facoltativo)</small></label>
       <textarea id="fTesto" maxlength="500" placeholder="A cosa ti servirebbe, come te la immagini…"></textarea>
+      <label for="fOpzioni">Opzioni che gli utenti possono votare <small>(una per riga, facoltativo)</small></label>
+      <textarea id="fOpzioni" maxlength="1000" placeholder="Es. Giugno&#10;Luglio&#10;Agosto" style="min-height: 60px;"></textarea>
       <label for="fNome">Il tuo nome <small>(facoltativo, visibile a tutti)</small></label>
       <input id="fNome" maxlength="40" placeholder="Nome o soprannome" autocomplete="nickname">
       <div class="trappola" aria-hidden="true"><label for="fSito">Sito web</label><input id="fSito" tabindex="-1" autocomplete="off"></div>
@@ -151,6 +162,13 @@
   }
   function card(p) {
     var votabile = p.stato === "aperta" || p.stato === "programma";
+    var opz = (p.opzioni || []).map(function (o) {
+      return '<div class="opzione">' +
+        '<button type="button" class="voto-opzione" data-azione="vota-opzione" data-opzione="' + o.id + '" aria-pressed="' + !!o.votata + '"' + (votabile ? "" : " disabled") +
+        ' aria-label="' + (o.votata ? "Togli il voto" : "Vota") + " (" + o.voti + ' voti)"><span class="freccia" aria-hidden="true">▲</span><b>' + o.voti + "</b></button>" +
+        '<div class="testo-opzione">' + esc(o.testo) + "</div>" +
+        '</div>';
+    }).join("");
     return '<article class="card proposta' + (p.stato === "attesa" ? " attesa" : "") + '" id="p' + p.id + '">' +
       (p.stato === "attesa" ? "" :
         '<button type="button" class="voto" data-id="' + p.id + '" aria-pressed="' + !!p.votata + '"' + (votabile ? "" : " disabled") +
@@ -161,6 +179,7 @@
       (p.testo ? '<div class="testo">' + esc(p.testo) + "</div>" : "") +
       '<div class="firma">' + (p.nome ? "di " + esc(p.nome) + " · " : "") + esc(data(p.creato)) + (p.mia ? '<span class="tua">LA TUA</span>' : "") + "</div>" +
       (p.stato === "attesa" ? '<div class="firma">La vedi solo tu finché non viene approvata.</div>' : "") +
+      (opz ? '<div class="opzioni"><div class="label-opzioni">Opzioni</div>' + opz + '</div>' : '') +
       (p.risposta ? '<div class="risposta"><b>siBalla:</b> ' + esc(p.risposta) + "</div>" : "") +
       '<div class="azioni">' + (p.stato !== "attesa" ? '<button type="button" class="condividi" data-id="' + p.id + '">↗ Condividi</button>' : "") +
       (p.mia && (p.stato === "attesa" || p.stato === "aperta") ? '<button type="button" class="ritira" data-id="' + p.id + '">Ritira</button>' : "") +
@@ -208,13 +227,34 @@
   lista.addEventListener("click", function (e) {
     var b = e.target.closest("button");
     if (!b) return;
+    var azione = b.getAttribute("data-azione");
+    if (azione === "vota-opzione") {
+      var opzione = +b.getAttribute("data-opzione");
+      var id = +b.closest(".proposta").id.slice(1);
+      var p = trova(id);
+      if (!p || !p.opzioni) return;
+      var o = p.opzioni.filter(function (x) { return x.id === opzione; })[0];
+      if (!o) return;
+      var key = "opzione-" + opzione;
+      if (attesaVoto[key]) return;
+      var voto = !o.votata, prima = { votata: o.votata, voti: o.voti };
+      o.votata = voto; o.voti += voto ? 1 : -1; attesaVoto[key] = true;
+      var esitoEl = b.closest(".opzione") || b.closest(".proposta").querySelector(".esito-p");
+      b.setAttribute("aria-pressed", String(!!voto));
+      b.setAttribute("aria-label", (voto ? "Togli il voto" : "Vota") + " (" + o.voti + " voti)");
+      b.querySelector("b").textContent = o.voti;
+      manda({ azione: voto ? "vota-opzione" : "ritira-voto-opzione", opzione: opzione, voto: voto })
+        .then(function (d) { o.votata = d.votata; o.voti = d.voti; })
+        .catch(function (err) { o.votata = prima.votata; o.voti = prima.voti; b.setAttribute("aria-pressed", String(!!prima.votata)); b.querySelector("b").textContent = prima.voti; })
+        .then(function () { delete attesaVoto[key]; });
+      return;
+    }
     var id = +b.getAttribute("data-id"), p = trova(id);
     if (!p) return;
     var esitoEl = b.closest(".proposta").querySelector(".esito-p");
     if (b.classList.contains("voto")) {
       if (attesaVoto[id]) return;
       var voto = !p.votata, prima = { votata: p.votata, voti: p.voti };
-      // subito sullo schermo, poi il server conferma il conteggio vero; l'ordine cambia solo al prossimo ridisegno
       p.votata = voto; p.voti += voto ? 1 : -1; attesaVoto[id] = true;
       aggiornaVoto(p);
       esitoEl.textContent = ""; esitoEl.className = "esito-p";
@@ -291,11 +331,23 @@
     if (titolo.length < 5) { esito.textContent = "Scrivi la tua idea in poche parole."; esito.className = "esito errore"; $("fTitolo").focus(); return; }
     if (ab && ab.inAttesa()) { esito.textContent = "Un attimo: verifica anti-spam in corso…"; esito.className = "esito"; return; }
     $("invia").disabled = true; esito.textContent = "Invio…"; esito.className = "esito";
+    var opzioni = $("fOpzioni").value.trim().split("\n").map(function (s) { return s.trim(); }).filter(function (s) { return s.length >= 2; });
     manda({ azione: "proponi", titolo: titolo, testo: $("fTesto").value, nome: $("fNome").value,
       sito_web: $("fSito").value, turnstile: ab ? ab.token() : "" })
       .then(function (d) {
+        if (!d.proposta) return Promise.resolve(d);
+        var p = d.proposta;
+        // dopo aver creato la proposta, aggiungi le opzioni
+        return Promise.all(opzioni.map(function (testo) {
+          return manda({ azione: "aggiungi-opzione", proposta: p.id, testo: testo }).then(function (o) {
+            if (!p.opzioni) p.opzioni = [];
+            p.opzioni.push(o);
+          }).catch(function () {}); // se un'opzione fallisce continua comunque
+        })).then(function () { return d; });
+      })
+      .then(function (d) {
         if (d.proposta) proposte.unshift(d.proposta);
-        $("fTitolo").value = ""; $("fTesto").value = ""; $("simili").hidden = true;
+        $("fTitolo").value = ""; $("fTesto").value = ""; $("fOpzioni").value = ""; $("simili").hidden = true;
         chiudi();
         if (scheda === "fatte") scheda = "votate";
         disegna();

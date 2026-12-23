@@ -2,17 +2,22 @@ import { antibotOk } from "../../lib/antibot.js";
 import { impronta, inviaEmail, prefissoProva } from "../../lib/bacheca.js";
 import { pulisci, esc } from "../../lib/clandestini.js";
 import { giornoRoma } from "../../lib/visite.js";
-import { VISIBILI, VOTABILI, MAX_TITOLO, MAX_TESTO, MAX_NOME, MIN_TITOLO, preparaProposte, normaTitolo, elenco, contaVoti } from "../../lib/proposte.js";
+import { VISIBILI, VOTABILI, MAX_TITOLO, MAX_TESTO, MAX_NOME, MIN_TITOLO, MAX_OPZIONE, MIN_OPZIONE, preparaProposte, normaTitolo, elenco, contaVoti, aggiungiOpzione, elencoOpzioni, contaVotiOpzione, votaOpzione, ritiraVotoOpzione } from "../../lib/proposte.js";
 
-// GET  /api/proposte?token=...  : proposte approvate (con i voti) e, con il token, le proprie in attesa e i propri voti
+// GET  /api/proposte?token=...  : proposte approvate (con i voti e opzioni) e, con il token, le proprie in attesa
 // POST /api/proposte            : JSON con "azione"
-//   proponi { token, titolo, testo, nome, turnstile, sito_web } -> nuova proposta in attesa + email a chi amministra
-//   vota    { token, id, voto: true|false }                     -> mette o toglie il voto di questo browser
-//   ritira  { token, id }                                       -> chi l'ha scritta la toglie (solo in attesa o aperta)
+//   proponi              { token, titolo, testo, nome, turnstile, sito_web }  -> nuova proposta in attesa + email
+//   vota                 { token, id, voto: true|false }                      -> vota la proposta
+//   ritira               { token, id }                                        -> chi l'ha scritta la toglie
+//   aggiungi-opzione     { token, proposta, testo }                           -> aggiunge un'opzione a una proposta aperta
+//   vota-opzione         { token, opzione, voto: true|false }                 -> vota un'opzione
+//   ritira-voto-opzione  { token, opzione }                                   -> ritira il voto da un'opzione
 
 const PROPOSTE_PER_RETE = 3;   // proposte nuove al giorno dalla stessa rete
 const MAX_IN_ATTESA = 30;      // freno allo spam: proposte non ancora approvate in tutto
 const VOTI_PER_RETE = 100;     // voti nuovi al giorno dalla stessa rete
+const OPZIONI_PER_RETE = 20;   // opzioni nuove al giorno dalla stessa rete
+const VOTI_OPZIONI_PER_RETE = 100; // voti su opzioni al giorno dalla stessa rete
 const json = (o, status = 200) => new Response(JSON.stringify(o), {
   status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" },
 });
@@ -29,7 +34,14 @@ export async function onRequestGet({ request, env }) {
   await preparaProposte(env.VISITE);
   const chi = tokenOk(token) ? await chiDi(token) : "";
   const lista = await elenco(env.VISITE, chi ? [...VISIBILI, "attesa"] : VISIBILI, chi);
-  return json({ attivo: true, proposte: lista.filter((r) => r.stato !== "attesa" || r.mia).map(pubblica) });
+  const result = [];
+  for (const r of lista) {
+    if (r.stato === "attesa" && !r.mia) continue;
+    const p = pubblica(r);
+    p.opzioni = await elencoOpzioni(env.VISITE, r.id, chi);
+    result.push(p);
+  }
+  return json({ attivo: true, proposte: result });
 }
 
 export async function onRequestPost({ request, env, waitUntil }) {
@@ -45,6 +57,13 @@ export async function onRequestPost({ request, env, waitUntil }) {
   const ip = request.headers.get("cf-connecting-ip") || "";
   const rete = await impronta(`rete|${giornoRoma()}|${ip}`);
   if (d.azione === "proponi") return proponi(env, request, waitUntil, d, chi, rete, ip);
+  if (d.azione === "aggiungi-opzione") return aggiungiOp(db, d, chi, rete, ip);
+  if (d.azione === "vota-opzione" || d.azione === "ritira-voto-opzione") {
+    const opzione = Number(d.opzione);
+    if (!Number.isInteger(opzione) || opzione <= 0) return json({ errore: "Richiesta non valida." }, 400);
+    if (d.azione === "vota-opzione") return votaOp(db, opzione, d.voto === true, chi, rete);
+    if (d.azione === "ritira-voto-opzione") return ritiraVotoOp(db, opzione, chi);
+  }
   const id = Number(d.id);
   if (!Number.isInteger(id) || id <= 0) return json({ errore: "Richiesta non valida." }, 400);
   if (d.azione === "vota") return vota(db, id, d.voto === true, chi, rete);
@@ -72,6 +91,45 @@ async function vota(db, id, voto, chi, rete) {
     await db.prepare(`DELETE FROM voti_proposte WHERE proposta = ?1 AND chi = ?2`).bind(id, chi).run();
   }
   return json({ ok: true, id, voti: await contaVoti(db, id), votata: voto });
+}
+
+async function aggiungiOp(db, d, chi, rete, ip) {
+  const proposta = Number(d.proposta);
+  if (!Number.isInteger(proposta) || proposta <= 0) return json({ errore: "Richiesta non valida." }, 400);
+  const p = await db.prepare(`SELECT stato FROM proposte WHERE id = ?1`).bind(proposta).first();
+  if (!p || !VOTABILI.includes(p.stato)) return json({ errore: "Questa proposta non accetta più opzioni: ricarica la pagina." }, 409);
+  const riga = (v) => (typeof v === "string" ? v.replace(/\s+/g, " ") : "");
+  const testo = pulisci(riga(d.testo), MAX_OPZIONE);
+  if (testo.length < MIN_OPZIONE) return json({ errore: "Scrivi l'opzione in almeno " + MIN_OPZIONE + " lettere." }, 400);
+  const { n: mie } = await db.prepare(`SELECT COUNT(*) AS n FROM opzioni_proposte WHERE rete = ?1`).bind(rete).first();
+  if (mie >= OPZIONI_PER_RETE) return json({ errore: "Troppe opzioni aggiunte da questa rete oggi: riprova domani." }, 429);
+  const ora = new Date().toISOString();
+  const id = await aggiungiOpzione(db, proposta, testo, chi, rete, ora);
+  return json({ ok: true, id, testo, creato: ora, voti: 0, votata: false, mia: true });
+}
+
+async function votaOp(db, id, voto, chi, rete) {
+  const o = await db.prepare(`SELECT proposta FROM opzioni_proposte WHERE id = ?1`).bind(id).first();
+  if (!o) return json({ errore: "Questa opzione non esiste: ricarica la pagina." }, 409);
+  const p = await db.prepare(`SELECT stato FROM proposte WHERE id = ?1`).bind(o.proposta).first();
+  if (!p || !VOTABILI.includes(p.stato)) return json({ errore: "Questa proposta non si può più votare: ricarica la pagina." }, 409);
+  if (voto) {
+    const gia = await db.prepare(`SELECT 1 AS si FROM voti_opzioni WHERE opzione = ?1 AND chi = ?2`).bind(id, chi).first();
+    if (!gia) {
+      const { n } = await db.prepare(`SELECT COUNT(*) AS n FROM voti_opzioni WHERE rete = ?1`).bind(rete).first();
+      if (n >= VOTI_OPZIONI_PER_RETE) return json({ errore: "Troppi voti da questa rete oggi: riprova domani." }, 429);
+      await votaOpzione(db, id, chi, new Date().toISOString(), rete);
+    }
+  } else {
+    await ritiraVotoOpzione(db, id, chi);
+  }
+  return json({ ok: true, id, voti: await contaVotiOpzione(db, id), votata: voto });
+}
+
+async function ritiraVotoOp(db, id, chi) {
+  const r = await ritiraVotoOpzione(db, id, chi);
+  if (!r) return json({ errore: "Non hai votato questa opzione." }, 409);
+  return json({ ok: true, id, voti: await contaVotiOpzione(db, id), votata: false });
 }
 
 async function proponi(env, request, waitUntil, d, chi, rete, ip) {
