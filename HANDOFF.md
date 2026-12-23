@@ -143,6 +143,11 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
   sul database di prova possono restare le loro tabelle `opzioni_proposte` e `voti_opzioni`, non più usate. `coordinate()` spostata in `lib/clandestini.js`.
   9 test in `sito/tests/proposte.test.mjs`, 48 controlli in Chrome headless (PC e telefono). Da provare su `anteprima` dall'utente.
 - I test `.cjs` del sito (musica e community-admin) hanno 7 errori già presenti nell'ultimo commit: da guardare a parte.
+- Importatore: **pagella di chi decide** (righe 📊 dell'email notturna). Il registro ora salva anche le tue conferme ("ok"/"sì"/vuoto su
+  "nuovo"/"gemini"), così la % di errori è calcolata solo sulle righe che hai guardato. I "no" che lasci per 3 giorni contano come
+  confermati: hai detto che li guardi sempre. Sulla copia del registro del 09/12 (prima delle conferme): agente 1 sbagliata su 77
+  guardate (un "no" a un evento buono), memoria 0 su 101, Gemini nessuna guardata. Alla prima notte dopo il merge su `master` arrivano
+  le conferme già nello Sheet e anche Gemini ha i suoi numeri. Test: `dotnet run --project tests/RegistroDecisioni`.
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.

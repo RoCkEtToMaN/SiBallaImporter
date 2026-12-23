@@ -137,8 +137,14 @@ Dall'08/12/2026.
 
 - **Cosa fa:** tiene in `data/registro-decisioni.json` lo stato deciso da Gemini, dalla memoria o dagli agenti per ogni riga.
 - **Ogni notte** confronta con lo Sheet e trova le correzioni e le decisioni del curatore: sono nella sezione ✍️ dell'email notturna.
+  Dal 23/12/2026 registra anche le **conferme**: "ok", "sì" o cella svuotata dove il programma aveva messo "nuovo"/"gemini".
+  Una conferma può diventare più tardi una correzione.
+- **Pagella** (righe 📊 dell'email notturna, ultimi 30 giorni): per Gemini, memoria e agente il numero di decisioni, quante ne ha guardate
+  il curatore (confermate o corrette), quante erano sbagliate (%) e quanti "no" nascondevano un evento buono.
+  Il curatore guarda sempre i "no": quelli non corretti dopo 3 giorni contano come confermati. Le righe pubblicate e mai toccate non contano.
 - Ricorda anche quali eventi pubblicati sono già stati ricontrollati (punto 10).
 - Serve come base per proporre nuove regole.
+- **Test:** `dotnet run --project tests/RegistroDecisioni`.
 
 ## 12. Regole del curatore (`Utils/RegoleCuratore.cs`)
 
