@@ -138,6 +138,9 @@ Cronologia, decisioni recenti e lavori aperti (passaggio tra postazioni, da aggi
 - Registro delle decisioni: `data/registro-decisioni.json` (`Utils/RegistroDecisioni.cs`): stato deciso da Gemini/memoria/agente per
   ogni riga; ogni notte il confronto con lo Sheet trova correzioni e decisioni del curatore (sezione ✍️ dell'email notturna). Lo
   committano l'importatore e il giro notturno. Base per proporre nuove regole (punto 3, da fare).
+  Dal 23/12/2026 anche le conferme (Tipo `conferma`: "ok"/"sì"/vuoto su "nuovo"/"gemini") e la pagella di chi decide (righe 📊,
+  `RegistroDecisioni.Pagella`): % di sbagliate solo sulle righe guardate dal curatore. Il curatore guarda sempre i "no" del programma:
+  non corretti dopo 3 giorni = confermati (`GiorniPerVedereUnNo`). Test: `dotnet run --project tests/RegistroDecisioni`.
 - Stile "Rhythm 'n' Blues" (24/11/2026, chiesto dal curatore): in `StiliEvento.Nomi` (+ R&B, RnB, Rhythm & Blues, …, regex
   `StiliEvento.RhythmNBlues`); "Blues" da solo non scatta più dentro "Rhythm 'n' Blues". Sul sito: sinonimi in `sito/index.html` e glossario in `sito/storia.html`. Nel DB è `StileEvento.RhythmNBlues` = 11: l'app (SiBallaApp, cartella fuori da git) ha gli stessi numeri espliciti (Charleston=8 … RhythmNBlues=11) e i nomi in `DiscoverViewModel.StyleName`.
   Il Rock 'n' Roll NON è uno stile: la parola "rock" (e jive, fifties) non fa più dedurre Boogie Woogie; serate solo rock'n'roll = no

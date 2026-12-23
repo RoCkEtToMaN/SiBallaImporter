@@ -105,6 +105,13 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **08/12
 - Su `anteprima`: tetto ai codici nuovi della sincronizzazione (`sito/functions/api/preferenze.js`): 5 al giorno per connessione, 100 in tutto.
   Chi ha già un codice sincronizza senza limiti. Test: `sito/tests/preferenze-limite.test.mjs`.
 
+### 23/12/2026
+- Importatore: **pagella di chi decide** (righe 📊 dell'email notturna). Il registro ora salva anche le tue conferme ("ok"/"sì"/vuoto su
+  "nuovo"/"gemini"), così la % di errori è calcolata solo sulle righe che hai guardato. I "no" che lasci per 3 giorni contano come
+  confermati: hai detto che li guardi sempre. Sulla copia del registro del 09/12 (prima delle conferme): agente 1 sbagliata su 77
+  guardate (un "no" a un evento buono), memoria 0 su 101, Gemini nessuna guardata. Alla prima notte dopo il merge su `master` arrivano
+  le conferme già nello Sheet e anche Gemini ha i suoi numeri. Test: `dotnet run --project tests/RegistroDecisioni`.
+
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
 - **Il curatore controlla solo ogni tanto**: nessun flusso deve aspettare il suo "ok"; l'agente non scrive mai "ok" al posto suo.

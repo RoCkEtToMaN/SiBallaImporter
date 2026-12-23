@@ -460,22 +460,40 @@ internal static class ImportRunner
 
     /// <summary>
     /// Correzioni e decisioni del curatore rispetto al registro delle decisioni del programma (data/registro-decisioni.json):
-    /// le nuove di questa notte e il conto degli ultimi 7 giorni, nell'email del lavoro notturno. Sono la base per nuove regole
+    /// le nuove di questa notte e il conto degli ultimi 7 giorni, nell'email del lavoro notturno. Sono la base per nuove regole.
+    /// Poi la pagella di chi decide sugli ultimi 30 giorni (righe "📊")
     /// </summary>
     private static void StampaCorrezioniCuratore(List<Event> sheetEvents)
     {
-        var nuove = RegistroDecisioni.RilevaCorrezioni(sheetEvents);
+        var rilevate = RegistroDecisioni.RilevaCorrezioni(sheetEvents);
         RegistroDecisioni.Salva();
+        var nuove = rilevate.Where(v => v.Tipo != RegistroDecisioni.Conferma).ToList();
         var settimana = RegistroDecisioni.UltimeDelCuratore(7);
         Console.WriteLine();
-        Console.WriteLine($"===== Le tue correzioni: {nuove.Count} nuove; negli ultimi 7 giorni {settimana.Count(v => v.Tipo == "correzione")} correzioni " +
-                          $"a decisioni del programma e {settimana.Count(v => v.Tipo == "decisione")} righe da verificare decise da te =====");
+        Console.WriteLine($"===== Le tue correzioni: {nuove.Count} nuove ({rilevate.Count - nuove.Count} conferme); negli ultimi 7 giorni " +
+                          $"{settimana.Count(v => v.Tipo == RegistroDecisioni.Correzione)} correzioni a decisioni del programma e " +
+                          $"{settimana.Count(v => v.Tipo == RegistroDecisioni.Decisione)} righe da verificare decise da te =====");
         foreach (var v in nuove.OrderBy(v => v.Data))
-            Console.WriteLine($"✍️ {(v.Tipo == "correzione" ? "corretta" : "decisa")}: {v.Chi} aveva messo '{v.Valore}', tu '{v.Curatore}' | {v.Data} | " +
+            Console.WriteLine($"✍️ {(v.Tipo == RegistroDecisioni.Correzione ? "corretta" : "decisa")}: {v.Chi} aveva messo '{v.Valore}', tu '{v.Curatore}' | {v.Data} | " +
                               $"{v.Citta} | {v.Organizzatore} | {v.Titolo}{(v.Motivo is null ? "" : $" — {v.Motivo}")}");
         // per chi ha sbagliato di più: dove il programma ti fa lavorare
-        foreach (var g in settimana.Where(v => v.Tipo == "correzione").GroupBy(v => $"{v.Chi}: '{v.Valore}' → '{v.Curatore}'").OrderByDescending(g => g.Count()).Take(5))
+        foreach (var g in settimana.Where(v => v.Tipo == RegistroDecisioni.Correzione).GroupBy(v => $"{v.Chi}: '{v.Valore}' → '{v.Curatore}'").OrderByDescending(g => g.Count()).Take(5))
             Console.WriteLine($"   {g.Count()}× {g.Key}");
+        StampaPagella(RegistroDecisioni.Pagella(RegistroDecisioni.Tutte(), DateTime.Today));
+    }
+
+    private static void StampaPagella(List<RegistroDecisioni.Voto> pagella)
+    {
+        Console.WriteLine();
+        Console.WriteLine($"===== Pagella di chi decide (ultimi 30 giorni): sbagliate = corrette da te, su quelle che hai guardato " +
+                          $"(confermate o corrette; i \"no\" non corretti dopo {RegistroDecisioni.GiorniPerVedereUnNo} giorni contano come confermati) =====");
+        foreach (var p in pagella)
+        {
+            var esito = p.Percentuale is not { } perc ? "nessuna guardata da te"
+                : $"guardate da te {p.Guardate}, sbagliate {p.Sbagliate} ({perc}%)" +
+                  (p.NoSbagliati > 0 ? $", di cui {p.NoSbagliati} \"no\" a eventi buoni" : "");
+            Console.WriteLine($"📊 {p.Chi}: {p.Decise} decisioni, {esito} · {p.Lasciate} lasciate a te");
+        }
     }
 
     private static async Task InizializzaGeografiaAsync()

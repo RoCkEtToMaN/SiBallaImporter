@@ -16,6 +16,9 @@ namespace SiBallaImportingData.Utils
     {
         public const string RepoRelativePath = "data/registro-decisioni.json";
         private const int GiorniDopoLaData = 60;   // voci di eventi passati da più di 60 giorni: tolte
+        public const string Correzione = "correzione", Decisione = "decisione", Conferma = "conferma";
+        // il curatore guarda sempre i "no" del programma (email notturna, 23/12/2026): non corretti dopo 3 giorni = confermati
+        public const int GiorniPerVedereUnNo = 3;
 
         public sealed class Voce
         {
@@ -31,7 +34,7 @@ namespace SiBallaImportingData.Utils
             public string Quando { get; set; } = "";     // data della decisione
             public string? Curatore { get; set; }        // stato messo dal curatore, se diverso
             public string? CuratoreIl { get; set; }
-            public string? Tipo { get; set; }            // correzione (aveva deciso il programma) / decisione (la riga era lasciata a lui)
+            public string? Tipo { get; set; }            // correzione (aveva deciso il programma) / decisione (la riga era lasciata a lui) / conferma
             public string? Controllata { get; set; }     // quando l'agente ha ricontrollato la riga già pubblicata
         }
 
@@ -126,7 +129,8 @@ namespace SiBallaImportingData.Utils
 
         /// <summary>
         /// Confronta il registro con lo Sheet (dopo ImportData.LeggiNoteVerificaAsync): le righe in cui il curatore ha messo uno stato
-        /// diverso da quello del programma diventano correzioni (o decisioni, se il programma l'aveva lasciata "da verificare").
+        /// diverso da quello del programma diventano correzioni (o decisioni, se il programma l'aveva lasciata "da verificare"),
+        /// quelle pubblicate dal programma su cui ha scritto "ok"/"sì" o svuotato la cella diventano conferme.
         /// Restituisce quelle nuove di questo controllo
         /// </summary>
         public static List<Voce> RilevaCorrezioni(IEnumerable<Event> sheetEvents)
@@ -135,24 +139,71 @@ namespace SiBallaImportingData.Utils
             var voci = Voci();
             foreach (var e in sheetEvents)
             {
-                if (string.IsNullOrWhiteSpace(e.PartyName) || !voci.TryGetValue(Chiave(e), out var v) || v.Curatore is not null) continue;
-                // annullato: non è una correzione del giudizio del programma
-                if (e.Annullato) continue;
-                // copie automatiche in Workshop: la decisione è quella della riga di Serate
-                if (ImportData.NotaCopiaDaSerate(e.NotaVerifica)) continue;
-                // stato scritto dal programma (nota Gemini/Memoria/Agente, senza arancione appena tolto): non è del curatore
-                bool delProgramma = MemoriaSerie.ScrittoDalProgramma(e);
-                var attuale = Esito(e.LuogoVerificato);
-                if (attuale == Esito(v.Valore) || attuale is "storico") continue;
-                if (delProgramma && e.LuogoVerificato is not (ImportData.VerifiedOk or "")) continue;
-                // "da verificare" rimasto, oppure "nuovo"/"gemini" del programma dopo una sua stessa decisione: niente del curatore
-                if (attuale == "da verificare" || e.LuogoVerificato is ImportData.VerifiedNew or ImportData.VerifiedGemini) continue;
+                if (string.IsNullOrWhiteSpace(e.PartyName) || !voci.TryGetValue(Chiave(e), out var v)) continue;
+                if (CosaHaFattoIlCuratore(e, v) is not { } tipo) continue;
                 v.Curatore = string.IsNullOrWhiteSpace(e.LuogoVerificato) ? "(vuoto = confermata)" : e.LuogoVerificato;
                 v.CuratoreIl = DateTime.Today.ToString("yyyy-MM-dd");
-                v.Tipo = Esito(v.Valore) == "da verificare" ? "decisione" : "correzione";
+                v.Tipo = tipo;
                 nuove.Add(v);
             }
             return nuove;
+        }
+
+        /// <summary>
+        /// Cosa ha fatto il curatore sulla riga che il programma aveva deciso così (voce del registro): correzione, decisione, conferma,
+        /// null = niente di nuovo. Una conferma può diventare in seguito una correzione, una correzione resta la prima
+        /// </summary>
+        public static string? CosaHaFattoIlCuratore(Event e, Voce v)
+        {
+            if (v.Curatore is not null && v.Tipo != Conferma) return null;
+            // annullato: non è una correzione del giudizio del programma
+            if (e.Annullato) return null;
+            // copie automatiche in Workshop: la decisione è quella della riga di Serate
+            if (ImportData.NotaCopiaDaSerate(e.NotaVerifica)) return null;
+            var attuale = Esito(e.LuogoVerificato);
+            if (attuale == Esito(v.Valore))
+                return v.Tipo is null && attuale == "pubblicata" && ConfermataDaTe(e.LuogoVerificato, v.Valore) ? Conferma : null;
+            if (attuale is "storico") return null;
+            // stato scritto dal programma (nota Gemini/Memoria/Agente, senza arancione appena tolto): non è del curatore
+            if (MemoriaSerie.ScrittoDalProgramma(e) && e.LuogoVerificato is not (ImportData.VerifiedOk or "")) return null;
+            // "da verificare" rimasto, oppure "nuovo"/"gemini" del programma dopo una sua stessa decisione: niente del curatore
+            if (attuale == "da verificare" || e.LuogoVerificato is ImportData.VerifiedNew or ImportData.VerifiedGemini) return null;
+            return Esito(v.Valore) == "da verificare" ? Decisione : Correzione;
+        }
+
+        // "ok", "sì" o cella svuotata dove il programma aveva scritto "nuovo"/"gemini": il programma non scrive mai questi valori
+        private static bool ConfermataDaTe(string? attuale, string valoreDelProgramma)
+        {
+            var a = (attuale ?? "").Trim().ToLowerInvariant();
+            return a is (ImportData.VerifiedOk or "" or "sì" or "si") && a != valoreDelProgramma.Trim().ToLowerInvariant();
+        }
+
+        public sealed record Voto(string Chi, int Decise, int Guardate, int Sbagliate, int NoSbagliati, int Lasciate)
+        {
+            public int? Percentuale => Guardate == 0 ? null : (int)Math.Round(100.0 * Sbagliate / Guardate);
+        }
+
+        /// <summary>
+        /// Pagella di chi decide (gemini, memoria, agente) sulle decisioni prese negli ultimi giorni. Guardate = confermate o corrette dal
+        /// curatore, più i "no" non corretti dopo GiorniPerVedereUnNo giorni; sbagliate = corrette; NoSbagliati = eventi nascosti per errore;
+        /// Lasciate = righe lasciate "da verificare" al curatore. Le pubblicate non toccate non contano: non si sa se le ha viste
+        /// </summary>
+        public static List<Voto> Pagella(IEnumerable<Voce> voci, DateTime oggi, int giorni = 30)
+        {
+            var da = oggi.AddDays(-giorni).ToString("yyyy-MM-dd");
+            var noVisti = oggi.AddDays(-GiorniPerVedereUnNo).ToString("yyyy-MM-dd");
+            bool Sbagliata(Voce v) => v.Tipo == Correzione;
+            bool Guardata(Voce v) => v.Tipo is Correzione or Conferma
+                                     || (v.Curatore is null && Esito(v.Valore) == "no" && string.CompareOrdinal(v.Quando, noVisti) <= 0);
+            return voci.Where(v => v.Chi is not ("" or "programma") && v.Quando != "" && string.CompareOrdinal(v.Quando, da) >= 0)
+                .GroupBy(v => v.Chi)
+                .Select(g =>
+                {
+                    var decise = g.Where(v => Esito(v.Valore) != "da verificare").ToList();
+                    return new Voto(g.Key, decise.Count, decise.Count(Guardata), decise.Count(Sbagliata),
+                                    decise.Count(v => Sbagliata(v) && Esito(v.Valore) == "no"), g.Count() - decise.Count);
+                })
+                .OrderByDescending(p => p.Decise).ToList();
         }
 
         /// <summary>Tutte le voci del registro (decisioni del programma, con l'eventuale correzione del curatore)</summary>
