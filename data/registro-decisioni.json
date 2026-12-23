@@ -1,16 +1,4 @@
 {
-  "2026-10-23|cours soiree wcs olympiades paris xiii|sylvain pele|ile de france": {
-    "data": "2026-10-23",
-    "scheda": "Serate",
-    "titolo": "Cours + Soirée WCS Olympiades Paris XIII",
-    "organizzatore": "Sylvain Pelé",
-    "citta": "Ile-de-France",
-    "link": "https://www.facebook.com/sylvain.pele",
-    "valore": "no",
-    "chi": "agente",
-    "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: L'evento è interamente dedicato al West Coast Swing (WCS), che per le regole del curatore è 'no' se è l'unico stile..",
-    "quando": "2026-12-03"
-  },
   "2026-11-03|bellmer balboa w the roaring cats live|bellmer balboa|berlin": {
     "data": "2026-11-03",
     "scheda": "Serate",
@@ -10234,6 +10222,18 @@
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-12-16"
   },
+  "2026-12-22|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|long beach": {
+    "data": "2026-12-22",
+    "scheda": "Serate",
+    "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
+    "organizzatore": "Ashley Anne e Ashley Veal",
+    "citta": "Long Beach",
+    "link": "https://queenmary.com/whatsondeck",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-23"
+  },
   "2026-12-22|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|los angeles county": {
     "data": "2026-12-22",
     "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
@@ -10254,7 +10254,8 @@
     "valore": "nuovo",
     "chi": "agente",
     "motivo": "Agente: pubblicata (ok, sicurezza alta) il 22/12/2026: Serata social dance Balboa regolare al Crack Bellmer di Berlino..",
-    "quando": "2026-12-22"
+    "quando": "2026-12-22",
+    "controllata": "2026-12-23"
   },
   "2026-12-22|big band alumni tuesday morning rehearsal and dance canoga park elks lodge 11am 1pm|big band alumni|los angeles county": {
     "data": "2026-12-22",
@@ -10287,6 +10288,18 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Evento invernale di Lindy Hop con workshop e social dance.",
     "quando": "2026-12-22"
+  },
+  "2026-12-22|free balboa taster party|swing philosophy e teodora kasabova|amsterdam": {
+    "data": "2026-12-22",
+    "scheda": "Serate",
+    "titolo": "FREE Balboa Taster & Party",
+    "organizzatore": "Swing Philosophy e Teodora Kasabova",
+    "citta": "Amsterdam",
+    "link": "https://www.facebook.com/SwingPhilosophy",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-23"
   },
   "2026-12-22|free balboa taster party|swing philosophy e teodora kasabova|north holland": {
     "data": "2026-12-22",
@@ -10370,7 +10383,8 @@
     "link": "https://www.facebook.com/CelebrateSwingLG",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-23"
   },
   "2026-12-22|swing social dance jam session|swing al teatro|": {
     "data": "2026-12-22",
@@ -10423,6 +10437,18 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
     "quando": "2026-12-15"
+  },
+  "2026-12-22|your swing a music for peace dicembre|your swing|genova": {
+    "data": "2026-12-22",
+    "scheda": "Serate",
+    "titolo": "Your Swing a Music For Peace - 22 Dicembre!",
+    "organizzatore": "Your Swing",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/YourSwingItaly",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-23"
   },
   "2026-12-23|blues dancing to the terraplane rounders|nathan deland e dallas bluesdance network|dallas": {
     "data": "2026-12-23",
