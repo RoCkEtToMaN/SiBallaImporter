@@ -10498,7 +10498,8 @@
     "link": "https://www.facebook.com/tuballoswingpage",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-24"
   },
   "2026-12-23|last swing party of the year|yerevan swing dance|kentron": {
     "data": "2026-12-23",
@@ -10528,7 +10529,8 @@
     "link": "https://www.facebook.com/simona.francia.35",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-15"
+    "quando": "2026-12-15",
+    "controllata": "2026-12-24"
   },
   "2026-12-23|nick rossi and his swing six after hours jam at the woodchopper s ball holiday swing party|woodchopper s ball kamrin ortiz e nick rossi|san francisco": {
     "data": "2026-12-23",
@@ -10561,7 +10563,8 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini: Evento rockabilly senza social dance swing esplicita.",
-    "quando": "2026-12-18"
+    "quando": "2026-12-18",
+    "controllata": "2026-12-24"
   },
   "2026-12-23|swing dance every wednesday|couve swing|clark county": {
     "data": "2026-12-23",
@@ -10573,6 +10576,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-23|swing dance every wednesday|couve swing|vancouver": {
+    "data": "2026-12-23",
+    "scheda": "Serate",
+    "titolo": "Swing Dance Every Wednesday!",
+    "organizzatore": "Couve Swing",
+    "citta": "Vancouver",
+    "link": "https://www.facebook.com/couveswing",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-24"
+  },
   "2026-12-23|swing park events al jester club il|roberto zanda e swing park events|cagliari": {
     "data": "2026-12-23",
     "titolo": "SWING PARK EVENTS al Jester Club il 23/12/2026",
@@ -10581,7 +10596,8 @@
     "link": "https://www.facebook.com/roberto.zanda.58",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-11-28"
+    "quando": "2026-11-28",
+    "controllata": "2026-12-24"
   },
   "2026-12-23|swing tuesday at the public museum|grand rapids original swing dance events|grand rapids": {
     "data": "2026-12-23",
@@ -12423,7 +12439,10 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
-    "quando": "2026-12-08"
+    "quando": "2026-12-08",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-24",
+    "tipo": "conferma"
   },
   "2027-01-09|modena country polisportiva san faustino modena|wild angels country dance|modena": {
     "data": "2027-01-09",
@@ -14488,7 +14507,10 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
-    "quando": "2026-12-08"
+    "quando": "2026-12-08",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-24",
+    "tipo": "conferma"
   },
   "2027-03-06|christmas in harlem|jiveswing com|watford": {
     "data": "2027-03-06",
@@ -16176,7 +16198,10 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: swing come le altre date (3 confermate da te, 0 passate senza obiezioni)",
-    "quando": "2026-12-08"
+    "quando": "2026-12-08",
+    "curatore": "(vuoto = confermata)",
+    "curatoreIl": "2026-12-24",
+    "tipo": "conferma"
   },
   "2027-05-11|tuesday swing dance|tuesday swing dance|capital region of denmark": {
     "data": "2027-05-11",
