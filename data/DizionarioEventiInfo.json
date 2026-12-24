@@ -2185,6 +2185,25 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-08"
+      },
+      "full circle party first swing of": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-24",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -5982,6 +6001,25 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-11 via confermata dalla mappa; il testo dice: «La Scighera - Milano Via Candiani 131, Quartiere Bovisa»; fonte: https://www.lascighera.org/rassegne/rockabilly-boogie-nights-stagione-2026-2027?page=2",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "sold out festa di capodanno swing al ritmo di rockabilly lindy boogie con d": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-24",
         "stili": [
           "Lindy"
         ]
@@ -27874,7 +27912,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "swingville vol billy bros swing orchestra sauro dj": {
@@ -27910,6 +27951,24 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-11-29 via confermata dalla mappa; il testo dice: «New Boogie Drop vol.1 - Voodoo Rockets + dj Lucio Vallisneri dom 29 nov 2026 ore 16:00 Bounce to Bounce — Bologna Via Carlo Carli, 56, Bologna»; fonte: https://www.swingdance.app/events/bologna/boogie-woogie"
+      },
+      "swingville vol tooscanians dj serj tommaso palazzoli e lorenzo d amato": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -73012,6 +73071,118 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "social swing torino|torino": {
+    "default": {
+      "organizer": "Social Swing Torino ",
+      "city": "Torino",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "abballi di natale": {
+        "organizer": null,
+        "city": "Torino",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Circolo Parigi",
+        "address": "corso Dante 28/A",
+        "lat": 45.0482293,
+        "lng": 7.6692369,
+        "geocodedAddress": "corso Dante 28/A",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Circolo Parigi, corso Dante 28/A, Torino»; fonte: https://www.instagram.com/p/DhBLrADjLcC",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing gigolo|meguro": {
+    "default": {
+      "organizer": "Swing Gigolo",
+      "city": "Meguro",
+      "country": "Japan",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "chocolate shake matinee": {
+        "organizer": null,
+        "city": "Meguro",
+        "country": "Japan",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-24",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "souped up swing|calgary": {
+    "default": {
+      "organizer": "Souped Up Swing",
+      "city": "Calgary",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "souped up swing 4th saturday of every month": {
+        "organizer": null,
+        "city": "Calgary",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": "St. Stephen Protomartyr Ukrainian Catholic Church",
+        "address": "4903 45 St SW",
+        "lat": 51.0109879,
+        "lng": -114.1539364,
+        "geocodedAddress": "4903 45 St SW",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «St. Stephen Protomartyr Ukrainian Catholic Church, 4903 45 St SW, Calgary.»; fonte: https://twostepalberta.ca/past",
         "stili": [
           "Lindy"
         ]
