@@ -27966,6 +27966,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-24",
         "stili": [
           "Lindy"
         ]
@@ -40157,6 +40158,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-24",
         "stili": [
           "SlowBal"
         ]
@@ -72866,15 +72868,15 @@
         "city": "Lipsia",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Tangosalon Leipzig",
+        "address": "Holbeinstraße 29",
+        "lat": 51.3251794,
+        "lng": 12.3408123,
+        "geocodedAddress": "Holbeinstraße 29",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «Tango Salon Leipzig, Holbeinstraße 29, 04229 Leipzig, Deutschland»; fonte: https://www.swingdanceleipzig.com/tanzen-leipzig",
         "stili": [
           "Lindy"
         ]
@@ -72912,6 +72914,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-24",
         "stili": [
           "Lindy"
         ]
@@ -73185,6 +73188,46 @@
         "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «St. Stephen Protomartyr Ukrainian Catholic Church, 4903 45 St SW, Calgary.»; fonte: https://twostepalberta.ca/past",
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "minor swing|gothenburg": {
+    "default": {
+      "organizer": "Minor Swing",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
+    },
+    "events": {
+      "minor swing gothenburg": {
+        "organizer": null,
+        "city": "Gothenburg",
+        "country": "Sweden",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa"
         ]
       }
     }
