@@ -1786,6 +1786,24 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "san silvestro swing senigallia an college": {
+        "organizer": null,
+        "city": "Ancona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "College 66",
+        "address": "Via F. Lippi, 7",
+        "lat": 43.6147662,
+        "lng": 13.5245428,
+        "geocodedAddress": "Via F. Lippi, 7",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «College 66 – Senigallia Via F. Lippi, 7/A – Senigallia (AN)»; fonte: https://www.stilemillelire.com/marche-quali-sono-migliori-scuole-ballo-swing-lindy-hop-rock-and-roll",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -40041,7 +40059,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "SlowBal"
+      ]
     },
     "events": {
       "zechentanz": {
@@ -40061,6 +40082,24 @@
         "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Lindy"
+        ]
+      },
+      "slow bal lab slow feet friday": {
+        "organizer": null,
+        "city": "Essen",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "SlowBal"
         ]
       }
     }
@@ -72628,6 +72667,351 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-23",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "lindypott|witten": {
+    "default": {
+      "organizer": "LindyPott",
+      "city": "Witten",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "leye hop": {
+        "organizer": null,
+        "city": "Witten",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-24",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "birrbante|bari": {
+    "default": {
+      "organizer": "Birrbante",
+      "city": "Bari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "quelli dello swing al birrbante": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Birrbante",
+        "address": "Via Marco Partipilo, 62",
+        "lat": 41.1004909,
+        "lng": 16.8449522,
+        "geocodedAddress": "Via Marco Partipilo, 62",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «Birrbante, Via Marco Partipilo, 62, Bari»; fonte: https://www.findglocal.com/IT/Bari/325795920800252/Birrbante",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "demode club|bari": {
+    "default": {
+      "organizer": "Demodè Club",
+      "city": "Bari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "happy new swing demode club modugno ba": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": "Demodè Club",
+        "address": "Via dei Cedri 14",
+        "lat": 41.0713492,
+        "lng": 16.823454,
+        "geocodedAddress": "Via dei Cedri 14",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-24 via confermata dalla mappa; il testo dice: «\uD83D\uDCCD Demodè Club – Via dei Cedri 14, Modugno (BA)»; fonte: https://2night.it/743a3e-/eventi-serate-locali-bari-weekend.html",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swing dance leipzig|lipsia": {
+    "default": {
+      "organizer": "Swing Dance Leipzig",
+      "city": "Lipsia",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing dance night": {
+        "organizer": null,
+        "city": "Lipsia",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "swingjugend|wuppertal": {
+    "default": {
+      "organizer": "SwingJugend",
+      "city": "Wuppertal",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy hoppers delight": {
+        "organizer": null,
+        "city": "Wuppertal",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "casetta zebrina arcella bella e parco milcovich|padova": {
+    "default": {
+      "organizer": "Casetta Zebrina, Arcella Bella e Parco Milcovich",
+      "city": "Padova",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "casetta zebrina arcella swing danza e musica": {
+        "organizer": null,
+        "city": "Padova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "deutsches theater munchen|munich": {
+    "default": {
+      "organizer": "Deutsches Theater München",
+      "city": "Munich",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "rock that swing ball": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "be lindy swingtanzkultur munster e v e uwe meyer|munster": {
+    "default": {
+      "organizer": "Be lindy - Swingtanzkultur Münster e.V. e Uwe Meyer",
+      "city": "Münster",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
+    },
+    "events": {
+      "mess around monday swingtanz social dance": {
+        "organizer": null,
+        "city": "Münster",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "zeche carl|essen": {
+    "default": {
+      "organizer": "Zeche Carl",
+      "city": "Essen",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy hop swingball zeche carl essen": {
+        "organizer": null,
+        "city": "Essen",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
