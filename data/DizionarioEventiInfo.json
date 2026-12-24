@@ -72955,6 +72955,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-24",
         "stili": [
           "Lindy"
         ]
@@ -72995,6 +72996,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2026-12-24",
         "stili": [
           "SoloJazz"
         ]
@@ -73027,15 +73029,15 @@
         "city": "Münster",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "SpecOps",
+        "address": "Aegidiimarkt 5",
+        "lat": 51.9607162,
+        "lng": 7.6224732,
+        "geocodedAddress": "Aegidiimarkt 5",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2026-12-24 locale 'SpecOps Network' trovato sulla mappa; il testo dice: «Mess Around Monday - Swingtanz Social DanceMo., 08. Feb.SpecOps»; fonte: https://www.be-lindy.de/swingkalender",
         "stili": [
           "Balboa",
           "Lindy"
@@ -73229,6 +73231,41 @@
         "stili": [
           "Balboa"
         ]
+      }
+    }
+  },
+  "rock n roll klub the jukebox stompers markkleeberg e v|lipsia": {
+    "default": {
+      "organizer": "Rock'n'Roll Klub \"The Jukebox Stompers\" Markkleeberg e.V.",
+      "city": "Lipsia",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "50s boogie swing jukebox": {
+        "organizer": null,
+        "city": "Lipsia",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-24"
       }
     }
   }
