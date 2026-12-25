@@ -19776,6 +19776,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "swingin pratica christmas dance time": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-25",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
