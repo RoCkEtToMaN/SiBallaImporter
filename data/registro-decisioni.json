@@ -10629,7 +10629,8 @@
     "link": "https://www.facebook.com/FineCitySwing",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-09"
+    "quando": "2026-12-09",
+    "controllata": "2026-12-25"
   },
   "2026-12-24|christmas in swing taranto|be swing|taranto": {
     "data": "2026-12-24",
@@ -10639,7 +10640,8 @@
     "link": "https://www.facebook.com/KRISTOBALCie",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-11"
+    "quando": "2026-12-11",
+    "controllata": "2026-12-25"
   },
   "2026-12-24|country western two step practice night|mirco presutti|monza e brianza": {
     "data": "2026-12-24",
@@ -10662,6 +10664,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-24|couve swing dance every wednesday|couve swing|vancouver": {
+    "data": "2026-12-24",
+    "scheda": "Serate",
+    "titolo": "Couve Swing dance every Wednesday!",
+    "organizzatore": "Couve Swing",
+    "citta": "Vancouver",
+    "link": "https://www.facebook.com/couveswing",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-25"
   },
   "2026-12-24|five go jiving rfh|barry press|greater london": {
     "data": "2026-12-24",
@@ -10694,6 +10708,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-15"
+  },
+  "2026-12-24|osaka swingin night every thursday 5th week is off|osaka swing|osaka": {
+    "data": "2026-12-24",
+    "scheda": "Serate",
+    "titolo": "Osaka Swingin' Night☆Every Thursday☆5th week is OFF",
+    "organizzatore": "Osaka Swing / 大阪スイング",
+    "citta": "Osaka",
+    "link": "http://www.cafetinweb.com",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-25"
   },
   "2026-12-24|osaka swingin night every thursday 5th week is off|osaka swing|osaka prefecture": {
     "data": "2026-12-24",
@@ -10734,6 +10760,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-24|thursday night swing dancing|gainesville swing dancing e gainesville swing dancing|gainesville": {
+    "data": "2026-12-24",
+    "scheda": "Serate",
+    "titolo": "Thursday Night Swing Dancing",
+    "organizzatore": "Gainesville Swing Dancing e Gainesville Swing Dancing",
+    "citta": "Gainesville",
+    "link": "https://www.gainesvilleswingdancing.com/faq",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-25"
   },
   "2026-12-24|wednesday night swing and blues at the cbh before x mas|jason fenton e albany swing dancing|albany": {
     "data": "2026-12-24",
