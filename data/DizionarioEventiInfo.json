@@ -73378,5 +73378,40 @@
         "agenteNonTrovato": "2026-12-24"
       }
     }
+  },
+  "jive after 5|roma": {
+    "default": {
+      "organizer": "Jive After 5",
+      "city": "Roma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the jive dive speciale natale": {
+        "organizer": null,
+        "city": "Roma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-25"
+      }
+    }
   }
 }
