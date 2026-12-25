@@ -18011,7 +18011,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
     },
     "events": {
       "bal retro groove du swing au ska": {
@@ -18029,6 +18032,25 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-12",
+        "stili": [
+          "Balboa"
+        ]
+      },
+      "festival swing d day grand bal swing": {
+        "organizer": null,
+        "city": "Normandy",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-25",
         "stili": [
           "Balboa"
         ]
@@ -55083,7 +55105,13 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Blues",
+        "Lindy",
+        "Shag",
+        "Balboa"
+      ]
     },
     "events": {
       "december swing and blues social": {
@@ -55103,6 +55131,26 @@
         "agenteNonTrovato": "2026-12-06",
         "stili": [
           "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      },
+      "january swing and blues social": {
+        "organizer": null,
+        "city": "Allentown",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": "The Gas House Dance Hall",
+        "address": "311 Front St",
+        "lat": 40.5883505,
+        "lng": -75.4525968,
+        "geocodedAddress": "311 Front St",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-25 via confermata dalla mappa; il testo dice: «The Gas House Dance Hall, 311 Front St, Catasauqua, PA 18032, USA»; fonte: https://www.lvlindy.com/event-details/january-swing-and-blues-social?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfJEWBkaFRD_8awkLb9npbl3Voc1lEPdappPOGW_YYF45rsQYbm3T_fWHKpr4_aem_b1p2ojQQsPP3VpH7aANCbA",
+        "stili": [
           "Blues",
           "Lindy",
           "Shag"
@@ -61240,6 +61288,25 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-11",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "micro festival swing 5eme et janvier": {
+        "organizer": null,
+        "city": "Salon-de-Provence",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-25",
         "stili": [
           "Lindy"
         ]
@@ -72635,7 +72702,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "retro christmas l aperitivo di natale": {
@@ -72652,6 +72722,25 @@
         "source": "agente",
         "verifiedOn": null,
         "notes": "2026-12-23 via confermata dalla mappa; il testo dice: «12:00 Largo IV Marzo, Corso Garibaldi “Retro Christmas” con i Nuoro Swing Pioneers: musica dal vivo ed esibizione di gruppo di ballo swing»; fonte: https://www.comune.nuoro.it/download/ff4b70e168df485aa9883a6178fab82b/Programma%20Pasca%20de%20Nadale%20def.pdf?eaee293ba443863400e8e2f7155f2845=",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "festa di natale lindy hop swing": {
+        "organizer": null,
+        "city": "Nuoro",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-25",
         "stili": [
           "Lindy"
         ]
