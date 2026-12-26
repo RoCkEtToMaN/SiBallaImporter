@@ -10785,6 +10785,18 @@
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 21/12/2026: Serata settimanale di Lindy Hop e Blues con lezione e social dance al The City Beer Hall ad Albany..",
     "quando": "2026-12-21"
   },
+  "2026-12-25|4th friday social swing n things|social dance studio of grand rapids|grand rapids": {
+    "data": "2026-12-25",
+    "scheda": "Serate",
+    "titolo": "4th Friday Social: Swing N Things!",
+    "organizzatore": "Social Dance Studio of Grand Rapids",
+    "citta": "Grand Rapids",
+    "link": "https://www.facebook.com/SocialDanceGR",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-26"
+  },
   "2026-12-25|4th friday social swing n things|social dance studio of grand rapids|kent county": {
     "data": "2026-12-25",
     "titolo": "4th Friday Social: Swing N Things!",
@@ -10873,6 +10885,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-25|natale al gemma club the original rockin christmas party sam ghezzi northside boys|gemma club aps|milano": {
+    "data": "2026-12-25",
+    "scheda": "Serate",
+    "titolo": "★Natale al Gemma Club★The Original Rockin’Christmas Party ©★Sam Ghezzi & Northside Boys ★",
+    "organizzatore": "Gemma Club Aps",
+    "citta": "Milano",
+    "link": "https://www.facebook.com/GemmaClubA.P.S",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-26"
+  },
   "2026-12-25|retro style xmas swing party|ristorante freccia azzurra|ancona": {
     "data": "2026-12-25",
     "titolo": "Retrò Style Xmas Swing Party",
@@ -10882,6 +10906,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-23"
+  },
+  "2026-12-25|serata di ballo||bologna": {
+    "data": "2026-12-25",
+    "scheda": "Serate",
+    "titolo": "Serata di ballo",
+    "organizzatore": "",
+    "citta": "Bologna",
+    "link": "",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-26"
   },
   "2026-12-25|swinging ballroom christmas special|swinging ballroom|reggio emilia": {
     "data": "2026-12-25",
@@ -10903,6 +10939,30 @@
     "chi": "gemini",
     "motivo": "Gemini: Simile a eventi WCSNIGHT e WSDC scartati perche' West Coast Swing.",
     "quando": "2026-12-24"
+  },
+  "2026-12-25|the final great gatsby christmas party|vintage party revival|gent": {
+    "data": "2026-12-25",
+    "scheda": "Serate",
+    "titolo": "The final Great Gatsby Christmas party 2026",
+    "organizzatore": "Vintage Party Revival",
+    "citta": "Gent",
+    "link": "https://tinyurl.com/yy5975jy",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-26"
+  },
+  "2026-12-25|xmas ball|the good fellas italy grilli dj e altri 2|ravenna": {
+    "data": "2026-12-25",
+    "scheda": "Serate",
+    "titolo": "33° Xmas Ball 2026",
+    "organizzatore": "The Good Fellas, Italy, Grilli dj e altri 2",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/TheGoodFellasItaly",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-26"
   },
   "2026-12-26|after xmas party|vintage club|munich": {
     "data": "2026-12-26",
