@@ -14974,6 +14974,16 @@
     "motivo": "Gemini: serata e anche workshop. Weekend di più giorni dedicato al blues con ballo.",
     "quando": "2026-12-02"
   },
+  "2027-03-05|the blues||malmo": {
+    "data": "2027-03-05",
+    "titolo": "The Blues",
+    "citta": "Malmö",
+    "link": "https://www.heptown.com/calendar/the-blues-malmo-2027/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di blues con lezioni e feste serali social.",
+    "quando": "2026-12-26"
+  },
   "2027-03-05|vernacular spectacular||montreal": {
     "data": "2027-03-05",
     "titolo": "Vernacular Spectacular",
@@ -15781,6 +15791,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-17"
+  },
+  "2027-04-02|fallin in blues||grenoble": {
+    "data": "2027-04-02",
+    "titolo": "Fallin in Blues",
+    "citta": "Grenoble",
+    "link": "http://grenobleswing.fr/agenda/fallinin-blues/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di blues con workshop e serate di social dance.",
+    "quando": "2026-12-26"
   },
   "2027-04-02|forli country nerd diner pizza di forlimpopoli fc|wild angels country dance|forlimpopoli": {
     "data": "2027-04-02",
@@ -16939,6 +16959,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival internazionale di Blues con condivisione di stili e social dance.",
     "quando": "2026-12-04"
+  },
+  "2027-05-14|swing ohne senf||st gallen": {
+    "data": "2027-05-14",
+    "titolo": "Swing ohne Senf",
+    "citta": "St. Gallen",
+    "link": "http://www.swingohnesenf.ch",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e serate con musica dal vivo.",
+    "quando": "2026-12-26"
   },
   "2027-05-15|happy birthday to us drugie urodziny shim sham trojmiasto|shimsham trojmiasto|gdansk": {
     "data": "2027-05-15",
@@ -18318,6 +18348,16 @@
     "chi": "gemini",
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Camp coreografico intensivo, simile a eventi scartati dal curatore.",
     "quando": "2026-12-04"
+  },
+  "2027-09-03|bal forest||freiburg im breisgau": {
+    "data": "2027-09-03",
+    "titolo": "Bal Forest",
+    "citta": "Freiburg im Breisgau",
+    "link": "http://www.blackforesthop.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di balboa con lezioni e serate danzanti.",
+    "quando": "2026-12-26"
   },
   "2027-09-03|balboa on the river||gananoque ontario": {
     "data": "2027-09-03",
