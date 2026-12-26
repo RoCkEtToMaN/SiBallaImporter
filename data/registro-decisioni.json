@@ -15404,6 +15404,16 @@
     "motivo": "Gemini: serata e anche workshop. Weekend di ballo e social dance swing.",
     "quando": "2026-12-04"
   },
+  "2027-03-19|scilla balboa weekend||scilla calabria": {
+    "data": "2027-03-19",
+    "titolo": "Scilla Balboa Weekend",
+    "citta": "Scilla, Calabria",
+    "link": "https://vintagevibedance.com/scilla-balboa-weekend?lang=en",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di danza con workshop e serate sociali con musica.",
+    "quando": "2026-12-26"
+  },
   "2027-03-19|smooth lindy weekend zurich||zurich": {
     "data": "2027-03-19",
     "titolo": "Smooth Lindy Weekend Zurich",
@@ -15424,6 +15434,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Lezione di solo jazz seguita da serata swing.",
     "quando": "2026-11-28"
+  },
+  "2027-03-19|swing it||konstanz": {
+    "data": "2027-03-19",
+    "titolo": "Swing It",
+    "citta": "Konstanz",
+    "link": "https://www.swing-it-konstanz.de/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di tre giorni con workshop e feste sul lago.",
+    "quando": "2026-12-26"
   },
   "2027-03-19|swing sanctuary||cambridge": {
     "data": "2027-03-19",
@@ -18691,6 +18711,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival internazionale di Collegiate Shag con workshop e serate.",
     "quando": "2026-12-04"
+  },
+  "2027-11-20|capital city stomp||victoria": {
+    "data": "2027-11-20",
+    "titolo": "Capital City Stomp",
+    "citta": "Victoria",
+    "link": "https://www.swingvictoria.net/events/capital-city-stomp",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di workshop e social dance della scena swing.",
+    "quando": "2026-12-26"
   },
   "2027-11-27|jumpin up don t knock the rock|jumpin up|norfolk": {
     "data": "2027-11-27",
