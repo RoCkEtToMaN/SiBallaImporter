@@ -10974,6 +10974,18 @@
     "chi": "gemini",
     "quando": "2026-11-28"
   },
+  "2026-12-26|aperiswing aperiwest una domenica al mese al mercato centrale torino|turin cats|torino": {
+    "data": "2026-12-26",
+    "scheda": "Serate",
+    "titolo": "APERISWING & APERIWEST | Una domenica al mese al Mercato Centrale Torino",
+    "organizzatore": "Turin Cats",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/turincats",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-27"
+  },
   "2026-12-26|chocolate shake matinee|swing gigolo|meguro": {
     "data": "2026-12-26",
     "titolo": "Chocolate Shake -matinee-",
@@ -11016,7 +11028,8 @@
     "link": "https://www.facebook.com/swingalcala",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-13"
+    "quando": "2026-12-13",
+    "controllata": "2026-12-27"
   },
   "2026-12-26|festa di natale lindy hop swing|roberto zanda|nuoro": {
     "data": "2026-12-26",
@@ -11090,6 +11103,30 @@
     "motivo": "Gemini: serata e anche workshop. Festival internazionale di una settimana con lezioni e social dance.",
     "quando": "2026-12-04"
   },
+  "2026-12-26|lindy focus|lindy focus|asheville": {
+    "data": "2026-12-26",
+    "scheda": "Serate",
+    "titolo": "Lindy Focus '26",
+    "organizzatore": "Lindy Focus",
+    "citta": "Asheville",
+    "link": "http://lindyfocus.com/hotel",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-27"
+  },
+  "2026-12-26|lindy mood terme tettuccio live|swing mood|pistoia": {
+    "data": "2026-12-26",
+    "scheda": "Serate",
+    "titolo": "Lindy Mood @ Terme Tettuccio (LIVE)",
+    "organizzatore": "Swing Mood",
+    "citta": "Pistoia",
+    "link": "https://www.swingmood.it/it/eventi-swing-toscana/calendario",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-27"
+  },
   "2026-12-26|monthly blues meetup at the raven lounge|lindy hop detroit|wayne county": {
     "data": "2026-12-26",
     "titolo": "Monthly Blues Meetup at the Raven Lounge!",
@@ -11120,7 +11157,8 @@
     "valore": "da verificare",
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
-    "quando": "2026-12-21"
+    "quando": "2026-12-21",
+    "controllata": "2026-12-27"
   },
   "2026-12-26|santo stefano al red special saloon|laura costa|ferrara": {
     "data": "2026-12-26",
