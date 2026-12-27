@@ -1,0 +1,99 @@
+# "2026 in numeri" per Instagram: il 30/12/2026 dalle 15 (ora italiana) rifà reel e storia con i numeri del giorno e li manda
+# per email insieme alle storie della 1.4.0.0 (sito/video/reel-2026). Una volta sola: a invio riuscito mette il tag "reel-2026-inviato".
+# Parte dopo ogni giro di "Sito pubblico" su master (lanciato ogni ora dallo Sheet): lo schedule di GitHub qui ritarda anche di 8-17 ore.
+# Un push su anteprima che tocca questi file fa solo una prova: genera tutto e controlla l'email senza spedirla.
+# Dopo il 2/1/2027 non fa più niente: si può cancellare.
+name: Reel 2026
+
+on:
+  workflow_run:
+    workflows: ["Sito pubblico"]
+    types: [completed]
+    branches: [master]
+  push:
+    branches: [anteprima]
+    paths: [".github/workflows/reel-2026.yml", "sito/video/reel-2026/**"]
+  workflow_dispatch:
+    inputs:
+      invia:
+        description: Spedisce davvero l'email (altrimenti solo prova)
+        type: choice
+        options: ["false", "true"]
+        default: "false"
+
+concurrency:
+  group: reel-2026
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # tag "reel-2026-inviato"
+
+jobs:
+  decidi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      modo: ${{ steps.d.outputs.modo }}
+    steps:
+      - id: d
+        env:
+          EVENTO: ${{ github.event_name }}
+          INVIA: ${{ inputs.invia }}
+        run: |
+          modo=niente
+          if [ "$EVENTO" = push ]; then modo=prova
+          elif [ "$EVENTO" = workflow_dispatch ]; then [ "$INVIA" = true ] && modo=invia || modo=prova
+          else
+            ora=$(TZ=Europe/Rome date +%Y%m%d%H)
+            if [ "$ora" -ge 2026123015 ] && [ "$ora" -lt 2027010300 ]; then
+              tag=$(git ls-remote --tags "https://github.com/$GITHUB_REPOSITORY" reel-2026-inviato) || exit 1
+              [ -n "$tag" ] || modo=invia
+              # le storie annunciano la 1.4.0.0: prima deve essere sul sito pubblico
+              curl -fsS -m 20 https://siballa.pages.dev/uscita.js | grep -q 'DAL = "2026-12-31"' || { echo "::warning::1.4.0.0 non ancora sul sito"; modo=niente; }
+            fi
+          fi
+          echo "modo=$modo" | tee -a "$GITHUB_OUTPUT"
+
+  crea:
+    needs: decidi
+    if: needs.decidi.outputs.modo != 'niente'
+    runs-on: windows-latest   # Segoe UI e Chrome, come sul PC
+    timeout-minutes: 25
+    defaults:
+      run:
+        shell: bash
+        working-directory: sito/video/reel-2026
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet google-auth==2.35.0 requests==2.32.3 tzdata==2024.2 playwright imageio-ffmpeg
+      - name: Numeri dallo Sheet
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+        run: python dati.py
+      - name: Reel e storia
+        run: |
+          rm -f ../social/reel-2026.mp4 ../social/storia-2026.png
+          python storia.py
+          python reel.py video
+          ls -l ../social/reel-2026.mp4 ../social/reel-2026-copertina.jpg ../social/storia-2026.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reel-2026
+          path: |
+            sito/video/social/reel-2026*
+            sito/video/social/storia-*.png
+      - name: Email
+        env:
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}
+          MODO: ${{ needs.decidi.outputs.modo }}
+        run: |
+          if [ "$MODO" = invia ]; then
+            node invia.mjs --invia
+            git tag reel-2026-inviato && git push origin reel-2026-inviato
+          else node invia.mjs; fi

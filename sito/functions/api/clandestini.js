@@ -1,6 +1,7 @@
 import { giornoRoma } from "../../lib/visite.js";
-import { preparaClandestini, pulisci, dataSheet, leggiFoto, esc } from "../../lib/clandestini.js";
+import { preparaClandestini, pulisci, dataSheet, leggiFoto, esc, coordinate } from "../../lib/clandestini.js";
 import { impronta, inviaEmail, prefissoProva } from "../../lib/bacheca.js";
+import { decidiClandestini } from "../../lib/proposte.js";
 
 // GET  /api/clandestini : i clandestini approvati da oggi in poi, nello stesso formato di un foglio di eventi.json
 // POST /api/clandestini : nuova proposta dal modulo del sito (JSON); finisce "in attesa" finché non la approvi.
@@ -14,7 +15,11 @@ const json = (o, status = 200, extra = {}) => new Response(JSON.stringify(o), {
   status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...extra },
 });
 
-export async function onRequestGet({ env }) {
+export async function onRequestGet({ request, env, waitUntil }) {
+  // clandestini organizzati con i voti in /proposte: chiusa la votazione, il più votato si pubblica da solo.
+  // In background, così la home non aspetta: compare al prossimo controllo (la home ricontrolla ogni minuto).
+  if (env.VISITE && waitUntil && request)
+    waitUntil(decidiClandestini(env, new URL(request.url).origin).catch((e) => console.log("clandestini non decisi: " + e)));
   const foglio = {
     nome: "Clandestini",
     colonne: ["Data inizio", "Data fine", "", "", "Nome", "Luogo", "Organizzatore", "Stile", "Gratis", "Riferimento", "Ora"],
@@ -40,19 +45,6 @@ export async function onRequestGet({ env }) {
     }
   }
   return json(foglio, 200, { "Cache-Control": "public, max-age=60" });
-}
-
-// coordinate da Photon (lo stesso geocoding dell'importatore); se non risponde in fretta l'evento resta senza
-async function coordinate(luogo, citta) {
-  try {
-    const q = encodeURIComponent(`${luogo}, ${citta}, Italia`);
-    const r = await fetch(`https://photon.komoot.io/api/?q=${q}&limit=1`, {
-      headers: { "User-Agent": "siBalla-sito" }, signal: AbortSignal.timeout(4000),
-    });
-    const f = (await r.json()).features?.[0];
-    if (f) return { lng: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] };
-  } catch { /* niente coordinate */ }
-  return { lat: null, lng: null };
 }
 
 async function turnstileOk(env, token, ip) {

@@ -9,6 +9,50 @@
 (function () {
   var NOVITA = [
     {
+      versione: "1.4.0.0",
+      data: "Dicembre 2026",
+      dal: "2026-12-31",
+      titolo: "Le serate scelte per te",
+      intro: "Scegli la tua zona e gli stili che balli: siBalla ti propone le serate giuste. Gratis e senza registrazione.",
+      voci: [
+        {
+          tipo: "Nuovo", titolo: "Per te", link: "/?vista=per-te",
+          sotto: "Gli eventi consigliati, con il perché, e quelli che hai salvato.",
+          punti: [
+            "Nel calendario scegli la tua <b>città</b> e gli <b>stili</b> che balli, poi tocca <b>Salva</b>.",
+            "Con <b>☆ Segui</b> su un evento ricevi consigli su quella scuola, serie, città o stile.",
+            "Con <b>Salva</b> ritrovi l'evento in <b>Per te</b>.",
+            "Se cerchi spesso la stessa cosa, il sito ti chiede se vuoi seguirla."
+          ]
+        },
+        {
+          tipo: "Nuovo", titolo: "🏠 La mia zona", link: "/",
+          punti: [
+            "Il calendario mostra solo gli eventi intorno alla tua città: fino a 25, 50 o 100 km. Tocca 🏠 per rivederli tutti.",
+            "C'è anche il filtro per <b>città</b>, accanto a regione e scuola."
+          ]
+        },
+        {
+          tipo: "Nuovo", titolo: "🆕 Nuovi dalla tua ultima visita", link: "/",
+          punti: [
+            "Quando torni sul sito, un pulsante ti mostra solo gli eventi aggiunti nel frattempo."
+          ]
+        },
+        {
+          tipo: "Nuovo", titolo: "⚑ Qualcosa non va?", link: "/",
+          punti: [
+            "Una serata è annullata, o la data o il luogo sono sbagliati? Segnalalo dall'evento: controlliamo e correggiamo."
+          ]
+        },
+        {
+          tipo: "Nuovo", titolo: "Come usare siBalla", link: "/guida",
+          punti: [
+            "Una guida rapida con i video, nel menu ☰."
+          ]
+        }
+      ]
+    },
+    {
       versione: "1.3.0.0",
       data: "Dicembre 2026",
       dal: "2026-12-10",

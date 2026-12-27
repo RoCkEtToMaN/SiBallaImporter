@@ -6,10 +6,10 @@
 // Le due chiavi Mailjet devono essere della STESSA riga di API Key Management (API Key + la sua Secret Key):
 // il sito usa una chiave sub-account dedicata, così la primaria dell'importatore non si tocca.
 
-let tabellaPronta = false;
+let tabellaPronta = null;
 
 export async function preparaClandestini(db) {
-  if (tabellaPronta) return;
+  if (tabellaPronta === db) return;
   await db.prepare(
     `CREATE TABLE IF NOT EXISTS clandestini (
        id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -40,7 +40,20 @@ export async function preparaClandestini(db) {
   for (const col of [`rimozione TEXT NOT NULL DEFAULT ''`, `rimozioni INTEGER NOT NULL DEFAULT 0`, `rimozione_quando TEXT NOT NULL DEFAULT ''`]) {
     try { await db.prepare(`ALTER TABLE clandestini ADD COLUMN ${col}`).run(); } catch { /* c'è già */ }
   }
-  tabellaPronta = true;
+  tabellaPronta = db;
+}
+
+// coordinate da Photon (lo stesso geocoding dell'importatore); se non risponde in fretta l'evento resta senza
+export async function coordinate(luogo, citta) {
+  try {
+    const q = encodeURIComponent(`${luogo}, ${citta}, Italia`);
+    const r = await fetch(`https://photon.komoot.io/api/?q=${q}&limit=1`, {
+      headers: { "User-Agent": "siBalla-sito" }, signal: AbortSignal.timeout(4000),
+    });
+    const f = (await r.json()).features?.[0];
+    if (f) return { lng: f.geometry.coordinates[0], lat: f.geometry.coordinates[1] };
+  } catch { /* niente coordinate */ }
+  return { lat: null, lng: null };
 }
 
 export const FOTO_MAX_BYTE = 700 * 1024;

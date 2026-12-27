@@ -214,7 +214,7 @@ table{width:100%;border-collapse:collapse}td{padding:5px 4px;border-top:1px soli
 .num{text-align:right;font-variant-numeric:tabular-nums;width:3.5em;font-weight:600}.barra{width:35%}
 .barra span{display:block;height:8px;border-radius:4px;background:var(--accent);opacity:.8}.paese{color:var(--muted);font-size:13px}
 </style></head><body><main>
-<nav><a href="/bacheca-admin?chiave=${encodeURIComponent(chiave)}">Bacheca</a><a href="/clandestini-admin?chiave=${encodeURIComponent(chiave)}">Clandestini</a><a href="/community-admin?chiave=${encodeURIComponent(chiave)}">Community</a></nav>
+<nav><a href="/bacheca-admin?chiave=${encodeURIComponent(chiave)}">Bacheca</a><a href="/clandestini-admin?chiave=${encodeURIComponent(chiave)}">Clandestini</a><a href="/community-admin?chiave=${encodeURIComponent(chiave)}">Community</a><a href="/segnalazioni-admin?chiave=${encodeURIComponent(chiave)}">Segnalazioni</a></nav>
 <h1>Statistiche <span>siBalla</span></h1>
 <p class="sub">Visite anonime per luogo (approssimativo, ricavato dall'IP: la città può essere imprecisa). Aggiornato al ${esc(new Date().toLocaleString("it-IT", { timeZone: "Europe/Rome" }))}.</p>
 <nav>${link(7, "7 giorni")}${link(30, "30 giorni")}${link(365, "1 anno")}${link(0, "Sempre")}${chipGiorno}</nav>
