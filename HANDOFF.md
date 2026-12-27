@@ -157,6 +157,8 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
 - `/api/preferenze` risponde anche sul pubblico, tabella `preferenze` (prima `preferenze_anteprima`): i codici di prova vecchi vanno ricreati.
 - Al merge: conflitto atteso solo in `HANDOFF.md` (tenere la versione di `anteprima`), test del sito, push su `master`, riallineare `anteprima`.
 - Storie Instagram in `sito/video/social/storia-1.4.0.0-1..6.png` (non committate): pubblicarle dal 31/12.
+- "2026 in numeri" su Instagram (reel mai pubblicato finora): il 30/12 rifare reel e storia con i numeri di quel giorno, vedi `sito/video/reel-2026/LEGGIMI.md`.
+  Escono in `sito/video/social/` (`reel-2026.mp4`, copertina, `storia-2026.png`); il 31 si pubblicano prima delle storie delle novità.
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.

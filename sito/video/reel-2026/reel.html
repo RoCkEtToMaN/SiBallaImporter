@@ -1,0 +1,181 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Reel "siBalla 2026 in numeri": ogni fotogramma si disegna da solo con render(t). Tutto è a tempo a 160 BPM (un otto = 3 secondi).
+let D, LOGO, GRIGLIA = [], CITTA = [];
+const c = document.getElementById("c"), x = c.getContext("2d");
+const W = 1080, H = 1920, B = .375, TAU = Math.PI * 2, G = "#FFD400", N = "#0E0E12", GR = "#A3A3B2", F = '"Segoe UI",system-ui,sans-serif';
+const SA = 0, SB = 3, SC = 6, SD = 10.5, SE = 16.5, SF = 21, FINE = 25.5;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), P = (t, a, d) => clamp((t - a) / d), L = (a, b, k) => a + (b - a) * k;
+const out = k => 1 - (1 - k) ** 3, expo = k => k >= 1 ? 1 : 1 - 2 ** (-10 * k), cubo = k => k ** 3, io = k => k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
+const back = k => 1 + 2.7 * (k - 1) ** 3 + 1.7 * (k - 1) ** 2;
+const battito = t => Math.exp(-7 * ((t / B) % 1));                 // colpo a ogni battuta
+const num = v => String(Math.round(v)).replace(/\B(?=(\d{3})+$)/g, ".");
+
+function T(s, px, py, size, o = {}) {
+  const { col = "#fff", w = 900, al = "left", sc = 1, rot = 0, a = 1, ls = 0, max = 0 } = o;
+  if (a <= 0 || sc <= 0) return;
+  x.save(); x.globalAlpha *= a; x.translate(px, py); x.rotate(rot); x.scale(sc, sc);
+  x.letterSpacing = ls + "px"; x.font = `${w} ${size}px ${F}`;
+  if (max) { const m = x.measureText(s).width; if (m > max) x.font = `${w} ${size * max / m}px ${F}`; }
+  x.textAlign = al; x.fillStyle = col; x.fillText(s, 0, 0); x.restore();
+}
+// testo che entra "a colpo" al tempo t0
+function pop(s, px, py, size, t, t0, o = {}) {
+  const k = P(t, t0, .3); if (k <= 0) return;
+  T(s, px, py + (1 - out(k)) * 50, size, { ...o, a: (o.a ?? 1) * clamp(k * 3), sc: L(.8, 1, back(k)) });
+}
+function rr(px, py, w, h, r) { x.beginPath(); x.roundRect(px, py, w, h, r); }
+function pillola(s, cx, cy, size, t, t0, { bg = N, col = G, rot = 0, w = 800, padX = 46, al = "center" } = {}) {
+  const k = P(t, t0, .32); if (k <= 0) return;
+  x.save(); x.translate(cx, cy); x.rotate(rot); const s2 = back(k); x.scale(s2, s2); x.globalAlpha *= clamp(k * 4);
+  x.font = `${w} ${size}px ${F}`; const l = x.measureText(s).width + padX * 2, h = size * 1.75;
+  rr(al === "left" ? 0 : -l / 2, -h / 2, l, h, h / 2); x.fillStyle = bg; x.fill();
+  x.fillStyle = col; x.textAlign = "left"; x.fillText(s, (al === "left" ? 0 : -l / 2) + padX, size * .35); x.restore();
+}
+function scuro(t, gx = .8, gy = .2) {
+  x.fillStyle = N; x.fillRect(0, 0, W, H);
+  const cx = W * gx + Math.sin(t * .9) * 60, cy = H * gy + Math.cos(t * .7) * 60, g = x.createRadialGradient(cx, cy, 0, cx, cy, 1000);
+  g.addColorStop(0, "rgba(255,212,0,.20)"); g.addColorStop(1, "rgba(255,212,0,0)"); x.fillStyle = g; x.fillRect(0, 0, W, H);
+}
+function raggi(t, cx, cy) {
+  x.fillStyle = G; x.fillRect(0, 0, W, H); x.save(); x.translate(cx, cy); x.rotate(t * .16); x.fillStyle = "#FFC400";
+  for (let i = 0; i < 18; i++) { x.beginPath(); x.moveTo(0, 0); x.arc(0, 0, 2000, i * TAU / 18, (i + .5) * TAU / 18); x.fill(); }
+  x.restore();
+}
+let conMarchio = true;
+function marchio(chiaro, a = 1) {
+  if (!conMarchio) return;
+  x.save(); x.globalAlpha *= a; x.font = `800 42px ${F}`; x.textAlign = "left";
+  const pz = [["Dove ", chiaro ? "#fff" : N], ["siBalla", chiaro ? G : N], [" stasera?", chiaro ? "#fff" : N]];
+  const tot = pz.reduce((s, p) => s + x.measureText(p[0]).width, 0); let px = 110;
+  for (const [s, col] of pz) { x.fillStyle = col; x.fillText(s, px, 292); px += x.measureText(s).width; }
+  x.restore();
+}
+function ballerini(t, cx, cy, largo) {
+  const h = largo * 686 / 799, salto = Math.abs(Math.sin(Math.PI * t / B)) * largo * .05;
+  x.save(); x.translate(cx, cy + h / 2 - salto); x.rotate(Math.sin(Math.PI * t / B) * .07); x.drawImage(LOGO, -largo / 2, -h, largo, h); x.restore();
+}
+function vinile(t, cx, cy, r, rl, logo = true) {
+  x.save(); x.translate(cx, cy);
+  x.beginPath(); x.arc(0, 0, r + 8, 0, TAU); x.fillStyle = "#2a2a33"; x.fill();
+  x.beginPath(); x.arc(0, 0, r, 0, TAU); x.fillStyle = "#17171d"; x.fill();
+  x.lineWidth = 2; for (let q = rl + 24; q < r - 8; q += 11) { x.beginPath(); x.arc(0, 0, q, 0, TAU); x.strokeStyle = `rgba(255,255,255,${.035 + .03 * ((q * 7 | 0) % 3)})`; x.stroke(); }
+  x.rotate(t * TAU * .55);
+  for (const a0 of [0, Math.PI]) { const g = x.createConicGradient(a0, 0, 0); g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(.05, "rgba(255,255,255,.13)"); g.addColorStop(.1, "rgba(255,255,255,0)"); g.addColorStop(1, "rgba(255,255,255,0)"); x.beginPath(); x.arc(0, 0, r, 0, TAU); x.fillStyle = g; x.fill(); }
+  x.rotate(-t * TAU * .55);
+  x.beginPath(); x.arc(0, 0, rl, 0, TAU); x.fillStyle = G; x.fill();
+  x.beginPath(); x.arc(0, 0, rl - 14, 0, TAU); x.strokeStyle = "rgba(14,14,18,.25)"; x.lineWidth = 3; x.stroke();
+  x.restore(); if (logo) ballerini(t, cx, cy, rl * 2.15);
+}
+function note(t, t0, cx, cy, n, seme, col = G) {
+  for (let i = 0; i < n; i++) {
+    const s = t - t0 - i * .03; if (s < 0 || s > 1) continue;
+    const r1 = Math.sin(seme + i * 12.9898) * 43758.5453 % 1, r2 = Math.sin(seme + i * 78.233) * 12543.123 % 1;
+    const a = -Math.PI / 2 + r1 * 1.5, v = 520 + Math.abs(r2) * 520;
+    T(i % 2 ? "♪" : "♫", cx + Math.cos(a) * v * s, cy + Math.sin(a) * v * s + 620 * s * s, 58 + Math.abs(r2) * 44, { col: i % 3 ? col : "#fff", a: 1 - P(s, .45, .5), rot: r1 * 3 * s, al: "center" });
+  }
+}
+// cerchio che fa da sipario
+function inCerchio(cx, cy, r, f) { x.save(); x.beginPath(); x.arc(cx, cy, Math.max(0, r), 0, TAU); x.clip(); f(); x.restore(); }
+
+const VA = { cx: 540, cy: 1490, r: 570, rl: 205 }, VF = { cx: 540, cy: 630, r: 325, rl: 190 };
+
+function scenaA(t) {
+  scuro(t, .85, .15); vinile(t, VA.cx, VA.cy, VA.r, VA.rl); marchio(true);
+  pop("Quante volte", 110, 445, 118, t, -.1); pop("potevi ballare", 110, 565, 118, t, B * 1);
+  pop("swing", 102, 800, 250, t, B * 2, { col: G }); pop("in Italia?", 110, 940, 118, t, B * 3);
+  [["200?", 250, -.09], ["500?", 545, .05], ["800?", 835, -.05]].forEach(([s, px, rot], i) =>
+    pillola(s, px, 1105 + (i % 2) * 26, 84, t, B * (4 + i), { bg: "#fff", col: N, rot, w: 900, padX: 40 }));
+}
+function scenaB(t) {
+  const s = t - SB, ev = D.serate + D.workshop; raggi(t, 540, 800); marchio(false);
+  const sh = 22 * Math.exp(-8 * s) * Math.sin(70 * s);
+  T("DA AGOSTO A DICEMBRE", 540, 480, 46, { col: N, w: 800, al: "center", ls: 6, a: P(s, B, .25) });
+  T(num(L(800, ev, out(P(s, 0, .42)))), 540 + sh, 830 - sh * .5, 400, { col: N, al: "center", max: 920, sc: (1 + .8 * (1 - expo(P(s, 0, .38)))) * (1 + .025 * battito(t)) });
+  pop("occasioni", 540, 985, 132, s, B * 1.5, { col: N, al: "center" }); pop("per ballare", 540, 1110, 132, s, B * 2, { col: N, al: "center" });
+  pillola(num(D.serate) + " serate", 540, 1245, 64, s, B * 3.5); pillola(D.workshop + " workshop e festival", 540, 1375, 64, s, B * 4.5);
+}
+const mx = lo => 95 + (lo - 6.6) * 74.3, my = la => 470 + (47.1 - la) * 97;
+function scenaC(t) {
+  const s = t - SC; scuro(t, .9, .25); marchio(true);
+  x.fillStyle = "#454553"; for (const g of GRIGLIA) { const k = P(s, g.d * .5 - .15, .25); if (k <= 0) continue; x.beginPath(); x.arc(g.x, g.y, 5.2 * k, 0, TAU); x.fill(); }
+  let viste = 0;
+  for (const q of CITTA) {
+    const s0 = .1 + q.d * 2.3, k = P(s, s0, .35); if (k <= 0) continue; viste++;
+    const an = P(s, s0, .8); if (an < 1) { x.beginPath(); x.arc(q.x, q.y, q.r + out(an) * 55, 0, TAU); x.strokeStyle = `rgba(255,212,0,${.7 * (1 - an)})`; x.lineWidth = 4; x.stroke(); }
+    x.beginPath(); x.arc(q.x, q.y, q.r * 2 * k, 0, TAU); x.fillStyle = "rgba(255,212,0,.16)"; x.fill();
+    x.beginPath(); x.arc(q.x, q.y, Math.max(0, q.r * back(k) * (1 + .12 * battito(t))), 0, TAU); x.fillStyle = G; x.fill();
+  }
+  pop("Si è ballato in", 1000, 440, 58, s, .2, { al: "right", w: 800 });
+  T(num(D.citta * viste / CITTA.length), 1000, 670, 270, { col: G, al: "right", a: P(s, .2, .2), sc: 1 + .03 * battito(t) });
+  pop("città", 1000, 765, 96, s, .35, { al: "right" });
+  pop(D.regioni + " regioni", 110, 1390, 68, s, B * 8, { col: G }); pop("su 20", 110, 1465, 68, s, B * 8.5);
+}
+const RY = i => 640 + i * 166, RH = 144, RX = 110, RW = 860;
+function scenaD(t) {
+  const s = t - SD; scuro(t, .15, .7); note(t, SD + B * 11, 540, RY(0) + 60, 22, 3); marchio(true);
+  const giro = P(s, B * 12.5, .25);
+  if (giro < 1) { pop("La città", 110, 440, 118, s, 0, { a: 1 - giro }); pop("più ballerina?", 110, 565, 118, s, B, { a: 1 - giro }); }
+  if (giro > 0) { pop("E la tua?", 110, 465, 150, s, B * 12.5, { col: G }); pop("Scrivila nei commenti", 110, 560, 62, s, B * 13.2, { w: 800 }); }
+  if (giro < 1) T("eventi", RX + RW - 44, 620, 38, { col: GR, w: 700, al: "right", a: P(s, B * 2, .25) * (1 - giro) });
+  const max = D.classificaCitta[0][1], quando = [11, 8, 6, 4, 2];
+  D.classificaCitta.forEach(([nome, n], i) => {
+    const t0 = B * quando[i], k = P(s, t0, .35), e = back(k), primo = i === 0, y = RY(i);
+    x.save(); x.globalAlpha *= P(s, .1 + i * .06, .25);
+    const trema = primo && s > B * 9 && s < t0 ? Math.sin(s * 70) * 7 * P(s, B * 9, B * 2) : 0; x.translate(trema, 0);
+    if (primo && k > 0) { x.translate(540, y + RH / 2); const z = L(.85, 1.035, e) * (1 + .012 * battito(t)); x.scale(z, z); x.translate(-540, -y - RH / 2); }
+    rr(RX, y, RW, RH, 36); x.fillStyle = primo && k > 0 ? G : "#1d1d25"; x.fill();
+    if (!k) { x.lineWidth = 3; x.setLineDash([14, 12]); x.strokeStyle = "#3a3a46"; x.stroke(); x.setLineDash([]); }
+    else if (!primo) { x.save(); rr(RX, y, RW, RH, 36); x.clip(); x.fillStyle = "rgba(255,186,0,.36)"; x.fillRect(RX, y, RW * n / max * out(P(s, t0, .5)), RH); x.restore(); }
+    const ink = primo && k > 0 ? N : "#fff";
+    T(String(i + 1), RX + 44, y + 98, 72, { col: primo && k > 0 ? N : k ? G : "#5a5a68" });
+    if (k) { T(nome, RX + 128 + (1 - out(k)) * 60, y + 98, primo ? 88 : 72, { col: ink, a: k }); T(num(n * out(P(s, t0, .45))), RX + RW - 44, y + 98, primo ? 88 : 72, { col: primo ? N : G, al: "right", a: k }); }
+    else T("?", RX + 128, y + 98, 72, { col: "#5a5a68" });
+    x.restore();
+  });
+}
+function scenaE(t) {
+  const s = t - SE; raggi(t, 540, 700); marchio(false);
+  pop("Lo stile più ballato?", 540, 470, 76, s, 0, { col: N, al: "center", w: 800 });
+  const k = P(s, B * 2.5, .35);
+  T(D.stili[0][0], 540, 690, 240, { col: N, al: "center", max: 880, a: clamp(k * 4), sc: (1 + .6 * (1 - expo(k))) * (1 + .02 * battito(t)) });
+  D.stili.slice(0, 4).forEach(([nome, v], i) => {
+    const y = 800 + i * 128, t0 = B * (3.5 + i), a = P(s, t0, .25), w = 860;
+    T(nome, 110, y, 52, { col: N, w: 800, a }); T(num(v * out(P(s, t0, .5))) + "%", 970, y, 58, { col: N, al: "right", a });
+    x.globalAlpha = a; rr(110, y + 20, w, 38, 19); x.fillStyle = "rgba(14,14,18,.14)"; x.fill();
+    rr(110, y + 20, Math.max(38, w * v / 100 * out(P(s, t0, .6))), 38, 19); x.fillStyle = N; x.fill(); x.globalAlpha = 1;
+  });
+  pillola("Team Lindy o team Balboa?", 540, 1375, 58, s, B * 8, { w: 800, rot: -.025 });
+}
+function scenaF(t) {
+  const s = t - SF, q = io(P(t, FINE - .42, .42)), a = 1 - P(t, FINE - .42, .2); scuro(t, .5, .3);
+  vinile(t, VF.cx, L(VF.cy, VA.cy, q), L(VF.r, VA.r, q), L(VF.rl, VA.rl, q));
+  if (q === 0) for (let i = 0; i < 6; i++) { const v = ((t * .45 + i / 6) % 1); T(i % 2 ? "♪" : "♫", 540 + (i % 2 ? 1 : -1) * (250 + 60 * Math.sin(i * 3 + t * 2) + i * 18), 900 - v * 560, 76, { col: G, al: "center", a: Math.sin(Math.PI * v) * .9 * P(s, .4, .4), rot: Math.sin(t * 3 + i) * .25 }); }
+  pop("Tutti i numeri", 540, 1085, 112, s, B * 1.5, { al: "center", a }); pop("dello swing 2026", 540, 1195, 112, s, B * 2, { al: "center", a, max: 900 });
+  x.save(); x.globalAlpha = a; x.translate(540, 1315); const z = 1 + .02 * battito(t); x.scale(z, z);
+  pillola("siballa.pages.dev/2026", 0, 0, 64, s, B * 3.5, { bg: G, col: N }); x.restore();
+  pop("Mandalo a chi ha ballato con te", 540, 1445, 50, s, B * 5, { al: "center", w: 700, col: "#fff", a });
+  if (q > 0) marchio(true, q);
+}
+
+window.render = function (t) {
+  x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1;
+  if (t < SB) { scenaA(t); const k = P(t, SB - .36, .36); if (k > 0) inCerchio(VA.cx, VA.cy, L(VA.rl, 1900, cubo(k)), () => { x.fillStyle = G; x.fillRect(0, 0, W, H); }); }
+  else if (t < SC) { scenaB(t); }
+  else if (t < SC + .4) { scenaC(t); const mi = CITTA[0], k = io(P(t, SC, .4)); inCerchio(mi.x, mi.y, L(1700, mi.r, k), () => scenaB(t)); }
+  else if (t < SD) scenaC(t);
+  else if (t < SD + .3) { const k = P(t, SD, .3), mi = CITTA[0]; scenaD(t); x.save(); x.globalAlpha = 1 - k; x.translate(mi.x, mi.y); x.scale(1 + cubo(k) * 2, 1 + cubo(k) * 2); x.translate(-mi.x, -mi.y); conMarchio = false; scenaC(t); conMarchio = true; x.restore(); }
+  else if (t < SE) { scenaD(t); const k = cubo(P(t, SE - .3, .3)); if (k > 0) { const y = RY(0); rr(L(RX, -60, k), L(y, -60, k), L(RW, W + 120, k), L(RH, H + 120, k), 40); x.fillStyle = G; x.fill(); } }
+  else if (t < SF) scenaE(t);
+  else { scenaF(t); const k = io(P(t, SF, .4)); if (k < 1) inCerchio(VF.cx, VF.cy, L(1700, VF.rl, k), () => scenaE(t)); }
+};
+window.prepara = async function (dati, logo) {
+  D = dati; LOGO = new Image(); LOGO.src = logo; await LOGO.decode(); await document.fonts.ready;
+  const dentro = (lo, la) => D.italia.some(p => { let d = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) { const [xi, yi] = p[i], [xj, yj] = p[j]; if ((yi > la) !== (yj > la) && lo < (xj - xi) * (la - yi) / (yj - yi) + xi) d = !d; } return d; });
+  CITTA = D.cittaPunti.map(q => ({ x: mx(q[2]), y: my(q[1]), r: 8 + Math.sqrt(q[3]) * 2, n: q[0] }));
+  const mi = CITTA[0], dist = p => Math.hypot(p.x - mi.x, p.y - mi.y); let m = Math.max(...CITTA.map(dist)); CITTA.forEach(q => q.d = dist(q) / m);
+  for (let py = 460, riga = 0; py < 1520; py += 17, riga++) for (let px = 80 + (riga % 2) * 9.8; px < 1010; px += 19.6) { const lo = 6.6 + (px - 95) / 74.3, la = 47.1 - (py - 470) / 97; if (dentro(lo, la)) GRIGLIA.push({ x: px, y: py, d: dist({ x: px, y: py }) / m }); }
+  return [CITTA.length, GRIGLIA.length, FINE];
+};
+</script></body></html>
