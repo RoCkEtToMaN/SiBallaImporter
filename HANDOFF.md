@@ -149,6 +149,15 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
   guardate (un "no" a un evento buono), memoria 0 su 101, Gemini nessuna guardata. Alla prima notte dopo il merge su `master` arrivano
   le conferme già nello Sheet e anche Gemini ha i suoi numeri. Test: `dotnet run --project tests/RegistroDecisioni`.
 
+### 27/12/2026
+- **1.4.0.0 pronta su `anteprima` con uscita programmata** (deciso dall'utente): merge su `master` mercoledì 30/12 pomeriggio, funzioni visibili da sole
+  dal 31/12 a mezzanotte (ora italiana). `sito/uscita.js` (`DAL`) spegne sul pubblico Per te, Segui, Salva, Preferenze, La mia zona, filtro città,
+  🆕 nuovi e ⚑; stessa data in `menu.js` e `guida.html` (guida pubblica) e in `novita.js` (`tests/uscita.test.mjs` controlla che coincidano).
+  Per spostare l'uscita: cambiare la data nei quattro file. Provata in Chrome headless fingendo il 30 e il 31 sul sito pubblico.
+- `/api/preferenze` risponde anche sul pubblico, tabella `preferenze` (prima `preferenze_anteprima`): i codici di prova vecchi vanno ricreati.
+- Al merge: conflitto atteso solo in `HANDOFF.md` (tenere la versione di `anteprima`), test del sito, push su `master`, riallineare `anteprima`.
+- Storie Instagram in `sito/video/social/storia-1.4.0.0-1..6.png` (non committate): pubblicarle dal 31/12.
+
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
 - **Il curatore controlla solo ogni tanto**: nessun flusso deve aspettare il suo "ok"; l'agente non scrive mai "ok" al posto suo.

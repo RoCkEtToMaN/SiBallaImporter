@@ -2,6 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<script src="uscita.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dove siBalla stasera?</title>
 <meta name="description" content="Serate e workshop swing in programma">
@@ -183,6 +184,10 @@
   .primi-passi button[aria-pressed="true"] { border-color: var(--accent); color: var(--on-accent); }
   .pannello-segui button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
   .azioni button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  /* uscita.js: funzioni nuove ancora spente sul sito pubblico */
+  .in-arrivo .per-te-nav, .in-arrivo #zona, .in-arrivo #btnNuovi, .in-arrivo #seguiScuola, .in-arrivo #filtroCitta,
+  .in-arrivo [data-apri-preferenze], .in-arrivo #primiPassi, .in-arrivo #suggerimento, .in-arrivo #anteprimaPerTe,
+  .in-arrivo .salvaEvento, .in-arrivo .seguiEvento { display: none !important; }
   /* filtri e mappa */
   .filtro-eventi { font: inherit; font-weight: 600; color: var(--text); background: var(--surface); border: 1px solid var(--border);
     border-radius: 12px; padding: 9px 12px; max-width: 100%; cursor: pointer; }
@@ -477,12 +482,17 @@ import { nuovi } from "./nuovi.js";
   var pos = null, raggioKm = 50;   // "Vicino a me": posizione dell'utente (solo in memoria) e distanza massima
   var $ = function (id) { return document.getElementById(id); };
   var cittaScelta = "";
-  var perTe = new URLSearchParams(location.search).get("vista") === "per-te";
+  var accese = window.siBallaAccese !== false;   // uscita.js: funzioni nuove, sul pubblico da una certa data
+  var perTe = accese && new URLSearchParams(location.search).get("vista") === "per-te";
   $("vistaCalendario").hidden = perTe;
   $("vistaPerTe").hidden = !perTe;
   $(perTe ? "navPerTe" : "navCalendario").setAttribute("aria-current", "page");
   var gusti = preferenze({ ridisegna: disegna, esc: esc, scheda: scheda, perTe: perTe });
   var arrivi = nuovi(function () { return localStorage; }), soloNuovi = false;   // eventi aggiunti dall'ultima visita
+  if (!accese) {   // niente abitudini imparate prima dell'uscita; gli eventi visti invece si ricordano, così i "nuovi" funzionano dal primo giorno
+    gusti.cambia = gusti.interesse = function () {};
+    arrivi.nuovo = function () { return false; };
+  }
   var fotoNuovi = null, filtrati = [];   // nuovi al clic su "🆕"; eventi della scheda con i filtri scelti
   var GIORNI = ["dom", "lun", "mar", "mer", "gio", "ven", "sab"];
   var MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
@@ -608,7 +618,7 @@ import { nuovi } from "./nuovi.js";
       (ev._inizio ? '<button type="button" class="calendario" data-ev="' + ev._id + '" title="Aggiungi al tuo calendario">📅 Calendario</button>' : "") +
       '<button type="button" class="condividi" data-ev="' + ev._id + '" title="Condividi questo evento">↗ Condividi</button>' +
       (ev._clandestino ? '<button type="button" class="segnala" data-ev="' + ev._id + '" title="Annullato o sbagliato? Chiedi di toglierlo">⚑ Chiedi di toglierlo</button>'
-        : ev.inizio ? '<button type="button" class="segnala" data-ev="' + ev._id + '" title="Annullato o sbagliato? Faccelo sapere">⚑ Qualcosa non va?</button>' : "");
+        : accese && ev.inizio ? '<button type="button" class="segnala" data-ev="' + ev._id + '" title="Annullato o sbagliato? Faccelo sapere">⚑ Qualcosa non va?</button>' : "");
     var dataHtml = '<div class="data">' + riquadro + "</div>";
     var dist = pos && ev._km != null ? ' · <span class="km">a ' + km(ev._km) + "</span>" : "";
     // con l'immagine la data va sopra l'immagine; se l'immagine non si carica torna accanto al testo (vedi "error" più sotto)

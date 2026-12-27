@@ -9,7 +9,7 @@
 <link rel="icon" href="/logo-app.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/pagina.css">
 <link rel="stylesheet" href="/menu.css">
-<script src="/riservata.js"></script>
+<script src="/riservata.js" data-dal="2026-12-31"></script>
 <style>
   .guida { max-width: 760px; }
   .guida section { padding: clamp(16px, 4vw, 24px); margin-bottom: 12px; background: var(--surface);
@@ -117,16 +117,21 @@
     <section>
       <h2>Altre cose da fare</h2>
       <ul>
-        <li><a href="/scuole">Trova una scuola</a> per regione, città o nome.</li>
-        <li><a href="/musica">Ascolta la musica</a> scegliendo una selezione o un singolo brano.</li>
-        <li><a href="/artisti">Cerca un artista</a> tra insegnanti, band e DJ.</li>
-        <li><a href="/storia">Leggi la storia dello swing</a>, con il glossario degli stili.</li>
+        <li class="solo-prova" hidden><a href="/scuole">Trova una scuola</a> per regione, città o nome.</li>
+        <li class="solo-prova" hidden><a href="/musica">Ascolta la musica</a> scegliendo una selezione o un singolo brano.</li>
+        <li class="solo-prova" hidden><a href="/artisti">Cerca un artista</a> tra insegnanti, band e DJ.</li>
+        <li class="solo-prova" hidden><a href="/storia">Leggi la storia dello swing</a>, con il glossario degli stili.</li>
         <li><a href="/2026">Guarda il 2026 in numeri</a>: la città più ballerina, il mese più ballato, gli stili più amati.</li>
         <li><a href="/novita">Scopri le novità</a> del sito.</li>
       </ul>
     </section>
   </main>
 </div>
+<script>
+  // pagine ancora riservate (riservata.js): i link si vedono solo nelle versioni di prova
+  if (/\.siballa\.pages\.dev$/.test(location.hostname) || location.protocol === "file:" || /^(localhost|127\.0\.0\.1)$/.test(location.hostname))
+    document.querySelectorAll(".solo-prova").forEach(function (x) { x.hidden = false; });
+</script>
 <script src="/menu.js"></script>
 <script src="/piede.js"></script>
 <script src="/howto.js?v=4"></script>

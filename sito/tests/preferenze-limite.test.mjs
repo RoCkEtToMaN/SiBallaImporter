@@ -20,7 +20,7 @@ function ambiente(t) {
   };
   return {
     VISITE,
-    profili: () => sqlite.prepare("SELECT COUNT(*) AS n FROM preferenze_anteprima").get().n,
+    profili: () => sqlite.prepare("SELECT COUNT(*) AS n FROM preferenze").get().n,
     limiti: () => sqlite.prepare("SELECT * FROM limite_preferenze ORDER BY chiave").all(),
     sql: (s) => sqlite.exec(s),
   };
@@ -30,7 +30,7 @@ const codice = (n) => n.toString(16).padStart(64, "0");
 const VUOTO = { azzerato: 0, voci: {} };
 async function invia(env, n, { crea = true, ip = "192.0.2.1", profilo = VUOTO } = {}) {
   const r = await onRequestPost({
-    env, request: new Request("https://anteprima.siballa.pages.dev/api/preferenze", {
+    env, request: new Request("https://siballa.pages.dev/api/preferenze", {
       method: "POST", headers: { "cf-connecting-ip": ip }, body: JSON.stringify({ codice: codice(n), profilo, crea }),
     }),
   });
