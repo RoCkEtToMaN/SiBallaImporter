@@ -185,6 +185,11 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
    (dal 24/11 quasi sempre tra le 11 e le 15): l'email "notturna" arriva nel pomeriggio. Proposta: lanciarlo dallo Sheet come il giro
    orario (`sito/apps-script/AggiornaSito.gs`), con un input al posto di `github.event_name == 'schedule'`.
 7. Il resto (bot Telegram, orari, righe `nuovo`/`gemini`, vecchi punti) è in `ToDo.txt` e `sito/nicetohave.txt`.
+8. **Proposte** (`/proposte`): fuori dal prossimo rilascio (1.4.0.0), deciso dall'utente il 27/12/2026. Da provare a parte su `anteprima`, poi pubblicare.
+   Sul pubblico è già nascosta così com'è: `riservata.js` in `sito/proposte.html` e nessun `pubblica: true` in `sito/menu.js`. Al merge non toccarle
+   e non annunciarla in `NOVITA`. Il codice però arriva su `master`: `/api/proposte` risponde anche sul pubblico (le proposte restano in attesa di approvazione)
+   e `/api/clandestini` chiama `decidiClandestini`. Se Preview e Production usano lo stesso database D1, un clandestino votato su `anteprima`
+   verrebbe pubblicato davvero: controllarlo prima del rilascio.
 
 ## Note per l'altra postazione
 - Su questo PC (lavoro) mancano le chiavi di Gemini e Appwrite: ci sono sul PC di casa e nei secret di GitHub.
