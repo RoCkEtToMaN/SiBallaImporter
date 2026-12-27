@@ -73413,5 +73413,43 @@
         "agenteNonTrovato": "2026-12-25"
       }
     }
+  },
+  "salento swing people|brindisi": {
+    "default": {
+      "organizer": "Salento Swing People",
+      "city": "Brindisi",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing social delight": {
+        "organizer": null,
+        "city": "Brindisi",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-27",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
   }
 }
