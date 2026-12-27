@@ -159,6 +159,7 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
 - Storie Instagram in `sito/video/social/storia-1.4.0.0-1..6.png` (non committate): pubblicarle dal 31/12.
 - "2026 in numeri" su Instagram (reel mai pubblicato finora): il 30/12 rifare reel e storia con i numeri di quel giorno, vedi `sito/video/reel-2026/LEGGIMI.md`.
   Escono in `sito/video/social/` (`reel-2026.mp4`, copertina, `storia-2026.png`); il 31 si pubblicano prima delle storie delle novità.
+  Dopo il merge del 30 e i numeri rifatti, mandare tutto all'utente per email: `node sito/video/reel-2026/invia.mjs --invia` (una volta sola).
 
 ## Decisioni importanti (da rispettare)
 - **Meglio un evento sbagliato pubblicato che uno vero nascosto**: nel dubbio l'agente pubblica o lascia al curatore, mai "no" da solo se c'è dubbio.
