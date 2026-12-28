@@ -649,6 +649,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "lo swing del principe lindy hop boogie woogie night dj dom parker simon jumbled": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-28",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -2365,6 +2384,42 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "gemma club burnin moon night live the goose bumps record hop giusy wild": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-28",
+        "stili": [
+          "Blues",
+          "Lindy"
+        ]
+      },
+      "gemma club burnin moon night big battle night dj shuffle deluxe rockin dave": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-28"
       }
     }
   },
@@ -73470,6 +73525,45 @@
         "agenteNonTrovato": "2026-12-27",
         "stili": [
           "Lindy"
+        ]
+      }
+    }
+  },
+  "big apple dance|nova milanese": {
+    "default": {
+      "organizer": "Big Apple dance",
+      "city": "Nova Milanese",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing roll party night": {
+        "organizer": null,
+        "city": "Nova Milanese",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-28",
+        "stili": [
+          "Balboa",
+          "Shag"
         ]
       }
     }
