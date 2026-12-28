@@ -11093,6 +11093,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-26|lindy focus||asheville": {
+    "data": "2026-12-26",
+    "scheda": "Workshop",
+    "titolo": "Lindy Focus",
+    "organizzatore": "",
+    "citta": "Asheville",
+    "link": "https://www.lindyfocus.com/",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-28"
+  },
   "2026-12-26|lindy focus||asheville nc 28806": {
     "data": "2026-12-26",
     "titolo": "Lindy Focus",
@@ -11191,6 +11203,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2026-12-26|the snowball|helena|stockholm": {
+    "data": "2026-12-26",
+    "scheda": "Workshop",
+    "titolo": "The Snowball",
+    "organizzatore": "Helena",
+    "citta": "Stockholm",
+    "link": "https://www.thesnowball.se/",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-28"
   },
   "2026-12-26|the snowball|helena|stockholm county": {
     "data": "2026-12-26",
@@ -11327,7 +11351,8 @@
     "link": "http://www.vintage-club.de",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-14"
+    "quando": "2026-12-14",
+    "controllata": "2026-12-28"
   },
   "2026-12-27|goodbye an afternoon of swing|swingfly dance e circolo culturale sandro cabassi|modena": {
     "data": "2026-12-27",
@@ -11353,6 +11378,18 @@
     "chi": "gemini",
     "quando": "2026-12-27"
   },
+  "2026-12-27|it s swing party time lindy hop boogie woogie|gipsy swing pinerolo swing lindy hop e doriana galliano|torino": {
+    "data": "2026-12-27",
+    "scheda": "Serate",
+    "titolo": "It's Swing Party Time - Lindy Hop & Boogie Woogie",
+    "organizzatore": "GIPSY SWING, Pinerolo Swing /Lindy Hop e Doriana Galliano",
+    "citta": "Torino",
+    "link": "https://www.facebook.com/GipsySwingDanceSchool",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-28"
+  },
   "2026-12-27|jazz hot live escape your family avec p l et les oopin doopin boys|danse swing canada studio 88 swing e altri 3|montreal": {
     "data": "2026-12-27",
     "titolo": "Jazz Hot LIVE: Escape your Family avec P.L. et les Oopin' Doopin' Boys",
@@ -11362,6 +11399,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-14"
+  },
+  "2026-12-27|le domeniche da radici pratica e social dance|swingset palermo|palermo": {
+    "data": "2026-12-27",
+    "scheda": "Serate",
+    "titolo": "Le domeniche da Radici – Pratica e Social Dance",
+    "organizzatore": "Swingset Palermo",
+    "citta": "Palermo",
+    "link": "https://www.facebook.com/profile.php?id=61572349807441",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-28"
   },
   "2026-12-27|leye hop|lindypott|witten": {
     "data": "2026-12-27",
