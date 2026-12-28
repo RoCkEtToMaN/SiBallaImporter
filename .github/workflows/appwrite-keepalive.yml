@@ -48,10 +48,10 @@ jobs:
       - name: Email se il controllo Appwrite fallisce
         if: failure()
         env:
-          MAILJET_API_KEY: ${ secrets.MAILJET_API_KEY }}
-          MAILJET_API_SECRET: ${ secrets.MAILJET_API_SECRET }}
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}
           ESITO: failure
           TITOLO: "⚠️ Controllo Appwrite"
-          RUN_NUMBER: ${ github.run_number }}
-          RUN_URL: ${ github.server_url }}/${ github.repository }}/actions/runs/${ github.run_id }}
+          RUN_NUMBER: ${{ github.run_number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: python3 .github/scripts/email_log.py keepalive.log SiBallaImportingData/appsettings.json
