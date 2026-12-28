@@ -3388,6 +3388,25 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-07"
+      },
+      "soul lindy rhythm n blues night hunter is back in town": {
+        "organizer": null,
+        "city": "Munich",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-28",
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
@@ -8306,6 +8325,25 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "cafe rossetti swing dinner dance restart": {
+        "organizer": null,
+        "city": "Trieste",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-28",
         "stili": [
           "Lindy"
         ]
@@ -30006,9 +30044,7 @@
         "notes": null,
         "agenteNonTrovato": "2026-12-04",
         "stili": [
-          "Balboa",
-          "Lindy",
-          "Shag"
+          "Lindy"
         ]
       },
       "after xmas party": {
@@ -73543,7 +73579,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Shag"
+      ]
     },
     "events": {
       "swing roll party night": {
@@ -73564,6 +73604,46 @@
         "stili": [
           "Balboa",
           "Shag"
+        ]
+      }
+    }
+  },
+  "the brothers valpolicella|verona": {
+    "default": {
+      "organizer": "The Brothers Valpolicella",
+      "city": "Verona",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "back to swing dj set": {
+        "organizer": null,
+        "city": "Verona",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-28",
+        "stili": [
+          "Balboa",
+          "Charleston",
+          "Lindy"
         ]
       }
     }
