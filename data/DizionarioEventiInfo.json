@@ -9080,6 +9080,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "manhattan danza anni": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -59760,9 +59779,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Blues",
-        "Lindy",
-        "SoloJazz"
+        "Lindy"
       ]
     },
     "events": {
@@ -59803,6 +59820,25 @@
         "agenteNonTrovato": "2026-12-07",
         "stili": [
           "Blues"
+        ]
+      },
+      "nice swing party": {
+        "organizer": null,
+        "city": "Nice",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -73889,6 +73925,163 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "davide zenari band|reggio emilia": {
+    "default": {
+      "organizer": "Davide Zenari Band",
+      "city": "Reggio Emilia",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "antevigilia di capodanno al the temple pub": {
+        "organizer": null,
+        "city": "Reggio Emilia",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "natasha devyatkina e fabrice crozet|antibes": {
+    "default": {
+      "organizer": "Natasha Devyatkina e Fabrice Crozet",
+      "city": "Antibes",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "soiree dansante swing avec nissa swing": {
+        "organizer": null,
+        "city": "Antibes",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "grenoble swing|grenoble": {
+    "default": {
+      "organizer": "Grenoble Swing",
+      "city": "Grenoble",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Blues"
+      ]
+    },
+    "events": {
+      "fallin in blues": {
+        "organizer": null,
+        "city": "Grenoble",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Blues"
+        ]
+      }
+    }
+  },
+  "mambocha e audrey cousin|allauch": {
+    "default": {
+      "organizer": "Mambocha e Audrey Cousin",
+      "city": "Allauch",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "swing fest festival de lindy boogie": {
+        "organizer": null,
+        "city": "Allauch",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
         "stili": [
           "Lindy"
         ]
