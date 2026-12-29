@@ -11643,7 +11643,8 @@
     "link": "https://www.facebook.com/santafeswing",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-06"
+    "quando": "2026-12-06",
+    "controllata": "2026-12-29"
   },
   "2026-12-28|riminicountry e tendoun|wild angels country dance|rimini": {
     "data": "2026-12-28",
@@ -11679,6 +11680,18 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 09/12/2026: Evento rockabilly o jive senza esplicita social dance swing o stili del calendario (Gwen Jordan / Southwick Jump, Jive 'n' Wail)..",
     "quando": "2026-12-09"
+  },
+  "2026-12-29|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|long beach": {
+    "data": "2026-12-29",
+    "scheda": "Serate",
+    "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
+    "organizzatore": "Ashley Anne e Ashley Veal",
+    "citta": "Long Beach",
+    "link": "https://queenmary.com/whatsondeck",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-29"
   },
   "2026-12-29|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|los angeles county": {
     "data": "2026-12-29",
@@ -11740,7 +11753,8 @@
     "link": "https://spiritdemilan.it/ristorante",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-17"
+    "quando": "2026-12-17",
+    "controllata": "2026-12-29"
   },
   "2026-12-29|rovigo accesa p airplanes live|p 51 airplanes|rovigo": {
     "data": "2026-12-29",
@@ -11784,7 +11798,8 @@
     "link": "https://www.facebook.com/CelebrateSwingLG",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-02"
+    "quando": "2026-12-02",
+    "controllata": "2026-12-29"
   },
   "2026-12-29|swing night||roma": {
     "data": "2026-12-29",
@@ -12399,7 +12414,8 @@
     "link": "https://www.facebook.com/profile.php?id=100057537966162",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-29"
+    "quando": "2026-12-29",
+    "controllata": "2026-12-29"
   },
   "2027-01-02|swing roll party night|big apple dance|nova milanese": {
     "data": "2027-01-02",
