@@ -74251,5 +74251,168 @@
         ]
       }
     }
+  },
+  "take the lead dance|norfolk": {
+    "default": {
+      "organizer": "Take the Lead Dance",
+      "city": "Norfolk",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy",
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "lindy mondays class social evening": {
+        "organizer": null,
+        "city": "Norfolk",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "groovin bar|nice": {
+    "default": {
+      "organizer": "Groovin' Bar",
+      "city": "Nice",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy hop night": {
+        "organizer": null,
+        "city": "Nice",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "saoirse fischbach 309 westies e altri 2|lansdale": {
+    "default": {
+      "organizer": "Saoirse Fischbach, 309 Westies e altri 2",
+      "city": "Lansdale",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "SoloJazz"
+      ]
+    },
+    "events": {
+      "tuesday night all levels lesson and social series": {
+        "organizer": null,
+        "city": "Lansdale",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "angela p mccabe|king of prussia": {
+    "default": {
+      "organizer": "Angela P. McCabe",
+      "city": "King of Prussia",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "swustlicious 14th anniversary": {
+        "organizer": null,
+        "city": "King of Prussia",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
   }
 }
