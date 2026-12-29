@@ -11701,6 +11701,16 @@
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2026-12-29|last lindy|boris mets|antwerp": {
+    "data": "2026-12-29",
+    "titolo": "Last Lindy",
+    "organizzatore": "Boris Mets",
+    "citta": "Antwerp",
+    "link": "https://www.facebook.com/boris.mets",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-29"
+  },
   "2026-12-29|lindy hop night|ooh poo pah doo|metropolitan france": {
     "data": "2026-12-29",
     "titolo": "Lindy Hop Night",
@@ -12235,6 +12245,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di capodanno con lezioni di Lindy Hop, Balboa e Solo Jazz.",
     "quando": "2026-12-04"
   },
+  "2026-12-31|swing out new year s eve|swing out swing dance night|brighton": {
+    "data": "2026-12-31",
+    "titolo": "Swing Out New Year's Eve",
+    "organizzatore": "Swing Out - swing dance night",
+    "citta": "Brighton",
+    "link": "https://www.facebook.com/profile.php?id=100064522039639",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-29"
+  },
   "2026-12-31|swinging in the street|swing alcala|community of madrid": {
     "data": "2026-12-31",
     "titolo": "Swinging in the Street",
@@ -12370,6 +12390,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/11/2026: Serata country (Country Heels), esclusa dalle regole del curatore (country, line dance)..",
     "quando": "2026-11-29"
+  },
+  "2027-01-02|swing meets rhythm n blues|vintage club|munich": {
+    "data": "2027-01-02",
+    "titolo": "Swing meets Rhythm 'n' Blues",
+    "organizzatore": "Vintage Club",
+    "citta": "Munich",
+    "link": "https://www.facebook.com/profile.php?id=100057537966162",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-29"
   },
   "2027-01-02|swing roll party night|big apple dance|nova milanese": {
     "data": "2027-01-02",
@@ -13350,6 +13380,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-16|happy birthday ribelli|iribelli del ballo donatella raffoni e altri 3|ravenna": {
+    "data": "2027-01-16",
+    "titolo": "HAPPY BIRTHDAY RIBELLI",
+    "organizzatore": "IriBelli Del Ballo, Donatella Raffoni e altri 3",
+    "citta": "Ravenna",
+    "link": "https://www.facebook.com/iribelli.delballo",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-29"
+  },
   "2027-01-16|let s dance boogie swing stagione|bigodino pin up|orciano di pesaro": {
     "data": "2027-01-16",
     "titolo": "LET'S DANCE! BOOGIE & SWING – STAGIONE 2026/2027",
@@ -13381,6 +13421,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-18"
+  },
+  "2027-01-16|rock n roll in mariaburg|pink cadillac the band|antwerp": {
+    "data": "2027-01-16",
+    "scheda": "Serate",
+    "titolo": "Rock 'n roll in Mariaburg!",
+    "organizzatore": "Pink Cadillac - The Band",
+    "citta": "Antwerp",
+    "link": "https://www.facebook.com/PinkCadillacTheBand",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/12/2026: Concerto di una band rock'n'roll senza menzione di social dance swing, coerente con le decisioni simili del curatore.. Fonti: https://www.facebook.com/PinkCadillacTheBand",
+    "quando": "2026-12-29"
   },
   "2027-01-16|slow swing dance night social dance|cityswing moers|kreis wesel": {
     "data": "2027-01-16",
@@ -13465,6 +13517,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-24"
+  },
+  "2027-01-16|zeppelin blues welcome to|bluesin a e leen lesire|antwerp": {
+    "data": "2027-01-16",
+    "titolo": "Zeppelin Blues: welcome to 2027!",
+    "organizzatore": "Bluesin' A e Leen Lesire",
+    "citta": "Antwerp",
+    "link": "https://www.facebook.com/BluesinAntwerp",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-29"
   },
   "2027-01-17|serata balera|new dance dance|modena": {
     "data": "2027-01-17",
@@ -14061,6 +14123,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-15"
+  },
+  "2027-01-30|pre rock that swing night|vintage club|munich": {
+    "data": "2027-01-30",
+    "titolo": "PRE-ROCK THAT SWING NIGHT!",
+    "organizzatore": "Vintage Club",
+    "citta": "Munich",
+    "link": "https://www.facebook.com/profile.php?id=100057537966162",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-29"
   },
   "2027-01-30|rockin eddie and the dynamites in concerto paladance reggio emilia re|rockin eddie and the dynamites|reggio emilia": {
     "data": "2027-01-30",
@@ -15361,6 +15433,16 @@
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
     "quando": "2026-12-11"
+  },
+  "2027-03-06|le swingeresse|officine motociclistiche apriliane e le swingeresse|latina": {
+    "data": "2027-03-06",
+    "titolo": "Le SWINGERESSE",
+    "organizzatore": "Officine Motociclistiche Apriliane e Le Swingeresse",
+    "citta": "Latina",
+    "link": "http://www.officinemotociclistiche.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-29"
   },
   "2027-03-06|years on air||rimini": {
     "data": "2027-03-06",
