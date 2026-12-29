@@ -70,6 +70,7 @@ jobs:
         run: |
           cp sito/*.html sito/*.css sito/*.js sito/robots.txt sito/logo-app.svg sito/og*.png _sito/
           mkdir -p _sito/video && cp sito/video/*.mp4 sito/video/*.jpg _sito/video/   # video how-to (sito/howto.js)
+          if [ -d sito/puntate ]; then cp -r sito/puntate _sito/puntate; fi   # audio e foto di SideBalla (sito/sideballa-dati.js)
 
       # versione mostrata in fondo alle pagine (sito/piede.js): numero dell'ultima versione delle Novità
       # (prima "versione:" di sito/novita.js, es. 1.1.1.0), codice dell'ultimo commit, ramo, ora

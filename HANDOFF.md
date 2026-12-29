@@ -15,6 +15,11 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
 - Pagina riservata `/sideballa`: puntate con storia, video, brani (player YouTube), esercizio e prossime serate dello stesso stile da `eventi.json`.
 - I testi sono in `sito/sideballa-dati.js` (una puntata = un blocco), la pagina in `sito/sideballa.html` e `sito/sideballa.js`.
 - Senza `?id=` la pagina mostra l'elenco. Puntate: "La battaglia del Savoy", "Frankie Manning, due vite in pista". Da rivedere: testi e video, e l'esercizio "Prova" (`bozza: true` mostra l'avviso).
+- Il centro della puntata è il **podcast**; video, foto, musica, testi e persone sono schede facoltative (decisione dell'utente del 29/12/2026).
+- Ricerca, testi e voce li fanno le persone del progetto, non Claude. L'audio e i testi attuali sono segnaposto (`esempio: true` mostra l'avviso).
+- Per mettere la puntata vera: mp3 mono 64–96 kbps in `sito/puntate/` (max 25 MB), nome del file in `podcast.file`, chi parla in `podcast.voci`, togliere `esempio`.
+- Niente brani protetti dentro il podcast; foto solo con licenza e credito; dei testi delle canzoni solo il link.
+- `sito/functions/puntate/[file].js` manda l'audio a pezzi (Range), altrimenti non si può saltare avanti.
 - Idee successive: "Che brano era?", brano della settimana da votare, "Batti il tempo" (BPM).
 
 ## Preferenze e consigli "Per te" (01/12/2026, solo su `anteprima`)

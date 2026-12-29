@@ -5,45 +5,23 @@
 <script src="riservata.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SideBalla · siBalla</title>
-<meta name="description" content="Storie di swing da leggere, guardare, ascoltare e ballare.">
+<meta name="description" content="Il podcast swing di siBalla: storie da ascoltare, con video, foto e brani.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="logo-app.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0E0E12">
 <link rel="stylesheet" href="pagina.css">
 <link rel="stylesheet" href="menu.css">
 <style>
-  .puntata { max-width: 760px; }
   .copertina-p { border-radius: 20px; padding: clamp(22px, 5vw, 40px); background: var(--accent); color: var(--on-accent); }
   .copertina-p .dove { margin: 0 0 clamp(28px, 8vw, 64px); font-weight: 600; }
   .copertina-p h2 { margin: 0; font-size: clamp(36px, 9vw, 72px); line-height: 1; letter-spacing: -.03em; text-wrap: balance; }
   .copertina-p .sommario { margin: 14px 0 0; font-size: 18px; max-width: 34ch; }
-  .tappe { position: sticky; top: 0; z-index: 5; display: flex; gap: 6px; overflow-x: auto; padding: 10px 0; margin: 6px 0 0; background: var(--bg); }
-  .tappe a { flex: none; font-size: 14px; font-weight: 600; text-decoration: none; color: var(--text); padding: 8px 14px; border: 1px solid var(--border); border-radius: 10px; }
-  .tappe a:hover, .tappe a:focus-visible { border-color: var(--accent); }
   .tappa { scroll-margin-top: 66px; padding: 26px 0 10px; }
   .tappa > h3 { margin: 0 0 12px; font-size: 26px; letter-spacing: -.02em; }
   .tappa p { max-width: 62ch; }
-  .storia-p p { font-size: 17px; line-height: 1.6; margin: 0 0 14px; }
   .nota-p { color: var(--muted); }
   .schermo { position: relative; width: 100%; aspect-ratio: 16 / 9; min-height: 200px; border-radius: 14px; overflow: hidden; background: #000; }
   .schermo iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-  .avvia { width: 100%; height: 100%; position: absolute; inset: 0; font: inherit; font-size: 18px; font-weight: 700; color: var(--text); background: var(--surface-2); border: 0; cursor: pointer; }
-  .avvia span { display: grid; place-items: center; width: 68px; height: 68px; margin: 0 auto 12px; padding-left: 4px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 24px; }
-  .brani-p { list-style: none; margin: 0; padding: 0; }
-  .brani-p li { border-top: 1px solid var(--border); padding: 14px 0; }
-  .brano-p { display: flex; gap: 14px; align-items: center; width: 100%; text-align: left; font: inherit; color: var(--text); background: none; border: 0; padding: 0; cursor: pointer; }
-  .brano-p .i { flex: none; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--surface-2); color: var(--accent); }
-  .brano-p[aria-expanded="true"] .i { background: var(--accent); color: var(--on-accent); }
-  .brano-p b { display: block; font-size: 17px; }
-  .brano-p small { color: var(--muted); font-size: 14px; }
-  .brani-p .nota-p { margin: 8px 0 0 60px; }
-  .brani-p .schermo { margin-top: 12px; }
-  .prova-p ol { margin: 0; padding-left: 22px; font-size: 17px; }
-  .prova-p li { margin-bottom: 10px; padding-left: 4px; }
-  .persone details { border-top: 1px solid var(--border); padding: 12px 0; }
-  .persone summary { cursor: pointer; font-weight: 700; font-size: 17px; }
-  .persone summary small { font-weight: 400; color: var(--muted); font-size: 14px; }
-  .persone p { margin: 8px 0 0; }
   .serate-p { list-style: none; margin: 0; padding: 0; }
   .serate-p li { display: flex; gap: 14px; border-top: 1px solid var(--border); padding: 12px 0; }
   .serate-p .giorno { flex: none; width: 64px; color: var(--accent); font-weight: 700; line-height: 1.25; }
@@ -65,6 +43,38 @@
   .apri-p { margin-top: auto; padding-top: 22px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
   @media (max-width: 760px) { .copertine { grid-template-columns: minmax(0, 1fr); } }
   #puntata button:focus-visible, #puntata a:focus-visible, #puntata summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .puntata { max-width: none; }
+  .apertura { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px 48px; align-items: end; }
+  .apertura h2 { font-size: clamp(36px, 5.6vw, 68px); }
+  .podcast { margin: 0; }
+  .suona { flex: none; display: grid; place-items: center; width: 92px; height: 92px; padding: 0; border: 0; border-radius: 50%; background: var(--on-accent); color: #fff; font: inherit; font-size: 32px; cursor: pointer; }
+  .barra { margin-top: 20px; }
+  .barra input { display: block; width: 100%; height: 28px; margin: 0; accent-color: var(--on-accent); cursor: pointer; }
+  .tempi { display: flex; justify-content: space-between; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .comandi { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .comandi button { font: inherit; font-size: 14px; font-weight: 600; min-height: 42px; padding: 8px 14px; border: 1.5px solid var(--on-accent); border-radius: 10px; background: transparent; color: var(--on-accent); cursor: pointer; }
+  .stato-pod { margin: 12px 0 0; font-size: 14px; }
+  .apertura button:focus-visible, .apertura input:focus-visible { outline-color: var(--on-accent) !important; }
+  .schede-p { columns: 3 300px; column-gap: 14px; }
+  .schede-p .card { break-inside: avoid; margin: 0 0 14px; }
+  .schede-p .card h3 { font-size: 20px; }
+  .schede-p .card p { margin: 8px 0 12px; color: rgba(255,255,255,.85); }
+  .schede-p .card .tipo-p { margin: 0 0 6px; font-size: 13px; color: var(--accent); font-weight: 600; }
+  .schede-p .card .credito { margin-bottom: 0; font-size: 13px; color: var(--muted); }
+  .schede-p .puls { display: inline-block; }
+  .schede-p img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  .schede-p summary { cursor: pointer; font-weight: 600; margin-top: 8px; }
+  .schede-p ol { margin: 10px 0 0; padding-left: 20px; }
+  .schede-p li { margin-bottom: 6px; }
+  .apri-yt { display: inline-flex; align-items: center; gap: 10px; font: inherit; font-weight: 700; min-height: 42px; padding: 8px 16px; border: 0; border-radius: 10px; background: var(--accent); color: var(--on-accent); cursor: pointer; }
+  .apri-yt[hidden], .schede-p .card[hidden], .mini-pod[hidden] { display: none; }
+  .mini-pod { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; display: flex; align-items: center; gap: 14px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--surface); border-top: 1px solid var(--border); }
+  .mini-pod .suona { width: 48px; height: 48px; font-size: 17px; background: var(--accent); color: var(--on-accent); }
+  .mini-pod a { color: var(--text); text-decoration: none; min-width: 0; }
+  .mini-pod b { display: block; }
+  .mini-pod .ora { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+  .con-mini { padding-bottom: 80px; }
+  @media (max-width: 760px) { .apertura { grid-template-columns: minmax(0, 1fr); } .apertura .dove { margin-bottom: 22px; } }
 </style>
 </head>
 <body>
@@ -74,7 +84,7 @@
       <a href="/" aria-label="Torna agli eventi"><img class="logo" src="logo-app.svg" alt="" width="84" height="84"></a>
       <div>
         <h1><span class="brand">SideB</span>alla</h1>
-        <p class="sub">Storie di swing da guardare, ascoltare e ballare</p>
+        <p class="sub">Il podcast swing di siBalla</p>
       </div>
     </div>
   </header>

@@ -1,4 +1,8 @@
 // Puntate di SideBalla (/sideballa), dalla più recente. Per aggiungerne una basta copiare il blocco e cambiare i testi.
+// Il centro della puntata è il podcast; tutto il resto sono schede facoltative: se una voce manca, la scheda non compare.
+// podcast: { file: "nome.mp3" } in sito/puntate/ (max 25 MB), voci: "chi parla", esempio: true = avviso "audio di esempio".
+// foto: file in sito/puntate/, sempre con credito e link alla licenza.
+// testi: link al testo di una canzone. Non copiare qui le parole: sono protette dal diritto d'autore.
 // id: finisce nel link (/sideballa?id=...). video/brani: "youtube" è il codice di 11 caratteri del video.
 // colore: sfondo della copertina. breve: nome corto per i link. persone.puntata: id di un'altra puntata su quella persona.
 // stile: come nel calendario eventi (Lindy Hop, Balboa, Blues...), serve per "Vai a ballare".
@@ -11,6 +15,7 @@ window.SIDEBALLA = [
     breve: "Frankie Manning",
     sommario: "Fa volare il Lindy Hop, poi per trent'anni lavora alle poste. E a più di settant'anni ricomincia.",
     luogo: "Harlem, poi il mondo",
+    podcast: { file: "frankie-manning.mp3", esempio: true },
     storia: [
       "Frankie Manning nasce in Florida il 26 maggio 1914 e cresce a Harlem. Impara nelle sale per ragazzi e poi arriva al Savoy Ballroom: per lui, raccontava, era come andare all'università.",
       "Nel 1935, in una gara al Savoy, si fa rotolare sulla schiena la compagna Frieda Washington, che atterra a tempo sull'altro lato. È l'aerial più famoso della storia. Poi arrivano le coreografie per i Whitey's Lindy Hoppers, le tournée e il cinema.",
@@ -30,6 +35,18 @@ window.SIDEBALLA = [
         nota: "Prende il nome da un albergo di Harlem. Segui la sezione ritmica: è il motore di tutto." },
       { titolo: "'Tain't What You Do", artista: "Jimmie Lunceford", anno: 1939, youtube: "66JiT_cW6Qc",
         nota: "Per molti ballerini è il brano dello Shim Sham." }
+    ],
+    testi: [
+      { titolo: "'Tain't What You Do", nota: "\"Non conta quello che fai, ma come lo fai\": il titolo sembra un consiglio per chi balla.",
+        url: "https://genius.com/search?q=Tain%27t+What+You+Do+Jimmie+Lunceford" }
+    ],
+    foto: [
+      { file: "frankie-manning-2005.jpg", testo: "Frankie Manning a Herräng, in Svezia, nell'estate del 2005.", credito: "UsJTK. Pubblico dominio",
+        url: "https://commons.wikimedia.org/wiki/File:FrankieManning-2005-07-16.jpg" },
+      { file: "savoy-1936.jpg", testo: "In pista al Savoy Ballroom, 1936.", credito: "Autore sconosciuto, da Life. Pubblico dominio",
+        url: "https://commons.wikimedia.org/wiki/File:Dancing_at_the_Savoy_Ballroom_1936.jpg" },
+      { file: "norma-miller-2009.jpg", testo: "Norma Miller a Seattle, nel 2009.", credito: "Joe Mabel, CC BY-SA 3.0",
+        url: "https://commons.wikimedia.org/wiki/File:Norma_Miller_05.jpg" }
     ],
     prova: {
       titolo: "Entra nello Shim Sham",
@@ -82,6 +99,10 @@ window.SIDEBALLA = [
         nota: "Porta il nome della sala. Webb lo aveva inciso due anni prima, nel 1934." },
       { titolo: "King Porter Stomp", artista: "Benny Goodman", anno: 1935, youtube: "6_oij2nRArA",
         nota: "Ance e ottoni si rispondono di continuo, come in una conversazione." }
+    ],
+    foto: [
+      { file: "savoy-1936.jpg", testo: "In pista al Savoy Ballroom, 1936.", credito: "Autore sconosciuto, da Life. Pubblico dominio",
+        url: "https://commons.wikimedia.org/wiki/File:Dancing_at_the_Savoy_Ballroom_1936.jpg" }
     ],
     prova: {
       titolo: "Balla le due orchestre",
