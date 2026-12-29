@@ -69983,7 +69983,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "the triple step social": {
@@ -74111,6 +74114,86 @@
         "organizer": null,
         "city": "Roma",
         "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "edinburgh jazz n jive club|city of edinburgh": {
+    "default": {
+      "organizer": "Edinburgh Jazz 'n Jive Club",
+      "city": "City of Edinburgh",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy hop heaven with king louis and the primas": {
+        "organizer": null,
+        "city": "City of Edinburgh",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag",
+          "SoloJazz"
+        ]
+      }
+    }
+  },
+  "joo lee lewis|washington": {
+    "default": {
+      "organizer": "Joo-Lee Lewis",
+      "city": "Washington",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "roaring 1920s ball": {
+        "organizer": null,
+        "city": "Washington",
+        "country": "United Kingdom",
         "eventCount": null,
         "venueName": null,
         "address": null,

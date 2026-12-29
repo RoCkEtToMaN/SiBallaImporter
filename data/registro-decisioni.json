@@ -16640,6 +16640,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-04-04|gotham jazz festival save the date|gotham jazz festival prohibition productions e patrick soluri|new york city": {
+    "data": "2027-04-04",
+    "titolo": "GOTHAM JAZZ FESTIVAL 2027 (save-the-date)",
+    "organizzatore": "Gotham Jazz Festival , Prohibition Productions e Patrick Soluri",
+    "citta": "New York City",
+    "link": "https://www.facebook.com/GothamJazzFest",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con social dance e musica dal vivo.",
+    "quando": "2026-12-29"
+  },
   "2027-04-06|debut septembre nouvelle saison west coast swing fit n gym danse club|fabrice crozet|metropolitan france": {
     "data": "2027-04-06",
     "titolo": "DEBUT SEPTEMBRE NOUVELLE SAISON WEST COAST SWING 2026-2027 fit'n gym danse club",
@@ -17067,13 +17078,14 @@
   },
   "2027-04-21|sleazy shindig newcastle feat rob heron aisha khan benson gibbons|rob heron the tea pad orchestra e the cluny|newcastle upon tyne": {
     "data": "2027-04-21",
+    "scheda": "Serate",
     "titolo": "SLEAZY SHINDIG #2 - Newcastle (feat. Rob Heron, Aisha Khan, Benson Gibbons)",
     "organizzatore": "Rob Heron & The Tea Pad Orchestra e The Cluny",
     "citta": "Newcastle upon Tyne",
     "link": "https://www.facebook.com/robheronandtheteapadorchestra",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto rockabilly senza social dance swing esplicita",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/12/2026: Concerto rockabilly/swing senza social dance esplicita, come da regola per i concerti rockabilly.. Fonti: https://www.facebook.com/robheronandtheteapadorchestra",
     "quando": "2026-12-29"
   },
   "2027-04-21|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
