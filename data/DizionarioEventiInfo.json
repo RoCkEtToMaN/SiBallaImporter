@@ -31849,6 +31849,25 @@
           "Lindy",
           "Blues"
         ]
+      },
+      "swing and rhythm and blues social dance party": {
+        "organizer": null,
+        "city": "Napoli",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
