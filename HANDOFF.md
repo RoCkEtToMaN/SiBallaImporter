@@ -14,7 +14,7 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
 ## SideBalla (29/12/2026, solo su `anteprima`)
 - Pagina riservata `/sideballa`: puntate con storia, video, brani (player YouTube), esercizio e prossime serate dello stesso stile da `eventi.json`.
 - I testi sono in `sito/sideballa-dati.js` (una puntata = un blocco), la pagina in `sito/sideballa.html` e `sito/sideballa.js`.
-- Prima puntata: "La battaglia del Savoy". Da rivedere: testi e video, e l'esercizio "Prova" (`bozza: true` mostra l'avviso).
+- Senza `?id=` la pagina mostra l'elenco. Puntate: "La battaglia del Savoy", "Frankie Manning, due vite in pista". Da rivedere: testi e video, e l'esercizio "Prova" (`bozza: true` mostra l'avviso).
 - Idee successive: "Che brano era?", brano della settimana da votare, "Batti il tempo" (BPM).
 
 ## Preferenze e consigli "Per te" (01/12/2026, solo su `anteprima`)

@@ -1,4 +1,4 @@
-// Pagina /sideballa: mostra una puntata (?id=..., senza id la più recente) presa da sideballa-dati.js.
+// Pagina /sideballa: mostra una puntata (?id=...) o, senza id, l'elenco delle puntate, preso da sideballa-dati.js.
 // YouTube si carica solo dopo un clic, e suona un solo video alla volta.
 (function () {
   var MESI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"];
@@ -6,8 +6,9 @@
   var main = document.getElementById("puntata");
   var puntate = window.SIDEBALLA || [];
   var id = new URLSearchParams(location.search).get("id");
-  var p = puntate.filter(function (x) { return x.id === id; })[0] || puntate[0];
-  if (!p) { main.innerHTML = '<p class="vuoto">La prima puntata è in arrivo.</p>'; return; }
+  function trova(x) { return puntate.filter(function (q) { return q.id === x; })[0]; }
+  var p = trova(id);
+  if (!puntate.length) { main.innerHTML = '<p class="vuoto">La prima puntata è in arrivo.</p>'; return; }
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -15,13 +16,28 @@
     });
   }
   function web(u) { return /^https?:\/\//i.test(u || "") ? u : ""; }
+  function indirizzo(x) { return "/sideballa?id=" + encodeURIComponent(x.id); }
+  function copertina(x, titolo) {
+    return '<p class="dove">Puntata ' + esc(x.numero) + "<br>" + esc(x.luogo) + "</p><" + titolo + ">" + esc(x.titolo) + "</" + titolo +
+      '><p class="sommario">' + esc(x.sommario) + "</p>";
+  }
+  function colore(x) { return ' style="background:' + esc(x.colore || "#FFD400") + '"'; }
   function par(t) { return "<p>" + esc(t) + "</p>"; }
+
+  // ---- elenco: la più recente in grande, poi le altre ----
+  if (!p) {
+    main.className = "elenco-p";
+    main.innerHTML = '<p class="intro">Ogni puntata è una storia: la leggi, guardi un video, ascolti qualche brano e trovi dove andare a ballare.</p>' +
+      '<div class="copertine">' + puntate.map(function (x) {
+        return '<a class="copertina-p" href="' + indirizzo(x) + '"' + colore(x) + ">" + copertina(x, "h2") + '<span class="apri-p">Apri la puntata</span></a>';
+      }).join("") + "</div>";
+    return;
+  }
 
   document.title = p.titolo + " · SideBalla";
   var altre = puntate.filter(function (x) { return x !== p; });
   main.innerHTML =
-    '<header class="copertina-p"><p class="dove">Puntata ' + esc(p.numero) + "<br>" + esc(p.luogo) + "</p><h2>" + esc(p.titolo) +
-      '</h2><p class="sommario">' + esc(p.sommario) + "</p></header>" +
+    '<p class="torna-p"><a href="/sideballa">← Tutte le puntate</a></p><header class="copertina-p"' + colore(p) + ">" + copertina(p, "h2") + "</header>" +
     '<nav class="tappe" aria-label="Parti della puntata"><a href="#storia">Storia</a><a href="#guarda">Guarda</a>' +
       '<a href="#ascolta">Ascolta</a><a href="#prova">Prova</a><a href="#balla">Vai a ballare</a></nav>' +
     '<section class="tappa storia-p" id="storia"><h3>La storia</h3>' + p.storia.map(par).join("") +
@@ -37,15 +53,16 @@
       p.prova.passi.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" +
       (p.prova.bozza ? '<p class="avviso">Bozza: da far rivedere a un insegnante.</p>' : "") + "</section>" +
     '<section class="tappa persone" id="persone"><h3>Chi c\'è in questa storia</h3>' + p.persone.map(function (x) {
-      return "<details><summary>" + esc(x.nome) + " <small>" + esc(x.chi) + "</small></summary>" + par(x.testo) + "</details>";
+      return "<details><summary>" + esc(x.nome) + " <small>" + esc(x.chi) + "</small></summary>" + par(x.testo) +
+        (trova(x.puntata) ? '<p><a href="' + indirizzo(trova(x.puntata)) + '">Vai alla puntata: ' + esc(trova(x.puntata).breve) + "</a></p>" : "") + "</details>";
     }).join("") + "</section>" +
     '<section class="tappa" id="balla"><h3>Vai a ballare</h3><p class="nota-p" id="serateNota" role="status">Cerco le prossime serate…</p>' +
       '<ul class="serate-p" id="serate"></ul><div class="riga-puls"><button type="button" class="puls" id="vicino" hidden>Trova le più vicine a me</button>' +
       '<a class="puls" href="/">Tutti gli eventi</a></div></section>' +
     '<div class="riga-puls"><button type="button" class="puls" id="condividi">Condividi la puntata</button><span class="nota-p" id="esito" role="status"></span></div>' +
-    (altre.length ? '<section class="tappa"><h3>Altre puntate</h3><ul class="altre-p">' + altre.map(function (x) {
-      return '<li><a href="/sideballa?id=' + encodeURIComponent(x.id) + '">' + esc(x.titolo) + "</a></li>";
-    }).join("") + "</ul></section>" : "") +
+    (altre.length ? '<section class="tappa"><h3>Altre puntate</h3><div class="altre-p">' + altre.slice(0, 3).map(function (x) {
+      return '<a href="' + indirizzo(x) + '"' + colore(x) + "><b>" + esc(x.titolo) + "</b><span>Puntata " + esc(x.numero) + "</span></a>";
+    }).join("") + "</div></section>" : "") +
     '<p class="fonti-p">Fonti: ' + p.fonti.map(function (f) {
       return '<a href="' + esc(web(f.url)) + '" target="_blank" rel="noopener">' + esc(f.t) + "</a>";
     }).join(", ") + ". Video e musica sono riprodotti da YouTube.</p>";
@@ -145,7 +162,7 @@
   });
 
   document.getElementById("condividi").addEventListener("click", function () {
-    var url = location.origin + "/sideballa?id=" + encodeURIComponent(p.id), esito = document.getElementById("esito");
+    var url = location.origin + indirizzo(p), esito = document.getElementById("esito");
     if (navigator.share) { navigator.share({ title: p.titolo, text: p.sommario, url: url }).catch(function () {}); return; }
     if (!navigator.clipboard) { esito.textContent = url; return; }
     navigator.clipboard.writeText(url).then(function () { esito.textContent = "Link copiato."; }, function () { esito.textContent = url; });

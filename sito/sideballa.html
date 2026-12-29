@@ -53,7 +53,17 @@
   .puls:hover { border-color: var(--accent); }
   .riga-puls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0; }
   .fonti-p { font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--border); margin-top: 24px; padding-top: 14px; }
-  .altre-p { margin: 22px 0 0; padding: 0; list-style: none; }
+  .altre-p { display: grid; gap: 10px; }
+  .altre-p a { display: block; padding: 18px 20px; border-radius: 14px; color: var(--on-accent); text-decoration: none; }
+  .altre-p b { display: block; font-size: 20px; line-height: 1.2; }
+  .torna-p { margin: 0 0 12px; }
+  .torna-p a { font-weight: 600; text-decoration: none; }
+  .copertine { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .copertine .copertina-p { display: flex; flex-direction: column; text-decoration: none; }
+  .copertine .copertina-p:first-child, .copertine .copertina-p:last-child:nth-child(even) { grid-column: 1 / -1; }
+  .copertine .copertina-p:not(:first-child) h2 { font-size: clamp(32px, 4vw, 48px); }
+  .apri-p { margin-top: auto; padding-top: 22px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+  @media (max-width: 760px) { .copertine { grid-template-columns: minmax(0, 1fr); } }
   #puntata button:focus-visible, #puntata a:focus-visible, #puntata summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 </style>
 </head>
