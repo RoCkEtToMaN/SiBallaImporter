@@ -11,6 +11,12 @@ qui ci sono la cronologia, le decisioni e i lavori aperti. Aggiornato il **23/12
   (allora: voce `1.4.0.0` in `sito/novita.js`, host in `sito/functions/api/preferenze.js`, pagine pubbliche, riallineare `anteprima`).
 - Notifiche push Android: arrivate e collaudate su un telefono vero (01/12/2026); da rifare un giro di prova più avanti.
 
+## SideBalla (29/12/2026, solo su `anteprima`)
+- Pagina riservata `/sideballa`: puntate con storia, video, brani (player YouTube), esercizio e prossime serate dello stesso stile da `eventi.json`.
+- I testi sono in `sito/sideballa-dati.js` (una puntata = un blocco), la pagina in `sito/sideballa.html` e `sito/sideballa.js`.
+- Prima puntata: "La battaglia del Savoy". Da rivedere: testi e video, e l'esercizio "Prova" (`bozza: true` mostra l'avviso).
+- Idee successive: "Che brano era?", brano della settimana da votare, "Batti il tempo" (BPM).
+
 ## Preferenze e consigli "Per te" (01/12/2026, solo su `anteprima`)
 - Il sito impara dai filtri (stile, scuola, città, regione, scheda Serate/Workshop) e dai clic sugli eventi (Info, Mappa,
   Calendario, Condividi, Salva → scuola e giorno della settimana): una "visita" per sessione, abitudine dopo 2 visite in 90 giorni.
