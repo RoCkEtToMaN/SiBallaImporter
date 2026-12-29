@@ -74210,5 +74210,46 @@
         ]
       }
     }
+  },
+  "gotham jazz festival prohibition productions e patrick soluri|new york city": {
+    "default": {
+      "organizer": "Gotham Jazz Festival , Prohibition Productions e Patrick Soluri",
+      "city": "New York City",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "gotham jazz festival save the date": {
+        "organizer": null,
+        "city": "New York City",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-29",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
   }
 }

@@ -18960,13 +18960,14 @@
   },
   "2027-08-06|meltdown|o town west coast swing|southchase": {
     "data": "2027-08-06",
+    "scheda": "Workshop",
     "titolo": "Meltdown 2027",
     "organizzatore": "O-Town West Coast Swing",
     "citta": "Southchase",
     "link": "http://fotofra.me/s/meltdown",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento dedicato unicamente al West Coast Swing",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/12/2026: Evento dedicato unicamente al West Coast Swing (organizzatore O-Town West Coast Swing). Regola del curatore: WCS unico stile è no.. Fonti: http://fotofra.me/s/meltdown",
     "quando": "2026-12-29"
   },
   "2027-08-06|rockabilly roundup 19e editie|rockabilly rockabilly roundup|north brabant": {
@@ -19035,13 +19036,14 @@
   },
   "2027-08-13|swiss catalan days|swiss catalan days|oberland administrative region": {
     "data": "2027-08-13",
+    "scheda": "Serate",
     "titolo": "Swiss Catalan Days 2027",
     "organizzatore": "Swiss Catalan Days",
     "citta": "Oberland administrative region",
     "link": "https://www.facebook.com/profile.php?id=61565013985551",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di balli folk non swing",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 29/12/2026: È un festival di ballo catalano (line dance), non uno stile di ballo swing. Regola del curatore: country e line dance sono 'no'.. Fonti: https://www.facebook.com/profile.php?id=61565013985551",
     "quando": "2026-12-29"
   },
   "2027-08-14|balboa weekender frankfurt||frankfurt am main": {
