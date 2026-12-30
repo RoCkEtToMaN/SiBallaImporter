@@ -29090,8 +29090,7 @@
       "verifiedOn": null,
       "notes": null,
       "stili": [
-        "Lindy",
-        "Blues"
+        "Lindy"
       ]
     },
     "events": {
@@ -29129,6 +29128,25 @@
         "notes": null,
         "stili": [
           "Blues"
+        ]
+      },
+      "happy new swing 7th": {
+        "organizer": null,
+        "city": "Bari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Lindy"
         ]
       }
     }
@@ -74677,6 +74695,120 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "dusty flowerpot cabaret|vancouver": {
+    "default": {
+      "organizer": "Dusty Flowerpot Cabaret",
+      "city": "Vancouver",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "the swing out returns": {
+        "organizer": null,
+        "city": "Vancouver",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "lyon funny swing e evidance chaponnay|venissieux": {
+    "default": {
+      "organizer": "Lyon Funny Swing e EviDance Chaponnay",
+      "city": "Vénissieux",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lfs lyon funny swing": {
+        "organizer": null,
+        "city": "Vénissieux",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "badeschiff wien e swing crew wien|vienna": {
+    "default": {
+      "organizer": "Badeschiff Wien e Swing Crew Wien",
+      "city": "Vienna",
+      "country": "Austria",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "silvester party": {
+        "organizer": null,
+        "city": "Vienna",
+        "country": "Austria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30"
       }
     }
   }
