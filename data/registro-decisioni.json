@@ -12167,6 +12167,16 @@
     "motivo": "Gemini: serata e anche workshop. Capodanno di Blues e fusion con workshop e serate.",
     "quando": "2026-12-06"
   },
+  "2026-12-31|out of time|outta da box|toulouse": {
+    "data": "2026-12-31",
+    "titolo": "Out of Time",
+    "organizzatore": "Outta da BoX",
+    "citta": "Toulouse",
+    "link": "https://www.facebook.com/profile.php?id=61597539935197",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-30"
+  },
   "2026-12-31|reveillon country et rock n roll|pascal collette|normandy": {
     "data": "2026-12-31",
     "scheda": "Serate",
@@ -12290,6 +12300,16 @@
     "chi": "gemini",
     "quando": "2026-12-29"
   },
+  "2026-12-31|swingin into new years eve eve|jerry warwick e swingin at the sons|dallas": {
+    "data": "2026-12-31",
+    "titolo": "Swingin' into New Years Eve ... Eve",
+    "organizzatore": "Jerry Warwick e Swingin' at The Sons",
+    "citta": "Dallas",
+    "link": "https://therhythmroomdancestudio.com/product/new-years-eve-swing-dance-2026",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-30"
+  },
   "2026-12-31|swinging in the street|swing alcala|community of madrid": {
     "data": "2026-12-31",
     "titolo": "Swinging in the Street",
@@ -12319,6 +12339,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-31|the last dance|the boogie friends|waalwijk": {
+    "data": "2026-12-31",
+    "titolo": "The Last Dance",
+    "organizzatore": "The Boogie Friends",
+    "citta": "Waalwijk",
+    "link": "http://zidewinde.nl",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-30"
   },
   "2026-12-31|thursday night swing dancing|gainesville swing dancing e gainesville swing dancing|alachua county": {
     "data": "2026-12-31",
@@ -12931,6 +12961,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-29"
+  },
+  "2027-01-08|non sai ballare ci pensiamo noi|graziano dance h all|biella": {
+    "data": "2027-01-08",
+    "titolo": "Non sai Ballare? Ci pensiamo noi!",
+    "organizzatore": "Graziano Dance-H-All",
+    "citta": "Biella",
+    "link": "https://www.facebook.com/Grazianodancehall",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Lezione introduttiva e didattica per imparare a ballare Balboa.",
+    "quando": "2026-12-30"
   },
   "2027-01-08|practice your moves|practice your moves e de gentse hoppers|east flanders": {
     "data": "2027-01-08",
@@ -14706,6 +14747,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Sessione di pratica aperta per vari stili di ballo swing.",
     "quando": "2026-12-02"
+  },
+  "2027-02-05|the fridays of the series|brescia balboa series|brescia": {
+    "data": "2027-02-05",
+    "titolo": "The Fridays of the series",
+    "organizzatore": "Brescia Balboa Series",
+    "citta": "Brescia",
+    "link": "https://www.facebook.com/profile.php?id=61588689733980",
+    "valore": "workshop",
+    "chi": "memoria",
+    "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
+    "quando": "2026-12-30"
   },
   "2027-02-05|west in val|west in val|metropolitan france": {
     "data": "2027-02-05",
