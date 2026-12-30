@@ -2223,6 +2223,25 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "save the date palazzo ducale live music": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
