@@ -6366,8 +6366,7 @@
         "notes": null,
         "agenteNonTrovato": "2026-12-04",
         "stili": [
-          "Balboa",
-          "SlowBal"
+          "Balboa"
         ]
       },
       "brescia balboa series 4th november": {
@@ -74412,6 +74411,155 @@
         "stili": [
           "Lindy"
         ]
+      }
+    }
+  },
+  "outta da box|toulouse": {
+    "default": {
+      "organizer": "Outta da BoX ",
+      "city": "Toulouse",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "out of time": {
+        "organizer": null,
+        "city": "Toulouse",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "jerry warwick e swingin at the sons|dallas": {
+    "default": {
+      "organizer": "Jerry Warwick e Swingin' at The Sons",
+      "city": "Dallas",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swingin into new years eve eve": {
+        "organizer": null,
+        "city": "Dallas",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "graziano dance h all|biella": {
+    "default": {
+      "organizer": "Graziano Dance-H-All",
+      "city": "Biella",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "non sai ballare ci pensiamo noi": {
+        "organizer": null,
+        "city": "Biella",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
+  },
+  "the boogie friends|waalwijk": {
+    "default": {
+      "organizer": "The Boogie Friends",
+      "city": "Waalwijk",
+      "country": "Netherlands",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "the last dance": {
+        "organizer": null,
+        "city": "Waalwijk",
+        "country": "Netherlands",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30"
       }
     }
   }
