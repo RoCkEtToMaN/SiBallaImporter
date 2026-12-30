@@ -11732,7 +11732,8 @@
     "link": "https://www.facebook.com/boris.mets",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-29"
+    "quando": "2026-12-29",
+    "controllata": "2026-12-30"
   },
   "2026-12-29|lindy hop night|ooh poo pah doo|metropolitan france": {
     "data": "2026-12-29",
@@ -11743,6 +11744,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2026-12-29|lindy hop night|ooh poo pah doo|nice": {
+    "data": "2026-12-29",
+    "scheda": "Serate",
+    "titolo": "Lindy Hop Night",
+    "organizzatore": "Ooh Poo Pah Doo",
+    "citta": "Nice",
+    "link": "https://www.facebook.com/OohPooPahDooGoesGroovin",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-30"
   },
   "2026-12-29|new year s jam|new year s jam festival|krakow": {
     "data": "2026-12-29",
@@ -11786,7 +11799,8 @@
     "link": "https://www.facebook.com/profile.php?id=61577267198564",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-16"
+    "quando": "2026-12-16",
+    "controllata": "2026-12-30"
   },
   "2026-12-29|suzie q s inbetweeny party|jive n boogie|hampshire": {
     "data": "2026-12-29",
@@ -11819,7 +11833,8 @@
     "link": "",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-28"
+    "quando": "2026-12-28",
+    "controllata": "2026-12-30"
   },
   "2026-12-29|swingin solid west coast swing|heirloom dance studio|ada county": {
     "data": "2026-12-29",
@@ -11969,7 +11984,8 @@
     "link": "https://www.facebook.com/CottonSwing",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-29"
+    "quando": "2026-12-29",
+    "controllata": "2026-12-30"
   },
   "2026-12-30|swing dance every wednesday|couve swing|clark county": {
     "data": "2026-12-30",
