@@ -74830,5 +74830,46 @@
         "agenteNonTrovato": "2026-12-30"
       }
     }
+  },
+  "jakarta balboa weekend|jakarta": {
+    "default": {
+      "organizer": "Jakarta Balboa Weekend",
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa"
+      ]
+    },
+    "events": {
+      "jakarta balboa weekend": {
+        "organizer": null,
+        "city": "Jakarta",
+        "country": "Indonesia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Balboa"
+        ]
+      }
+    }
   }
 }
