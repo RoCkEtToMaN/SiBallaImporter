@@ -12398,6 +12398,16 @@
     "motivo": "Memoria: regola imparata: «westie» nel titolo, 18 eventi così scartati da te (9 organizzatori) e nessuno tenuto",
     "quando": "2026-12-29"
   },
+  "2027-01-01|il primo swing party del|mega|ancona": {
+    "data": "2027-01-01",
+    "titolo": "Il primo swing-party del 2027",
+    "organizzatore": "MEGA’",
+    "citta": "Ancona",
+    "link": "http://www.megadance.it",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-30"
+  },
   "2027-01-01|la stanza dello swing|level 059 dance academy|modena": {
     "data": "2027-01-01",
     "titolo": "La Stanza dello Swing",
@@ -12418,6 +12428,16 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-28"
+  },
+  "2027-01-01|perry boogie meets sery lee|bowling seventies|rimini": {
+    "data": "2027-01-01",
+    "titolo": "Perry Boogie meets Sery Lee",
+    "organizzatore": "Bowling Seventies",
+    "citta": "Rimini",
+    "link": "",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2026-12-30"
   },
   "2027-01-01|roaring 20s jazz age news years day live band swing dance party blues party lessons dances|swing toronto e simon threlkeld|toronto": {
     "data": "2027-01-01",

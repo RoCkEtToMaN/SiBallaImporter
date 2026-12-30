@@ -74562,5 +74562,43 @@
         "agenteNonTrovato": "2026-12-30"
       }
     }
+  },
+  "j and j swing dance instructors|vancouver": {
+    "default": {
+      "organizer": "J and J Swing Dance Instructors",
+      "city": "Vancouver",
+      "country": "Canada",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "justine jason vancouver": {
+        "organizer": null,
+        "city": "Vancouver",
+        "country": "Canada",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-30",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
   }
 }
