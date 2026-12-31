@@ -11766,7 +11766,8 @@
     "valore": "nuovo",
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2026-12-31"
   },
   "2026-12-29|raffaele kohler band|spirit de milan|milano": {
     "data": "2026-12-29",
@@ -11868,6 +11869,18 @@
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
   },
+  "2026-12-30|free wednesday swing|brian pletcher|cambridge": {
+    "data": "2026-12-30",
+    "scheda": "Serate",
+    "titolo": "Free Wednesday Swing!",
+    "organizzatore": "Brian Pletcher",
+    "citta": "Cambridge",
+    "link": "https://www.facebook.com/bpletcher",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-31"
+  },
   "2026-12-30|free wednesday swing|brian pletcher|middlesex county": {
     "data": "2026-12-30",
     "titolo": "Free Wednesday Swing!",
@@ -11887,6 +11900,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-23"
+  },
+  "2026-12-30|new year glamour formal swing dance with brena|eventbrite|grand rapids": {
+    "data": "2026-12-30",
+    "scheda": "Serate",
+    "titolo": "New Year Glamour Formal Swing Dance with Brena",
+    "organizzatore": "Eventbrite",
+    "citta": "Grand Rapids",
+    "link": "https://www.eventbrite.com/o/30941691235",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-31"
   },
   "2026-12-30|new year glamour formal swing dance with brena|eventbrite|kent county": {
     "data": "2026-12-30",
@@ -11997,6 +12022,18 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2026-12-30|swing dance every wednesday|couve swing|vancouver": {
+    "data": "2026-12-30",
+    "scheda": "Serate",
+    "titolo": "Swing Dance Every Wednesday!",
+    "organizzatore": "Couve Swing",
+    "citta": "Vancouver",
+    "link": "https://www.facebook.com/couveswing",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2026-12-31"
+  },
   "2026-12-30|swing nights lindy jam at cervantes ballroom with dj stefan|swing nights e mercury cafe denver|denver": {
     "data": "2026-12-30",
     "titolo": "Swing Nights' Lindy Jam at Cervantes' Ballroom with DJ Stefan!",
@@ -12005,7 +12042,8 @@
     "link": "http://www.swingnights.com",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-03"
+    "quando": "2026-12-03",
+    "controllata": "2026-12-31"
   },
   "2026-12-30|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2026-12-30",
