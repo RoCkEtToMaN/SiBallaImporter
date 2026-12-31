@@ -75083,5 +75083,46 @@
         ]
       }
     }
+  },
+  "christine lebel e the lindy league of western massachusetts swing dancing|easthampton": {
+    "default": {
+      "organizer": "Christine LeBel e The Lindy League of Western Massachusetts (Swing Dancing)",
+      "city": "Easthampton",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
+    },
+    "events": {
+      "1st sunday swing lesson dance wirh butterfly swing": {
+        "organizer": null,
+        "city": "Easthampton",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-31",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
   }
 }
