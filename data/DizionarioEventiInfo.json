@@ -20020,7 +20020,10 @@
       "verified": false,
       "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "roots": {
@@ -20037,6 +20040,25 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "roots black music good vibes": {
+        "organizer": null,
+        "city": "Novara",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-31",
         "stili": [
           "Lindy"
         ]
@@ -75006,6 +75028,44 @@
       "s gala w onyx club boys": {
         "organizer": null,
         "city": "Greensboro",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-31",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "frank cuccurullo|portland": {
+    "default": {
+      "organizer": "Frank Cuccurullo",
+      "city": "Portland",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "5th annual new year s day swing dance party": {
+        "organizer": null,
+        "city": "Portland",
         "country": "United States",
         "eventCount": null,
         "venueName": null,
