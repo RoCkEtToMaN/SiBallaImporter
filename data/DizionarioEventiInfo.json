@@ -16188,7 +16188,10 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
-        "agenteNonTrovato": "2026-12-04"
+        "agenteNonTrovato": "2026-12-04",
+        "stili": [
+          "Boogie Woogie"
+        ]
       }
     }
   },
@@ -74085,6 +74088,24 @@
         "stili": [
           "Blues"
         ]
+      },
+      "soiree blues de janvier": {
+        "organizer": null,
+        "city": "Grenoble",
+        "country": "France",
+        "eventCount": null,
+        "venueName": "la Baj’Art",
+        "address": "Rue de la Bajatière 22",
+        "lat": 45.1794213,
+        "lng": 5.7395511,
+        "geocodedAddress": "Rue de la Bajatière 22",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-31 locale 'La Baj'Art' trovato sulla mappa; il testo dice: «retrouvons nous tous à la Baj’Art pour une soirée blues»; fonte: https://www.dancenearby.com/bals/soiree-blues-de-janvier-grenoble-1",
+        "stili": [
+          "Blues"
+        ]
       }
     }
   },
@@ -74915,6 +74936,90 @@
           "Blues",
           "Lindy",
           "Shag"
+        ]
+      }
+    }
+  },
+  "vix vintage exchange vintage plac swing plesni studio e altri 2|lubiana": {
+    "default": {
+      "organizer": "ViX - Vintage Exchange, Vintage Plac - swing plesni studio e altri 2",
+      "city": "Lubiana",
+      "country": "Slovenia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Charleston",
+        "Lindy",
+        "Shag"
+      ]
+    },
+    "events": {
+      "vix swinging new year party in ljubljana vintage new year exchange": {
+        "organizer": null,
+        "city": "Lubiana",
+        "country": "Slovenia",
+        "eventCount": null,
+        "venueName": "VINTAGE PLAC",
+        "address": "Tivolska 50",
+        "lat": 46.057433,
+        "lng": 14.5052472,
+        "geocodedAddress": "Tivolska 50",
+        "verified": false,
+        "source": "agente",
+        "verifiedOn": null,
+        "notes": "2026-12-31 via confermata dalla mappa; il testo dice: «31 DECEMBER 2026 LJUBLJANA · SLOVENIA VINTAGE PLAC · Tivolska 50 · 1000 Ljubljana»; fonte: http://www.vix.si",
+        "stili": [
+          "Balboa",
+          "Charleston",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
+  },
+  "swing swag productions|greensboro": {
+    "default": {
+      "organizer": "Swing Swag Productions",
+      "city": "Greensboro",
+      "country": "United States",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "s gala w onyx club boys": {
+        "organizer": null,
+        "city": "Greensboro",
+        "country": "United States",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-31",
+        "stili": [
+          "Lindy"
         ]
       }
     }
