@@ -75124,5 +75124,44 @@
         ]
       }
     }
+  },
+  "swing speakeasy milano|milano": {
+    "default": {
+      "organizer": "Swing Speakeasy Milano",
+      "city": "Milano",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "secret swing party": {
+        "organizer": null,
+        "city": "Milano",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-31",
+        "stili": [
+          "Balboa",
+          "Lindy"
+        ]
+      }
+    }
   }
 }
