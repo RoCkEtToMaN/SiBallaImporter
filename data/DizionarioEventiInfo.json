@@ -74871,5 +74871,52 @@
         ]
       }
     }
+  },
+  "uon swing society|nottingham": {
+    "default": {
+      "organizer": "UoN Swing Society",
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Blues",
+        "Lindy",
+        "Shag"
+      ]
+    },
+    "events": {
+      "nottingjam": {
+        "organizer": null,
+        "city": "Nottingham",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2026-12-31",
+        "stili": [
+          "Balboa",
+          "Blues",
+          "Lindy",
+          "Shag"
+        ]
+      }
+    }
   }
 }
