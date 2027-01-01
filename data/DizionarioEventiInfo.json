@@ -79114,6 +79114,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Balboa",
           "SlowBal"
@@ -83025,6 +83026,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -83054,14 +83056,14 @@
         "country": "France",
         "eventCount": null,
         "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "address": "4 bis, avenue de Rangueil",
+        "lat": 43.5777696,
+        "lng": 1.4511332,
+        "geocodedAddress": "4 bis, avenue de Rangueil",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2027-01-01 via confermata dalla mappa; il testo dice: «4 bis, avenue de Rangueil, 31400 Toulouse, France M Saint-AgneInscriptionInscriptionThe BattleNext edition on 08-09-10th of January 2027»; fonte: https://www.studiohop.com/festivals/the-battle/",
         "stili": [
           "Lindy",
           "SoloJazz"
@@ -83486,7 +83488,11 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie",
+        "Lindy"
+      ]
     },
     "events": {
       "rock n boogie friends": {
@@ -89175,6 +89181,41 @@
           "Blues",
           "SoloJazz"
         ]
+      }
+    }
+  },
+  "evidance chaponnay|venissieux": {
+    "default": {
+      "organizer": "EviDance Chaponnay",
+      "city": "Vénissieux",
+      "country": "France",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "boogie friends du au janvier": {
+        "organizer": null,
+        "city": "Vénissieux",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-01"
       }
     }
   }
