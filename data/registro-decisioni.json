@@ -15488,13 +15488,14 @@
   },
   "2027-01-17|defi du temple|temple du swing|paris": {
     "data": "2027-01-17",
+    "scheda": "Serate",
     "titolo": "DÉFI DU TEMPLE #2",
     "organizzatore": "Temple du Swing",
     "citta": "Paris",
     "link": "https://templeduswing.com/le-defi-du-temple",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: L'organizzatore è associato a eventi West Coast Swing esclusivi.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: L'evento è un Jack & Jill di West Coast Swing (competizione e social dance). Per le regole del curatore, il West Coast Swing esclusivo è 'no'.. Fonti: https://templeduswing.com/le-defi-du-temple",
     "quando": "2027-01-01"
   },
   "2027-01-17|disco swing matinee|paul vande casteele e dee matty|antwerp": {
