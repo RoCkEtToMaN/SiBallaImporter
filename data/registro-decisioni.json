@@ -21843,14 +21843,15 @@
   },
   "2027-03-14|mamagio rock and roll club happy 1st anniversary mamagio marcel riesco usa||forli": {
     "data": "2027-03-14",
+    "scheda": "Serate",
     "titolo": "MamaGio Rock and Roll Club - Happy 1st Anniversary MamaGio Marcel Riesco (USA)",
     "organizzatore": "",
     "citta": "Forlì",
     "link": "",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento rock and roll senza social dance swing esplicita.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Locale rockabilly/rock'n'roll senza social dance swing esplicita, regola curatore..",
+    "quando": "2027-01-02"
   },
   "2027-03-14|save the date|the zenaswingers swing a genova|genova": {
     "data": "2027-03-14",

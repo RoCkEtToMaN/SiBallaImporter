@@ -8439,6 +8439,7 @@
         "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -63556,6 +63557,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Blues"
         ]
@@ -89977,6 +89979,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -91035,6 +91038,49 @@
           "Charleston",
           "Lindy",
           "SoloJazz"
+        ]
+      }
+    }
+  },
+  "free4swing|parma": {
+    "default": {
+      "organizer": "free4swing",
+      "city": "Parma",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null,
+      "stili": [
+        "Balboa",
+        "Lindy"
+      ]
+    },
+    "events": {
+      "start swinging new year": {
+        "organizer": null,
+        "city": "Parma",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-01",
+        "stili": [
+          "Balboa",
+          "Lindy"
         ]
       }
     }
