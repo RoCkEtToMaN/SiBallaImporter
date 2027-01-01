@@ -83049,14 +83049,17 @@
       "country": "United States",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "Chester Avenue",
+      "lat": 41.503849029541016,
+      "lng": -81.67198181152344,
+      "geocodedAddress": "Chester Avenue",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "lindy hop with rafa pustelny": {
@@ -83066,11 +83069,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 41.503849029541016,
+        "lng": -81.67198181152344,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [

@@ -14028,24 +14028,26 @@
   },
   "2027-01-09|kostenlose schnupperstunden beim tag der offenen tur am januar|hep cat club|augsburg": {
     "data": "2027-01-09",
+    "scheda": "Serate",
     "titolo": "Kostenlose Schnupperstunden beim Tag der offenen Tür am 9. Januar 2027",
     "organizzatore": "Hep Cat Club",
     "citta": "Augsburg",
     "link": "http://hepcatclub.com/events/tag-der-offenen-tuer",
-    "valore": "workshop",
-    "chi": "gemini",
-    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Lezioni di prova gratuite (Schnupperstunden) per porte aperte.",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 01/01/2027: Open day con lezioni di prova gratuite di lindy hop e social dance serale. Confermato come serata+workshop..",
     "quando": "2027-01-01"
   },
   "2027-01-09|lindy hop trainingslager|hep cat club|augsburg": {
     "data": "2027-01-09",
+    "scheda": "Serate",
     "titolo": "Lindy Hop Trainingslager",
     "organizzatore": "Hep Cat Club",
     "citta": "Augsburg",
     "link": "https://hepcatclub.com/events/lindy-trainingslager/",
-    "valore": "workshop",
-    "chi": "gemini",
-    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Training camp intensivo di lindy hop senza serate di social dance.",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 01/01/2027: Training camp intensivo di Lindy Hop con lezione e festa di social dance il sabato (serata+workshop).. Fonti: https://hepcatclub.com/events/lindy-trainingslager/",
     "quando": "2027-01-01"
   },
   "2027-01-09|lindy hop with rafa pustelny|cleveland balboa club e the land lindy hop cleveland swing dance|cleveland": {
