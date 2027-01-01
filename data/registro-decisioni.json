@@ -18703,13 +18703,14 @@
   },
   "2027-02-14|pomeriggio country line dance balli di coppia the jiminy|the jiminy e patrizia pisu|verona": {
     "data": "2027-02-14",
+    "scheda": "Serate",
     "titolo": "Pomeriggio COUNTRY LINE DANCE + BALLI DI COPPIA @ The Jiminy",
     "organizzatore": "The Jiminy e Patrizia Pisu",
     "citta": "Verona",
     "link": "https://www.facebook.com/thejiminy.vr",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di country line dance e liscio, escluso dalle regole.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Evento di country line dance e balli di coppia, escluso dalle regole del calendario..",
     "quando": "2027-01-01"
   },
   "2027-02-14|save the date|the zenaswingers swing a genova|genova": {
@@ -18724,13 +18725,14 @@
   },
   "2027-02-14|soiree de danse rockabilly jive|ecole de danse cite rockabilly|quebec": {
     "data": "2027-02-14",
+    "scheda": "Serate",
     "titolo": "Soirée de danse 100% Rockabilly Jive !",
     "organizzatore": "École de danse Cité Rockabilly",
     "citta": "Québec",
     "link": "https://laswingambassade.com/evenements",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Serata dedicata unicamente a rockabilly e jive.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Serata 100% Rockabilly Jive senza social dance swing esplicita, come deciso per le altre date della serie.. Fonti: https://laswingambassade.com/evenements",
     "quando": "2027-01-01"
   },
   "2027-02-14|sunday swing autumn weekly socials for all swingdancers in cph lindyhop balboa shag|hepcats copenhagen e kulturhuset indre by|copenhagen": {
