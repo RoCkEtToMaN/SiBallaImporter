@@ -14050,13 +14050,14 @@
   },
   "2027-01-09|lindy hop with rafa pustelny|cleveland balboa club e the land lindy hop cleveland swing dance|cleveland": {
     "data": "2027-01-09",
+    "scheda": "Serate",
     "titolo": "Lindy Hop with Rafał Pustelny",
     "organizzatore": "Cleveland Balboa Club e The Land Lindy Hop: Cleveland Swing Dance",
     "citta": "Cleveland",
     "link": "https://clevelandbalboaclub.com/lindy-with-rafal-pustelny",
-    "valore": "workshop",
-    "chi": "gemini",
-    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Workshop di lindy hop con insegnante ospite.",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 01/01/2027: Workshop di Lindy Hop con lezioni pomeridiane e social dance serale. È un evento di tipo serata+workshop.. Fonti: https://clevelandbalboaclub.com/lindy-with-rafal-pustelny",
     "quando": "2027-01-01"
   },
   "2027-01-09|manhattan danza anni|movet aps|reggio emilia": {

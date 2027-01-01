@@ -25191,6 +25191,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Balboa",
           "Shag"
@@ -46211,6 +46212,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -52041,15 +52043,15 @@
         "city": "Cardiff",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Pedal Power Project",
+        "address": "off Dogo Street",
+        "lat": 51.4890792,
+        "lng": -3.1973238,
+        "geocodedAddress": "off Dogo Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2027-01-01 locale 'The Swing Project' scritto nel titolo, trovato sulla mappa come 'Pedal Power Project'; fonte: titolo dell'evento + mappa",
         "stili": [
           "StLouisShag"
         ]
@@ -78183,6 +78185,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Balboa",
           "Lindy",
@@ -78222,6 +78225,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -78259,6 +78263,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -82929,14 +82934,17 @@
       "country": "South Korea",
       "eventCount": null,
       "venueName": null,
-      "address": null,
-      "lat": null,
-      "lng": null,
-      "geocodedAddress": null,
+      "address": "효령로",
+      "lat": 37.480140686035156,
+      "lng": 126.99330139160156,
+      "geocodedAddress": "효령로",
       "verified": false,
-      "source": null,
+      "source": "iniziale+photon-reverse",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "deep dive": {
@@ -82946,11 +82954,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 37.480140686035156,
+        "lng": 126.99330139160156,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [
