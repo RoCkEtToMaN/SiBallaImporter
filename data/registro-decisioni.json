@@ -11931,7 +11931,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di capodanno con social dance, musica dal vivo e tracce di lezioni.",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2027-01-01"
   },
   "2026-12-30|new year swing celebration|swing dance bristol e david zilkha|west of england": {
     "data": "2026-12-30",
@@ -11989,6 +11990,18 @@
     "chi": "memoria",
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
+  },
+  "2026-12-30|spotlight new year s celebration|jason annmarie marker|nashville": {
+    "data": "2026-12-30",
+    "scheda": "Workshop",
+    "titolo": "Spotlight New Year's Celebration 2026/2027",
+    "organizzatore": "Jason Annmarie Marker",
+    "citta": "Nashville",
+    "link": "https://www.SpotlightNewYears.com",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2027-01-01"
   },
   "2026-12-30|summaryear|texans country dance sardegna|cagliari": {
     "data": "2026-12-30",
@@ -12087,6 +12100,18 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
     "quando": "2026-12-21"
+  },
+  "2026-12-31|boheme sauvage berlin no143 silvesterball mit dinner dezember festsaal kreuzberg|boheme sauvage festsaal kreuzberg e else edelstahl|berlin": {
+    "data": "2026-12-31",
+    "scheda": "Serate",
+    "titolo": "Bohème Sauvage Berlin Nº143 · Silvesterball mit Dinner · 31. Dezember 2026 · Festsaal Kreuzberg",
+    "organizzatore": "Bohème Sauvage, Festsaal Kreuzberg e Else Edelstahl",
+    "citta": "Berlin",
+    "link": "https://www.boheme-sauvage.com/billetts",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2027-01-01"
   },
   "2026-12-31|capodanno retro style new year retro party city hotel senigallia|ingo singer pasquali|ancona": {
     "data": "2026-12-31",
@@ -12385,6 +12410,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-30"
+  },
+  "2026-12-31|swingin the new year w giuseppe ricciardo 4tet|savoy swing italy|roma": {
+    "data": "2026-12-31",
+    "scheda": "Serate",
+    "titolo": "SWINGIN' THE NEW YEAR /w Giuseppe Ricciardo 4tet",
+    "organizzatore": "Savoy Swing Italy",
+    "citta": "Roma",
+    "link": "http://www.savoyswingitaly.it",
+    "valore": "gemini",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2027-01-01"
   },
   "2026-12-31|swinging in the street|swing alcala|community of madrid": {
     "data": "2026-12-31",
@@ -16542,24 +16579,26 @@
   },
   "2027-01-24|random roll|meandrock poissy paris swing spirit e altri 2|paris": {
     "data": "2027-01-24",
+    "scheda": "Serate",
     "titolo": "Random & Roll 2027",
     "organizzatore": "Meandrock Poissy, Paris Swing Spirit e altri 2",
     "citta": "Paris",
     "link": "https://parisswingspirit.fr/competition",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di competizione senza chiari stili swing nel titolo.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Competizione di rock 6 temps (stile non incluso nel calendario). Rientra nella regola di esclusione del rock.. Fonti: https://parisswingspirit.fr/competition",
     "quando": "2027-01-01"
   },
   "2027-01-24|rock a papaye|swing on the rock|tours": {
     "data": "2027-01-24",
+    "scheda": "Serate",
     "titolo": "Rock à Papaye",
     "organizzatore": "Swing on the Rock",
     "citta": "Tours",
     "link": "https://www.facebook.com/Swingontherock",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di rock escluso come da storico dell'organizzatore.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Il titolo 'Rock à Papaye' e le altre date della serie sono state giudicate come 'no' per eventi rock'n'roll/rock puro non idonei..",
     "quando": "2027-01-01"
   },
   "2027-01-24|soiree de danse rockabilly jive|ecole de danse cite rockabilly|quebec": {
@@ -16606,13 +16645,14 @@
   },
   "2027-01-24|wcs icecream social dance amanda|dance amanda|perth": {
     "data": "2027-01-24",
+    "scheda": "Serate",
     "titolo": "WCS Icecream Social - Dance Amanda",
     "organizzatore": "Dance Amanda",
     "citta": "Perth",
     "link": "https://www.facebook.com/DanceAmanda",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di West Coast Swing unico stile, scartato da regole.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: L'evento è un social di West Coast Swing, che secondo le regole del curatore è 'no' se è l'unico stile.. Fonti: https://www.facebook.com/DanceAmanda",
     "quando": "2027-01-01"
   },
   "2027-01-24|wcs shaping with jason and char|dance with joy studios jason isbell e charlena kea|portland": {
@@ -16772,13 +16812,14 @@
   },
   "2027-01-29|choreo camp pnw|vanessa bachmann|seattle": {
     "data": "2027-01-29",
+    "scheda": "Workshop",
     "titolo": "Choreo Camp PNW - 2027",
     "organizzatore": "Vanessa Bachmann",
     "citta": "Seattle",
     "link": "http://www.choreocamp.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Camp coreografico collegato a eventi WSDC scartati.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: L'evento è un camp coreografico di West Coast Swing, stile escluso dal calendario curatoriale (regola: WCS unico stile è no)..",
     "quando": "2027-01-01"
   },
   "2027-01-29|freeswing teli west coast swing tabor|freeswing a west coast swing klub|jasz nagykun szolnok": {
@@ -16932,13 +16973,14 @@
   },
   "2027-01-29|tb swing festival niva videregaende|tb swing e trond brandsgard|skien": {
     "data": "2027-01-29",
+    "scheda": "Workshop",
     "titolo": "TB Swing Festival 2027 - Nivå 3/videregående",
     "organizzatore": "TB Swing e Trond Brandsgård",
     "citta": "Skien",
     "link": "https://www.facebook.com/TrondWCS",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di West Coast Swing puro, quindi escluso.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Evento di West Coast Swing puro, quindi escluso secondo le regole del curatore..",
     "quando": "2027-01-01"
   },
   "2027-01-29|toronto bal weekend||toronto": {
@@ -17113,13 +17155,14 @@
   },
   "2027-01-30|sidebyside festival|sidebyside e company works|adelaide": {
     "data": "2027-01-30",
+    "scheda": "Serate",
     "titolo": "Sidebyside Festival 2027",
     "organizzatore": "Sidebyside e Company Works",
     "citta": "Adelaide",
     "link": "https://www.sidebysidefestival.com/explore/social",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival non specificamente di balli swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Festival di musica elettronica e artistica, non è un evento di balli swing.. Fonti: https://www.sidebysidefestival.com/explore/social",
     "quando": "2027-01-01"
   },
   "2027-01-30|sunset beach blues|carol almond e bluest blues dance club|malaga": {
@@ -17210,13 +17253,14 @@
   },
   "2027-01-30|wewewecka s lotte a florianem|westies of brno|brno": {
     "data": "2027-01-30",
+    "scheda": "Serate",
     "titolo": "WéWéWéčka s Lotte a Florianem",
     "organizzatore": "Westies of Brno",
     "citta": "Brno",
     "link": "https://www.facebook.com/westiesbrno",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di West Coast Swing senza altri stili swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Evento di West Coast Swing puro, che per le regole del curatore è 'no'..",
     "quando": "2027-01-01"
   },
   "2027-01-30|wilma swings free lindy hop taster social dancing|apollo swing e wilma|tienen": {
@@ -17305,13 +17349,14 @@
   },
   "2027-01-31|mamagio rock and roll club joakim tinderholt no||forli": {
     "data": "2027-01-31",
+    "scheda": "Serate",
     "titolo": "MamaGio Rock and Roll Club - Joakim Tinderholt (NO)",
     "organizzatore": "",
     "citta": "Forlì",
     "link": "https://rockabillyrules.com/event/1779/italy/forli/joakim-tinderholt-at-mamagio",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto rockabilly senza social dance swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Concerto rock and roll / rockabilly senza social dance swing, coerente con le decisioni simili del curatore.. Fonti: https://rockabillyrules.com/event/1779/italy/forli/joakim-tinderholt-at-mamagio",
     "quando": "2027-01-01"
   },
   "2027-01-31|quick sunday|sauro dall olio|bologna": {
@@ -17546,13 +17591,14 @@
   },
   "2027-02-04|charlotte westiefest|rick dauss|charlotte": {
     "data": "2027-02-04",
+    "scheda": "Workshop",
     "titolo": "Charlotte WestieFest 2027",
     "organizzatore": "Rick Dauss",
     "citta": "Charlotte",
     "link": "http://www.charlottewestiefest.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival di West Coast Swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: È un evento esclusivo di West Coast Swing (WSDC), che per le regole del curatore è 'no'.. Fonti: http://www.charlottewestiefest.com",
     "quando": "2027-01-01"
   },
   "2027-02-04|country western two step practice night|mirco presutti|monza e brianza": {
@@ -17621,24 +17667,26 @@
   },
   "2027-02-05|antywalentynkowy sezon na westa|sezon na westa marta nita e piotr badman lenart|warsaw": {
     "data": "2027-02-05",
+    "scheda": "Workshop",
     "titolo": "Antywalentynkowy Sezon na Westa",
     "organizzatore": "Sezon na Westa, Marta Nita e Piotr Badman Lenart",
     "citta": "Warsaw",
     "link": "https://www.facebook.com/sezonnawesta",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento West Coast Swing senza altri stili swing associati.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Evento di West Coast Swing puro, senza stili swing del calendario. Come da regole, va scartato..",
     "quando": "2027-01-01"
   },
   "2027-02-05|ceroc ignite flame weekend|ceroc ignite mal harrison e altri 2|antrim": {
     "data": "2027-02-05",
+    "scheda": "Workshop",
     "titolo": "Ceroc Ignite FLAME weekend",
     "organizzatore": "Ceroc Ignite, Mal Harrison e altri 2",
     "citta": "Antrim",
     "link": "https://www.facebook.com/ceroc.ignite",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento Ceroc, non rientra tra gli stili swing del calendario.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Evento di Modern Jive (Ceroc), stile non compreso nel calendario swing..",
     "quando": "2027-01-01"
   },
   "2027-02-05|downtown shuffle soiree danse sociale balboa|cat s corner|montreal": {
@@ -17871,13 +17919,14 @@
   },
   "2027-02-06|february social dance|saoirse fischbach 309 westies e altri 2|lansdale": {
     "data": "2027-02-06",
+    "scheda": "Serate",
     "titolo": "February 2027 Social Dance",
     "organizzatore": "Saoirse Fischbach, 309 Westies e altri 2",
     "citta": "Lansdale",
     "link": "https://www.309westies.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Social dance di West Coast Swing, esclusa dal calendario.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: L'organizzatore è dedito esclusivamente al West Coast Swing, stile escluso dal calendario..",
     "quando": "2027-01-01"
   },
   "2027-02-06|flore up a day out with rebel jazz dance|rebel jazz dance the old vicarage flore e altri 2|daventry": {
@@ -18278,13 +18327,14 @@
   },
   "2027-02-12|capital swing convention|capital swing convention e ben mchenry|sacramento": {
     "data": "2027-02-12",
+    "scheda": "Serate",
     "titolo": "*Capital Swing Convention 2027*",
     "organizzatore": "Capital Swing Convention e Ben McHenry",
     "citta": "Sacramento",
     "link": "http://www.CapitalSwingConvention.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento principalmente di West Coast Swing, stile non incluso nel calendario.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: È un evento WSDC e WCS (West Coast Swing), che per regola del curatore è 'no'.. Fonti: http://www.CapitalSwingConvention.com",
     "quando": "2027-01-01"
   },
   "2027-02-12|forli country nerd diner pizza di forlimpopoli fc|wild angels country dance|forlimpopoli": {
@@ -28935,7 +28985,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Crociera rock'n'roll che include esplicitamente Lindy Hop.",
-    "quando": "2027-01-01"
+    "quando": "2027-01-01",
+    "controllata": "2027-01-01"
   },
   "2027-10-10|swingclub cafe kaboom|swing crew wien|vienna": {
     "data": "2027-10-10",
