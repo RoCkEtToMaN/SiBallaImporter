@@ -1929,6 +1929,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy",
           "Blues"
@@ -3117,15 +3118,15 @@
         "city": "Augsburg",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 48.36635971069336,
-        "lng": 10.885669708251953,
-        "geocodedAddress": null,
+        "venueName": "Hep Cat Club",
+        "address": "direkt am Hauptbahnhof",
+        "lat": 48.3651816,
+        "lng": 10.8883234,
+        "geocodedAddress": "direkt am Hauptbahnhof",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2027-01-01 via confermata dalla mappa; il testo dice: «Tag der offenen Tür – Samstag, 9. Januar 2027 im Studio Augsburg, direkt am Hauptbahnhof.»; fonte: http://hepcatclub.com/events/tag-der-offenen-tuer",
         "stili": [
           "Lindy"
         ]
@@ -8491,6 +8492,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -83153,6 +83155,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Balboa"
         ]
