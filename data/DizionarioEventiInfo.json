@@ -3100,11 +3100,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 48.3662109375,
+        "lng": 10.885560035705566,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -3118,11 +3118,11 @@
         "eventCount": null,
         "venueName": null,
         "address": null,
-        "lat": null,
-        "lng": null,
+        "lat": 48.36635971069336,
+        "lng": 10.885669708251953,
         "geocodedAddress": null,
         "verified": false,
-        "source": null,
+        "source": "iniziale",
         "verifiedOn": null,
         "notes": null,
         "stili": [
@@ -72707,6 +72707,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -78301,6 +78302,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -78338,6 +78340,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -78375,6 +78378,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -85703,6 +85707,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "new year swing": {
+        "organizer": null,
+        "city": "Montpellier",
+        "country": "France",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-01"
       }
     }
   },
