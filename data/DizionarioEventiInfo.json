@@ -58849,6 +58849,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -66587,6 +66588,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Balboa"
         ]
@@ -78410,15 +78412,15 @@
         "city": "Hatfield",
         "country": "United Kingdom",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Hertfordshire Sports Village",
+        "address": "Mosquito Way",
+        "lat": 51.7686789,
+        "lng": -0.2381002,
+        "geocodedAddress": "Mosquito Way",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2027-01-01 via confermata dalla mappa; il testo dice: «Hertfordshire Sports Village, Hatfield Business Park, Park Office, De Havilland Campus, Mosquito Way, Hatfield AL10 9EU»; fonte: https://jiveswing.com/events/swingtensive-weekend",
         "stili": [
           "Lindy"
         ]
@@ -78456,6 +78458,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
@@ -78493,6 +78496,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-01",
         "stili": [
           "Lindy"
         ]
