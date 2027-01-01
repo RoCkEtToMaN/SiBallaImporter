@@ -12785,6 +12785,16 @@
     "chi": "gemini",
     "quando": "2026-12-06"
   },
+  "2027-01-02|downtown stomp premiere danse sociale de l annee|cat s corner|montreal": {
+    "data": "2027-01-02",
+    "titolo": "Downtown Stomp - première danse sociale de l'année !",
+    "organizzatore": "Cat's Corner",
+    "citta": "Montréal",
+    "link": "https://www.facebook.com/CatsCornerMontreal",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-01"
+  },
   "2027-01-02|explorer days kz sp club north|swing philosophy teodora kasabova e altri 2|amsterdam": {
     "data": "2027-01-02",
     "titolo": "EXPLORER DAYS @KZ & SP CLUB NORTH",
@@ -15899,6 +15909,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-17|roffa fast feet live social with the laura dooge quartet|roffa fast feet|south holland": {
+    "data": "2027-01-17",
+    "titolo": "Roffa Fast feet - Live Social with the Laura Dooge Quartet",
+    "organizzatore": "Roffa Fast Feet",
+    "citta": "South Holland",
+    "link": "https://www.facebook.com/roffafastfeet",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-01"
+  },
   "2027-01-17|saturday night swing january|santa fe swing e josh pritts|santa fe": {
     "data": "2027-01-17",
     "titolo": "Saturday Night Swing! January 2027",
@@ -16856,6 +16876,16 @@
     "organizzatore": "Doo-Wop Boogiedancers",
     "citta": "Treviso",
     "link": "https://www.facebook.com/doowopboogie",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-01"
+  },
+  "2027-01-24|intrecci di passi tutti in pista|polivalente 87 gino pini|modena": {
+    "data": "2027-01-24",
+    "titolo": "Intrecci di Passi - Tutti in Pista!",
+    "organizzatore": "Polivalente 87 & Gino Pini",
+    "citta": "Modena",
+    "link": "http://www.pol87pini.it",
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
@@ -18639,6 +18669,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-02-07|swing dance at central market westgate|sammy s satin sounds sammy epstein e michele solberg|austin": {
+    "data": "2027-02-07",
+    "titolo": "Swing Dance at Central Market Westgate",
+    "organizzatore": "Sammy's Satin Sounds, Sammy Epstein e Michele Solberg",
+    "citta": "Austin",
+    "link": "http://www.reverbnation.com/sammyssatinsounds",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-01"
+  },
   "2027-02-07|t o lindy hop reunion over sold|mandi gould e old school t o lindy hop reunion group|toronto": {
     "data": "2027-02-07",
     "titolo": "2027 T.O. Lindy Hop Reunion - over 60% sold!",
@@ -19816,6 +19856,17 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-02-20|teknik connection i west coast swing med sabina och oskar|vallentuna dans e sabina sandstrom|upplands vasby": {
+    "data": "2027-02-20",
+    "titolo": "Teknik & Connection i west coast swing med Sabina och Oskar!",
+    "organizzatore": "Vallentuna Dans e Sabina Sandström",
+    "citta": "Upplands Väsby",
+    "link": "https://www.pizzeriaistanbul.se",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2027-01-01"
+  },
   "2027-02-20|wcs follower focus seattle|follower focus e melissa rutz|seattle": {
     "data": "2027-02-20",
     "titolo": "WCS Follower Focus | Seattle",
@@ -20462,13 +20513,14 @@
   },
   "2027-02-28|rock a papaye|swing on the rock|tours": {
     "data": "2027-02-28",
+    "scheda": "Serate",
     "titolo": "Rock à Papaye",
     "organizzatore": "Swing on the Rock",
     "citta": "Tours",
     "link": "https://www.facebook.com/Swingontherock",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento rock'n'roll puro, scartato in base alla storia dell'organizzatore.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: L'evento 'Rock à Papaye' è un appuntamento di rock'n'roll/rock puro dell'associazione, già scartato dal curatore nelle date precedenti della stessa serie.. Fonti: https://www.facebook.com/Swingontherock",
     "quando": "2027-01-01"
   },
   "2027-02-28|shuffling balboa mood|swing dance society|parma": {
@@ -20942,13 +20994,14 @@
   },
   "2027-03-05|ucwdc german dance cup|ucwdc german dance cup|dusseldorf": {
     "data": "2027-03-05",
+    "scheda": "Workshop",
     "titolo": "UCWDC German Dance Cup 2027",
     "organizzatore": "UCWDC German Dance Cup",
     "citta": "Düsseldorf",
     "link": "https://thegermandancecup.com/",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di danza sportiva UCWDC, non rientra tra gli stili swing del calendario.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Evento di danza sportiva UCWDC (Country Western Dance Council), non rientra tra gli stili swing del calendario.. Fonti: https://thegermandancecup.com/",
     "quando": "2027-01-01"
   },
   "2027-03-05|vernacular spectacular||montreal": {
@@ -21027,6 +21080,17 @@
     "curatore": "(vuoto = confermata)",
     "curatoreIl": "2026-12-24",
     "tipo": "conferma"
+  },
+  "2027-03-06|atelier slowbal danse swing bordeaux|asso tap swing|bordeaux": {
+    "data": "2027-03-06",
+    "titolo": "Atelier SLOWBAL - Danse Swing - Bordeaux",
+    "organizzatore": "Asso TAP SWING",
+    "citta": "Bordeaux",
+    "link": "http://tapswingandco.fr",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Atelier didattico focalizzato sullo stile Balboa senza serata.",
+    "quando": "2027-01-01"
   },
   "2027-03-06|booster de balboa|studio hop|toulouse": {
     "data": "2027-03-06",
@@ -23317,6 +23381,28 @@
     "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
     "quando": "2027-01-01"
   },
+  "2027-04-03|alamo stomp|san antonio swing dance society e alamo stomp|san antonio": {
+    "data": "2027-04-03",
+    "titolo": "ALAMO STOMP     2027!",
+    "organizzatore": "San Antonio Swing Dance Society e Alamo Stomp",
+    "citta": "San Antonio",
+    "link": "https://www.sasds.org/alamo-stomp-home-page",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni di ballo swing con serate.",
+    "quando": "2027-01-01"
+  },
+  "2027-04-03|atelier lindy hop musicalite danse swing bordeaux atelier sante|asso tap swing|bordeaux": {
+    "data": "2027-04-03",
+    "titolo": "Atelier LINDY HOP MUSICALITÉ - Danse Swing - Bordeaux - Atelier Santé",
+    "organizzatore": "Asso TAP SWING",
+    "citta": "Bordeaux",
+    "link": "http://tapswingandco.fr",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Atelier didattico di musicalità Lindy Hop senza serata.",
+    "quando": "2027-01-01"
+  },
   "2027-04-03|christmas in harlem|jiveswing com|watford": {
     "data": "2027-04-03",
     "titolo": "Christmas in Harlem",
@@ -24235,6 +24321,17 @@
     "motivo": "Gemini: Evento Ceroc senza social dance swing esplicita.",
     "quando": "2027-01-01"
   },
+  "2027-04-16|dclx dc lindy exchange|dc lindy exchange|montgomery": {
+    "data": "2027-04-16",
+    "titolo": "DCLX 2027 - DC Lindy Exchange",
+    "organizzatore": "DC Lindy Exchange",
+    "citta": "Montgomery",
+    "link": "https://dclx.org/event/dclx-2027/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Lindy exchange con serate e workshop confermato.",
+    "quando": "2027-01-01"
+  },
   "2027-04-16|dclx||washington dc": {
     "data": "2027-04-16",
     "titolo": "DCLX",
@@ -24360,6 +24457,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival con workshop di Lindy Hop e feste notturne con band dal vivo.",
     "quando": "2026-12-04"
+  },
+  "2027-04-16|swingin spring weekend|dresden hepcats e v|dresden": {
+    "data": "2027-04-16",
+    "titolo": "Swingin’ Spring Weekend 2027",
+    "organizzatore": "Dresden-Hepcats e.V.",
+    "citta": "Dresden",
+    "link": "https://dresden-hepcats.de/workshops-de/new-workshops-de/new-workshop-details-de/ssw-2027-04-16",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di workshop e social dance swing.",
+    "quando": "2027-01-01"
   },
   "2027-04-16|swingin spring weekend|dresden hepcats|dresden": {
     "data": "2027-04-16",
@@ -24882,6 +24990,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival di piu giorni con classi e party di lindy hop.",
     "quando": "2026-12-06"
   },
+  "2027-04-23|sugarville|sugarville|groningen": {
+    "data": "2027-04-23",
+    "titolo": "Sugarville 2027",
+    "organizzatore": "Sugarville",
+    "citta": "Groningen",
+    "link": "https://www.sugarvilleswing.nl/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Camp o evento di più giorni con social dance swing.",
+    "quando": "2027-01-01"
+  },
   "2027-04-23|swing du fou|tic tac rock cholet|cholet": {
     "data": "2027-04-23",
     "scheda": "Serate",
@@ -25156,6 +25275,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Lungo weekend con lezioni e serate danzanti con musica dal vivo.",
     "quando": "2026-12-04"
+  },
+  "2027-04-30|downtown jazz jam|downtown jazz jam cic|london": {
+    "data": "2027-04-30",
+    "titolo": "Downtown Jazz Jam 2027",
+    "organizzatore": "Downtown Jazz Jam CIC",
+    "citta": "London",
+    "link": "https://downtownjazzjam.uk/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival con jam e social dance swing confermato.",
+    "quando": "2027-01-01"
   },
   "2027-04-30|friday rock and roll|swing maniacs|barcelona": {
     "data": "2027-04-30",
