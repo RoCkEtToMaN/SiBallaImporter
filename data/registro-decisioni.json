@@ -15900,13 +15900,14 @@
   },
   "2027-01-22|derby city swing|derby city swing|louisville": {
     "data": "2027-01-22",
+    "scheda": "Workshop",
     "titolo": "Derby City Swing 2027",
     "organizzatore": "Derby City Swing",
     "citta": "Louisville",
     "link": "https://derbycityswing.com/schedule",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento West Coast Swing senza altri stili swing espliciti.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: È un evento esclusivamente di West Coast Swing e 2-Step, quindi non rientra negli stili del calendario swing.. Fonti: https://derbycityswing.com/schedule",
     "quando": "2027-01-01"
   },
   "2027-01-22|festival cap a l west|tempo swing|metropolitan france": {
