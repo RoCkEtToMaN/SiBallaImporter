@@ -13601,13 +13601,14 @@
   },
   "2027-01-08|deep dive|deep dive|seoul": {
     "data": "2027-01-08",
+    "scheda": "Serate",
     "titolo": "DEEP DIVE 2027",
     "organizzatore": "DEEP DIVE",
     "citta": "Seoul",
     "link": "https://www.facebook.com/profile.php?id=61579031437911",
-    "valore": "workshop",
-    "chi": "gemini",
-    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Evento didattico intensivo di lindy hop.",
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 01/01/2027: Festival di lindy hop a Seoul con workshop e serate di social dance (festival di più giorni).. Fonti: https://www.facebook.com/profile.php?id=61579031437911",
     "quando": "2027-01-01"
   },
   "2027-01-08|downtown shuffle soiree danse sociale balboa|cat s corner|montreal": {
@@ -13831,13 +13832,14 @@
   },
   "2027-01-08|swingco aka swingcouver|swingco kyle redd and sarah vann drake e jalene haramia|portland": {
     "data": "2027-01-08",
+    "scheda": "Workshop",
     "titolo": "SwingCo 2027 (aka SwingCouver)",
     "organizzatore": "SwingCo, Kyle Redd and Sarah Vann Drake e Jalene Haramia",
     "citta": "Portland",
     "link": "http://www.SwingCo.dance",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival incentrato sul West Coast Swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Festival incentrato esclusivamente sul West Coast Swing.. Fonti: http://www.SwingCo.dance",
     "quando": "2027-01-01"
   },
   "2027-01-08|the battle||toulouse": {
