@@ -18692,13 +18692,14 @@
   },
   "2027-02-14|mamagio rock and roll club special valentine s day laurs b uk||forli": {
     "data": "2027-02-14",
+    "scheda": "Serate",
     "titolo": "MamaGio Rock and Roll Club - Special Valentine's Day Edition Laurs B (UK)",
     "organizzatore": "",
     "citta": "Forlì",
     "link": "",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto e club rock and roll senza social dance swing.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Concerto e club rock and roll senza social dance swing, come da precedenti casi simili decisi dal curatore..",
     "quando": "2027-01-01"
   },
   "2027-02-14|pomeriggio country line dance balli di coppia the jiminy|the jiminy e patrizia pisu|verona": {
@@ -19238,13 +19239,14 @@
   },
   "2027-02-20|swing shine|groovy westie e paula benitez|nantes": {
     "data": "2027-02-20",
+    "scheda": "Serate",
     "titolo": "Swing & Shine",
     "organizzatore": "Groovy Westie e Paula Benitez",
     "citta": "Nantes",
     "link": "https://www.facebook.com/profile.php?id=61582030215842",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Organizzato da scuola West Coast Swing, nessun ballo swing confermato.",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Organizzato da Groovy Westie, associazione dedicata esclusivamente al West Coast Swing a Nantes. Il West Coast Swing da solo non fa parte del calendario swing.. Fonti: https://www.facebook.com/profile.php?id=61582030215842",
     "quando": "2027-01-01"
   },
   "2027-02-20|tea time swing live|tea time swing zurich|zurich": {
