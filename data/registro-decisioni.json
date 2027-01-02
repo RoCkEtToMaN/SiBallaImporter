@@ -27735,14 +27735,15 @@
   },
   "2027-06-07|ezra lee screamin 50s rock rhythm festival|ezra lee e ese jimmy|barcelona": {
     "data": "2027-06-07",
+    "scheda": "Workshop",
     "titolo": "Ezra Lee - Screamin' 50s Rock & Rhythm Festival",
     "organizzatore": "Ezra Lee e Ese Jimmy",
     "citta": "Barcelona",
     "link": "https://www.facebook.com/ezraleemusic86",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto rockabilly senza citare social dance swing esplicite.",
-    "quando": "2027-01-01"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 02/01/2027: È lo stesso festival (Screamin' Festival) già inserito in altra riga con stato nuovo come serata+workshop.. Fonti: https://www.facebook.com/ezraleemusic86",
+    "quando": "2027-01-02"
   },
   "2027-06-07|screamin festival|screamin 50s rock rhythm festival|barcelona": {
     "data": "2027-06-07",

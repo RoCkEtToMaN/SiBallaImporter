@@ -78908,7 +78908,10 @@
       "verified": false,
       "source": null,
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Lindy"
+      ]
     },
     "events": {
       "the swing club fuori rotta": {
@@ -78926,6 +78929,25 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2027-01-01",
+        "stili": [
+          "Lindy"
+        ]
+      },
+      "the swing club pomeriggio di ballo lindy hop": {
+        "organizer": null,
+        "city": "Livorno",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -79418,6 +79440,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Balboa",
           "Lindy",
@@ -91399,6 +91422,79 @@
           "Shag",
           "SoloJazz"
         ]
+      }
+    }
+  },
+  "swing bullets|pescara": {
+    "default": {
+      "organizer": "Swing Bullets",
+      "city": "Pescara",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing tonic social dance": {
+        "organizer": null,
+        "city": "Pescara",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "onorio tagliaferri|bologna": {
+    "default": {
+      "organizer": "Onorio Tagliaferri",
+      "city": "Bologna",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "domenica boogie woogie con dj angelo la bestia": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02"
       }
     }
   }
