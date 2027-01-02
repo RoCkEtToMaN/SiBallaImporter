@@ -22558,14 +22558,15 @@
   },
   "2027-03-21|sunday west coast social a sm|swing maniacs|barcelona": {
     "data": "2027-03-21",
+    "scheda": "Serate",
     "titolo": "Sunday West Coast Social a SM!",
     "organizzatore": "Swing Maniacs",
     "citta": "Barcelona",
     "link": "https://www.facebook.com/SwingManiacsBarcelona",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento focalizzato unicamente sul West Coast Swing, escluso.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: L'evento è un social dedicato esclusivamente al West Coast Swing (regola del curatore: WCS unico stile = no). Tutte le date simili della serie sono 'no'..",
+    "quando": "2027-01-02"
   },
   "2027-03-21|swing riot con joseph charlotte lorenzo e daniela|wham swing vibes brescia|brescia": {
     "data": "2027-03-21",
@@ -22976,14 +22977,15 @@
   },
   "2027-03-28|rock a papaye|swing on the rock|tours": {
     "data": "2027-03-28",
+    "scheda": "Serate",
     "titolo": "Rock à Papaye",
     "organizzatore": "Swing on the Rock",
     "citta": "Tours",
     "link": "https://www.facebook.com/Swingontherock",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento scartato basandosi sulla storia dell'organizzatore per questo titolo specifico.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Le altre date della stessa serie 'Rock à Papaye' sono state decise come 'no' dal curatore (evento rock)..",
+    "quando": "2027-01-02"
   },
   "2027-03-28|sunday beer dance with live music|hofstad hop e de prael den haag|south holland": {
     "data": "2027-03-28",

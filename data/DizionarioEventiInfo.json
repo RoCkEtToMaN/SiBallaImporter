@@ -76154,15 +76154,15 @@
         "city": "Witten",
         "country": "Germany",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Kultur-Café Leye",
+        "address": "Bahnhofstraße 13",
+        "lat": 51.4385536,
+        "lng": 7.3350068,
+        "geocodedAddress": "Bahnhofstraße 13",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2027-01-02 locale 'Café Leye' trovato sulla mappa; il testo dice: «Das Kultur-Café Leye liegt mitten im Herzen von Wittens Fußgängerzone»; fonte: https://www.instagram.com/p/DhKo2BbjU-M",
         "stili": [
           "Lindy"
         ]
