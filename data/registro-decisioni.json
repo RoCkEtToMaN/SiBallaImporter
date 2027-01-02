@@ -22506,14 +22506,15 @@
   },
   "2027-03-21|pomeriggio country line dance balli di coppia the jiminy|the jiminy|verona": {
     "data": "2027-03-21",
+    "scheda": "Serate",
     "titolo": "Pomeriggio COUNTRY LINE DANCE + BALLI DI COPPIA @ The Jiminy",
     "organizzatore": "The Jiminy",
     "citta": "Verona",
     "link": "https://www.facebook.com/thejiminy.vr",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di country line dance e balli di coppia, escluso.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Evento di country line dance e balli di coppia, escluso come da regole del curatore..",
+    "quando": "2027-01-02"
   },
   "2027-03-21|ritroviamoci al le roi|centro accademico carma torino|torino": {
     "data": "2027-03-21",

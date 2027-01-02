@@ -47444,15 +47444,15 @@
         "city": "Geneva",
         "country": "Switzerland",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Studio Geneva Swing",
+        "address": "Rue de Carouge 35",
+        "lat": 46.1948065,
+        "lng": 6.1436112,
+        "geocodedAddress": "Rue de Carouge 35",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
+        "notes": "2027-01-02 via confermata dalla mappa; il testo dice: «Studio Geneva Swing, Rue de Carouge 35, Genève»; fonte: https://swinghop.ch/suisse-romande/events",
         "stili": [
           "Lindy"
         ]
@@ -49149,6 +49149,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -78339,6 +78340,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -79759,6 +79761,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
