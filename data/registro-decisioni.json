@@ -28736,14 +28736,15 @@
   },
   "2027-07-10|blackpool tower ballroom rock roll weekender|venture away music weekends|dorset": {
     "data": "2027-07-10",
+    "scheda": "Workshop",
     "titolo": "Blackpool Tower Ballroom Rock & Roll Weekender 2027",
     "organizzatore": "Venture away music weekends",
     "citta": "Dorset",
     "link": "https://www.facebook.com/Ventureawaymusicweekends",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival rock and roll senza citare esplicitamente social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Festival rock and roll senza menzionare social dance swing (Lindy Hop, Balboa, Boogie Woogie, Shag). Regola curatore: concerti/festival rockabilly o rock'n'roll sono 'no' se non citano social dance sw…. Fonti: https://www.facebook.com/Ventureawaym",
+    "quando": "2027-01-02"
   },
   "2027-07-10|hdc week|herrang dance camp|stockholm": {
     "data": "2027-07-10",
@@ -28993,14 +28994,15 @@
   },
   "2027-07-22|rock the barn save the date|west coast swing umea|vasterbotten county": {
     "data": "2027-07-22",
+    "scheda": "Workshop",
     "titolo": "Rock the Barn 2027 - Save the Date!",
     "organizzatore": "West Coast Swing Umeå",
     "citta": "Västerbotten County",
     "link": "https://www.facebook.com/WestCoastSwingUmea",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento organizzato da West Coast Swing Ume\\u00e5, quindi classificato come no.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Evento organizzato da West Coast Swing Umeå (West Coast Swing), che per regola del curatore è 'no'.. Fonti: https://www.facebook.com/WestCoastSwingUmea",
+    "quando": "2027-01-02"
   },
   "2027-07-22|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-07-22",
@@ -29113,14 +29115,15 @@
   },
   "2027-07-24|rockin on the island|tania falzon e solent rock n roll club|hampshire": {
     "data": "2027-07-24",
+    "scheda": "Serate",
     "titolo": "Rockin on The island",
     "organizzatore": "Tania Falzon e Solent Rock n Roll Club",
     "citta": "Hampshire",
     "link": "https://www.facebook.com/tania.falzon.58",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Raduno rock and roll senza citare esplicitamente social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Raduno rock and roll e rockabilly senza citare social dance swing, organizzato da Solent Rock n Roll Club. Da regole del curatore è 'no'.. Fonti: https://www.facebook.com/tania.falzon.58",
+    "quando": "2027-01-02"
   },
   "2027-07-24|westie brunch dance july|trevor velasco e seattle brunch dances|seattle": {
     "data": "2027-07-24",

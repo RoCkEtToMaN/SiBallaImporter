@@ -13513,6 +13513,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -79679,6 +79680,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -80069,6 +80071,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Blues"
         ]
@@ -83833,6 +83836,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Balboa",
           "Charleston",
@@ -91495,6 +91499,40 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2027-01-02"
+      }
+    }
+  },
+  "ezra lee e ese jimmy|barcelona": {
+    "default": {
+      "organizer": "Ezra Lee e Ese Jimmy",
+      "city": "Barcelona",
+      "country": "Spain",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Carrer del Doctor Vivas",
+      "lat": 41.61806106567383,
+      "lng": 2.6612799167633057,
+      "geocodedAddress": "Carrer del Doctor Vivas",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "ezra lee screamin 50s rock rhythm festival": {
+        "organizer": null,
+        "city": "Barcelona",
+        "country": "Spain",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 41.61806106567383,
+        "lng": 2.6612799167633057,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
       }
     }
   }
