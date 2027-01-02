@@ -12174,7 +12174,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival o evento di più giorni con social dance e workshop.",
-    "quando": "2026-12-21"
+    "quando": "2026-12-21",
+    "controllata": "2027-01-02"
   },
   "2026-12-31|new year s break|swing avenue warsaw|ostroda county": {
     "data": "2026-12-31",
@@ -12245,7 +12246,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Grande festa di fine anno di stampo swing con musica dal vivo e ballo.",
-    "quando": "2026-12-04"
+    "quando": "2026-12-04",
+    "controllata": "2027-01-02"
   },
   "2026-12-31|nouvel an blues fusion|zak bel|metropolitan france": {
     "data": "2026-12-31",
@@ -12380,6 +12382,18 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-31"
+  },
+  "2026-12-31|stormy weather jazz dance festival||everett": {
+    "data": "2026-12-31",
+    "scheda": "Workshop",
+    "titolo": "Stormy Weather Jazz Dance Festival",
+    "organizzatore": "",
+    "citta": "Everett",
+    "link": "http://www.stormyweatherjazzfest.com",
+    "valore": "nuovo",
+    "chi": "programma",
+    "quando": "",
+    "controllata": "2027-01-02"
   },
   "2026-12-31|stormy weather jazz dance festival||everett washington": {
     "data": "2026-12-31",
@@ -12608,7 +12622,8 @@
     "link": "https://www.facebook.com/level059danceacademy",
     "valore": "nuovo",
     "chi": "gemini",
-    "quando": "2026-12-24"
+    "quando": "2026-12-24",
+    "controllata": "2027-01-02"
   },
   "2027-01-01|le cupole discoteca venerdi cupole cena spettacolo con jbees band venerdi gennaio|le cupole discoteca|ravenna": {
     "data": "2027-01-01",
@@ -12742,7 +12757,8 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Evento di Capodanno con lezioni e feste di ballo.",
-    "quando": "2026-11-25"
+    "quando": "2026-11-25",
+    "controllata": "2027-01-02"
   },
   "2027-01-01|swing in the new year|swing gang tampa bay|st petersburg": {
     "data": "2027-01-01",
@@ -24746,14 +24762,15 @@
   },
   "2027-04-18|sunday west coast social a sm|swing maniacs|barcelona": {
     "data": "2027-04-18",
+    "scheda": "Serate",
     "titolo": "Sunday West Coast Social a SM!",
     "organizzatore": "Swing Maniacs",
     "citta": "Barcelona",
     "link": "https://www.facebook.com/SwingManiacsBarcelona",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento basato unicamente sul West Coast Swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: L'evento è un social dedicato esclusivamente al West Coast Swing, come confermato dalle altre date della serie..",
+    "quando": "2027-01-02"
   },
   "2027-04-18|the quick quick club|swing dance cumbria|cumberland": {
     "data": "2027-04-18",
@@ -24973,14 +24990,15 @@
   },
   "2027-04-23|s rlandsdansen swing og west coast swing live musikk med boogie banausen|kom og dans kristiansand|kristiansand": {
     "data": "2027-04-23",
+    "scheda": "Workshop",
     "titolo": "Sørlandsdansen 2027. Swing og West Coast Swing. Live musikk med Boogie Banausen",
     "organizzatore": "Kom og Dans Kristiansand",
     "citta": "Kristiansand",
     "link": "https://www.facebook.com/komogdanskristiansand",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival con forte componente di West Coast Swing e balli misti.",
-    "quando": "2027-01-01"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 02/01/2027: Festival di più giorni con workshop e serate di swing (Boogie Woogie e West Coast Swing), organizzato da Kom og Dans Kristiansand..",
+    "quando": "2027-01-02"
   },
   "2027-04-23|shag in the air is back save the date|linkoping air swing linus johnson e altri 2|linkoping": {
     "data": "2027-04-23",
@@ -25176,14 +25194,15 @@
   },
   "2027-04-25|rock a papaye|swing on the rock|tours": {
     "data": "2027-04-25",
+    "scheda": "Serate",
     "titolo": "Rock à Papaye",
     "organizzatore": "Swing on the Rock",
     "citta": "Tours",
     "link": "https://www.facebook.com/Swingontherock",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Titolo scartato dalla storia dell'organizzatore perché associato a eventi rock.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Tutte le altre date della stessa serie 'Rock à Papaye' dello stesso organizzatore sono state giudicate 'no' perché dedicate al rock'n'roll puro..",
+    "quando": "2027-01-02"
   },
   "2027-04-25|soest geht tanzen wyatt christmas five|borde boogies soest|soest": {
     "data": "2027-04-25",
@@ -25429,14 +25448,15 @@
   },
   "2027-04-30|nrg dance weekender|jive addiction|slough": {
     "data": "2027-04-30",
+    "scheda": "Workshop",
     "titolo": "NRG Dance Weekender",
     "organizzatore": "Jive Addiction",
     "citta": "Slough",
     "link": "https://jiveaddiction.com/event-type/dance-weekender/nrg-dance-weekender-2027",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Weekend di ballo incentrato sul Jive e senza stili swing espliciti.",
-    "quando": "2027-01-01"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 02/01/2027: Festival di più giorni incentrato su Modern Jive, West Coast Swing e Blues con social dance. Con le regole del curatore è serata+workshop..",
+    "quando": "2027-01-02"
   },
   "2027-04-30|paris spring balboa||paris": {
     "data": "2027-04-30",
@@ -25702,14 +25722,15 @@
   },
   "2027-05-05|elsass rock jive festival|elsass rock jive association|illkirch graffenstaden": {
     "data": "2027-05-05",
+    "scheda": "Workshop",
     "titolo": "Elsass Rock & Jive Festival #10",
     "organizzatore": "Elsass Rock & Jive Association",
     "citta": "Illkirch-Graffenstaden",
     "link": "https://www.facebook.com/elsassrockandjive/",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival rock&jive senza menzione di social dance swing nel titolo.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Festival rockabilly e vintage senza menzione di social dance swing (Lindy Hop, Balboa, Boogie Woogie o Shag). Regola del curatore: i festival rockabilly sono 'no' se non citano social dance swing..",
+    "quando": "2027-01-02"
   },
   "2027-05-05|french open wcs|frenchy westy|aulnay sous bois": {
     "data": "2027-05-05",
@@ -25766,14 +25787,15 @@
   },
   "2027-05-06|sejour danse lloret de mar|a2jeuxdanse|girona": {
     "data": "2027-05-06",
+    "scheda": "Workshop",
     "titolo": "Séjour Danse Lloret De Mar #8",
     "organizzatore": "A2JeuxDanse",
     "citta": "Girona",
     "link": "https://www.a2jeuxdanse.fr",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di danza generico senza stili swing specificati.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: L'organizzatore A2JeuxDanse propone corsi di Rock, Salsa e Bachata, senza alcuno stile swing tra quelli del calendario..",
+    "quando": "2027-01-02"
   },
   "2027-05-06|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-05-06",
@@ -25831,14 +25853,15 @@
   },
   "2027-05-07|jive blues weekend may|rock bottoms jive|torquay": {
     "data": "2027-05-07",
+    "scheda": "Workshop",
     "titolo": "Jive & Blues Weekend, 7-10 May",
     "organizzatore": "Rock Bottoms Jive",
     "citta": "Torquay",
     "link": "http://www.rockbottoms.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Weekend focalizzato sul jive e blues senza stili swing del calendario.",
-    "quando": "2027-01-01"
+    "valore": "serata+workshop",
+    "chi": "agente",
+    "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 02/01/2027: Weekend di Modern Jive e Blues organizzato da Rock Bottoms in hotel a Torquay, con serate e workshop (serata+workshop).. Fonti: http://www.rockbottoms.com",
+    "quando": "2027-01-02"
   },
   "2027-05-07|maytime mess around||titchfield fareham": {
     "data": "2027-05-07",
@@ -25852,14 +25875,15 @@
   },
   "2027-05-07|nasty rockabilly weekend n|nasty boys|treviso": {
     "data": "2027-05-07",
+    "scheda": "Workshop",
     "titolo": "Nasty Rockabilly weekend n°26",
     "organizzatore": "Nasty Boys",
     "citta": "Treviso",
     "link": "https://www.facebook.com/NastyBoys2011",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Weekend rockabilly senza menzione esplicita di social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Festival rockabilly senza menzione esplicita di social dance swing..",
+    "quando": "2027-01-02"
   },
   "2027-05-07|practice your moves|practice your moves e de gentse hoppers|east flanders": {
     "data": "2027-05-07",
@@ -25983,14 +26007,15 @@
   },
   "2027-05-08|may social dance|saoirse fischbach 309 westies e altri 2|lansdale": {
     "data": "2027-05-08",
+    "scheda": "Serate",
     "titolo": "May Social Dance",
     "organizzatore": "Saoirse Fischbach, 309 Westies e altri 2",
     "citta": "Lansdale",
     "link": "https://www.309westies.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Social dance di West Coast Swing, unico stile non valido.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: L'organizzatore 309 Westies è dedito esclusivamente al West Coast Swing, stile non valido per il calendario.. Fonti: https://www.309westies.com",
+    "quando": "2027-01-02"
   },
   "2027-05-08|the socal shuffle may|motivo l a emma bogren e altri 2|los angeles": {
     "data": "2027-05-08",
@@ -26139,14 +26164,15 @@
   },
   "2027-05-13|swingsation|raw connection west coast swing|gold coast": {
     "data": "2027-05-13",
+    "scheda": "Workshop",
     "titolo": "Swingsation 2027",
     "organizzatore": "Raw Connection West Coast Swing",
     "citta": "Gold Coast",
     "link": "https://danceconvention.net/eventdirector/en/eventpage/301379740-swingsation-2027",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Convention dedicata esclusivamente al West Coast Swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Evento WSDC dedicato esclusivamente al West Coast Swing (regola del curatore: no)..",
+    "quando": "2027-01-02"
   },
   "2027-05-14|all slow bal at the livermead cliff||torquay": {
     "data": "2027-05-14",
@@ -26267,14 +26293,15 @@
   },
   "2027-05-14|soswing convention acronym dirl|soswing e dave kahn|ashland": {
     "data": "2027-05-14",
+    "scheda": "Workshop",
     "titolo": "SOswing Convention 2027 (Acronym: DIRL)",
     "organizzatore": "SOswing e Dave Kahn",
     "citta": "Ashland",
     "link": "http://SOswingdance.com/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfO-NkRcm_1uhBNa8GlfhGtFSQ-yzy41PH1w5hRSS74EpmNf5zlHm6cwkmgrU_aem_jtKeIyo0bGSPcjyKsIOmng",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Convention di West Coast Swing, evento non incluso.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: È una convention dedicata esclusivamente al West Coast Swing (evento WCS). Per le regole del curatore, il West Coast Swing quando è l'unico stile è no.. Fonti: http://SOswingdance.com/?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4M",
+    "quando": "2027-01-02"
   },
   "2027-05-14|swing of music wsdc event|west coast swing austria|wels": {
     "data": "2027-05-14",
@@ -26362,14 +26389,15 @@
   },
   "2027-05-15|mamagio rock and roll club live tba|gian luca grilli|forli": {
     "data": "2027-05-15",
+    "scheda": "Serate",
     "titolo": "MamaGio Rock and Roll Club - Live TBA",
     "organizzatore": "Gian Luca Grilli",
     "citta": "Forlì",
     "link": "https://www.facebook.com/dj.G.Luca",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto o serata rock and roll senza citare social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Concerto o serata rock and roll senza citare social dance swing, come da decisioni precedenti per lo stesso organizzatore..",
+    "quando": "2027-01-02"
   },
   "2027-05-15|soiree rock swing competition nationale boogie woogie lindy hop|hd dance tamo kekishvili e altri 3|valence": {
     "data": "2027-05-15",
@@ -26427,14 +26455,15 @@
   },
   "2027-05-16|pomeriggio country line dance balli di coppia the jiminy|the jiminy variantes heart still dreaming e patrizia pisu|verona": {
     "data": "2027-05-16",
+    "scheda": "Serate",
     "titolo": "Pomeriggio COUNTRY LINE DANCE + BALLI DI COPPIA @ The Jiminy",
     "organizzatore": "The Jiminy, Variantes' heart ..still dreaming e Patrizia Pisu",
     "citta": "Verona",
     "link": "https://www.facebook.com/thejiminy.vr",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento di Country Line Dance escluso dalle regole del curatore.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Evento di Country Line Dance, escluso dalle regole del curatore..",
+    "quando": "2027-01-02"
   },
   "2027-05-16|ritroviamoci al le roi|centro accademico carma torino|torino": {
     "data": "2027-05-16",
@@ -26448,14 +26477,15 @@
   },
   "2027-05-16|soiree de danse rockabilly jive|ecole de danse cite rockabilly|quebec": {
     "data": "2027-05-16",
+    "scheda": "Serate",
     "titolo": "Soirée de danse 100% Rockabilly Jive !",
     "organizzatore": "École de danse Cité Rockabilly",
     "citta": "Québec",
     "link": "https://laswingambassade.com/evenements",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Serata 100% Rockabilly Jive senza stili swing espliciti del calendario.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Serata 100% Rockabilly Jive senza social dance swing esplicita, coerentemente con le decisioni già prese sulle altre date della stessa serie.. Fonti: https://laswingambassade.com/evenements",
+    "quando": "2027-01-02"
   },
   "2027-05-16|sunday swing autumn weekly socials for all swingdancers in cph lindyhop balboa shag|hepcats copenhagen e kulturhuset indre by|copenhagen": {
     "data": "2027-05-16",
