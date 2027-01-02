@@ -15624,6 +15624,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -79803,6 +79804,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Balboa",
           "Shag"
@@ -79859,6 +79861,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -91085,6 +91088,41 @@
           "Balboa",
           "Lindy"
         ]
+      }
+    }
+  },
+  "ziri ab e maud wernette|kehl": {
+    "default": {
+      "organizer": "Ziri Ab e Maud Wernette",
+      "city": "Kehl",
+      "country": "Germany",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing groove dance sessions take dance jam": {
+        "organizer": null,
+        "city": "Kehl",
+        "country": "Germany",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02"
       }
     }
   }

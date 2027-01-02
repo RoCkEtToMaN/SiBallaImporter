@@ -23336,14 +23336,15 @@
   },
   "2027-04-02|rocking rebels rocking riot|rocking rebels eindhoven rock n roll meeting events e rick de groot|eindhoven": {
     "data": "2027-04-02",
+    "scheda": "Workshop",
     "titolo": "Rocking Rebels - Rocking Riot 2027",
     "organizzatore": "Rocking Rebels Eindhoven, Rock 'n Roll Meeting Events e Rick de Groot",
     "citta": "Eindhoven",
     "link": "http://www.rockingrebels.shop",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival rock'n'roll senza menzione esplicita di social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Festival rockabilly e rock'n'roll senza menzione di social dance swing (regola curatore: concerti e raduni rockabilly/rock'n'roll sono 'no').. Fonti: http://www.rockingrebels.shop",
+    "quando": "2027-01-02"
   },
   "2027-04-02|save the date|the zenaswingers swing a genova|genova": {
     "data": "2027-04-02",
