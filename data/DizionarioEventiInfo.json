@@ -61777,6 +61777,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Balboa",
           "Lindy"
@@ -83732,6 +83733,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Blues",
           "Lindy"
@@ -83770,6 +83772,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -83847,6 +83850,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Boogie Woogie"
         ]
@@ -89768,6 +89772,8 @@
         "notes": null,
         "stili": [
           "Balboa",
+          "Lindy",
+          "Shag",
           "SoloJazz"
         ]
       }

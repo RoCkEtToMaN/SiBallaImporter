@@ -13053,6 +13053,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-03|domenica boogie woogie con dj angelo la bestia|onorio tagliaferri|bologna": {
+    "data": "2027-01-03",
+    "titolo": "Domenica Boogie Woogie con DJ Angelo la Bestia",
+    "organizzatore": "Onorio Tagliaferri",
+    "citta": "Bologna",
+    "link": "https://www.facebook.com/onorio.tagliaferri",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-03|henrys place|roo voo|london": {
     "data": "2027-01-03",
     "titolo": "Henrys Place",
@@ -13115,6 +13125,15 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-03|speakeasy swing night al backdoor secret bar||bergamo": {
+    "data": "2027-01-03",
+    "titolo": "Speakeasy – Swing Night al Backdoor Secret Bar",
+    "citta": "Bergamo",
+    "link": "",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-03|spirit in blues gloria turrini and the doctor|spirit de milan|milano": {
     "data": "2027-01-03",
     "titolo": "Spirit in Blues - Gloria Turrini and the doctor",
@@ -13175,6 +13194,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-03|swing tonic social dance|swing bullets|pescara": {
+    "data": "2027-01-03",
+    "titolo": "SWING TONIC – Social Dance",
+    "organizzatore": "Swing Bullets",
+    "citta": "Pescara",
+    "link": "https://www.facebook.com/swingbullets",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-03|tea dance elvis party gennaio|tea dance party a vintage afternoon|roma": {
     "data": "2027-01-03",
     "titolo": "Tea Dance ELVIS Party - 3 Gennaio",
@@ -13194,6 +13223,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-01-03|the swing club pomeriggio di ballo lindy hop|danzamaranto a s d|livorno": {
+    "data": "2027-01-03",
+    "titolo": "The Swing Club – Pomeriggio di ballo Lindy Hop",
+    "organizzatore": "Danzamaranto A.S.D.",
+    "citta": "Livorno",
+    "link": "https://www.facebook.com/profile.php?id=100063608230741",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-03|the watermelon dance jan happy new year west coast swing lesson social dancing cherry hill nj|sheila purkey e philly del val west coast swing|cherry hill": {
     "data": "2027-01-03",
@@ -27178,14 +27217,15 @@
   },
   "2027-05-29|rarin to go rockabilly weekend vol|rarin to go|long beach": {
     "data": "2027-05-29",
+    "scheda": "Workshop",
     "titolo": "Rarin' To Go! Rockabilly Weekend Vol. 3",
     "organizzatore": "Rarin To Go",
     "citta": "Long Beach",
     "link": "http://www.rarintogo.info",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival rockabilly senza esplicita menzione di social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Festival rockabilly senza esplicita menzione di social dance swing (regola curatore: concerti e festival rockabilly sono 'no').. Fonti: http://www.rarintogo.info",
+    "quando": "2027-01-02"
   },
   "2027-05-29|wcs weekend med tuomas reetta save the date|oviks dansforening|ornskoldsvik": {
     "data": "2027-05-29",
@@ -27336,14 +27376,15 @@
   },
   "2027-06-02|tear it up festival|tear it up festival|pula": {
     "data": "2027-06-02",
+    "scheda": "Workshop",
     "titolo": "TEAR IT UP!! FESTIVAL 2027",
     "organizzatore": "Tear it up!! festival",
     "citta": "Pula",
     "link": "https://tearitupfestival.com",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival rock senza alcuna citazione di balli swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: È un festival rockabilly e rock'n'roll senza citazione di social dance swing nel programma, come confermato dal sito ufficiale.. Fonti: https://tearitupfestival.com",
+    "quando": "2027-01-02"
   },
   "2027-06-02|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-06-02",
