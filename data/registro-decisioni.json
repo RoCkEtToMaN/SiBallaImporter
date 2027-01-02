@@ -12775,6 +12775,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-02|boogie woogie night con dj angelo la bestia|simona francia|bologna": {
+    "data": "2027-01-02",
+    "titolo": "Boogie Woogie Night con DJ Angelo La Bestia",
+    "organizzatore": "Simona Francia",
+    "citta": "Bologna",
+    "link": "https://www.facebook.com/simona.francia.35",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-02|christmas in harlem|jiveswing com|watford": {
     "data": "2027-01-02",
     "titolo": "Christmas in Harlem",
@@ -12868,6 +12878,26 @@
     "chi": "gemini",
     "motivo": "Gemini: Evento West Coast Swing senza altri stili swing.",
     "quando": "2027-01-01"
+  },
+  "2027-01-02|lindy hop la la|garage hoppers|genova": {
+    "data": "2027-01-02",
+    "titolo": "Lindy Hop La La!",
+    "organizzatore": "Garage Hoppers",
+    "citta": "Genova",
+    "link": "https://www.facebook.com/garagehoppersgenova",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
+  "2027-01-02|lindy meets the circus|cagliari lindy circus|cagliari": {
+    "data": "2027-01-02",
+    "titolo": "Lindy meets the Circus",
+    "organizzatore": "Cagliari Lindy Circus",
+    "citta": "Cagliari",
+    "link": "https://www.cagliariswing.it/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-02|new year dance at rusty s rhythm club with the pepper moons|rusty s rhythm club|inglewood": {
     "data": "2027-01-02",
@@ -24578,14 +24608,15 @@
   },
   "2027-04-17|mamagio rock and roll club the class of||forli": {
     "data": "2027-04-17",
+    "scheda": "Serate",
     "titolo": "MamaGio Rock and Roll Club - The Class of '85",
     "organizzatore": "",
     "citta": "Forlì",
     "link": "https://rockabillyrules.com/event/1780/italy/forli/class-of-85-at-mamagio",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Concerto rockabilly senza menzione di social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Concerto rockabilly senza menzione di social dance swing, coerente con le decisioni simili del curatore.. Fonti: https://rockabillyrules.com/event/1780/italy/forli/class-of-85-at-mamagio",
+    "quando": "2027-01-02"
   },
   "2027-04-17|only balboa night|brescia balboa series|brescia": {
     "data": "2027-04-17",
@@ -24641,14 +24672,15 @@
   },
   "2027-04-17|west coast swing rookie trainingslager|hep cat club|augsburg": {
     "data": "2027-04-17",
+    "scheda": "Serate",
     "titolo": "West Coast Swing Rookie Trainingslager",
     "organizzatore": "Hep Cat Club",
     "citta": "Augsburg",
     "link": "https://www.facebook.com/deinhepcatclub",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Il West Coast Swing quando e l unico stile non e ammesso.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Il West Coast Swing quando è l'unico stile è 'no' secondo le regole del curatore..",
+    "quando": "2027-01-02"
   },
   "2027-04-18|5eme booster balboa danse swing bordeaux atelier sante|asso tap swing e bernard cluzel|bordeaux": {
     "data": "2027-04-18",
@@ -26265,6 +26297,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con lezioni e serate con musica dal vivo.",
     "quando": "2026-12-26"
   },
+  "2027-05-14|swing ohne senf|verein swing ohne senf|st gallen": {
+    "data": "2027-05-14",
+    "titolo": "Swing ohne Senf 2027",
+    "organizzatore": "Verein Swing ohne Senf",
+    "citta": "St. Gallen",
+    "link": "https://instagram.com/swingohnesenf",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival swing plurigiornaliero con workshop e serate.",
+    "quando": "2027-01-02"
+  },
   "2027-05-14|west duck swing|west duck swing|plaisance du touch": {
     "data": "2027-05-14",
     "titolo": "West Duck Swing 2027",
@@ -26516,6 +26559,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di danza swing dedicato al Lindy Hop con eventi sociali e workshop.",
     "quando": "2026-12-04"
+  },
+  "2027-05-20|sofia swing dance festival|sofia swing dance festival|sofia": {
+    "data": "2027-05-20",
+    "titolo": "Sofia Swing Dance Festival 2027",
+    "organizzatore": "Sofia Swing Dance Festival",
+    "citta": "Sofia",
+    "link": "https://www.facebook.com/SofiaSwing/",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival internazionale swing con lezioni e social dance.",
+    "quando": "2027-01-02"
   },
   "2027-05-20|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-05-20",
