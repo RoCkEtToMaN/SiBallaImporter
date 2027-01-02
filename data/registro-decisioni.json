@@ -22142,14 +22142,15 @@
   },
   "2027-03-19|rtt festival 7eme festival de danse rock|trac l ecole|toulouse": {
     "data": "2027-03-19",
+    "scheda": "Workshop",
     "titolo": "RTT Festival - 7ème édition - Festival de danse Rock",
     "organizzatore": "Trac- L'Ecole",
     "citta": "Toulouse",
     "link": "https://www.facebook.com/TracEcoleToulouse",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Festival di danza rock senza menzione di swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Festival 100% rock (rock'n'roll/rock sauté) senza stili swing del calendario. Da scartare (no)..",
+    "quando": "2027-01-02"
   },
   "2027-03-19|scilla balboa weekend||scilla calabria": {
     "data": "2027-03-19",
@@ -22364,14 +22365,15 @@
   },
   "2027-03-20|rolmo s roots rock xv|rolmo s roots rock e peter wetsels|zonhoven": {
     "data": "2027-03-20",
+    "scheda": "Serate",
     "titolo": "ROLMO’S ROOTS ROCK XV",
     "organizzatore": "Rolmo's Roots Rock e Peter Wetsels",
     "citta": "Zonhoven",
     "link": "https://www.facebook.com/profile.php?id=100052481274182",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Raduno rockabilly e roots rock senza social dance swing.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Festival rockabilly e roots rock senza social dance swing, quindi non idoneo.. Fonti: https://www.facebook.com/profile.php?id=100052481274182",
+    "quando": "2027-01-02"
   },
   "2027-03-20|save the date marzo|your swing|genova": {
     "data": "2027-03-20",

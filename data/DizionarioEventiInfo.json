@@ -10716,16 +10716,15 @@
         "city": "Ancona",
         "country": "Italia",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": 43.51792907714844,
-        "lng": 13.2389497756958,
-        "geocodedAddress": null,
+        "venueName": "Circolo Cittadino di Jesi",
+        "address": "Via XX Settembre 2",
+        "lat": 43.6156972,
+        "lng": 13.5054162,
+        "geocodedAddress": "Via XX Settembre 2",
         "verified": false,
-        "source": "iniziale",
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "agenteNonTrovato": "2026-12-03",
+        "notes": "2027-01-02 via confermata dalla mappa; il testo dice: «DOVE: Circolo Cittadino di Jesi – Via XX Settembre 2»; fonte: https://e-swing.it/cities/ancona",
         "stili": [
           "Lindy"
         ]
@@ -38602,6 +38601,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -39552,16 +39552,15 @@
         "city": "Walworth County",
         "country": "United States",
         "eventCount": null,
-        "venueName": null,
-        "address": null,
-        "lat": null,
-        "lng": null,
-        "geocodedAddress": null,
+        "venueName": "Horticulture Hall",
+        "address": "330 Broad Street",
+        "lat": 42.6799999,
+        "lng": -88.5445587,
+        "geocodedAddress": "330 Broad Street",
         "verified": false,
-        "source": null,
+        "source": "agente",
         "verifiedOn": null,
-        "notes": null,
-        "agenteNonTrovato": "2026-12-03",
+        "notes": "2027-01-02 via confermata dalla mappa; il testo dice: «Horticulture Hall, 330 Broad Street, Lake Geneva, WI 53147»; fonte: https://e-swing.it/events/swing-dance-social-celebrate-swing/130172",
         "stili": [
           "Lindy"
         ]
@@ -84120,6 +84119,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
