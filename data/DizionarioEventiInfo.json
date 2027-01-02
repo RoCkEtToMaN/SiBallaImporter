@@ -9256,7 +9256,8 @@
         "verified": false,
         "source": "iniziale",
         "verifiedOn": null,
-        "notes": null
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02"
       }
     }
   },
@@ -57492,6 +57493,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -90030,6 +90032,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]
@@ -90070,6 +90073,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy"
         ]

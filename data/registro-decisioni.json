@@ -24524,14 +24524,15 @@
   },
   "2027-04-16|westi camp mikorzyn save the date|studio tanca passion of dance|konin": {
     "data": "2027-04-16",
+    "scheda": "Workshop",
     "titolo": "Westi Camp - Mikorzyn 2027 - Save the date",
     "organizzatore": "Studio Tańca \"Passion of Dance\"",
     "citta": "Konin",
     "link": "https://www.facebook.com/TaniecGniezno",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Camp di West Coast Swing, unico stile escluso.",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Il West Coast Swing è escluso dalle regole del curatore..",
+    "quando": "2027-01-02"
   },
   "2027-04-16|westy nantes wsdc registry|page westy nantes|nantes": {
     "data": "2027-04-16",
