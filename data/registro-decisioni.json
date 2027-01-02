@@ -13010,6 +13010,16 @@
     "chi": "gemini",
     "quando": "2026-12-28"
   },
+  "2027-01-02|swingin saturdays at the lux|wichita swing dance society|wichita": {
+    "data": "2027-01-02",
+    "titolo": "Swingin' Saturdays At The Lux",
+    "organizzatore": "Wichita Swing Dance Society",
+    "citta": "Wichita",
+    "link": "https://www.facebook.com/wichitaswingdance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-02|swingtensive weekend|jiveswing com|hatfield": {
     "data": "2027-01-02",
     "titolo": "SwingTensive Weekend!",
@@ -13094,6 +13104,16 @@
     "motivo": "Gemini: serata e anche workshop. Trattandosi di una pratica swing domenicale, rientra tra le serate con parte didattica.",
     "quando": "2027-01-01"
   },
+  "2027-01-03|low key sundays january|jazz picnic e lauren elyse|victoria": {
+    "data": "2027-01-03",
+    "titolo": "Low-Key Sundays - January 2027",
+    "organizzatore": "Jazz Picnic e Lauren Elyse",
+    "citta": "Victoria",
+    "link": "https://signup.com/go/PvQjoSP",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-03|mensuelle balboa kings queens party|julien de sousa|cagnes sur mer": {
     "data": "2027-01-03",
     "titolo": "MENSUELLE BALBOA KINGS & QUEENS PARTY",
@@ -13103,6 +13123,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-01-03|nick rossi and his swing four at the top of the mark|nick rossi kamrin ortiz e nick rossi|san francisco": {
+    "data": "2027-01-03",
+    "titolo": "Nick Rossi and his Swing Four at the Top of the Mark!",
+    "organizzatore": "Nick Rossi, Kamrin Ortiz e Nick Rossi",
+    "citta": "San Francisco",
+    "link": "https://www.facebook.com/nickrossimusic",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-03|rock n borrel|gel rock n rollvereniging|amsterdam": {
     "data": "2027-01-03",
@@ -13289,6 +13319,16 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/12/2026: Il Rock 4 temps francese è espressamente escluso dalle regole del curatore..",
     "quando": "2026-12-29"
   },
+  "2027-01-04|stompin at mahogany|mahogany hall bern|bern": {
+    "data": "2027-01-04",
+    "titolo": "Stompin' at Mahogany",
+    "organizzatore": "Mahogany Hall Bern",
+    "citta": "Bern",
+    "link": "https://www.facebook.com/mahoganyhallbern",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-04|sunday swing dance lesson and social dance|starkville swing dance|starkville": {
     "data": "2027-01-04",
     "titolo": "Sunday swing dance - lesson and social dance",
@@ -13354,6 +13394,16 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
+  },
+  "2027-01-05|fizz swing dance|fizz swing dance|evanston": {
+    "data": "2027-01-05",
+    "titolo": "Fizz Swing Dance",
+    "organizzatore": "Fizz Swing Dance",
+    "citta": "Evanston",
+    "link": "https://www.facebook.com/FizzSwingDance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-05|foyer hop|stijn cuylle e de gentse hoppers|gent": {
     "data": "2027-01-05",
@@ -13551,6 +13601,16 @@
     "motivo": "Memoria: organizzatore con 5 date scartate da te, nessuna confermata",
     "quando": "2027-01-01"
   },
+  "2027-01-06|blues dancing to the terraplane rounders|nathan deland e dallas bluesdance network|dallas": {
+    "data": "2027-01-06",
+    "titolo": "Blues Dancing to the Terraplane Rounders",
+    "organizzatore": "Nathan DeLand e Dallas BluesDance Network",
+    "citta": "Dallas",
+    "link": "https://www.facebook.com/nathan.deland",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-06|christmas in swing trani epifania|be swing|trani": {
     "data": "2027-01-06",
     "titolo": "Christmas in Swing - Trani (Epifania)",
@@ -13582,6 +13642,18 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Corso e programma didattico periodico di stili swing.",
     "quando": "2027-01-01"
   },
+  "2027-01-06|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-01-06",
+    "scheda": "Serate",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: Il Modern Jive non è uno stile swing del calendario..",
+    "quando": "2027-01-02"
+  },
   "2027-01-06|secret swing party|swing speakeasy milano|milano": {
     "data": "2027-01-06",
     "titolo": "Secret Swing Party",
@@ -13611,6 +13683,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-02"
+  },
+  "2027-01-06|swing dance party lesson|swing west mi|grand rapids": {
+    "data": "2027-01-06",
+    "titolo": "Swing Dance Party & Lesson",
+    "organizzatore": "Swing West MI",
+    "citta": "Grand Rapids",
+    "link": "https://www.facebook.com/profile.php?id=61561617394858",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Include lezione e party di social dance swing.",
+    "quando": "2027-01-02"
   },
   "2027-01-06|swing island 1st wednesdays mid week swing fix forest city brewery|swing island e cleveland swings|cuyahoga county": {
     "data": "2027-01-06",
@@ -13869,6 +13952,16 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-01-08|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-01-08",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-08|gloria in swing una voce una certezza|swingfly dance e lucio vallisneri|reggio emilia": {
     "data": "2027-01-08",
     "titolo": "Gloria in Swing, una Voce una Certezza",
@@ -14006,6 +14099,16 @@
     "motivo": "Gemini: serata e anche workshop. Laboratorio di Slow Bal con parte pratica e sociale.",
     "quando": "2026-12-24"
   },
+  "2027-01-08|soiree balboa aux avec djs aux platines initiation au tango|el yo e swing paris sud|arcueil": {
+    "data": "2027-01-08",
+    "titolo": "Soirée BALBOA aux 56 avec 2 DJs aux platines & initiation au Tango  !",
+    "organizzatore": "El Yo e SWING PARIS SUD !",
+    "citta": "Arcueil",
+    "link": "https://www.facebook.com/profile.php?id=100014088722619",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-08|soiree blues de janvier|grenoble swing|grenoble": {
     "data": "2027-01-08",
     "titolo": "Soirée Blues de janvier",
@@ -14027,6 +14130,17 @@
     "motivo": "Memoria: regola imparata: «west» nel titolo, 32 eventi così scartati da te (22 organizzatori) e nessuno tenuto",
     "quando": "2026-12-02"
   },
+  "2027-01-08|soiree wcs atelier blues|groovxplorer bruno baker e altri 2|paris": {
+    "data": "2027-01-08",
+    "titolo": "Soirée WCS - Atelier Blues",
+    "organizzatore": "GroovXplorer, Bruno Baker e altri 2",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/profile.php?id=61596214017474",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il West Coast Swing come stile principale è escluso dal calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-01-08|soiree west coast swing rock disco fox et lindy hop|olivier terisse|bourg les valence": {
     "data": "2027-01-08",
     "titolo": "Soirée West Coast Swing, Rock, Disco Fox et Lindy Hop",
@@ -14046,6 +14160,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di blues dance di più giorni con lezioni e feste.",
     "quando": "2026-12-04"
+  },
+  "2027-01-08|solodownblues festival friday party|groov it dance studio benedicte michelet e cecile crtn|paris": {
+    "data": "2027-01-08",
+    "titolo": "SoloDownBlues Festival - Friday Party",
+    "organizzatore": "Groov'It - Dance Studio, Bénédicte Michelet e Cécile Crtn",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/dancestudiogroovit",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con feste e social dance.",
+    "quando": "2027-01-02"
   },
   "2027-01-08|sunday hop s birthday hop|sunday hop|sofia": {
     "data": "2027-01-08",
@@ -14167,6 +14292,17 @@
     "curatore": "(vuoto = confermata)",
     "curatoreIl": "2026-12-24",
     "tipo": "conferma"
+  },
+  "2027-01-09|al the dirty shakers dj hepsam|vinile torino e rockin turin|torino": {
+    "data": "2027-01-09",
+    "titolo": "Al & The Dirty Shakers \\ + Dj HepSam",
+    "organizzatore": "Vinile Torino e Rockin' Turin",
+    "citta": "Torino",
+    "link": "http://www.viniletorino.com/contatti",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Concerto rockabilly e rhythm and blues senza chiara social dance swing.",
+    "quando": "2027-01-02"
   },
   "2027-01-09|all styles swing dance|flying monkey swing e vicky yeung|toronto": {
     "data": "2027-01-09",
@@ -14417,6 +14553,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival o camp di capodanno con social dance e workshop.",
     "quando": "2027-01-01"
+  },
+  "2027-01-09|swing al circolo arci grossoni|circolo arci grossoni|milano": {
+    "data": "2027-01-09",
+    "titolo": "100% Swing al Circolo Arci Grossoni",
+    "organizzatore": "Circolo Arci Grossoni",
+    "citta": "Milano",
+    "link": "https://portale.arci.it/preadesione/arcigrossoni",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-09|swing dance night|swing dance leipzig|lipsia": {
     "data": "2027-01-09",
@@ -14725,6 +14871,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-10|low key sundays january|jazz picnic e lauren elyse|victoria": {
+    "data": "2027-01-10",
+    "titolo": "Low-Key Sundays - January 2027",
+    "organizzatore": "Jazz Picnic e Lauren Elyse",
+    "citta": "Victoria",
+    "link": "https://signup.com/go/PvQjoSP",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-10|new year s big band dance lamplighters live san antonio|swing junction let s dance e sway dance studio|san antonio": {
     "data": "2027-01-10",
     "titolo": "New Year's Big Band Dance – Lamplighters LIVE | San Antonio",
@@ -14983,6 +15139,17 @@
     "chi": "gemini",
     "quando": "2026-12-18"
   },
+  "2027-01-13|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-01-13",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra i balli swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-01-13|swing dance at farafina by donation|swing dance classes with mike elli e elli hindmarch|santa fe": {
     "data": "2027-01-13",
     "titolo": "Swing Dance at Farafina - by donation!",
@@ -15204,6 +15371,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni di Lindy Hop con serate e workshop.",
     "quando": "2026-12-02"
+  },
+  "2027-01-15|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-01-15",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-15|jakarta balboa weekend||jakarta": {
     "data": "2027-01-15",
@@ -15553,6 +15730,17 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-16|open air shuffle|darn hot swing dance collective e open air shuffle|victoria": {
+    "data": "2027-01-16",
+    "titolo": "Open Air Shuffle 2027",
+    "organizzatore": "Darn Hot Swing Dance Collective e Open Air Shuffle",
+    "citta": "Victoria",
+    "link": "https://www.darnhotswing.com.au/safety",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival all'aperto di più giorni con social dance e lezioni.",
+    "quando": "2027-01-02"
+  },
   "2027-01-16|paris small balboa|couleurs swing|paris": {
     "data": "2027-01-16",
     "titolo": "Paris small Balboa 2027",
@@ -15641,6 +15829,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-16|seb fanfare dancefloor|amavada|normandy": {
+    "data": "2027-01-16",
+    "titolo": "SEB • Fanfare Dancefloor",
+    "organizzatore": "AMAVADA",
+    "citta": "Normandy",
+    "link": "https://www.facebook.com/amavada",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-16|slow feet fast feet friday january|atomic ballroom e sarah stembridge|santa ana": {
     "data": "2027-01-16",
     "titolo": "SLOW FEET/FAST FEET FRIDAY: January 15, 2027",
@@ -15692,6 +15890,17 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2026-11-28"
+  },
+  "2027-01-16|soiree west coast swing the place to be avec anthony irina|connexion swing|paris": {
+    "data": "2027-01-16",
+    "titolo": "Soirée West Coast Swing \"The Place to Be !\" avec Anthony & Irina",
+    "organizzatore": "Connexion Swing",
+    "citta": "Paris",
+    "link": "https://www.connexionswing.com/soirees/dates",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2027-01-02"
   },
   "2027-01-16|solo followers on hold enigma smooth jive and west coast swing social|neil mayes e beccy kershaw|hampshire": {
     "data": "2027-01-16",
@@ -15766,6 +15975,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-16|swingin saturdays at the lux|wichita swing dance society|wichita": {
+    "data": "2027-01-16",
+    "titolo": "Swingin' Saturdays At The Lux",
+    "organizzatore": "Wichita Swing Dance Society",
+    "citta": "Wichita",
+    "link": "https://www.facebook.com/wichitaswingdance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-16|swingville vol tooscanians dj serj tommaso palazzoli e lorenzo d amato|swing for fun|bologna": {
     "data": "2027-01-16",
     "titolo": "Swingville vol. 2 - Tooscanians + dj Serj + Tommaso Palazzoli e Lorenzo D'Amato",
@@ -15775,6 +15994,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-24"
+  },
+  "2027-01-16|swivels special intensivo con francesca de vita|savoy swing italy|roma": {
+    "data": "2027-01-16",
+    "titolo": "SWIVELS SPECIAL- Intensivo con FRANCESCA DE VITA",
+    "organizzatore": "Savoy Swing Italy",
+    "citta": "Roma",
+    "link": "http://www.savoyswingitaly.it",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Stage intensivo di tecnica di ballo senza serate nel programma.",
+    "quando": "2027-01-02"
   },
   "2027-01-16|swouzy blues jan|supermurganati|cincinnati": {
     "data": "2027-01-16",
@@ -15984,6 +16214,16 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Corso intensivo di un giorno per imparare a ballare.",
     "quando": "2027-01-01"
   },
+  "2027-01-17|low key sundays january|jazz picnic e lauren elyse|victoria": {
+    "data": "2027-01-17",
+    "titolo": "Low-Key Sundays - January 2027",
+    "organizzatore": "Jazz Picnic e Lauren Elyse",
+    "citta": "Victoria",
+    "link": "https://signup.com/go/PvQjoSP",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-17|multidanses a la guiguette soleil|swing on the rock|saint pierre des corps": {
     "data": "2027-01-17",
     "titolo": "Multidanses à la guiguette Soleil",
@@ -16067,6 +16307,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: L'evento è un social dedicato esclusivamente al West Coast Swing (Sunday West Coast Social), che per le regole del curatore è 'no'..",
     "quando": "2027-01-01"
+  },
+  "2027-01-17|tea dance|the wriggle room dean robert e trudi pickering|sydney": {
+    "data": "2027-01-17",
+    "titolo": "Tea Dance",
+    "organizzatore": "The Wriggle Room, Dean Robert e Trudi Pickering",
+    "citta": "Sydney",
+    "link": "https://www.facebook.com/thewriggleroom2204",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-17|the backbeat social|swingare swing a reggio emilia|reggio emilia": {
     "data": "2027-01-17",
@@ -16173,6 +16423,17 @@
     "motivo": "Gemini: serata e anche workshop. Pratica di ballo swing e jazz session.",
     "quando": "2026-12-02"
   },
+  "2027-01-19|solo blues session choregraphie avec louise|groov it dance studio|paris": {
+    "data": "2027-01-19",
+    "titolo": "Solo blues Session - Chorégraphie avec Louise",
+    "organizzatore": "Groov'It - Dance Studio",
+    "citta": "Paris",
+    "link": "https://www.facebook.com/dancestudiogroovit",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Sessione didattica di solo blues con coreografia.",
+    "quando": "2027-01-02"
+  },
   "2027-01-19|the swing out returns|dusty flowerpot cabaret|vancouver": {
     "data": "2027-01-19",
     "titolo": "THE SWING OUT returns",
@@ -16193,6 +16454,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-01-20|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-01-20",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile del calendario swing.",
+    "quando": "2027-01-02"
   },
   "2027-01-20|swing kids|swingin up academy|prato": {
     "data": "2027-01-20",
@@ -16419,6 +16691,16 @@
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
   },
+  "2027-01-22|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-01-22",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-22|hbx hanoi blues experience||hanoi": {
     "data": "2027-01-22",
     "titolo": "HBX - Hanoi Blues Experience",
@@ -16473,6 +16755,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Edizione speciale di marathon con social dance ed eventi di più giorni.",
     "quando": "2026-12-06"
+  },
+  "2027-01-22|new year jam con lucio vallisneri|jam jar of art meltingpot e lucio vallisneri|parma": {
+    "data": "2027-01-22",
+    "titolo": "NEW YEAR JAM!!! con Lucio Vallisneri",
+    "organizzatore": "JAM   jar_of_art_meltingpot e Lucio Vallisneri",
+    "citta": "Parma",
+    "link": "https://www.facebook.com/profile.php?id=61552098805208",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-22|rip it up live rock n roll|the lawns taunton|somerset": {
     "data": "2027-01-22",
@@ -16580,6 +16872,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Lindy exchange internazionale con eventi di ballo e social.",
+    "quando": "2027-01-02"
+  },
+  "2027-01-22|thursday swing ft courtney freed five|portland lindy society|portland": {
+    "data": "2027-01-22",
+    "titolo": "Thursday Swing Ft. Courtney Freed Five",
+    "organizzatore": "Portland Lindy Society",
+    "citta": "Portland",
+    "link": "https://www.portlandlindysociety.com/membership?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfagGjheYB-r0wUvXfPjaphVEaT5bhWgRBy7s3EfyO_0uNRRFqTwtbjlBtEdg_aem_IxYquPSZoup8FItDcBMlog",
+    "valore": "nuovo",
+    "chi": "gemini",
     "quando": "2027-01-02"
   },
   "2027-01-22|training lindy hop|vb danse|aurillac": {
@@ -16935,6 +17237,17 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-01-23|west coast swing in braunschweig|florian schneider|brunswick": {
+    "data": "2027-01-23",
+    "titolo": "West Coast Swing in Braunschweig",
+    "organizzatore": "Florian Schneider",
+    "citta": "Brunswick",
+    "link": "https://www.facebook.com/florian.schneider.3760",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2027-01-02"
+  },
   "2027-01-23|winter town hall party|red roosters greasy flat 4 e altri 6|budapest": {
     "data": "2027-01-23",
     "titolo": "Winter Town Hall Party",
@@ -17035,6 +17348,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-01-24|low key sundays january|jazz picnic e lauren elyse|victoria": {
+    "data": "2027-01-24",
+    "titolo": "Low-Key Sundays - January 2027",
+    "organizzatore": "Jazz Picnic e Lauren Elyse",
+    "citta": "Victoria",
+    "link": "https://signup.com/go/PvQjoSP",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-24|random roll|meandrock poissy paris swing spirit e altri 2|paris": {
     "data": "2027-01-24",
@@ -17230,6 +17553,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-01-27|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-01-27",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile del calendario swing.",
+    "quando": "2027-01-02"
+  },
   "2027-01-27|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-01-27",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -17379,6 +17713,16 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Serata solo rock and roll senza stili swing citati nel titolo della scuola Swing Maniacs.. Fonti: https://www.facebook.com/SwingManiacsBarcelona",
     "quando": "2026-12-03"
   },
+  "2027-01-29|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-01-29",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-29|international lindy intensive jazz sass party|the cherry dots|west flanders": {
     "data": "2027-01-29",
     "titolo": "International Lindy Intensive + JAZZ & SASS Party",
@@ -17516,6 +17860,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Evento di West Coast Swing puro, quindi escluso secondo le regole del curatore..",
     "quando": "2027-01-01"
+  },
+  "2027-01-29|thursday swing ft tuba django|portland lindy society|portland": {
+    "data": "2027-01-29",
+    "titolo": "Thursday Swing Ft. Tuba Django",
+    "organizzatore": "Portland Lindy Society",
+    "citta": "Portland",
+    "link": "https://www.portlandlindysociety.com/membership",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-29|toronto bal weekend||toronto": {
     "data": "2027-01-29",
@@ -17709,6 +18063,17 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Festival di musica elettronica e artistica, non è un evento di balli swing.. Fonti: https://www.sidebysidefestival.com/explore/social",
     "quando": "2027-01-01"
   },
+  "2027-01-30|soiree west coast swing the place to be avec lucie remi|connexion swing|paris": {
+    "data": "2027-01-30",
+    "titolo": "Soirée West Coast Swing \"The Place to Be !\" avec Lucie & Rémi",
+    "organizzatore": "Connexion Swing",
+    "citta": "Paris",
+    "link": "https://www.connexionswing.com/soirees/dates",
+    "valore": "no",
+    "chi": "memoria",
+    "motivo": "Memoria: regola imparata: «west» nel titolo, 33 eventi così scartati da te (23 organizzatori) e nessuno tenuto",
+    "quando": "2027-01-02"
+  },
   "2027-01-30|sunset beach blues|carol almond e bluest blues dance club|malaga": {
     "data": "2027-01-30",
     "titolo": "Sunset Beach Blues 2027",
@@ -17882,6 +18247,16 @@
     "motivo": "Gemini: serata e anche workshop. Sessione di pratica e approfondimento dedicata allo stile Balboa.",
     "quando": "2027-01-01"
   },
+  "2027-01-31|carnival swinghopp club surprise|scuola di ballo swing hopp florence|firenze": {
+    "data": "2027-01-31",
+    "titolo": "CARNIVAL SWINGHOPP CLUB 85 + SURPRISE!",
+    "organizzatore": "Scuola Di Ballo Swing hopp Florence",
+    "citta": "Firenze",
+    "link": "https://www.facebook.com/comparinimauro",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-31|college dj fux firenze|college 66|ancona": {
     "data": "2027-01-31",
     "titolo": "College 66 - DJ Fux (Firenze)",
@@ -17903,6 +18278,16 @@
     "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Bootcamp didattico intensivo di solo stile Shag senza serate.",
     "quando": "2026-12-15"
   },
+  "2027-01-31|fast feet mini social dance|houston swing dance society e ava f|houston": {
+    "data": "2027-01-31",
+    "titolo": "Fast Feet Mini Social Dance!",
+    "organizzatore": "Houston Swing Dance Society e Ava F.",
+    "citta": "Houston",
+    "link": "https://www.facebook.com/HoustonSwingDanceSociety",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-01-31|gerry hundt quartet live at bluetopia|britt victoria bluetopia e bluetopia|chicago": {
     "data": "2027-01-31",
     "titolo": "Gerry Hundt Quartet: Live at Bluetopia 2027!",
@@ -17912,6 +18297,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-01-31|low key sundays january|jazz picnic e lauren elyse|victoria": {
+    "data": "2027-01-31",
+    "titolo": "Low-Key Sundays - January 2027",
+    "organizzatore": "Jazz Picnic e Lauren Elyse",
+    "citta": "Victoria",
+    "link": "https://signup.com/go/PvQjoSP",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-01-31|mamagio rock and roll club joakim tinderholt no||forli": {
     "data": "2027-01-31",
@@ -17986,6 +18381,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-02-01|fifth sunday swing dance|houston swing dance society justin mann e altri 2|houston": {
+    "data": "2027-02-01",
+    "titolo": "Fifth Sunday Swing Dance!",
+    "organizzatore": "Houston Swing Dance Society, Justin Mann e altri 2",
+    "citta": "Houston",
+    "link": "https://www.facebook.com/HoustonSwingDanceSociety",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-02-01|lindy mondays class social evening|take the lead dance|norfolk": {
     "data": "2027-02-01",
     "titolo": "Lindy Mondays - Class & Social evening",
@@ -18007,6 +18412,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Pratica di ballo con componente social e di ripasso.",
     "quando": "2027-01-01"
+  },
+  "2027-02-01|stompin at mahogany|mahogany hall bern|bern": {
+    "data": "2027-02-01",
+    "titolo": "Stompin' at Mahogany",
+    "organizzatore": "Mahogany Hall Bern",
+    "citta": "Bern",
+    "link": "https://www.facebook.com/mahoganyhallbern",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-02-02|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|long beach": {
     "data": "2027-02-02",
@@ -18102,6 +18517,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-02-03|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-02-03",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile del calendario swing.",
+    "quando": "2027-01-02"
   },
   "2027-02-03|swing island 1st wednesdays mid week swing fix forest city brewery|swing island e cleveland swings|cuyahoga county": {
     "data": "2027-02-03",
@@ -18296,6 +18722,16 @@
     "chi": "gemini",
     "quando": "2026-12-17"
   },
+  "2027-02-05|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-02-05",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-02-05|happy days|boogie spirit|metropolitan france": {
     "data": "2027-02-05",
     "titolo": "Happy Days 2027",
@@ -18484,6 +18920,17 @@
     "motivo": "Agente: pubblicata (serata+workshop, sicurezza alta) il 29/11/2026: Weekend intensivo di Lindy Hop con lezioni e serate (festival/camp). Corretto a serata+workshop.. Fonti: https://www.thelindyclub.co.uk/back_on_the-floor",
     "quando": "2026-11-29"
   },
+  "2027-02-06|boost your lindy hop avec ari simon|groov it dance studio|montreuil": {
+    "data": "2027-02-06",
+    "titolo": "Boost Your Lindy-Hop avec Ari & Simon",
+    "organizzatore": "Groov'It - Dance Studio",
+    "citta": "Montreuil",
+    "link": "http://PROFESSEUR.ES",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Evento intensivo di lezioni di Lindy Hop con Ari & Simon.",
+    "quando": "2027-01-02"
+  },
   "2027-02-06|booster de balboa|studio hop|toulouse": {
     "data": "2027-02-06",
     "titolo": "Booster de Balboa",
@@ -18537,6 +18984,16 @@
     "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: L'organizzatore è dedito esclusivamente al West Coast Swing, stile escluso dal calendario..",
     "quando": "2027-01-01"
   },
+  "2027-02-06|first friday winter blues dance february|revolution modern dance|frederick": {
+    "data": "2027-02-06",
+    "titolo": "First Friday Winter Blues Dance - February",
+    "organizzatore": "Revolution Modern Dance",
+    "citta": "Frederick",
+    "link": "https://www.revolutionmoderndance.com/current-classes/p/winter-blues-2027",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-02-06|flore up a day out with rebel jazz dance|rebel jazz dance the old vicarage flore e altri 2|daventry": {
     "data": "2027-02-06",
     "titolo": "Flore & Up - a day out with Rebel Jazz Dance",
@@ -18558,6 +19015,16 @@
     "chi": "gemini",
     "motivo": "Gemini non ha classificato l'evento: controlla tu",
     "quando": "2026-12-11"
+  },
+  "2027-02-06|jazzy feet years saturday hop special big band pan piper|jazzy feet|paris": {
+    "data": "2027-02-06",
+    "titolo": "Jazzy Feet 10 years ! Saturday Hop Spécial Big Band - Pan Piper",
+    "organizzatore": "Jazzy Feet",
+    "citta": "Paris",
+    "link": "https://jazzy-feet.com/fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-02-06|live blues night at hague hoppers|hague hoppers|south holland": {
     "data": "2027-02-06",
@@ -18651,6 +19118,27 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-02-06|swingin saturdays at the lux|wichita swing dance society|wichita": {
+    "data": "2027-02-06",
+    "titolo": "Swingin' Saturdays At The Lux",
+    "organizzatore": "Wichita Swing Dance Society",
+    "citta": "Wichita",
+    "link": "https://www.facebook.com/wichitaswingdance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
+  "2027-02-06|tiny westy first of|tiny danse|villeurbanne": {
+    "data": "2027-02-06",
+    "titolo": "TINY WESTY first of 2027",
+    "organizzatore": "Tiny Danse",
+    "citta": "Villeurbanne",
+    "link": "https://www.facebook.com/Tiny.Danse.et.Fitness",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Richiama il West Coast Swing e la storia organizzatore lo ha scartato.",
+    "quando": "2027-01-02"
+  },
   "2027-02-06|west coast swing blues night februar|gergely szabo|budapest": {
     "data": "2027-02-06",
     "titolo": "West Coast Swing - Blues Night - február",
@@ -18713,6 +19201,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-02-07|jazzy feet years sunday hop pan piper|jazzy feet|paris": {
+    "data": "2027-02-07",
+    "titolo": "Jazzy Feet 10 years ! Sunday Hop - Pan Piper",
+    "organizzatore": "Jazzy Feet",
+    "citta": "Paris",
+    "link": "https://jazzy-feet.com/fr",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-02-07|ritroviamoci al le roi|centro accademico carma torino|torino": {
     "data": "2027-02-07",
@@ -18870,6 +19368,17 @@
     "motivo": "Memoria: regola imparata: «wsdc» nel titolo, 13 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2027-01-01"
   },
+  "2027-02-10|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-02-10",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing incluso nel calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-02-10|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-02-10",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -19019,6 +19528,16 @@
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
   },
+  "2027-02-12|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-02-12",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-02-12|hegi swing|west coast swing winterthur|winterthur": {
     "data": "2027-02-12",
     "scheda": "Serate",
@@ -19030,6 +19549,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 29/12/2026: L'organizzatore è West Coast Swing Winterthur e l'evento è interamente dedicato al West Coast Swing (unico stile), che per le regole del curatore è 'no'..",
     "quando": "2026-12-29"
+  },
+  "2027-02-12|herrgardsswing de luxe|vaxjo lindy circle|vaxjo": {
+    "data": "2027-02-12",
+    "titolo": "HerrgårdsSwing de luxe!",
+    "organizzatore": "Växjö Lindy Circle",
+    "citta": "Växjö",
+    "link": "https://www.facebook.com/vaxjolindycircle",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-02-12|holy lollies balboa festival|lindy spot|strasbourg": {
     "data": "2027-02-12",
@@ -19286,6 +19815,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Winter blues weekend di più giorni con workshop e serate di social dance.",
     "quando": "2027-01-01"
+  },
+  "2027-02-13|open air shuffle|darn hot swing dance collective e open air shuffle|victoria": {
+    "data": "2027-02-13",
+    "titolo": "Open Air Shuffle 2027",
+    "organizzatore": "Darn Hot Swing Dance Collective e Open Air Shuffle",
+    "citta": "Victoria",
+    "link": "https://www.facebook.com/darnhotswing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di più giorni con attività didattiche e social dance swing.",
+    "quando": "2027-01-02"
   },
   "2027-02-13|oxford westie party february|eastonswing|oxfordshire": {
     "data": "2027-02-13",
@@ -19561,6 +20101,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-02-17|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-02-17",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing incluso nel calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-02-17|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-02-17",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -19666,6 +20217,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-02-19|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-02-19",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-02-19|i weekend di balbo con mickey fortanasce|balbo fast swing|bologna": {
     "data": "2027-02-19",
     "titolo": "I weekend di BalBO con MICKEY FORTANASCE",
@@ -19753,6 +20314,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival swing di più giorni con workshop e social dance.",
     "quando": "2026-12-06"
   },
+  "2027-02-19|swingting holborn 19th february|eastonswing|london": {
+    "data": "2027-02-19",
+    "titolo": "SwingTing - Holborn | 19th February 2027",
+    "organizzatore": "EastonSwing",
+    "citta": "London",
+    "link": "http://www.EastonSwing.com",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-02-19|the triple step social|swing dance cumbria|penrith": {
     "data": "2027-02-19",
     "titolo": "The Triple Step Social",
@@ -19815,6 +20386,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-02-20|collegiate shag crash course with molly mitchell|give shag a hoot e molly mccarthy|portland": {
+    "data": "2027-02-20",
+    "titolo": "Collegiate Shag Crash Course With Molly & Mitchell",
+    "organizzatore": "Give Shag a Hoot e Molly McCarthy",
+    "citta": "Portland",
+    "link": "https://www.facebook.com/profile.php?id=61591633585137",
+    "valore": "workshop",
+    "chi": "gemini",
+    "motivo": "Gemini: workshop/corso, va nella scheda Workshop. Corso intensivo e crash course di Collegiate Shag.",
+    "quando": "2027-01-02"
   },
   "2027-02-20|cosimo and the hot coals the gentlemen show budapest dupla alkalom|iventer|budapest": {
     "data": "2027-02-20",
@@ -19941,6 +20523,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 01/01/2027: Organizzato da Groovy Westie, associazione dedicata esclusivamente al West Coast Swing a Nantes. Il West Coast Swing da solo non fa parte del calendario swing.. Fonti: https://www.facebook.com/profile.php?id=61582030215842",
     "quando": "2027-01-01"
+  },
+  "2027-02-20|swingin saturdays at the lux|wichita swing dance society|wichita": {
+    "data": "2027-02-20",
+    "titolo": "Swingin' Saturdays At The Lux",
+    "organizzatore": "Wichita Swing Dance Society",
+    "citta": "Wichita",
+    "link": "https://www.facebook.com/wichitaswingdance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-02-20|tea time swing live|tea time swing zurich|zurich": {
     "data": "2027-02-20",
@@ -20132,6 +20724,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-02-24|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-02-24",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing incluso nel calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-02-24|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-02-24",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -20227,6 +20830,16 @@
     "motivo": "Gemini: serata e anche workshop. Raduno o festival di più giorni della scena swing.",
     "quando": "2027-01-01"
   },
+  "2027-02-26|bal swing blues avec swingin easy|tregor swing e brasserie kerampont|brittany": {
+    "data": "2027-02-26",
+    "titolo": "Bal Swing & Blues avec Swingin'Easy",
+    "organizzatore": "Trégor Swing e Brasserie Kerampont",
+    "citta": "Brittany",
+    "link": "https://dorisbula.com/swingin-easy",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-02-26|blues cave february|swing patrol brisbane e monique matthews|brisbane": {
     "data": "2027-02-26",
     "titolo": "Blues Cave - February Edition",
@@ -20311,6 +20924,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 03/12/2026: Serata rock and roll senza stili swing citati, coerente con le decisioni sulle altre date della stessa serie..",
     "quando": "2026-12-03"
+  },
+  "2027-02-26|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-02-26",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-02-26|hop the tower pisa swing festival|pisa swing festival hop the tower|pisa": {
     "data": "2027-02-26",
@@ -20670,6 +21293,16 @@
     "motivo": "Gemini: serata e anche workshop. L'evento include lezioni e social dance, quindi è una serata con workshop.",
     "quando": "2026-12-29"
   },
+  "2027-03-01|stompin at mahogany|mahogany hall bern|bern": {
+    "data": "2027-03-01",
+    "titolo": "Stompin' at Mahogany",
+    "organizzatore": "Mahogany Hall Bern",
+    "citta": "Bern",
+    "link": "https://www.facebook.com/mahoganyhallbern",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-03-02|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|long beach": {
     "data": "2027-03-02",
     "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
@@ -20743,6 +21376,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-03-03|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-03-03",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing incluso nel calendario.",
+    "quando": "2027-01-02"
   },
   "2027-03-03|swing island 1st wednesdays mid week swing fix forest city brewery|swing island e cleveland swings|cuyahoga county": {
     "data": "2027-03-03",
@@ -20882,6 +21526,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-03-05|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-03-05",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-03-05|jazz break weekend with frida remy skye|jazz break|luxembourg": {
     "data": "2027-03-05",
@@ -21315,6 +21969,16 @@
     "motivo": "Memoria: swing come le altre date (0 confermate da te, 4 passate senza obiezioni)",
     "quando": "2027-01-01"
   },
+  "2027-03-06|swingin saturdays at the lux|wichita swing dance society|wichita": {
+    "data": "2027-03-06",
+    "titolo": "Swingin' Saturdays At The Lux",
+    "organizzatore": "Wichita Swing Dance Society",
+    "citta": "Wichita",
+    "link": "https://www.facebook.com/wichitaswingdance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-03-06|the riff lindy hop exchange showcase weekend|track town swing|eugene": {
     "data": "2027-03-06",
     "titolo": "The Riff: Lindy Hop Exchange & Showcase Weekend",
@@ -21491,6 +22155,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-10|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-03-10",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il jive moderno è escluso dalle regole del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-03-10|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-03-10",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -21650,6 +22325,17 @@
     "motivo": "Gemini: serata e anche workshop. Intimate blues dance weekender with social events.",
     "quando": "2027-01-01"
   },
+  "2027-03-12|cordon blues festival|caen ca swing|normandy": {
+    "data": "2027-03-12",
+    "titolo": "Cordon Blues Festival #3",
+    "organizzatore": "Caen Ça Swing",
+    "citta": "Normandy",
+    "link": "https://www.facebook.com/CaenCaSwing",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di blues dance con serate e workshop.",
+    "quando": "2027-01-02"
+  },
   "2027-03-12|don t forget your dancing shoes vol|osnahop|osnabruck": {
     "data": "2027-03-12",
     "titolo": "Don't Forget Your Dancing Shoes - Vol. 15",
@@ -21671,6 +22357,16 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
+  },
+  "2027-03-12|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-03-12",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-03-12|h town throw down|h town throw down garrett thompson e kaley rae thompson|conroe": {
     "data": "2027-03-12",
@@ -21874,6 +22570,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-03-13|open air shuffle|darn hot swing dance collective e open air shuffle|victoria": {
+    "data": "2027-03-13",
+    "titolo": "Open Air Shuffle 2027",
+    "organizzatore": "Darn Hot Swing Dance Collective e Open Air Shuffle",
+    "citta": "Victoria",
+    "link": "https://www.darnhotswing.com.au/safety",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Festival di balli swing di più giorni con social dance.",
+    "quando": "2027-01-02"
+  },
   "2027-03-13|steel city blues|steel city blues|pittsburgh": {
     "data": "2027-03-13",
     "titolo": "Steel City Blues 2027",
@@ -22032,6 +22739,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-17|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-03-17",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il jive moderno è escluso dalle regole del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-03-17|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-03-17",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -22170,6 +22888,16 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
+  },
+  "2027-03-19|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-03-19",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-03-19|hegi swing|west coast swing winterthur|winterthur": {
     "data": "2027-03-19",
@@ -22353,6 +23081,17 @@
     "motivo": "Gemini: serata e anche workshop. Lindy exchange internazionale di più giorni.",
     "quando": "2027-01-01"
   },
+  "2027-03-19|week end boogie en normandie avec karim laurie|eldoradanse velizy laurie lswing e karim boogieman|normandy": {
+    "data": "2027-03-19",
+    "titolo": "Week-end Boogie en Normandie avec Karim & Laurie",
+    "organizzatore": "Eldoradanse Vélizy, Laurie Lswing e Karim Boogieman",
+    "citta": "Normandy",
+    "link": "https://eldoradanse.com/stages",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Weekend di stage e ballo in Normandia.",
+    "quando": "2027-01-02"
+  },
   "2027-03-20|6th annual los angeles harbor hop|los angeles harbor hop elise m roth e kamrin ortiz|long beach": {
     "data": "2027-03-20",
     "titolo": "6th Annual Los Angeles Harbor Hop",
@@ -22492,6 +23231,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-03-20|swingin saturdays at the lux|wichita swing dance society|wichita": {
+    "data": "2027-03-20",
+    "titolo": "Swingin' Saturdays At The Lux",
+    "organizzatore": "Wichita Swing Dance Society",
+    "citta": "Wichita",
+    "link": "https://www.facebook.com/wichitaswingdance",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-03-20|wcs champions at sea dance cruise|robin swing smith|dania beach": {
     "data": "2027-03-20",
@@ -22746,6 +23495,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival swing di Barcellona con musica dal vivo e ballo.",
     "quando": "2026-12-04"
   },
+  "2027-03-24|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-03-24",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il jive moderno è escluso dalle regole del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-03-24|swingin at the woodside|swingin at the woodside|buenos aires": {
     "data": "2027-03-24",
     "titolo": "Swingin' at the Woodside",
@@ -22865,6 +23625,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival primaverile di danza swing con lezioni e serate.",
     "quando": "2027-01-01"
+  },
+  "2027-03-26|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-03-26",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-03-26|istherehop||zurich": {
     "data": "2027-03-26",
@@ -23133,6 +23903,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-03-31|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-03-31",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il jive moderno è escluso dalle regole del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-03-31|patagonia swing fest||san carlos de bariloche": {
     "data": "2027-03-31",
     "titolo": "Patagonia Swing Fest",
@@ -23332,6 +24113,16 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
+  },
+  "2027-04-02|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-04-02",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-04-02|gentse hoppers exchange ghx27|gentse hoppers exchange ghx|gent": {
     "data": "2027-04-02",
@@ -23794,6 +24585,16 @@
     "motivo": "Memoria: regola imparata: «westie» nel titolo, 18 eventi così scartati da te (9 organizzatori) e nessuno tenuto",
     "quando": "2027-01-01"
   },
+  "2027-04-05|stompin at mahogany|mahogany hall bern|bern": {
+    "data": "2027-04-05",
+    "titolo": "Stompin' at Mahogany",
+    "organizzatore": "Mahogany Hall Bern",
+    "citta": "Bern",
+    "link": "https://www.facebook.com/mahoganyhallbern",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-04-06|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|long beach": {
     "data": "2027-04-06",
     "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
@@ -23866,6 +24667,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-03"
+  },
+  "2027-04-07|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-04-07",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il jive moderno è escluso dalle regole del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-04-07|swing island 1st wednesdays mid week swing fix forest city brewery|swing island e cleveland swings|cuyahoga county": {
     "data": "2027-04-07",
@@ -23973,6 +24785,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Evento di social dance e workshop.",
     "quando": "2026-12-02"
+  },
+  "2027-04-09|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-04-09",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-04-09|kind of a big deal weekend||boston ma": {
     "data": "2027-04-09",
@@ -24342,6 +25164,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-14|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-04-14",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il jive moderno è escluso dalle regole del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-04-14|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-04-14",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -24480,6 +25313,16 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
+  },
+  "2027-04-16|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-04-16",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-04-16|krak the shag hola balboa||krakow": {
     "data": "2027-04-16",
@@ -24874,6 +25717,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-21|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-04-21",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il jive moderno è escluso dalle regole del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-04-21|sleazy shindig newcastle feat rob heron aisha khan benson gibbons|rob heron the tea pad orchestra e the cluny|newcastle upon tyne": {
     "data": "2027-04-21",
     "scheda": "Serate",
@@ -25003,6 +25857,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Weekend con classi di Balboa e Shag, feste con musica dal vivo e tè danzante.",
     "quando": "2026-12-04"
+  },
+  "2027-04-23|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-04-23",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-04-23|harbourside swing fest|harbourside swing fest|hong kong": {
     "data": "2027-04-23",
@@ -25315,6 +26179,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-04-28|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-04-28",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-04-28|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-04-28",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -25410,6 +26285,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Le altre date della stessa serie sono state scartate come 'no' (serata solo rock and roll senza stili swing)..",
     "quando": "2026-12-04"
+  },
+  "2027-04-30|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-04-30",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-04-30|great lakes shag escape||chicago": {
     "data": "2027-04-30",
@@ -25685,6 +26570,16 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-05-03|stompin at mahogany|mahogany hall bern|bern": {
+    "data": "2027-05-03",
+    "titolo": "Stompin' at Mahogany",
+    "organizzatore": "Mahogany Hall Bern",
+    "citta": "Bern",
+    "link": "https://www.facebook.com/mahoganyhallbern",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-05-04|ashley anne and the carnations tuesdays aboard the queen mary free|ashley anne e ashley veal|long beach": {
     "data": "2027-05-04",
     "titolo": "Ashley Anne and The Carnations Tuesdays aboard The Queen Mary! FREE!",
@@ -25781,6 +26676,17 @@
     "chi": "memoria",
     "motivo": "Memoria: regola imparata: «wcs» nel titolo, 22 eventi così scartati da te (13 organizzatori) e nessuno tenuto",
     "quando": "2027-01-01"
+  },
+  "2027-05-05|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-05-05",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
   },
   "2027-05-05|swing island 1st wednesdays mid week swing fix forest city brewery|swing island e cleveland swings|cuyahoga county": {
     "data": "2027-05-05",
@@ -25889,6 +26795,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-17"
+  },
+  "2027-05-07|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-05-07",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-05-07|jive blues weekend may|rock bottoms jive|torquay": {
     "data": "2027-05-07",
@@ -26180,6 +27096,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-05-12|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-05-12",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-05-12|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-05-12",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -26265,6 +27192,16 @@
     "chi": "memoria",
     "motivo": "Memoria: organizzatore con 2 date scartate da te, nessuna confermata",
     "quando": "2026-12-24"
+  },
+  "2027-05-14|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-05-14",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-05-14|garage hoppers festival||genova": {
     "data": "2027-05-14",
@@ -26567,6 +27504,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-05-19|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-05-19",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-05-19|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-05-19",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -26704,6 +27652,16 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con workshop e feste calde in location suggestive.",
     "quando": "2026-12-04"
+  },
+  "2027-05-21|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-05-21",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-05-21|jumpin up live wiener metropol|jumpin up|vienna": {
     "data": "2027-05-21",
@@ -26959,6 +27917,17 @@
     "chi": "gemini",
     "quando": "2026-12-03"
   },
+  "2027-05-26|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-05-26",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-05-26|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-05-26",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -27109,6 +28078,16 @@
     "chi": "agente",
     "motivo": "Agente: scartata (no, sicurezza alta) il 04/12/2026: Le altre date della stessa serie sono state scartate come 'no' (serata solo rock and roll senza stili swing)..",
     "quando": "2026-12-04"
+  },
+  "2027-05-28|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-05-28",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-05-28|hoppin in the hams with jenny thomas benjie talbott|jenny thomas|devon and torbay": {
     "data": "2027-05-28",
@@ -27343,6 +28322,17 @@
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2026-12-04"
   },
+  "2027-06-02|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-06-02",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-06-02|salento swing festival||otranto le": {
     "data": "2027-06-02",
     "titolo": "Salento Swing Festival",
@@ -27489,6 +28479,16 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-17"
+  },
+  "2027-06-04|friday social dance spring|ntnui dans lindy hop|trondheim": {
+    "data": "2027-06-04",
+    "titolo": "Friday Social Dance - Spring 2027",
+    "organizzatore": "NTNUI Dans Lindy Hop",
+    "citta": "Trondheim",
+    "link": "https://link.mazemap.com/kHpUh06f",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
   },
   "2027-06-04|malaga balboa weekend||malaga": {
     "data": "2027-06-04",
@@ -27756,6 +28756,16 @@
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con social dance e lezioni.",
     "quando": "2027-01-01"
   },
+  "2027-06-07|stompin at mahogany|mahogany hall bern|bern": {
+    "data": "2027-06-07",
+    "titolo": "Stompin' at Mahogany",
+    "organizzatore": "Mahogany Hall Bern",
+    "citta": "Bern",
+    "link": "https://www.facebook.com/mahoganyhallbern",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
   "2027-06-07|swingin the bay||thessaloniki chalkidiki": {
     "data": "2027-06-07",
     "titolo": "Swingin the Bay",
@@ -27765,6 +28775,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di swing completo con workshop e feste.",
     "quando": "2026-12-04"
+  },
+  "2027-06-09|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-06-09",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
   },
   "2027-06-09|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-06-09",
@@ -28033,6 +29054,17 @@
     "motivo": "Gemini: serata e anche workshop. L'evento unisce lezioni e parte di social dance.",
     "quando": "2026-12-29"
   },
+  "2027-06-16|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-06-16",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-06-16|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-06-16",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -28242,6 +29274,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-06-23|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-06-23",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
   },
   "2027-06-23|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-06-23",
@@ -28475,6 +29518,17 @@
     "chi": "gemini",
     "quando": "2026-12-02"
   },
+  "2027-06-30|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-06-30",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-06-30|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-06-30",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -28637,6 +29691,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Camp estivo di più giorni con attività didattiche e serate.",
     "quando": "2027-01-01"
+  },
+  "2027-07-07|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-07-07",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
   },
   "2027-07-07|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-07-07",
@@ -28810,6 +29875,17 @@
     "chi": "gemini",
     "quando": "2026-12-24"
   },
+  "2027-07-14|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-07-14",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile swing ammesso.",
+    "quando": "2027-01-02"
+  },
   "2027-07-14|rhythm riviera||iz": {
     "data": "2027-07-14",
     "titolo": "Rhythm Riviera",
@@ -28960,6 +30036,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Vacanza studio swing con workshop e serate danzanti.",
     "quando": "2027-01-01"
+  },
+  "2027-07-21|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-07-21",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-07-21|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-07-21",
@@ -29157,6 +30244,17 @@
     "motivo": "Gemini: serata e anche workshop. Camp internazionale di Balboa con lezioni e serate danzanti.",
     "quando": "2027-01-01"
   },
+  "2027-07-28|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-07-28",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-07-28|novellang swing camp swing in the amalfi coast|novellang swing in the amalfi coast|salerno": {
     "data": "2027-07-28",
     "titolo": "Novelläng Swing Camp 2027 - Swing in the Amalfi Coast",
@@ -29296,6 +30394,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival internazionale di Boogie Woogie con concerti, ballo e workshop.",
     "quando": "2027-01-01"
   },
+  "2027-08-04|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-08-04",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-08-04|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-08-04",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -29426,6 +30535,17 @@
     "motivo": "Gemini: serata e anche workshop. L'evento unisce lezioni e parte di social dance.",
     "quando": "2026-12-29"
   },
+  "2027-08-11|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-08-11",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-08-11|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-08-11",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -29546,6 +30666,17 @@
     "chi": "gemini",
     "quando": "2026-12-22"
   },
+  "2027-08-14|shag hop|give shag a hoot e molly mccarthy|portland": {
+    "data": "2027-08-14",
+    "titolo": "Shag Hop",
+    "organizzatore": "Give Shag a Hoot e Molly McCarthy",
+    "citta": "Portland",
+    "link": "https://www.facebook.com/profile.php?id=61591633585137",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Evento di Shag con pratica basato sulla storia dell'organizzatore.",
+    "quando": "2027-01-02"
+  },
   "2027-08-14|summer swing fest save the date|summer swing fest e ashley cohen conner|mesa": {
     "data": "2027-08-14",
     "titolo": "Summer Swing Fest 2027 - SAVE THE DATE",
@@ -29556,6 +30687,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival swing plurigiornaliero con didattica e serate.",
     "quando": "2027-01-01"
+  },
+  "2027-08-18|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-08-18",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-08-18|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-08-18",
@@ -29663,6 +30805,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival internazionale di Lindy Hop e Blues con corsi e feste.",
     "quando": "2027-01-01"
+  },
+  "2027-08-25|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-08-25",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-08-25|swing out new hampshire||hebron nh": {
     "data": "2027-08-25",
@@ -29815,6 +30968,17 @@
     "motivo": "Gemini: Festival rockabilly senza indicazioni di social dance swing.",
     "quando": "2027-01-01"
   },
+  "2027-09-01|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-09-01",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-09-01|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-09-01",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -29941,6 +31105,17 @@
     "chi": "gemini",
     "quando": "2027-01-01"
   },
+  "2027-09-08|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-09-08",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-09-08|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-09-08",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -30046,6 +31221,17 @@
     "chi": "gemini",
     "quando": "2026-12-24"
   },
+  "2027-09-15|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-09-15",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-09-15|the bootlegger boogie free weekly 1950s dance party|hula boogie julie miranda e miss aloha|london": {
     "data": "2027-09-15",
     "titolo": "The Bootlegger Boogie ! Free Weekly 1950s Dance Party !",
@@ -30143,6 +31329,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. L'evento unisce lezioni e parte di social dance.",
     "quando": "2026-12-29"
+  },
+  "2027-09-22|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-09-22",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-09-23|calpe swing fiesta||calpe": {
     "data": "2027-09-23",
@@ -30272,6 +31469,17 @@
     "motivo": "Gemini: serata e anche workshop. Balboa escape weekend con lezioni e social dance.",
     "quando": "2027-01-01"
   },
+  "2027-09-29|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-09-29",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-09-30|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-09-30",
     "titolo": "SoFlo Westie Weekly Dance 2027",
@@ -30355,6 +31563,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-16"
+  },
+  "2027-10-06|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-10-06",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-10-07|norwegian open wcs wsdc registry event|norwegian open wcs e ida marie strand|hamar": {
     "data": "2027-10-07",
@@ -30504,6 +31723,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-24"
+  },
+  "2027-10-13|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-10-13",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-10-14|milan modern swing wsdc registry event|milan modern swing|milano": {
     "data": "2027-10-14",
@@ -30667,6 +31897,17 @@
     "motivo": "Gemini: serata e anche workshop. Settimana di workshop e social dance dedicata a Balboa e Slow Bal.",
     "quando": "2027-01-01"
   },
+  "2027-10-20|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-10-20",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-10-21|augsburg westie station west coast swing festival wsdc registry event|vanessa bachmann|augsburg": {
     "data": "2027-10-21",
     "titolo": "Augsburg Westie Station 2027 - West Coast Swing Festival (WSDC Registry Event)",
@@ -30765,6 +32006,17 @@
     "motivo": "Gemini: serata e anche workshop. Festival exchange di più giorni con workshop e serate di social dance.",
     "quando": "2027-01-01"
   },
+  "2027-10-23|swing cat cruise|swing cat dance school|montpellier": {
+    "data": "2027-10-23",
+    "titolo": "Swing Cat Cruise",
+    "organizzatore": "Swing Cat Dance School",
+    "citta": "Montpellier",
+    "link": "https://www.swingcatcie.com/meridanse",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "motivo": "Gemini: serata e anche workshop. Le crociere e i festival di più giorni con ballo sono serata e workshop.",
+    "quando": "2027-01-02"
+  },
   "2027-10-24|lindy hop teadance zeche carl essen|zeche carl|essen": {
     "data": "2027-10-24",
     "titolo": "LINDY HOP TEADANCE /// ZECHE CARL /// ESSEN",
@@ -30774,6 +32026,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-10-27|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-10-27",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-10-28|mainhatten shuffle frankfurt balboa weekend||frankfurt main": {
     "data": "2027-10-28",
@@ -30828,6 +32091,17 @@
     "motivo": "Gemini: serata e anche workshop. Corso settimanale a livelli misti con sessione di social dance integrata.",
     "quando": "2027-01-01"
   },
+  "2027-11-03|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-11-03",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-11-04|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-11-04",
     "titolo": "SoFlo Westie Weekly Dance 2027",
@@ -30870,6 +32144,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. Festival di più giorni con musica dal vivo, workshop e social dance.",
     "quando": "2027-01-01"
+  },
+  "2027-11-10|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-11-10",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
   },
   "2027-11-11|save the date rocket city swing|rocket city swing wsdc public events|huntsville": {
     "data": "2027-11-11",
@@ -30936,6 +32221,17 @@
     "motivo": "Memoria: workshop/corso come le altre date (1 segnate workshop o confermate nella scheda Workshop), va nella scheda Workshop",
     "quando": "2027-01-01"
   },
+  "2027-11-17|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-11-17",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non rientra tra gli stili swing del calendario.",
+    "quando": "2027-01-02"
+  },
   "2027-11-18|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-11-18",
     "titolo": "SoFlo Westie Weekly Dance 2027",
@@ -31001,6 +32297,27 @@
     "motivo": "Gemini: serata e anche workshop. Weekend exchange di Lindy Hop con workshop e social dance.",
     "quando": "2027-01-01"
   },
+  "2027-11-20|planet swing xtra proudly presents ellie b the tonopah trailblazers|swingsters|bedford": {
+    "data": "2027-11-20",
+    "titolo": "Planet Swing Xtra - Proudly Presents - ELLIE B & THE TONOPAH TRAILBLAZERS",
+    "organizzatore": "Swingsters",
+    "citta": "Bedford",
+    "link": "https://shop.ticketmonkey.co.uk/swingsters",
+    "valore": "nuovo",
+    "chi": "gemini",
+    "quando": "2027-01-02"
+  },
+  "2027-11-24|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-11-24",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile del calendario swing.",
+    "quando": "2027-01-02"
+  },
   "2027-11-25|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-11-25",
     "titolo": "SoFlo Westie Weekly Dance 2027",
@@ -31032,6 +32349,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2027-01-01"
+  },
+  "2027-12-01|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-12-01",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile del calendario swing.",
+    "quando": "2027-01-02"
   },
   "2027-12-02|blues fever festival|blues fever festival e hamed jenabi|vienna": {
     "data": "2027-12-02",
@@ -31074,6 +32402,17 @@
     "valore": "nuovo",
     "chi": "gemini",
     "quando": "2026-12-16"
+  },
+  "2027-12-08|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-12-08",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile del calendario swing.",
+    "quando": "2027-01-02"
   },
   "2027-12-09|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-12-09",
@@ -31139,6 +32478,17 @@
     "chi": "gemini",
     "motivo": "Gemini: serata e anche workshop. L'evento unisce lezioni e parte di social dance.",
     "quando": "2026-12-29"
+  },
+  "2027-12-15|modern jive social class night get that wednesday wiggle great fun you learn something|keith davies|stockport": {
+    "data": "2027-12-15",
+    "titolo": "Modern Jive Social & Class Night - Get that Wednesday Wiggle! Great fun & you learn something",
+    "organizzatore": "Keith Davies",
+    "citta": "Stockport",
+    "link": "http://www.revolutiondance.co.uk",
+    "valore": "da verificare",
+    "chi": "gemini",
+    "motivo": "Gemini: Il Modern Jive non è uno stile del calendario swing.",
+    "quando": "2027-01-02"
   },
   "2027-12-16|soflo westie weekly dance|soflo westie south florida west coast swing|pompano beach": {
     "data": "2027-12-16",
