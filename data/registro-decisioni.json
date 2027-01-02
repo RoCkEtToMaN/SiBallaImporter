@@ -23804,14 +23804,15 @@
   },
   "2027-04-08|franconian swing project|franconian swing project|nuremberg": {
     "data": "2027-04-08",
+    "scheda": "Workshop",
     "titolo": "Franconian Swing Project 2027",
     "organizzatore": "Franconian Swing Project",
     "citta": "Nuremberg",
     "link": "https://www.facebook.com/profile.php?id=61590291105860",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento senza dettagli chiari di social dance o stili specificati",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: L'evento è un WSDC West Coast Swing event, che per le regole del curatore è 'no'.. Fonti: https://www.facebook.com/profile.php?id=61590291105860",
+    "quando": "2027-01-02"
   },
   "2027-04-08|korean open wcs championships|korean open wsdc event in korea|incheon": {
     "data": "2027-04-08",
@@ -23996,14 +23997,15 @@
   },
   "2027-04-09|uppsala swing weekend save the date|victor evelina west coast swing|uppsala": {
     "data": "2027-04-09",
+    "scheda": "Workshop",
     "titolo": "Uppsala Swing Weekend - Save The Date",
     "organizzatore": "Victor Evelina West Coast Swing",
     "citta": "Uppsala",
     "link": "https://www.facebook.com/vewcs",
-    "valore": "da verificare",
-    "chi": "gemini",
-    "motivo": "Gemini: Evento West Coast Swing esclusivo, considerato no dalle regole",
-    "quando": "2027-01-01"
+    "valore": "no",
+    "chi": "agente",
+    "motivo": "Agente: scartata (no, sicurezza alta) il 02/01/2027: L'organizzatore è 'Victor Evelina West Coast Swing' e l'evento è un weekend interamente dedicato al West Coast Swing, che le regole considerano 'no'.. Fonti: https://www.facebook.com/vewcs",
+    "quando": "2027-01-02"
   },
   "2027-04-10|booster de balboa|studio hop|toulouse": {
     "data": "2027-04-10",
