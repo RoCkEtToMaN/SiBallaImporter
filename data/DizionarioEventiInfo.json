@@ -12070,6 +12070,25 @@
           "Lindy",
           "SoloJazz"
         ]
+      },
+      "lindy hop la la": {
+        "organizer": null,
+        "city": "Genova",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02",
+        "stili": [
+          "Lindy"
+        ]
       }
     }
   },
@@ -15687,7 +15706,10 @@
       "verified": false,
       "source": "iniziale (via non trovata)",
       "verifiedOn": null,
-      "notes": null
+      "notes": null,
+      "stili": [
+        "Boogie Woogie"
+      ]
     },
     "events": {
       "hera s p m let s boogieeee": {
@@ -30440,6 +30462,22 @@
         "stili": [
           "Lindy"
         ]
+      },
+      "boogie woogie night con dj angelo la bestia": {
+        "organizer": null,
+        "city": "Bologna",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02"
       }
     }
   },
@@ -83654,6 +83692,7 @@
         "source": null,
         "verifiedOn": null,
         "notes": null,
+        "agenteNonTrovato": "2027-01-02",
         "stili": [
           "Lindy",
           "Shag",
@@ -91138,6 +91177,222 @@
         "verifiedOn": null,
         "notes": null,
         "agenteNonTrovato": "2027-01-02"
+      }
+    }
+  },
+  "kom og dans kristiansand|kristiansand": {
+    "default": {
+      "organizer": "Kom og Dans Kristiansand",
+      "city": "Kristiansand",
+      "country": "Norway",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Kirsten Flagstads vei",
+      "lat": 58.1255989074707,
+      "lng": 7.953080177307129,
+      "geocodedAddress": "Kirsten Flagstads vei",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "s rlandsdansen swing og west coast swing live musikk med boogie banausen": {
+        "organizer": null,
+        "city": "Kristiansand",
+        "country": "Norway",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 58.1255989074707,
+        "lng": 7.953080177307129,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "jive addiction|slough": {
+    "default": {
+      "organizer": "Jive Addiction",
+      "city": "Slough",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": "The Old Drive",
+      "lat": 51.4492301940918,
+      "lng": -0.5758900046348572,
+      "geocodedAddress": "The Old Drive",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "nrg dance weekender": {
+        "organizer": null,
+        "city": "Slough",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 51.4492301940918,
+        "lng": -0.5758900046348572,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "rock bottoms jive|torquay": {
+    "default": {
+      "organizer": "Rock Bottoms Jive",
+      "city": "Torquay",
+      "country": "United Kingdom",
+      "eventCount": null,
+      "venueName": null,
+      "address": "Belgrave Road",
+      "lat": 50.46604919433594,
+      "lng": -3.5381898880004883,
+      "geocodedAddress": "Belgrave Road",
+      "verified": false,
+      "source": "iniziale+photon-reverse",
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "jive blues weekend may": {
+        "organizer": null,
+        "city": "Torquay",
+        "country": "United Kingdom",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": 50.46604919433594,
+        "lng": -3.5381898880004883,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": "iniziale",
+        "verifiedOn": null,
+        "notes": null
+      }
+    }
+  },
+  "cagliari lindy circus|cagliari": {
+    "default": {
+      "organizer": "Cagliari Lindy Circus",
+      "city": "Cagliari",
+      "country": "Italia",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "lindy meets the circus": {
+        "organizer": null,
+        "city": "Cagliari",
+        "country": "Italia",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "agenteNonTrovato": "2027-01-02",
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "verein swing ohne senf|st gallen": {
+    "default": {
+      "organizer": "Verein Swing ohne Senf",
+      "city": "St. Gallen",
+      "country": "Switzerland",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "swing ohne senf": {
+        "organizer": null,
+        "city": "St. Gallen",
+        "country": "Switzerland",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy"
+        ]
+      }
+    }
+  },
+  "sofia swing dance festival|sofia": {
+    "default": {
+      "organizer": "Sofia Swing Dance Festival",
+      "city": "Sofia",
+      "country": "Bulgaria",
+      "eventCount": null,
+      "venueName": null,
+      "address": null,
+      "lat": null,
+      "lng": null,
+      "geocodedAddress": null,
+      "verified": false,
+      "source": null,
+      "verifiedOn": null,
+      "notes": null
+    },
+    "events": {
+      "sofia swing dance festival": {
+        "organizer": null,
+        "city": "Sofia",
+        "country": "Bulgaria",
+        "eventCount": null,
+        "venueName": null,
+        "address": null,
+        "lat": null,
+        "lng": null,
+        "geocodedAddress": null,
+        "verified": false,
+        "source": null,
+        "verifiedOn": null,
+        "notes": null,
+        "stili": [
+          "Lindy",
+          "Shag",
+          "SoloJazz"
+        ]
       }
     }
   }
